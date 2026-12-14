@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/3a5bec7f_-2841456998104864731.png",
+  "spriteObject": -2841456998104864731,
+  "spriteName": "icon_mark",
+  "cab": "CAB-3a5bec7fc8e0797871b33ddcb43c3604",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7b00b33fd40a5cab60457795.ab",
+      "bundleSha256": "3fd282cc9673ca66f53e12d219c32768d0b87aaf1ced1ce102254665219328fe",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_mark.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 104.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 18.076120376586914,
+    "y": 6.076120376586914,
+    "width": 86.92388153076172,
+    "height": 98.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 17.076120376586914,
+    "y": 5.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2131736385957894107
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    104,
+    104
+  ],
+  "pngSha256": "0d82dd24c605d2205d0a6cf5841d916c2be38d309c86c536ba6f5de6d6586763"
+}

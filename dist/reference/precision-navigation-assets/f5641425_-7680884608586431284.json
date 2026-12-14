@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f5641425_-7680884608586431284.png",
+  "spriteObject": -7680884608586431284,
+  "spriteName": "login_loading_icon",
+  "cab": "CAB-f56414250aa0ca5133fbd86b1561c2be",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/effeaec6cd90dcc32a0d2811.ab",
+      "bundleSha256": "2893b0e2a3f9444814a1cd3790679709328ea0699bed1c43f46782a1c53c5652",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_loading_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.0,
+    "height": 47.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.0,
+    "height": 47.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2932392172611517236
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    47,
+    47
+  ],
+  "pngSha256": "747a505590aa639abc260b1015cb20bcbe9dba694c094bb034567886cc49e49c"
+}

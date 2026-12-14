@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/8a6babb0_2359459670857847163.png",
+  "spriteObject": 2359459670857847163,
+  "spriteName": "deco_shop_lock_shadow",
+  "cab": "CAB-8a6babb09ef462b3cfa2204459ac5cfc",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/090bf8ea0790cf54093e2fe5.ab",
+      "bundleSha256": "4a84a0a1963cbdbb31a6f0e46ee87dd36ea8588c0b2857cc3e4da22cc07db525",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopweapon/deco_shop_lock_shadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 1.0,
+    "width": 43.946495056152344,
+    "height": 51.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 461070667042689403
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "996f4a1b3baa8ab50471555a973de72a436c81c46d07c5970b0813c8df0df57a"
+}

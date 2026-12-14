@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/0ce5ecc6_329229862186506993.png",
+  "spriteObject": 329229862186506993,
+  "spriteName": "deco_minimap_disable_glow",
+  "cab": "CAB-0ce5ecc6fa77cb46a1cb158fc197d3f9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/465f4ab059a0e56495004001.ab",
+      "bundleSha256": "5214cb393a9743960bf482627f4a1c92a124749f6d171f24986b18263de78ca3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/deco_minimap_disable_glow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 204.0,
+    "height": 204.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 204.0,
+    "height": 204.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5762554170368075023
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    204,
+    204
+  ],
+  "pngSha256": "0ec18746c582756465150eed44418cd8346cf89a65718151faca778002d44a9c"
+}

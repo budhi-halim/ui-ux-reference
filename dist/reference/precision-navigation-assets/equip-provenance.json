@@ -1,0 +1,1470 @@
+{
+  "assets": [
+    {
+      "file": "precision-navigation-assets/sprite-4879774751012641450.png",
+      "spriteObject": "4879774751012641450",
+      "spriteName": "deco_ring03",
+      "cab": "CAB-73fe818adf246f18f476119affb6342c",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/e93250d59e902ee0db996490.ab",
+          "bundleSha256": "22c240d7aa612ad8c162ec97fc7f6d420d856686f0d81335c55f04d98c093c59",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/gemsynthesis/deco_ring03.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 407.0,
+        "height": 408.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 407.0,
+        "height": 408.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 7608896106128825002
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        407,
+        408
+      ],
+      "pngSha256": "a8df1f78ca7641c1eea5df5492b7ba8f62cde609ef2ff4ca6ef5f17616fc3830"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n4657562731181632959.png",
+      "spriteObject": "-4657562731181632959",
+      "spriteName": "bg_common_r5_p2_02",
+      "cab": "CAB-5ad77fb33d8cea0c6b6ef19c9d88b0f7",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/bd7c1039111f9d09f7b4acbd.ab",
+          "bundleSha256": "87554cc8bb7b47cbb7a8e9dfac70c81bf9a118dcbc63ca0ed8a1c4480549fcfa",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2_02.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 12.0
+      },
+      "border": {
+        "x": 7.0,
+        "y": 0.0,
+        "z": 8.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 12.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -7235469570234641855
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        16,
+        12
+      ],
+      "pngSha256": "230ed11120b48278d49b4217fff6274996b6de83e837041e885c4971abf94451"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n9080097528971097258.png",
+      "spriteObject": "-9080097528971097258",
+      "spriteName": "deco_common_02",
+      "cab": "CAB-ab3b4e1ff50764d4d610484f2185b656",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/b168dbe6f5f03d724688624e.ab",
+          "bundleSha256": "65d6c6cb2921dbce8be54e7f7d71897126d3fddde03b1024c1787321274ab1cd",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/deco_common_02.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 16.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 16.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 2552166493551102806
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        16,
+        16
+      ],
+      "pngSha256": "1c9a2e8cd3a0ca99b3713074686aa98d44708c6b5d3854d32c9a59ade4480239"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n4694853232896180352.png",
+      "spriteObject": "-4694853232896180352",
+      "spriteName": "bg_common_BaseMap",
+      "cab": "CAB-370e1157d3dd575e277fed8a0e4db6d2",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/0a3b6ed7f7d54e5248c25726.ab",
+          "bundleSha256": "54668f0f359bb696814e6b48bf6b31bec30dc270d1d60496bc7a21bca7dcdd02",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_basemap.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 4.0,
+        "height": 4.0
+      },
+      "border": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0,
+        "w": 1.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 4.0,
+        "height": 4.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 8069244279189340032
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        4,
+        4
+      ],
+      "pngSha256": "d0fb55b22cf2ca0488497f2b25e99ae529aba7fa8c57b3d7615efd7b5c24746a"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n804308883707879613.png",
+      "spriteObject": "-804308883707879613",
+      "spriteName": "btn_dungeontrack",
+      "cab": "CAB-4730a9f501590468a5495155c9f785bd",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/b8d81b1979ec4272b2637d64.ab",
+          "bundleSha256": "27cfaf3a8ab972700b5858bdef9f73e69d40e23d94e62d05ec6b2cee3f010413",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/dungeon/btn_dungeontrack.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 69.0,
+        "height": 69.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 69.0,
+        "height": 69.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -977242316371091645
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        69,
+        69
+      ],
+      "pngSha256": "9b290499d31a4df7c85899387ea751455a194cf81021e10198395e2b58073261"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-292559556767818588.png",
+      "spriteObject": "292559556767818588",
+      "spriteName": "btn_common_exclamation_point",
+      "cab": "CAB-c42972ea6ccea831a50d3a6c6059be13",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/d0e2a7e045abe3c9a7a512aa.ab",
+          "bundleSha256": "db4480325e2c20a1f3e2c255ed723c4931a74f3002e99f88aeafb5f79f3c282c",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/state/btn_common_exclamation_point.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 10.0,
+        "height": 28.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 10.0,
+        "height": 28.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 7128299316569547612
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        10,
+        28
+      ],
+      "pngSha256": "a940fae129224e50b55d31181f6dac251344241f0122aeeb3f2bc0975a914322"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-7266210014551200033.png",
+      "spriteObject": "7266210014551200033",
+      "spriteName": "icon_key_leftshift",
+      "cab": "CAB-5513e7f1805a1abb120781b4c18f20a8",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+          "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 108.0,
+        "height": 48.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 3.076120376586914,
+        "y": 1.0,
+        "width": 101.84776306152344,
+        "height": 48.0
+      },
+      "textureRectOffset": {
+        "x": 2.076120376586914,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -4850951739904110303
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        108,
+        48
+      ],
+      "pngSha256": "e10da7c513515c967a4ddf9a256f3132a18d7eff0b2bec5edecb56a8dbbb48aa"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4244160070224601178.png",
+      "spriteObject": "4244160070224601178",
+      "spriteName": "icon_plusmark",
+      "cab": "CAB-34e14c345c1e7a7b12f6687b78fc6e27",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+          "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 36.0,
+        "height": 36.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 36.0,
+        "height": 36.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -7404673858823430054
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        36,
+        36
+      ],
+      "pngSha256": "2312bb6d6707423726256d55705337d87f7f011a98e8802d9feef1320aa5c3d3"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n8293247240971322593.png",
+      "spriteObject": "-8293247240971322593",
+      "spriteName": "icon_playstation_rightstickbtn",
+      "cab": "CAB-72f1fb05516e23f5790c1da6a82e87d7",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/8561a493516b0e62c6803726.ab",
+          "bundleSha256": "172a6bced3338eda5b1fe5986a354d371fb497ca1c285aad504dc4e3efb05ac1",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightstickbtn.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0761204957962036,
+        "y": 1.0761204957962036,
+        "width": 71.84776306152344,
+        "height": 71.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 0.07612049579620361,
+        "y": 0.07612049579620361
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8027958001646732513
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "bf071797d32a9d0cb92c7745dbb4ab4f0ee5d0383a56dd6534f1bb7fc56d4a31"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n5947046374092429622.png",
+      "spriteObject": "-5947046374092429622",
+      "spriteName": "icon_common_playstation_base_press",
+      "cab": "CAB-a925a86e9e23745662c53f784f51cc5c",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+          "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0761204957962036,
+        "y": 1.0761204957962036,
+        "width": 71.84776306152344,
+        "height": 71.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 0.07612049579620361,
+        "y": 0.07612049579620361
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8905426961830828342
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "569f41a577786a607485faa1539eda647a65c08851c7003d326bc28bacd4ca26"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5045912268068773400.png",
+      "spriteObject": "5045912268068773400",
+      "spriteName": "icon_playstation_a_press",
+      "cab": "CAB-7547a828867bcac5726f0b6306a4baf2",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+          "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 52.0,
+        "height": 52.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 5.0267510414123535,
+        "y": 4.0267510414123535,
+        "width": 41.946495056152344,
+        "height": 41.946495056152344
+      },
+      "textureRectOffset": {
+        "x": 4.0267510414123535,
+        "y": 3.0267510414123535
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8226919680499229160
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        52,
+        52
+      ],
+      "pngSha256": "5683e4b8e89db42386352af7a2c0cd869d0621bb0dd3a5324dcc902b62b408b8"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-6950258065236772508.png",
+      "spriteObject": "6950258065236772508",
+      "spriteName": "icon_common_playstation_progress_press",
+      "cab": "CAB-f08fd2bae72aa76c62ba311c6d6eb8b0",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+          "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 7.0267510414123535,
+        "y": 7.076120376586914,
+        "width": 59.89712905883789,
+        "height": 67.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 6.0267510414123535,
+        "y": 6.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 5552947456220153500
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "ade771fdbecafe0a2c4b78505ae29411fa013cdf7476c93bd254a170cf1c921a"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4638324044124518951.png",
+      "spriteObject": "4638324044124518951",
+      "spriteName": "icon_common_playstation_triangle_press",
+      "cab": "CAB-96bd7a998f102fba846f03f62fb94265",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+          "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 4608616046885796391
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        30,
+        30
+      ],
+      "pngSha256": "211f78a261725372759c4302d6e01789abd5e645dc7b8661df1f46ba8a3488a0"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-127770897963786474.png",
+      "spriteObject": "127770897963786474",
+      "spriteName": "icon_playstation_y",
+      "cab": "CAB-0f2cae54954df058ff834d441d3c3183",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+          "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 4.076120376586914,
+        "y": 4.076120376586914,
+        "width": 65.84776306152344,
+        "height": 65.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 3.076120376586914,
+        "y": 3.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -1709882016143925014
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "43373ac0436c115ea5a14940609dbb5dc1d3bba14fd3a180477bcdaab7f9a987"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-1506130900193342468.png",
+      "spriteObject": "1506130900193342468",
+      "spriteName": "slash_keyhint",
+      "cab": "CAB-4ba12d041f6085232fbddf3bd5bce07d",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+          "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 28.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 28.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -2230980909590154236
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        16,
+        28
+      ],
+      "pngSha256": "0e899eaf506af748084cc7e84cf3fd50b43033a7539a6d1849434a055c383654"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n2417359651710637152.png",
+      "spriteObject": "-2417359651710637152",
+      "spriteName": "cover_quality_frame03",
+      "cab": "CAB-bf96fc0860b04ba715228edba2621ee5",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/3fba241afaa292673f41acf7.ab",
+          "bundleSha256": "97b7bb5f8fa38ec653c79ee4088816e0803d6d987c86ba28823b992ff9e78cbd",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/cover_quality_frame03.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 115.0,
+        "height": 115.0
+      },
+      "border": {
+        "x": 27.0,
+        "y": 28.0,
+        "z": 30.0,
+        "w": 30.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 10.051316261291504,
+        "y": 11.051316261291504,
+        "width": 105.94868469238281,
+        "height": 93.89736938476562
+      },
+      "textureRectOffset": {
+        "x": 9.051316261291504,
+        "y": 10.051316261291504
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -5137157798533469280
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        115,
+        115
+      ],
+      "pngSha256": "4ed674bb37402004b70de324bd6c221a5eeb26ce72a744feec11f03e88d9bab5"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n286284847029151256.png",
+      "spriteObject": "-286284847029151256",
+      "spriteName": "cover_quality_frame04",
+      "cab": "CAB-de9dbbdb5a7727e4d44635547060d629",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/3e7b27ff7a6e4bef2cc8bd30.ab",
+          "bundleSha256": "6ea055b8f2b29f0e1adee47998b741f1710c407e831eeb6a151bea82a49edb8d",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/cover_quality_frame04.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 115.0,
+        "height": 115.0
+      },
+      "border": {
+        "x": 54.0,
+        "y": 54.0,
+        "z": 54.0,
+        "w": 53.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 115.0,
+        "height": 115.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 5413138416488094184
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        115,
+        115
+      ],
+      "pngSha256": "2972d1a76202e5ba97605c19970ee93b60673902bf3d9939bf7052a4419ccbc0"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n922263162015341387.png",
+      "spriteObject": "-922263162015341387",
+      "spriteName": "deco_equip_info_arrow",
+      "cab": "CAB-1042ae1523b26f25871676b23b654341",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/15f7310f75057f026e08415b.ab",
+          "bundleSha256": "7db4e3a804c0659ac7933ba8536b37855105030998142b3744b68a6b20fbe4d3",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/charinfo/equip/deco_equip_info_arrow.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 20.0,
+        "height": 14.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 20.0,
+        "height": 14.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -3396596559724501835
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        20,
+        14
+      ],
+      "pngSha256": "983a340f41a8c158c70b292e6418fd79d0a8826aa192abfad0a269224fb8e8bf"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4880276511773683027.png",
+      "spriteObject": "4880276511773683027",
+      "spriteName": "deco_info_mask_line",
+      "cab": "CAB-9e35466fdcbf1fc2ef147fb429bd19bc",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/0e02c8cce80238a627d2ee90.ab",
+          "bundleSha256": "60d69b9c9a07b3314c511e8b82426a7b20821a0d3cd253ef2fb49686c792335c",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/map/deco_info_mask_line.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 124.0,
+        "height": 84.0
+      },
+      "border": {
+        "x": 60.0,
+        "y": 0.0,
+        "z": 60.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 122.92388153076172,
+        "height": 84.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 5157287488747400531
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        124,
+        84
+      ],
+      "pngSha256": "54ecd722cd23a58d96154e4a775f4cff5a6e350adbd839ed1a82c4801a988db5"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5679923763617582173.png",
+      "spriteObject": "5679923763617582173",
+      "spriteName": "deco_bg01",
+      "cab": "CAB-c99fb324e0953ace6959bb3daf314752",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/427e47f33d9e8585bca982a9.ab",
+          "bundleSha256": "b667527aabc63e1c050f32cbcfd5b557c20e197d7e24f1a06efb35865218d3bc",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/manualcraft/deco_bg01.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 126.0,
+        "height": 119.0
+      },
+      "border": {
+        "x": 60.0,
+        "y": 0.0,
+        "z": 58.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 126.0,
+        "height": 119.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -4840752218433532835
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        126,
+        119
+      ],
+      "pngSha256": "35dd43877a7541990fe16d2e5724649d5a03218d685d304539a842b6c79ad3f4"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-1394427805909956772.png",
+      "spriteObject": "1394427805909956772",
+      "spriteName": "bg_common_r5_p2",
+      "cab": "CAB-ed3e1a7303f9784b0b2324c4645b9b92",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/58f48a3147b03992072cc8b1.ab",
+          "bundleSha256": "2e26a176c030b6c2f6d7ba523c83547b7bc20467b0365b4620d78950e85e5c13",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 50.0,
+        "height": 50.0
+      },
+      "border": {
+        "x": 9.0,
+        "y": 9.0,
+        "z": 9.0,
+        "w": 9.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 48.92387771606445,
+        "height": 48.92387771606445
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8450225974240167772
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        50,
+        50
+      ],
+      "pngSha256": "e1046e093959abe9c758cc79885e7b3e8f9f7c376509d7ab314093f3c411631a"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-8324944793443166876.png",
+      "spriteObject": "8324944793443166876",
+      "spriteName": "deco_item_dot",
+      "cab": "CAB-0d4249a5cdd3090cde19b282b39d95d6",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/9543ad6d0e49ecab4031976d.ab",
+          "bundleSha256": "5e0e36cc6b59d67844dfd3c9ca2be0d91dd4f225616fba4c0e3c0e698b80535a",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/deco_item_dot.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 34.0,
+        "height": 4.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 34.0,
+        "height": 4.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -1707045272479012196
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        34,
+        4
+      ],
+      "pngSha256": "15bd1366fd3672e289994c9a0e3b13d6e29a1840bc637c08e5f237899672e40b"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-1206393168504411954.png",
+      "spriteObject": "1206393168504411954",
+      "spriteName": "red_dot",
+      "cab": "CAB-ee54bd4da89010857823054603540c0e",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/a630307227822d12b025bfb0.ab",
+          "bundleSha256": "b9a2813e371e9bcbb87341f454b9a09d8d108a68500242b0667e9cfe97e48187",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/red_dot.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 48.0,
+        "height": 48.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 48.0,
+        "height": 48.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -18558717752715470
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        48,
+        48
+      ],
+      "pngSha256": "ea1d64739d01689b68d98b54bab0435ccdc80a7bab7c817f3c00b6c20cee26c7"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n315661501574421994.png",
+      "spriteObject": "-315661501574421994",
+      "spriteName": "new_bg",
+      "cab": "CAB-14ad054d0b3ecb6415a9d756f0373a0d",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/3705b4720226e12c4f9fe694.ab",
+          "bundleSha256": "857ee11640dbefe5394280785e8493a8c2c0e9b480baf12e6aba5a87da59f4d0",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/new_bg.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 65.0,
+        "height": 34.0
+      },
+      "border": {
+        "x": 29.0,
+        "y": 0.0,
+        "z": 29.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 65.0,
+        "height": 34.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -6166617647220596202
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        65,
+        34
+      ],
+      "pngSha256": "f46d7d739f858d72699c5d96234bee36a58fc7e8741e596d9559eccfd2196276"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5473624776353503407.png",
+      "spriteObject": "5473624776353503407",
+      "spriteName": "bg_common_shadow_r15_p2_02",
+      "cab": "CAB-3cda7decdc7ea3cd6825e41ad69aed6e",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/84a6bae482e7857a9b989844.ab",
+          "bundleSha256": "fe34f6335a248a97e9685bcdce5f9a4807d0b1e12c13e2a88e583799ff1ca8a5",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r15_p2_02.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 61.0,
+        "height": 54.0
+      },
+      "border": {
+        "x": 30.0,
+        "y": 0.0,
+        "z": 30.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 6.076120376586914,
+        "y": 1.0,
+        "width": 48.847755432128906,
+        "height": 39.94868469238281
+      },
+      "textureRectOffset": {
+        "x": 5.076120376586914,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 5342255431183882415
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        61,
+        54
+      ],
+      "pngSha256": "089ef6185ac8c8a7a74f4228f18c08af1711a2c8d23931b193e80d3bb602a6fb"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4837584582932133614.png",
+      "spriteObject": "4837584582932133614",
+      "spriteName": "btn_common_exchange_icon_p2",
+      "cab": "CAB-9bfb05ec62ed0da66d66958a4773c604",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/53f6c05dfabdc469594fb154.ab",
+          "bundleSha256": "74910551301345eb8ee20dd2f3305aec97d45a80f523c9a362411d2e9c181676",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/state/btn_common_exchange_icon_p2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 60.0,
+        "height": 60.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 10.026750564575195,
+        "y": 13.051316261291504,
+        "width": 50.97325134277344,
+        "height": 47.94868469238281
+      },
+      "textureRectOffset": {
+        "x": 9.026750564575195,
+        "y": 12.051316261291504
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 8485354668568311534
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        60,
+        60
+      ],
+      "pngSha256": "4fc8441cae9ddbc0c8d95f5666953b6bf8b54189d9cd59839fa58685ab20541b"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n8779482760503953110.png",
+      "spriteObject": "-8779482760503953110",
+      "spriteName": "icon_imredot",
+      "cab": "CAB-3b4f98766a5ede262ef76808d3717986",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/2e93ff29e18fb385a87d9641.ab",
+          "bundleSha256": "6172f15a36693496d18201796bbb90f9cf4137aa98681614670b23b2d7aec286",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/mission/common/icon_imredot.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 21.0,
+        "height": 23.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 21.0,
+        "height": 23.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 7901541097613228330
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        21,
+        23
+      ],
+      "pngSha256": "94f3e17f52764ff5c3c898552a1ee315939dfa93235b28f81dd8024f33b73aed"
+    }
+  ],
+  "errors": [
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco01",
+      "object": "1135209131434001015",
+      "error": "Missing sprite reference path assets/beyond/arts/ui/sprites/equipenhance/bg_equip_enhance_texture09.png"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco02",
+      "object": "-2273437295687482761",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco02/Deco1",
+      "object": "1173661133677675127",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco02/Deco2",
+      "object": "5549101975686431351",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco02/Deco3",
+      "object": "3706831307752161911",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco02/Deco4",
+      "object": "6095629136537076343",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco04",
+      "object": "-3224613807843622281",
+      "error": "Missing sprite reference path assets/beyond/arts/ui/sprites/equipenhance/bg_equip_enhance_texture12.png"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco05",
+      "object": "-3525284172784844169",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/Deco10/Deco09",
+      "object": "-8050998717143301513",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/CenterItem/ImgEquip",
+      "object": "-5956190632328805769",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/CommonBg/TopBarNode/TypesNode/TypesNodeContent/TabPartsNode/NormalTab/DimIcon",
+      "object": "-2419712855344201097",
+      "error": "Protected block (0x80), no zero substitution"
+    },
+    {
+      "path": "EquipTechPanel/Main/CommonBg/TopBarNode/TypesNode/TypesNodeContent/TabPartsNode/SelectedTab/DimIcon",
+      "object": "-2048024984745655689",
+      "error": "Protected block (0x80), no zero substitution"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/05ac6e6c_-519583659771214368.png",
+  "spriteObject": -519583659771214368,
+  "spriteName": "icon_suffix_com_set",
+  "cab": "CAB-05ac6e6c7db2daff7742097daf019e63",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/94c5e223fcf601d966ca4f10.ab",
+      "bundleSha256": "21ac882df8202eb18b8940cb6310a274c76f458935f028ae114891e56c16afc7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_com_set.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.047704696655273,
+    "y": 7.076120376586914,
+    "width": 37.87617492675781,
+    "height": 37.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 6.047704696655273,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7454990038784981536
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "b2f3470d1c2db55797566d057dbe9af22b0d36ffa6b39828e3418fba58de5e47"
+}

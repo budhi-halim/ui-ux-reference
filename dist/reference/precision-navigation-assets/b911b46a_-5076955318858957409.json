@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/b911b46a_-5076955318858957409.png",
+  "spriteObject": -5076955318858957409,
+  "spriteName": "login_btn_agekr_appropriate3",
+  "cab": "CAB-b911b46a7e4e485448f989dfb49d0d03",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9d9bdeb32d974f50417e2b2e.ab",
+      "bundleSha256": "fb4d10c226d2b4db3fdc917e94b2169e7c4c96f08bdd466d0bf93628076b8548",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_agekr_appropriate3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 298.0,
+    "height": 349.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 298.0,
+    "height": 349.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 764040955840478623
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    298,
+    349
+  ],
+  "pngSha256": "2fa4197f9e5818b510fdaca8058a82d8dcc13229260c29771e6d824b0acfe29a"
+}

@@ -1,0 +1,5 @@
+.precision-world-recording{width:100%;background:#000;line-height:0}
+.precision-world-recording video{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:contain}
+.precision-world-source{margin-top:1rem;width:100%}.precision-world-source summary{cursor:pointer;padding:.75rem 0;border-block:1px solid var(--rule)}
+.precision-world-source select{max-width:100%;font:inherit}.precision-world-source .pfeed-viewport{margin-block:1rem}
+.precision-world-properties{max-height:28rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;background:var(--paper);color:var(--ink);font:12px/1.5 monospace}

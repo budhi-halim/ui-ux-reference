@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "title": "One-control switches, contextual preview and original soft shadows",
+  "date": "2026-12-14",
+  "source": {
+    "toggle": "precision-foundations-evidence.json#/toggle",
+    "shadow": "precision-foundations-evidence.json#/capsule",
+    "shadowSpriteId": "6510046744264207605",
+    "shadowPNG": "precision-foundations-assets/btn-common-bg-shadow.png",
+    "shadowSHA256": "847aa5ef931aa5d8d2b40aaf4f54593c586ea326da11c20f840603a27f5f6927"
+  },
+  "toggleIssue": "Native label cells overlap by21 units. Long reused English labels can intersect the opposite112-wide selected capsule despite76-unit text-box autosizing.",
+  "adaptation": "Shared source18..26 autosize; selected width expands only beyond76 text width at18; travel=max(79,ceil((selectedWidth+measuredTextWidth)/2)); rootWidth=selectedWidth+travel-8. Source heights, overhangs,9-slice radii and animation timings retained.",
+  "interaction": "One native button role=switch. Whole-area pointer activation toggles once. Native Space/Enter activation; arrows/home/end select state without focus movement. Disabled and disposed controls ignore actions.",
+  "shadowPixels": {
+    "dimensions": [
+      116,
+      96
+    ],
+    "leftBorder": 56,
+    "rightBorder": 56,
+    "allNontransparentRGB": [
+      0,
+      0,
+      0
+    ],
+    "nonzeroAlphaLevels": 108,
+    "maximumAlpha": 108,
+    "alphaDenominator": 255
+  },
+  "shadowCorrection": "Retain original source PNG alpha through black CSS tint. The previous white-fill/vector-contour combination inverted the original black shadow and discarded its soft profile. No inferred blur/opacity.",
+  "contextAxes": {
+    "checkboxes": [
+      "checkbox"
+    ],
+    "dropdown": [
+      "dropdown"
+    ],
+    "shadow": [
+      "shadow"
+    ],
+    "hdr": [
+      "range",
+      "gamut",
+      "renderer",
+      "glow"
+    ],
+    "popupDirection": [
+      "popupDirection"
+    ]
+  },
+  "selectionPolicy": "Center Bloom for ordinary form and bulk choices; data-checkbox-role=selection pins Endfield record/tag row indicators; explicit comparison columns remain inspectable.",
+  "implementationSha256": {
+    "source-toggle.js": "9eac072280dffe58221712490058c24a2a8a0781c62bd05a0b2846be241a151e",
+    "source-toggle.css": "ac3c1e142225a65751359967a261cb8d3be2647636fd16644e0bfa72f2a136f3",
+    "source-shadow.css": "547bf81bb59685a48ab15350f9ce9c4e8b4e90c89f00d694a0dc9986c641980c",
+    "preview-settings.js": "ab81cddb0aff88d452db4f2d46fb7c1b06932ef37f689952287cbbed93e2a36f",
+    "preview-settings.css": "2b4a9927e761b40e705b300057c0ae9037bcd95bcbb3a2ce4a71efd49b776090",
+    "adapted-checkboxes.js": "053eed2fa18c2e357f61a6c7d280940193d7a3cd38f6c36d7a3ea05f83f10f68",
+    "adapted-checkboxes.css": "b09d477f4cfebfbacc74e42ed6f3c874a8ff6df1d5876ec2caa3804e5f8c7b89",
+    "native-components.js": "ab3790b5964ec52c4266d73d2b40dfdfd949dfd87db23e10a2e7a1ac1ac6911b"
+  },
+  "keyboardFocus": "Connected switch uses its source hover/light layer for keyboard focus rather than a detached rectangular outline.",
+  "contextDefaults": "When popupDirection is omitted, it inherits dropdown for existing callers. Explicit popupDirection enables source-only menus to expose placement without an unsupported style alternative.",
+  "compactOutputSemantics": {
+    "pending": "Checking graphics output…",
+    "unavailableOrDisabled": "HTML / CSS",
+    "configuredWithoutVisibleSubmission": "HDR/SDR ready · HTML/CSS visible",
+    "rendered": "HDR/SDR canvas active only with matching mode and presentation plus renderedRegions > 0",
+    "rangeRequest": "does not establish current output",
+    "tests": "tests/preview-output-status.test.mjs"
+  },
+  "touchGeometryCorrection": {
+    "cause": "At mobile scale0.8px/unit the source44-unit track should be35.2px. The toolbar coarse-pointer min-height44px stretched the inset0 track to44px while its21-unit cap slices and52-unit selected surface remained at0.8 scale.",
+    "implementation": "source-toggle.js puts every authored layer inside one source-toggle-art plane; source-toggle.css fixes that plane at44 source units and centers it inside the independently sized native-button hit area. The shared coarse-pointer minimum is44 CSS pixels.",
+    "preserved": "Original source atlas masks, source corner slices,52-unit selected surface, text geometry, horizontal fitting, authored state timings and one-button interaction.",
+    "removed": "Toolbar-only touch height override, duplicate toolbar theme layer rules and obsolete generic two-button n-native-toggle styles.",
+    "browserAdaptations": "The44 CSS pixel touch target and semantic light/dark roles are browser adaptations; they do not alter the source artwork dimensions.",
+    "requiredBrowserChecks": [
+      "All toggle callers at coarse and fine pointers",
+      "0.8px unit: source art and track35.2px; selected surface41.6px; hit box at least44px",
+      "Both states and keyboard activation",
+      "Light/dark and reduced motion",
+      "Long label containment"
+    ]
+  }
+}

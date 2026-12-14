@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/3e4ee0f4_-3104546117782509129.png",
+  "spriteObject": -3104546117782509129,
+  "spriteName": "login_btn_agekr_appropriate2",
+  "cab": "CAB-3e4ee0f4723439dc6905a85a023947e2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/a2dd6ba9f06205bd70d923dc.ab",
+      "bundleSha256": "f6e4dfc58566600d54e91004adcbc52d7aa44df7cfe7622316cd58884aaadf2f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_agekr_appropriate2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 548.0,
+    "height": 568.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 31.026750564575195,
+    "y": 10.076120376586914,
+    "width": 475.8971252441406,
+    "height": 550.8477783203125
+  },
+  "textureRectOffset": {
+    "x": 31.026750564575195,
+    "y": 10.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4582938845275842999
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    548,
+    568
+  ],
+  "pngSha256": "d824efc0cb6181328b6b679a41a934273f7919dd9e416974be456bbf39ef63e0"
+}

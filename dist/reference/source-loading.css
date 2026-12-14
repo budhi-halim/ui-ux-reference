@@ -1,0 +1,13 @@
+/* LoadingWidget RectTransform is 54×54; each original sprite rect is64×64.
+   The atlas preserves that transparent padding. No generic rotation/filter
+   approximates the authored 90-frame animation. */
+.source-loading{display:inline-block;vertical-align:middle;flex:none;width:calc(54 * var(--source-loading-unit,1px));height:calc(54 * var(--source-loading-unit,1px));background-repeat:no-repeat;background-position:0 0;background-size:1000% 900%;pointer-events:none}
+.source-loading.source-loading-fill{position:absolute;inset:0;width:100%;height:100%}
+.source-loading[data-state="unavailable"]{visibility:hidden}
+/* Existing ERP reference scale; the source reference's own fitted canvas
+   already scales its native rectangle and does not use these selectors. */
+.adapted-stage .source-loading{--source-loading-unit:calc(.5px * var(--adapted-scale,1))}
+html[data-density="compact"] .adapted-stage .source-loading{--source-loading-unit:calc(.375px * var(--adapted-scale,1))}
+html[data-density="touch"] .adapted-stage .source-loading{--source-loading-unit:calc(.5625px * var(--adapted-scale,1))}
+/* Explicit dark-theme adaptation of the recovered grayscale source texture. */
+html[data-theme="dark"] .adapted-stage .source-loading{filter:invert(1)}

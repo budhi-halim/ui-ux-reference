@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/929b6320_-8970597495052216972.png",
+  "spriteObject": -8970597495052216972,
+  "spriteName": "bgshadowoutline_common_circle_r27_p2",
+  "cab": "CAB-929b63200ec0e2be0dac4455e02a0613",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3c94fcee81d087f574ef6653.ab",
+      "bundleSha256": "8a705b9e73b10d1e0620bb290a3dea91d5cd3b5337fdcc980cbde7c47c4391ed",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bgshadowoutline_common_circle_r27_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 72.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 35.0,
+    "y": 0.0,
+    "z": 35.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.92388153076172,
+    "height": 66.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3172131339518716556
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    72,
+    68
+  ],
+  "pngSha256": "7b410c6ed30a97268b906273713493361912b4019f439da3b361b5b67383bc10"
+}

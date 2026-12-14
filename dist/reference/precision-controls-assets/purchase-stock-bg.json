@@ -1,0 +1,86 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-stock-bg.png",
+  "spriteObject": -2323854513359479428,
+  "spriteName": "btn_shop_common_tag03",
+  "cab": "CAB-3d850c656f20bb0d1cddefd7eaf0d2e3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8a39909ae703523cb067eee3.ab",
+      "bundleSha256": "47022126a7da6253ede062c512d37af3a0f67e405380fceb09f7befef53925d4",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/bg_shop_r15_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_common_tag01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_common_tag02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_common_tag02_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_common_tag03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_common_tagshop.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/btn_shop_commonitem_numberbg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_shop_weapondeco1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_shop_weapondeco2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_shop_weapondeco7.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_type_shopgreen.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_type_shopweapon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/icon_type_shopyellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_0_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_0_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_0_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_4_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_4_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_5_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_6_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_6_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_1_7_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_2_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_2_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_2_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_3_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_3_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_c_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_c_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_c_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_c_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/item_case_wpn_selfselect_gahca_c_5.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/shop/shopweapon/shopweapon_icon_weapongold.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 21.0,
+    "y": 21.0,
+    "z": 21.0,
+    "w": 21.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6554214635806137724
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "1cbaa001dc793257615dcc9301f95a2c3cf6e6eef56a27c9074ed05851ca698e"
+}

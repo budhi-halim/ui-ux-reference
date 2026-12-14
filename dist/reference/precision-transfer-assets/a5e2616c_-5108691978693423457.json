@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/a5e2616c_-5108691978693423457.png",
+  "spriteObject": -5108691978693423457,
+  "spriteName": "bg_6starcolour_w",
+  "cab": "CAB-a5e2616c5f6bc408264d5d452ffcf269",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9e1dff7f5a3d97f05a173938.ab",
+      "bundleSha256": "e5e3ef3e79e1e598fa6ce45490c8027d2955ca115c3781676859da32efb48477",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_6starcolour_w.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 83.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 81.85065460205078
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1713637767605039457
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    180,
+    83
+  ],
+  "pngSha256": "05e9efc84d522f57f3806ce01fa0fc2b69485e9f68ea08bf806484dae4cc48f5"
+}

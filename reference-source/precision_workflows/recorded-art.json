@@ -1,0 +1,867 @@
+[
+  {
+    "file": "search-empty-context.webp",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/search-entry-0.png",
+    "frameSHA256": "929270f3c35543b4806dc68082d6c3d097d74dd0593c9df682516965b4541682",
+    "videoRect": [
+      0,
+      115,
+      2304,
+      1440
+    ],
+    "maskPolygon": null,
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "55aaa90966873664ac585bc196a713d1711c6c3642c7de7dbc340e6e7e7b9480"
+  },
+  {
+    "file": "tutorial-yinglung.webp",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/search-tutorial.png",
+    "frameSHA256": "3b4c48f4deb1759643dd80afa6a26974164998b15c5517729b80451e7f52e14d",
+    "videoRect": [
+      1204,
+      546,
+      2156,
+      1082
+    ],
+    "maskPolygon": null,
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "6187b4159a622a7c0a8a8a45bc187e9f0a19deaaa829c606036f3b32e7c42229"
+  },
+  {
+    "file": "book-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/docs-83.0.png",
+    "frameSHA256": "752ec921c16a066a2e49b3aec179e59dec9a2ba7e439f7b88486b9b19d30a707",
+    "videoRect": [
+      199,
+      186,
+      391,
+      378
+    ],
+    "maskPolygon": [
+      [
+        254,
+        195
+      ],
+      [
+        303,
+        204
+      ],
+      [
+        310,
+        211
+      ],
+      [
+        323,
+        211
+      ],
+      [
+        326,
+        218
+      ],
+      [
+        347,
+        225
+      ],
+      [
+        371,
+        239
+      ],
+      [
+        354,
+        277
+      ],
+      [
+        340,
+        305
+      ],
+      [
+        326,
+        328
+      ],
+      [
+        318,
+        348
+      ],
+      [
+        303,
+        357
+      ],
+      [
+        226,
+        326
+      ],
+      [
+        225,
+        302
+      ],
+      [
+        236,
+        243
+      ],
+      [
+        243,
+        220
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "7f6196798daa4e25552360fb36005c949d806dda59523329f280f80b71cc0660"
+  },
+  {
+    "file": "redeemer-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/bench-73.0.png",
+    "frameSHA256": "bf51f1e87ab37457a07c838afcd492c4853ed176cbcce4fd9bbcb3a2723c7a47",
+    "videoRect": [
+      61,
+      504,
+      177,
+      620
+    ],
+    "maskPolygon": [
+      [
+        86,
+        509
+      ],
+      [
+        103,
+        519
+      ],
+      [
+        116,
+        522
+      ],
+      [
+        132,
+        532
+      ],
+      [
+        137,
+        546
+      ],
+      [
+        145,
+        558
+      ],
+      [
+        137,
+        568
+      ],
+      [
+        142,
+        581
+      ],
+      [
+        131,
+        590
+      ],
+      [
+        114,
+        594
+      ],
+      [
+        93,
+        579
+      ],
+      [
+        85,
+        557
+      ],
+      [
+        77,
+        540
+      ],
+      [
+        78,
+        526
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "89dfbad601a2aa4f1f91202b47d5f4a7358dccd0b32272cadddf8ad95d850982"
+  },
+  {
+    "file": "fluid-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/bench-73.0.png",
+    "frameSHA256": "bf51f1e87ab37457a07c838afcd492c4853ed176cbcce4fd9bbcb3a2723c7a47",
+    "videoRect": [
+      61,
+      281,
+      177,
+      397
+    ],
+    "maskPolygon": [
+      [
+        67,
+        353
+      ],
+      [
+        83,
+        328
+      ],
+      [
+        109,
+        295
+      ],
+      [
+        120,
+        289
+      ],
+      [
+        136,
+        295
+      ],
+      [
+        151,
+        285
+      ],
+      [
+        165,
+        287
+      ],
+      [
+        166,
+        301
+      ],
+      [
+        153,
+        308
+      ],
+      [
+        153,
+        332
+      ],
+      [
+        144,
+        348
+      ],
+      [
+        128,
+        358
+      ],
+      [
+        114,
+        382
+      ],
+      [
+        98,
+        381
+      ],
+      [
+        86,
+        370
+      ],
+      [
+        76,
+        371
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "ae3a4d1106e202ad30fc095c39bde5fcc5665ed9062bb3035c1a9766f11b1fd8"
+  },
+  {
+    "file": "slab-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/bench-73.0.png",
+    "frameSHA256": "bf51f1e87ab37457a07c838afcd492c4853ed176cbcce4fd9bbcb3a2723c7a47",
+    "videoRect": [
+      1410,
+      407,
+      1703,
+      700
+    ],
+    "maskPolygon": [
+      [
+        1480,
+        449
+      ],
+      [
+        1516,
+        443
+      ],
+      [
+        1580,
+        449
+      ],
+      [
+        1602,
+        465
+      ],
+      [
+        1626,
+        466
+      ],
+      [
+        1641,
+        484
+      ],
+      [
+        1636,
+        514
+      ],
+      [
+        1642,
+        528
+      ],
+      [
+        1635,
+        564
+      ],
+      [
+        1642,
+        590
+      ],
+      [
+        1628,
+        626
+      ],
+      [
+        1614,
+        645
+      ],
+      [
+        1577,
+        660
+      ],
+      [
+        1514,
+        658
+      ],
+      [
+        1493,
+        646
+      ],
+      [
+        1478,
+        626
+      ],
+      [
+        1469,
+        604
+      ],
+      [
+        1458,
+        583
+      ],
+      [
+        1458,
+        544
+      ],
+      [
+        1465,
+        520
+      ],
+      [
+        1463,
+        491
+      ],
+      [
+        1473,
+        473
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "247853ddcfa0a1f466a1b0385ef258acf4fc2db1d210fea65b08ed5c0d201218"
+  },
+  {
+    "file": "cost-fluid-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/bench-73.0.png",
+    "frameSHA256": "bf51f1e87ab37457a07c838afcd492c4853ed176cbcce4fd9bbcb3a2723c7a47",
+    "videoRect": [
+      2048,
+      1140,
+      2106,
+      1198
+    ],
+    "maskPolygon": [
+      [
+        2060,
+        1164
+      ],
+      [
+        2079,
+        1147
+      ],
+      [
+        2088,
+        1152
+      ],
+      [
+        2092,
+        1167
+      ],
+      [
+        2085,
+        1180
+      ],
+      [
+        2071,
+        1191
+      ],
+      [
+        2057,
+        1185
+      ],
+      [
+        2053,
+        1177
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "656759033b1c4f3660e6497ef517b9a55052c3822b92249c34787105c655b3f4"
+  },
+  {
+    "file": "oroberyl-recorded.png",
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/docs-81.0.png",
+    "frameSHA256": "245abed1ee5e8b0c4040d267daab93b67799e4dcaa1108f3e2cc1dc5c2818853",
+    "videoRect": [
+      1066,
+      620,
+      1238,
+      792
+    ],
+    "maskPolygon": [
+      [
+        1090,
+        651
+      ],
+      [
+        1112,
+        650
+      ],
+      [
+        1122,
+        641
+      ],
+      [
+        1145,
+        648
+      ],
+      [
+        1154,
+        644
+      ],
+      [
+        1197,
+        668
+      ],
+      [
+        1204,
+        690
+      ],
+      [
+        1215,
+        706
+      ],
+      [
+        1227,
+        724
+      ],
+      [
+        1219,
+        735
+      ],
+      [
+        1206,
+        740
+      ],
+      [
+        1191,
+        744
+      ],
+      [
+        1176,
+        750
+      ],
+      [
+        1145,
+        743
+      ],
+      [
+        1135,
+        735
+      ],
+      [
+        1113,
+        736
+      ],
+      [
+        1087,
+        721
+      ],
+      [
+        1080,
+        704
+      ],
+      [
+        1083,
+        682
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "1b9d2fdb39dad11d265d4a868f31d7fb1e477a1be62ed6cbecd9abc0e6cdd8c2"
+  },
+  {
+    "file": "search-gear-5.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      64,
+      183,
+      237,
+      356
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "d700da9a857e4c425272a3d0080e2ff4b4793777b06db751d2279e769f9fcc7a"
+  },
+  {
+    "file": "search-gear-6.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      251,
+      183,
+      424,
+      356
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "0068cce670c03ce2486d4b0090acd4bd0263e180ad9f2701a6bede8d24fa2c84"
+  },
+  {
+    "file": "search-gear-7.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      438,
+      183,
+      611,
+      356
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "a2ef8dd6d67f67443b4cae429dbbc040a9a6cf31618fb213580f0bbc0463ccb6"
+  },
+  {
+    "file": "search-gear-8.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      626,
+      183,
+      799,
+      356
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "7d87ce138071b1fe6fa146932bfff4f091a5a15484c162b1c7cd5273cf1809f6"
+  },
+  {
+    "file": "search-gear-9.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      813,
+      183,
+      986,
+      356
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "8ed0a1f775ac3b92f49c2b8c032d4311b56a3dfe978c3c77e5f4bbcd26c55df0"
+  },
+  {
+    "file": "search-gear-10.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      64,
+      370,
+      237,
+      543
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "e1e61f852b43360d2d281f222bc7932e2a910d701d441727d4fb2791d9fd7b4e"
+  },
+  {
+    "file": "search-gear-11.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      251,
+      370,
+      424,
+      543
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "ce4c020c8e68869a651800a7571a2592b7aedd2fd0475e428c450628dcd64356"
+  },
+  {
+    "file": "search-gear-12.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      438,
+      370,
+      611,
+      543
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "6cf1e15037a7a89e4197fff34e8099521145166a108d20273c7d508ad1e941b6"
+  },
+  {
+    "file": "search-gear-13.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      626,
+      370,
+      799,
+      543
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "920570756fd9c9f53ee2229fe0950a87e15a0cfedca35709e0a097e277808724"
+  },
+  {
+    "file": "search-weapon-0.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      64,
+      629,
+      237,
+      802
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "89b06c9fda2669b69f0825e1685df1b8fa573d0783fb5990eb5e4a4388a37fa5"
+  },
+  {
+    "file": "search-facility-0.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      64,
+      888,
+      237,
+      1061
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "55ad853ff74e15ade32caca785057c92ebb9d9e08705c9e7578f785561ad968a"
+  },
+  {
+    "file": "search-facility-1.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      251,
+      888,
+      424,
+      1061
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "c8b095e63b07aa36406fe8a47ddd71f7118aaacf71a34815e083169127c666f3"
+  },
+  {
+    "file": "search-facility-2.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      438,
+      888,
+      611,
+      1061
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "7b9e8b777cc1cfeb128aae5275a84394b9c7977a96f6c977e9639fabae0b73a3"
+  },
+  {
+    "file": "search-item-0.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      64,
+      1147,
+      237,
+      1320
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "421ff2ab63056a0a68927d9c877ee62e43df451da14409f8d0f7602f0f7a1731"
+  },
+  {
+    "file": "search-item-1.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      251,
+      1147,
+      424,
+      1320
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "0121cb96999ad3f91978617284767c6ef37bb8aa1175b14185c93735b8a66c78"
+  },
+  {
+    "file": "search-item-2.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      438,
+      1147,
+      611,
+      1320
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "9bb5e99557c14742e87f4ac7cb7bb434b2d28d9522747b88063fb175fb2b11a7"
+  },
+  {
+    "file": "search-item-3.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "videoRect": [
+      626,
+      1147,
+      799,
+      1320
+    ],
+    "nativeScale": 0.96,
+    "method": "Video estimate: max-channel 65..77 threshold isolates light runtime art from dark native map background; caption removed from row130. Dark internal pixels and art overlapping the native caption are unresolved, not reconstructed.",
+    "confidence": "low",
+    "sha256": "0d322368b1e57af838d1b2d20369d74d3889300b15ee341cd32349e5edce45eb"
+  },
+  {
+    "file": "beacon-recorded.png",
+    "frame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_results_015.5.png",
+    "frameSHA256": "549be381fc9c5ff5936a5106fb7ea9ab6d73c638cdf527a311f4608e72604fe2",
+    "videoRect": [
+      1472,
+      622,
+      1838,
+      988
+    ],
+    "maskPolygon": [
+      [
+        1691,
+        677
+      ],
+      [
+        1708,
+        680
+      ],
+      [
+        1724,
+        675
+      ],
+      [
+        1741,
+        679
+      ],
+      [
+        1788,
+        706
+      ],
+      [
+        1786,
+        752
+      ],
+      [
+        1768,
+        766
+      ],
+      [
+        1747,
+        799
+      ],
+      [
+        1722,
+        831
+      ],
+      [
+        1691,
+        875
+      ],
+      [
+        1653,
+        921
+      ],
+      [
+        1622,
+        929
+      ],
+      [
+        1593,
+        965
+      ],
+      [
+        1571,
+        964
+      ],
+      [
+        1560,
+        949
+      ],
+      [
+        1561,
+        918
+      ],
+      [
+        1531,
+        896
+      ],
+      [
+        1526,
+        879
+      ],
+      [
+        1533,
+        861
+      ],
+      [
+        1576,
+        832
+      ],
+      [
+        1599,
+        800
+      ],
+      [
+        1629,
+        765
+      ],
+      [
+        1653,
+        720
+      ],
+      [
+        1675,
+        695
+      ]
+    ],
+    "nativeScale": 0.96,
+    "method": "Recorded runtime artwork only; polygon boundary estimated from displayed image. Native UI layout/labels/borders remain source-owned.",
+    "confidence": "medium",
+    "sha256": "27a0495414b0799308379ab22f1524148d06775c05781994ff784bcb5aa48233"
+  }
+]

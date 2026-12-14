@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/91529450_6206238244488070486.png",
+  "spriteObject": 6206238244488070486,
+  "spriteName": "deco_wiki_slash",
+  "cab": "CAB-915294502d71d96c9cb544c7203b9687",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92bf0c0f13a8b0d829099e27.ab",
+      "bundleSha256": "005cb5034452d5857fa74dae1184b44ad390b1c09c2d62627ac8bf3e6e66f5a1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/deco_wiki_slash.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 14.0,
+    "y": 0.0,
+    "z": 10.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 119.92388153076172,
+    "height": 80.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2481279091193100970
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    120,
+    80
+  ],
+  "pngSha256": "2a86551ea2972bdecd024c97fd2906265d2985433024943fe19eee60375b9631"
+}

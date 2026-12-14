@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n3718422929401159340.png",
+  "spriteObject": -3718422929401159340,
+  "spriteName": "tab_bar_warehouse1",
+  "cab": "CAB-99d8ed62aa31a352cea659d35571d6fa",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c217d6fef67a454b287ec90c.ab",
+      "bundleSha256": "5ce787e4b91fdba01f78635e139e90e8978a8f9edb887316151ca54f2c7107ed",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/tab_bar_warehouse1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 71.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 71.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4144586648015823188
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    71,
+    12
+  ],
+  "pngSha256": "80aac648f67097d74af2ebfd07ed9ac71de7a767f7fd86d993e10e30395a6ff3"
+}

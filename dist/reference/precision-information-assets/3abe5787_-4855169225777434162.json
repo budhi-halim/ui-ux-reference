@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/3abe5787_-4855169225777434162.png",
+  "spriteObject": -4855169225777434162,
+  "spriteName": "texture_weapongem",
+  "cab": "CAB-3abe5787518f082179d7b730544f9f02",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/01e64502593715f2ccbde75e.ab",
+      "bundleSha256": "17694291c23d12ca0940e1a111a48bed0b5d9ff4a956870776c30b484da1df0e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/texture_weapongem.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 120.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 6.076120376586914,
+    "y": 8.026750564575195,
+    "width": 114.92388153076172,
+    "height": 112.97325134277344
+  },
+  "textureRectOffset": {
+    "x": 5.076120376586914,
+    "y": 7.026750564575195
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1304573617871277618
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    120,
+    120
+  ],
+  "pngSha256": "82ffe4395da1b7322387e0beb4897d946d02b5d503d08d7cf5c54356ac4a3906"
+}

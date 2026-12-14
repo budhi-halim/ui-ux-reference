@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-background-deco.png",
+  "spriteObject": -5961689864390073877,
+  "spriteName": "shopdetail_deco_itembg03",
+  "cab": "CAB-802d0a7fae5a26b6f2a5afd8d5310e6f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/551256f0220c66445feeb2a9.ab",
+      "bundleSha256": "5ae79e001d087bd14d4a38cb675894ecdb8e0e2215f23ed6236aba33ab3bf88a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_itembg03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 310.0,
+    "height": 257.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 310.0,
+    "height": 257.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4676321559319633429
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    310,
+    257
+  ],
+  "pngSha256": "9669382f4ccf709e4c79ece11a6831d0cfeda49a1f5e52710aa9fe80e8be878e"
+}

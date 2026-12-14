@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-sort-assets/btn_leftdrop_bg.png",
+  "spriteObject": 3995932308728225983,
+  "spriteName": "btn_leftdrop_bg",
+  "cab": "CAB-1ba8468becb33130958861faa4e49c6e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e805919bfdbd145408d15691.ab",
+      "bundleSha256": "725290e9f4862ab80206815b1be49320cfa9ad122add0dcebe92ac53ceaed343",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_leftdrop_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.0,
+    "height": 63.0
+  },
+  "border": {
+    "x": 31.0,
+    "y": 0.0,
+    "z": 1.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.0,
+    "height": 63.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8531975483942199105
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    34,
+    63
+  ],
+  "pngSha256": "3aba2b6aa7c2a1f88fb70fa085fd354af30c495349f722966ddb6c64a92f90a0"
+}

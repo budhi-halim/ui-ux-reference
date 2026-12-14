@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/c877e6d9_-1548461809967749671.png",
+  "spriteObject": -1548461809967749671,
+  "spriteName": "deco_ring",
+  "cab": "CAB-c877e6d965485c861f202e88befb532a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/676ae600ae5b909e1b67e5ef.ab",
+      "bundleSha256": "509f784d6bc1b94ea136e77e6c6d346b9e5c50feff14e3cc1fcdf4d195dc27e2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktrackhud/deco_ring.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 88.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 88.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3117333039248759335
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    88,
+    88
+  ],
+  "pngSha256": "b1cbb17f59336a5d778dff47b12c7bb439964285681d2946ca25a96b66fad9c1"
+}

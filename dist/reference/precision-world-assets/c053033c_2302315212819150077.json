@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/c053033c_2302315212819150077.png",
+  "spriteObject": 2302315212819150077,
+  "spriteName": "common_whiteline_img01",
+  "cab": "CAB-c053033c719383e53dcfee70e4dfce86",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/71b4de2aab38b2025e598a3f.ab",
+      "bundleSha256": "c3d6e1340a22af8d6eabd4ddf1a5d2ff4bbe0d6602bbadd819dc0f7cec54523e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_whiteline_img01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 14.0
+  },
+  "border": {
+    "x": 5.0,
+    "y": 5.0,
+    "z": 6.0,
+    "w": 6.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 14.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -499243815283247875
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    14,
+    14
+  ],
+  "pngSha256": "0aef539e53877818c259a4920a4b6135a275cb32690e5195c09054752c322e7b"
+}

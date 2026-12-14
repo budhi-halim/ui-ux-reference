@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/086a5ceb_-2478013144180756966.png",
+  "spriteObject": -2478013144180756966,
+  "spriteName": "tips_deco_vertical_line",
+  "cab": "CAB-086a5ceb80b8e2721f8af7d3dd3b9782",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f2f4b891d7ee54d490b8c67d.ab",
+      "bundleSha256": "bc6544b5f36b8567aa6ad72d55386d5fdea5d1340c43b71527ae1b5d1c90228c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/tips_deco_vertical_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 6.0,
+    "z": 0.0,
+    "w": 7.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1628779242245287450
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    4,
+    16
+  ],
+  "pngSha256": "d2d67488f187ebb26692d7c646dfab37d1696537c10ae11bb59842cf9a40fe0b"
+}

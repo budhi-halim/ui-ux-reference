@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/f8441227_7041910561214057375.png",
+  "spriteObject": 7041910561214057375,
+  "spriteName": "icon_info_coin",
+  "cab": "CAB-f844122756bc627ec035d053c05c51c7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3225a111c09d26494c0adba0.ab",
+      "bundleSha256": "c6b74a592bc9bed27ba2f62a81d6a9d362f2fd8d318b7608ec87e03f6af843c7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/icon_info_coin.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 5.0267510414123535,
+    "y": 5.0267510414123535,
+    "width": 29.946496963500977,
+    "height": 29.946496963500977
+  },
+  "textureRectOffset": {
+    "x": 4.0267510414123535,
+    "y": 4.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7399619773750725535
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "2a674be06b808532a5eb59522d73ea98c54c28abdec14c7df485f6eca51b343d"
+}

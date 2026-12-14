@@ -1,0 +1,58 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/83040f1b_-4938022441406497578.png",
+  "spriteObject": -4938022441406497578,
+  "spriteName": "icon_charformation_title",
+  "cab": "CAB-83040f1b5a7d6b60c7be034b55478874",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/76d4829891196a2760fe545d.ab",
+      "bundleSha256": "d5e6966853ef103d664687d00fb2e113da51bed8ee521822ca4d9e0c07798754",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/close_btn_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/icon_charformation_title.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/icon_formation_contingency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/icon_formation_racingdungeon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/icon_weekraid_title.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/icon_wulingparkour_title.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charformation/return_btn_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 188.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 188.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4732028863379799254
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    188,
+    188
+  ],
+  "pngSha256": "d1ba0144c6d7553340a08cf998261b9b3c2915f26c2f73c454f2203c91de44a5"
+}

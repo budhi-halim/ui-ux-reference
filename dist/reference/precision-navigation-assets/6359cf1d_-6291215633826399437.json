@@ -1,0 +1,67 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/6359cf1d_-6291215633826399437.png",
+  "spriteObject": -6291215633826399437,
+  "spriteName": "icon_equipmenttype_01",
+  "cab": "CAB-6359cf1df56f065043fca5a2e93b5b49",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b0af3b6148e4e3800758396d.ab",
+      "bundleSha256": "dd1b8169ba090b7e2819874da8bba7be1142402648c7b4943b244fd6ee925a85",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equip_part_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equip_part_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equip_part_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_01new.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_02new.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_03new.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_04new.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_05new.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_edc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_equipmenttype_edcnew.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equip/icon_medicines_04.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 5.0267510414123535,
+    "y": 3.076120376586914,
+    "width": 54.921932220458984,
+    "height": 56.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 4.0267510414123535,
+    "y": 2.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8374201415042155725
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "4b7a252caad13e0c4562f38f646b10942f852c618426dfa356debd2bb8b72e39"
+}

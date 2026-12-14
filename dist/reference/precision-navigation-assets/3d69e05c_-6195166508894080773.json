@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/3d69e05c_-6195166508894080773.png",
+  "spriteObject": -6195166508894080773,
+  "spriteName": "deco_medal_rare",
+  "cab": "CAB-3d69e05c509cd2a70ea3280146aa3810",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dbf7a793479f7aa5c875ee64.ab",
+      "bundleSha256": "af5460895065c5f48f81db77e053172d05e2e8d966534ff31c557c3d4db39e7f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonentry/deco_medal_rare.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 144.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 144.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3790686851462549253
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    156,
+    144
+  ],
+  "pngSha256": "93bb0fa584e2b70e58ab92401caff9534fd045f77d7514e3a76aeb2fef6c4f05"
+}

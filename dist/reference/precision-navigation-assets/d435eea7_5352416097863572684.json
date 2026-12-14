@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/d435eea7_5352416097863572684.png",
+  "spriteObject": 5352416097863572684,
+  "spriteName": "watch_circle",
+  "cab": "CAB-d435eea7ccefa7da23eebd95143aecc8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/85ff402ffa2fcf2be778cd11.ab",
+      "bundleSha256": "93bef1679a4b50d0129a6bceca2e708f4f97b1f95ca5dc8914e5a463021d9478",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/watch/watchnew/watch_circle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 128.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0,
+    "width": 127.92388153076172,
+    "height": 128.0
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8872530374534128436
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    128,
+    128
+  ],
+  "pngSha256": "54b22d694b2defdaca0fc26cf98f8358376e75a3ce9251562c0b95eef1afc88e"
+}

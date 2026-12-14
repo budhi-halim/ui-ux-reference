@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-6950258065236772508.png",
+  "spriteObject": 6950258065236772508,
+  "spriteName": "icon_common_playstation_progress_press",
+  "cab": "CAB-f08fd2bae72aa76c62ba311c6d6eb8b0",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+      "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.0267510414123535,
+    "y": 7.076120376586914,
+    "width": 59.89712905883789,
+    "height": 67.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 6.0267510414123535,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5552947456220153500
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "ade771fdbecafe0a2c4b78505ae29411fa013cdf7476c93bd254a170cf1c921a"
+}

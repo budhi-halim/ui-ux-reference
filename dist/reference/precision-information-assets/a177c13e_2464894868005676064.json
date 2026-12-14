@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/a177c13e_2464894868005676064.png",
+  "spriteObject": 2464894868005676064,
+  "spriteName": "tips_unlock_btn_bg",
+  "cab": "CAB-a177c13e04a974912b417004201fd79d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9ea04f94740c3ea333a3707e.ab",
+      "bundleSha256": "3f058d920bc3b87a5c0463b09036824bd63667e048e03b4267ae82ad603b41c0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/tips_unlock_btn_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3672538979883443232
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "176a61fd10d30218f7cd6cb44fc6cde2a9dd8eda0a7c0e65234072d0577b1042"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/0fadcc82_28025197618351133.png",
+  "spriteObject": 28025197618351133,
+  "spriteName": "mask_font_bg_04",
+  "cab": "CAB-0fadcc820154fdaf7c3534c78ae2b80f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/626f26575e78a93315266623.ab",
+      "bundleSha256": "df89d485b176be23f91393ca10c066f6e35f3849c5420eb6be5f9273a57fd280",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/mask_font_bg_04.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 88.0
+  },
+  "border": {
+    "x": 56.0,
+    "y": 0.0,
+    "z": 56.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 126.92388153076172,
+    "height": 86.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5651679456957582365
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    128,
+    88
+  ],
+  "pngSha256": "7c919a6799e975a571a4a3a39a7a5230cfeed0472ad2f31e5d8443c18d3e8734"
+}

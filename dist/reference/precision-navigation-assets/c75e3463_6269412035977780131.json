@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/c75e3463_6269412035977780131.png",
+  "spriteObject": 6269412035977780131,
+  "spriteName": "deco_shop_groupbag10",
+  "cab": "CAB-c75e3463feb89424e75a690e5e122b83",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1c813d9d7a7c3dc4fea20dce.ab",
+      "bundleSha256": "043e66aaf11547f75adb3e7f3d86158fdd47f18aabd6d96592e3628e6a6cc3b0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopgroupbag/deco_shop_groupbag10.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1369015607670840227
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    28
+  ],
+  "pngSha256": "0dc1c6e9099039e061b12d4f37dd9c5793329c040b4aa832f9249a5623b2f25b"
+}

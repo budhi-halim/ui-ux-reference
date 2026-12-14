@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/450a6dec_-7130958844568675983.png",
+  "spriteObject": -7130958844568675983,
+  "spriteName": "icon_bpshowcase_originium",
+  "cab": "CAB-450a6dec5f1994712b8707d44317b093",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/947372884e84c033dce24e70.ab",
+      "bundleSha256": "66d0d48fa3c33f1e598df7c33ef93b8b9bf7dfb87c42c0bd17de0c7cf8c5c8c5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/battlepass/battlepassplan/icon_bpshowcase_originium.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 900.0,
+    "height": 900.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 105.07611846923828,
+    "y": 126.01290893554688,
+    "width": 535.8477783203125,
+    "height": 505.9109802246094
+  },
+  "textureRectOffset": {
+    "x": 105.07611846923828,
+    "y": 126.01290893554688
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5572875126509656433
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    900,
+    900
+  ],
+  "pngSha256": "78577133c4d739dae4e65edf3b1280a898c74b3137958ce1792c7d59a4e8cca0"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/2897f104_4922971703300749850.png",
+  "spriteObject": 4922971703300749850,
+  "spriteName": "power_storage_bar2",
+  "cab": "CAB-2897f104166f81676732f18fd9d79916",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/82d5b0ed7d434c719734180c.ab",
+      "bundleSha256": "2fd27146ff004b088086d4240e24e429ed2d6d03f2b8191e0b74dbe91e5b8340",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/00temporary/power_storage_bar2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.92387771606445,
+    "height": 46.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1746441715462994458
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "53e13aa81e3a8133661a470ec2a5f7a7aa4ec404a86ab03a6f933aec05a1e977"
+}

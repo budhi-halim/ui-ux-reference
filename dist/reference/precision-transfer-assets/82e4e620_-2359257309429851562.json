@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/82e4e620_-2359257309429851562.png",
+  "spriteObject": -2359257309429851562,
+  "spriteName": "bg_common_shadow_r2",
+  "cab": "CAB-82e4e6203d822c4daceffc452da948a7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2b49d92a9c860199e20371fb.ab",
+      "bundleSha256": "0a4fcf722a8030944256baa016ab88aebf04a740f3250144f661f8cca2435720",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 26.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 11.0,
+    "z": 0.0,
+    "w": 12.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 26.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5071939991723074986
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    26
+  ],
+  "pngSha256": "1feebed93cfb6c237f94b9ae821544e094459ee05df23278fc0a70f93267a833"
+}

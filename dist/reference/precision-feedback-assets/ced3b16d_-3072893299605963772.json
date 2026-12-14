@@ -1,0 +1,120 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/ced3b16d_-3072893299605963772.png",
+  "spriteObject": -3072893299605963772,
+  "spriteName": "bg_warning_line",
+  "cab": "CAB-ced3b16d1022eb07c858d0afe2f19dcf",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b4178b66c2665c7beb94ae53.ab",
+      "bundleSha256": "74db794975ddc80c391c9912ca059dd11e1a82e994027aaa816dc02175f10484",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonhudtoastpanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/12d3faad08a980785dc99886.ab",
+      "bundleSha256": "52cf452113495ca6a8ec6c6f02a057b54bb757e6f191a4d604f768592d9d2161",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/toast_mail_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c0b16c4a3b0dcec0cd8328b1.ab",
+      "bundleSha256": "324633f5159e93ecb07a50def2fbbff24c162978b56e7496d903c7870c75510b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/mailtoast_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8de4657a0a2dedd5c40527a3.ab",
+      "bundleSha256": "1d8d13bed725ce29f638b9da6d9e2ad28f49c5471b56878a8082caf42529526a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/mailtoast_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/eb2bd578dcfd532df8048d30.ab",
+      "bundleSha256": "a783c0e53ab27af89e2bbab2b571484f8700986df6a2d9f9a58b4b0540660f47",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/highdifficultywarningtoast_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cdb2a962212ae0bf2c3202a9.ab",
+      "bundleSha256": "a1af4fe76c687e2da13b37554c5b4e3f887e0127d5a7cae72048969dfaa3a844",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/highdifficultywarningtoast_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c50cf5cd8f2a9e755ad10179.ab",
+      "bundleSha256": "640ea07a1a58a5ec3dc411288293a8828d90b718cccdc8ef167c6a22dbe0ecd8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/toast_mail_icon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9329e40ebaf83b6ce5371528.ab",
+      "bundleSha256": "84f4f7e91e99b97474cb342d98ee4227753d7e09a87d699a98e26c224c200b86",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_toast_bg07.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/26db537dd1b3620bb473000a.ab",
+      "bundleSha256": "3b2ec39ebf11eda77e0f699b463d6e7d5193da2885f428dcffe3c5b712bb7aed",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/commontoastnew_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2a35a4e554e6c8bd9a8752d1.ab",
+      "bundleSha256": "7b6bc2739fd98d4a763bd829c7e2201899f3f7f9ebb56359b66a155b718b6f73",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/commontoastnew_out.anim"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 19.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3019691197111469052
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    28
+  ],
+  "pngSha256": "d57eace7e62b76e84f392ed01098946088c8e0c246aec6312c8db2c91c6cc82f"
+}

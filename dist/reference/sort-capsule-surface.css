@@ -1,0 +1,12 @@
+/* Original 34×63 left/right capsule sprites contain an authored black shadow.
+   Keep those exact shadow samples separate from the smooth source-constrained
+   surface. A fitted Gaussian must not soften the solid contour. Both layers
+   inherit the original0/1/0/31 or0/31/0/1 slices and uniform owner scale. */
+.ps-source-capsule{border-image-source:none}
+.ps-source-capsule::before,.ps-source-capsule::after{content:'';position:absolute;inset:0;display:block;border:0 solid transparent;border-image-slice:inherit;border-image-width:inherit;border-image-repeat:stretch;pointer-events:none}
+.ps-source-capsule[data-capsule-side='left']::before{border-image-source:url('./precision-sort-assets/capsule-left-shadow.png')}
+.ps-source-capsule[data-capsule-side='right']::before{border-image-source:url('./precision-sort-assets/capsule-right-shadow.png')}
+.ps-source-capsule[data-capsule-side='left']::after{border-image-source:url('./vector-assets/primitives/demo-sort-left-flat.svg')}
+.ps-source-capsule[data-capsule-side='right']::after{border-image-source:url('./vector-assets/primitives/demo-sort-right-flat.svg')}
+html[data-shadow='off'] .ps-source-capsule::before{display:none}
+@media(forced-colors:active){.ps-source-capsule::before,.ps-source-capsule::after{display:none}.ps-source-capsule{border:1px solid ButtonText;border-radius:999px;background:ButtonFace;filter:none}}

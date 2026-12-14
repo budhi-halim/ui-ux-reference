@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/950f5597_4582117058470881268.png",
+  "spriteObject": 4582117058470881268,
+  "spriteName": "deco_fail_bg01",
+  "cab": "CAB-950f5597be5f235ff2eb239f237cd3ac",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/654320410f115de9ceda22ba.ab",
+      "bundleSha256": "d6e4e4426f1140dbe916d945518b73b137557b935eddb9574e0e14995d1299d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktrackhud/deco_fail_bg01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 321.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0267510414123535,
+    "y": 1.0,
+    "width": 314.9303283691406,
+    "height": 56.0
+  },
+  "textureRectOffset": {
+    "x": 2.0267510414123535,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4066295640244299764
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    321,
+    56
+  ],
+  "pngSha256": "dccf53940e681007b83e4aed02234d353aafecbc2ec44202a234e02150efc087"
+}

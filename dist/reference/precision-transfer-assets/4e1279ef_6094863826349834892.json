@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/4e1279ef_6094863826349834892.png",
+  "spriteObject": 6094863826349834892,
+  "spriteName": "deco_countdown",
+  "cab": "CAB-4e1279ef8d278d31a34e2655b10f4fc1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/074fd1b0e2891a90edbc3347.ab",
+      "bundleSha256": "dc6886bd0682fc4fdad4cf969834a32888fc05e7a040f2a404357609bdd9b746",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/deco_countdown.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 49.0,
+    "height": 49.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 49.0,
+    "height": 49.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8309172779439570292
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    49,
+    49
+  ],
+  "pngSha256": "b4bf4bfdd1101863d9c8621d6599c3e756ba6ace60479db402e157fff85f8d8f"
+}

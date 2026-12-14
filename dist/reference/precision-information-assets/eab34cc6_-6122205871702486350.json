@@ -1,0 +1,91 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/eab34cc6_-6122205871702486350.png",
+  "spriteObject": -6122205871702486350,
+  "spriteName": "icon_magic_hui",
+  "cab": "CAB-eab34cc637307329f9c70f8f5ebcc8db",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ea91281e8297dd8e940be1c7.ab",
+      "bundleSha256": "cd91ef4f2aa36fdd5d4a18344a5560a18c00692b9187e95f82a7fe2c02501600",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/controller_second_menu_power_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/ico_ui_machinestate08.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_building_durability.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_building_stability.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_machinemode_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_machinemode_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_machinemode_8.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_magic_heng.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_magic_hui.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_magic_ming.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_gas.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_gasliquid.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_gastrans.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_liquid.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_liquidtrans.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_port_solidtrans.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_tips_add.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_tips_replace.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate06.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate07.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate08.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate09.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_machinestate10.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_5.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_6.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/icon_ui_power_pole_machine_state_7.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/state_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/state_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/state_red.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/buildingcommon/state_yellow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7219288398195535182
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    68
+  ],
+  "pngSha256": "1749c6c9ace72a155e0ddbec2009c0dbdab9880a102fae774c1bf1817181c4f9"
+}

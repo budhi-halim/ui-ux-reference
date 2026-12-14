@@ -1,0 +1,62 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/801a864e_-7852469168084121552.png",
+  "spriteObject": -7852469168084121552,
+  "spriteName": "achievement_tab_icon01",
+  "cab": "CAB-801a864ee0e17b66c182c62530000f1b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c0f32ab949eebf714c9aa795.ab",
+      "bundleSha256": "1437bf2a745df89985a825e59214e5fd4eb7f5e933d93af59dc4629b9860b053",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_adventure.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_battle.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_event.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_growth.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_hide.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_quest.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_social.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.076120376586914,
+    "y": 8.076120376586914,
+    "width": 36.847755432128906,
+    "height": 36.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 6.076120376586914,
+    "y": 7.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1721346988428392400
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "44b71123d75cf6ffce6f81b97ff844a2843134ceff697abf206e9880c9a2889e"
+}

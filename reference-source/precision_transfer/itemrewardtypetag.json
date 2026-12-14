@@ -1,0 +1,3633 @@
+[
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -8216600142349259953,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6507226667789636785
+      },
+      "m_LocalRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": -2359226835057431729
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -7127318110231319729,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6507226667789636785
+      },
+      "m_CullTransparentMesh": true
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -6507226667789636785,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -8216600142349259953
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -7127318110231319729
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -5236848012275012785
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "Text",
+      "m_Tag": 102,
+      "m_ArtTag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -6403984552240075953,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4167318944366303535
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 0.2705882489681244,
+        "b": 0.35686275362968445,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 0,
+      "m_RaycastPadding": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_RaycastIgnoreMask": 0,
+      "m_Maskable": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "m_Sprite": {
+        "m_FileID": 2,
+        "m_PathID": -3477208780166948519
+      },
+      "m_Type": 1,
+      "m_PreserveAspect": 0,
+      "m_FillCenter": 1,
+      "m_FillMethod": 4,
+      "m_FillAmount": 1.0,
+      "m_FillClockwise": 1,
+      "m_FillOrigin": 0,
+      "m_UseSpriteMesh": 0,
+      "m_PixelsPerUnitMultiplier": 1.0,
+      "m_DynamicAtlasActiveMode": 0,
+      "_packIntoRuntimeAtlas": 1,
+      "_atlasHandleId": 0,
+      "_referencedImages": [],
+      "enableAutoImgUsePathReference": 1,
+      "imgUsePathReference": 0,
+      "imgRefPath": ""
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -5615659025835414705,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -6045623549229441481
+      },
+      "m_Name": "",
+      "states": [
+        {
+          "stateName": "Extra",
+          "disableControllerHintRefresh": 1,
+          "descriptions": [
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 2,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.2705882489681244,
+                "b": 0.35686275362968445,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.2705882489681244,
+                "b": 0.35686275362968445,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.2705882489681244,
+                "b": 0.35686275362968445,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 1,
+              "textColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "textId": "ui_fac_blackbox_detailsentry_details_rewardsnode_reddot",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "stateName": "Regular",
+          "disableControllerHintRefresh": 1,
+          "descriptions": [
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 2,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 0.7803921699523926,
+                "g": 0.9960784316062927,
+                "b": 0.007843137718737125,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 0.7803921699523926,
+                "g": 0.9960784316062927,
+                "b": 0.007843137718737125,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.18039216101169586,
+                "g": 0.18039216101169586,
+                "b": 0.18039216101169586,
+                "a": 1.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 0.7803921699523926,
+                "g": 0.9960784316062927,
+                "b": 0.007843137718737125,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 1,
+              "textColor": {
+                "r": 0.18039216101169586,
+                "g": 0.18039216101169586,
+                "b": 0.18039216101169586,
+                "a": 1.0
+              },
+              "textId": "ui_dung_entry_new_tag_regular",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "stateName": "First",
+          "disableControllerHintRefresh": 1,
+          "descriptions": [
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 2,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.9450980424880981,
+                "b": 0.0,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.9450980424880981,
+                "b": 0.0,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.18039216101169586,
+                "g": 0.18039216101169586,
+                "b": 0.18039216101169586,
+                "a": 1.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.9450980424880981,
+                "b": 0.0,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 1,
+              "textColor": {
+                "r": 0.18039216101169586,
+                "g": 0.18039216101169586,
+                "b": 0.18039216101169586,
+                "a": 1.0
+              },
+              "textId": "ui_dung_entry_new_tag_once",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "stateName": "Random",
+          "disableControllerHintRefresh": 1,
+          "descriptions": [
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 2,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 0.2666666805744171,
+                "g": 0.2666666805744171,
+                "b": 0.2666666805744171,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.9450980424880981,
+                "b": 0.0,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 0,
+              "textColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "textId": "",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            {
+              "animationImpactType": 0,
+              "animationClip": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animationTarget": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animator": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "animImpact": 0,
+              "animParamSetBoolTrue": "",
+              "animParamSetBoolFalse": "",
+              "animParamSetTrigger": "",
+              "animParamResetTrigger": "",
+              "animParamSetInteger": "",
+              "animParamSetIntegerValue": 0,
+              "animParamSetFloat": "",
+              "animParamSetFloatValue": 0,
+              "button": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "buttonInteractable": 0,
+              "canvasGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "canvasGroupImpactType": 0,
+              "canvasGroupAlpha": 0.0,
+              "canvasGroupInteractable": 0,
+              "canvasGroupColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "component": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "componentIsEnabled": 0,
+              "targetType": 3,
+              "gameObject": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gameObjectIsActive": 0,
+              "graphic": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "graphicMaterial": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "gridLayoutGroupImpactType": 0,
+              "gridLayoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "gridLayoutGroupSpacing": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutGroupCellSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "gridLayoutConstraintCount": 0,
+              "image": {
+                "m_FileID": 0,
+                "m_PathID": -6403984552240075953
+              },
+              "imageImpact": 2,
+              "imageEnabled": 0,
+              "imageSetSprite": {
+                "m_FileID": 2,
+                "m_PathID": -3477208780166948519
+              },
+              "imageSetColor": {
+                "r": 1.0,
+                "g": 0.9450980424880981,
+                "b": 0.0,
+                "a": 1.0
+              },
+              "imageSetMaterialFloatParam": "",
+              "imageSetMaterialFloatValue": 0.0,
+              "layoutElement": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutElementImpactType": 0,
+              "layoutElementPreferredWidth": 0.0,
+              "layoutElementPreferredHeight": 0.0,
+              "layoutElementMinWidth": 0.0,
+              "layoutElementMinHeight": 0.0,
+              "layoutElementFlexibleWidth": 0.0,
+              "layoutElementFlexibleHeight": 0.0,
+              "layoutGroup": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "layoutGroupImpactType": 0,
+              "layoutGroupPadding": {
+                "m_Left": 0,
+                "m_Right": 0,
+                "m_Top": 0,
+                "m_Bottom": 0
+              },
+              "layoutGroupSpacing": 0.0,
+              "layoutGroupChildAlignment": 0,
+              "layoutGroupReverseArrangement": 0,
+              "layoutGroupChildControlWidth": 0,
+              "layoutGroupChildControlHeight": 0,
+              "layoutGroupChildScaleWidth": 0,
+              "layoutGroupChildScaleHeight": 0,
+              "layoutGroupChildForceExpandWidth": 0,
+              "layoutGroupChildForceExpandHeight": 0,
+              "rectTransform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "rectTransformImpactType": 0,
+              "rectTransformPosition": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformSize": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rectTransformWidth": 0.0,
+              "rectTransformHeight": 0.0,
+              "rectTransformTop": 0.0,
+              "rectTransformBottom": 0.0,
+              "rectTransformLeft": 0.0,
+              "rectTransformRight": 0.0,
+              "rectTransformAnchorMin": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformAnchorMax": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "rectTransformPivot": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "scrollList": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "scrollListImpactType": 0,
+              "scrollListPadding": {
+                "top": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "bottom": 0.0
+              },
+              "scrollListSpace": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "selectable": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "selectableInteractable": 0,
+              "uiStateController": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "stateName": "",
+              "text": {
+                "m_FileID": 0,
+                "m_PathID": -5236848012275012785
+              },
+              "textImpact": 1,
+              "textColor": {
+                "r": 0.18039216101169586,
+                "g": 0.18039216101169586,
+                "b": 0.18039216101169586,
+                "a": 1.0
+              },
+              "textId": "ui_dung_entry_new_tag_random",
+              "textFontSize": 0.0,
+              "textMaxFontSize": 0.0,
+              "textMaxSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textMinSize": {
+                "x": -1.0,
+                "y": -1.0
+              },
+              "textHorizontalAlignment": 0,
+              "transform": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "transformImpactType": 0,
+              "transformPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "transformScale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -5236848012275012785,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6507226667789636785
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -1383315689472994052
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 0,
+      "m_RaycastPadding": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_RaycastIgnoreMask": 0,
+      "m_Maskable": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "m_text": "\u9644\u52a0",
+      "m_isRightToLeft": 0,
+      "m_serializedFontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_serializedSharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4294967295
+      },
+      "m_fontColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_colorMode": 3,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_spriteAsset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_StyleSheet": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_TextStyleHashCode": -1183493901,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_fontSize": 16.0,
+      "m_fontSizeBase": 16.0,
+      "m_showPhonetic": 0,
+      "m_needParseActionId": 0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 26.0,
+      "m_fontStyle": 0,
+      "m_HorizontalAlignment": 2,
+      "m_VerticalAlignment": 512,
+      "m_textAlignment": 65535,
+      "m_characterSpacing": 0.0,
+      "m_wordSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 1,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_overflowMode": 0,
+      "m_linkedTextComponent": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "parentLinkedComponent": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 0,
+      "m_enableHyperlink": 0,
+      "m_linkExtraPadding": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_richTextColorBlend": 0.0,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 1,
+      "m_isCullingEnabled": 0,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_uvLineOffset": 0.0,
+      "m_geometrySortingOrder": 0,
+      "m_IsTextObjectScaleStatic": 0,
+      "m_VertexBufferAutoSizeReduction": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 7.5,
+        "y": 3.5,
+        "z": 7.5,
+        "w": 7.5
+      },
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_hasFontAssetChanged": 0,
+      "m_baseMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_maskOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "richTextStyleSeq": 0,
+      "_loadByCode": 0,
+      "_textId": "",
+      "_devOnly": 0,
+      "_externalStaticWidth": 0,
+      "_externalStaticHeight": 0,
+      "onClickLink": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "onHoverLinkChange": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_hyperlinkUITextGroupId": "",
+      "_hyperlinkUITextOrder": 0,
+      "sourceCNFontId": -430371804,
+      "useMinMaxSize": 0,
+      "maxSize": {
+        "x": -1.0,
+        "y": -1.0
+      },
+      "minSize": {
+        "x": -1.0,
+        "y": -1.0
+      }
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -2359226835057431729,
+    "type": "RectTransform",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -8216600142349259953
+        }
+      ],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchoredPosition": {
+        "x": -5.0,
+        "y": 3.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -1331528785648735409,
+    "type": "CanvasRenderer",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_CullTransparentMesh": true
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": -477358320859927729,
+    "type": "GameObject",
+    "data": {
+      "m_Component": [
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -2359226835057431729
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 8721198401295690575
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -5615659025835414705
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -1331528785648735409
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": -6403984552240075953
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 1720330050562829135
+          }
+        },
+        {
+          "component": {
+            "m_FileID": 0,
+            "m_PathID": 623310303018691407
+          }
+        }
+      ],
+      "m_Layer": 0,
+      "m_Name": "ItemRewardTypeTag",
+      "m_Tag": 102,
+      "m_ArtTag": 0,
+      "m_IsActive": true
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "data": {
+      "m_Name": "main/5cb53b08c5e2bf255a128ea2.ab",
+      "m_PathFlags": 8,
+      "m_PreloadTable": [
+        {
+          "m_FileID": 1,
+          "m_PathID": -6045623549229441481
+        },
+        {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        },
+        {
+          "m_FileID": 1,
+          "m_PathID": -3893951356388347130
+        },
+        {
+          "m_FileID": 1,
+          "m_PathID": -3229211799126679632
+        },
+        {
+          "m_FileID": 1,
+          "m_PathID": -1383315689472994052
+        },
+        {
+          "m_FileID": 1,
+          "m_PathID": 93356951997354507
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -8216600142349259953
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7127318110231319729
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6507226667789636785
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6403984552240075953
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -5615659025835414705
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -5236848012275012785
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -2359226835057431729
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -1331528785648735409
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -477358320859927729
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 623310303018691407
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1720330050562829135
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8721198401295690575
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -3477208780166948519
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": 6107650903148501337
+        }
+      ],
+      "m_Container": [
+        [
+          "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/widgets/item/itemrewardtypetag.prefab",
+          {
+            "preloadIndex": 0,
+            "preloadSize": 20,
+            "asset": {
+              "m_FileID": 0,
+              "m_PathID": -477358320859927729
+            }
+          }
+        ]
+      ],
+      "m_HashContainer": [
+        [
+          805690605563397153,
+          {
+            "preloadIndex": 0,
+            "preloadSize": 20,
+            "asset": {
+              "m_FileID": 0,
+              "m_PathID": -477358320859927729
+            }
+          }
+        ]
+      ],
+      "m_MainAsset": {
+        "preloadIndex": 0,
+        "preloadSize": 0,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      "m_RuntimeCompatibility": 1,
+      "m_AssetBundleName": "main/5cb53b08c5e2bf255a128ea2.ab",
+      "m_Dependencies": [
+        "cab-5f527d7b7706baccdad9f794cf46420c",
+        "cab-a538b6ff4025f4f3de47535968ecca4c"
+      ],
+      "m_IsStreamedSceneAssetBundle": false,
+      "m_ExplicitDataLayout": 1,
+      "m_SceneHashes": [],
+      "m_GUIDPathMap": []
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": 623310303018691407,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 93356951997354507
+      },
+      "m_Name": "",
+      "m_HorizontalFit": 2,
+      "m_VerticalFit": 2
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": 1720330050562829135,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "node": "CAB-06a4c70ec524e16975083cbfaa378379",
+    "path_id": 8721198401295690575,
+    "type": "MonoBehaviour",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -477358320859927729
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "stateController",
+          "text"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -5615659025835414705
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5236848012275012785
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  }
+]

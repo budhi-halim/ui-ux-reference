@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/57e0a706_-4689076274008867998.png",
+  "spriteObject": -4689076274008867998,
+  "spriteName": "deco_breakthrough_lineN01",
+  "cab": "CAB-57e0a706244391d27036cf196b70507f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/03a28297e4980de08e04c0f3.ab",
+      "bundleSha256": "90dd3f43d5983f775c28f224c9367a012b891c23c64aadb05881ad944d101a41",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/deco_breakthrough_linen01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 60.0,
+    "y": 0.0,
+    "z": 60.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 118.92388153076172,
+    "height": 51.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7172146422481732766
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    120,
+    52
+  ],
+  "pngSha256": "c5c99f25e3df2b164fd0c70d792ded9c2cd39476b096d48f7c5b400b43044702"
+}

@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "ERP-001",
+    "title": "Peach replaces the Endfield emphasis yellow",
+    "evidence": [
+      "Video study 03",
+      "User instruction: yellow → peach/pink"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/terminal-theme.css",
+      "dist/demo/signals.css",
+      "dist/demo/game-dialog.css"
+    ],
+    "notes": "Peach is the requested brand substitution. Semantic error red and improvement blue are independent roles; classification and game art are not all recolored.",
+    "videoFindings": [
+      3
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-002",
+    "title": "Exact native typography and metrics",
+    "evidence": [
+      "precision-foundations-evidence.json: fonts, alternativeFontFaceMetrics, quantityBoldVideoFit"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/assets/terminal-fonts.css",
+      "dist/assets/fonts/endfield",
+      "dist/demo/terminal-theme.css"
+    ],
+    "notes": "Recovered original HarmonyOS Sans SC Medium, Bender Bold and Novecento Wide Bold faces now supply the actual mapped font roles. Native glyph advances are preserved. Browser rasterization remains different from TMP/SDF; the bold treatment is a measured recording estimate, explicitly labeled. Existing business-page text sizes remain ERP adaptations.",
+    "videoFindings": [
+      2
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-003",
+    "title": "ERP page compositions and responsive density",
+    "evidence": [
+      "Video study 05,12,14,75"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/base.css",
+      "dist/demo/experience-layout.css",
+      "dist/demo/table-layout.css"
+    ],
+    "notes": "ERP production, sales, finance, inventory and reports have different information needs from character/crafting/shop pages. Game controls are reused within ERP layouts; the business page compositions are not pixel-identical game screens.",
+    "videoFindings": [
+      5,
+      12,
+      14,
+      75
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-004",
+    "title": "Glass, hatch, contour and reading materials",
+    "evidence": [
+      "precision-controls-evidence.json",
+      "precision-foundations-evidence.json"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/game-dialog.css",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Utility dialogs now use the original ShopDetail white nine-slice and footer hatch with source tint and opacity. The invented floating shadow, synthetic hatch and unmeasured blur were removed. ERP page materials, responsive dimensions and semantic content remain explicit adaptations.",
+    "videoFindings": [
+      4
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-005",
+    "title": "Shape families remain distinct",
+    "evidence": [
+      "Video study 05,06"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/game-dialog.css",
+      "dist/demo/source-controls.css",
+      "dist/demo/controls-refinement.css"
+    ],
+    "notes": "Circular quantity endpoints, capsule actions, flat toast strips and rectangular data planes remain distinct. Other ERP cards are authored for business information.",
+    "videoFindings": [
+      5,
+      6
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-006",
+    "title": "ERP module and product icon artwork",
+    "evidence": [
+      "Video study 06,15,38",
+      "docs/signals-fidelity-2026-12-10.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/index.html",
+      "dist/demo/signals.js"
+    ],
+    "notes": "Confirm/interactive/cancel suffix masks and the result emblem use original extracted assets. ERP module, stock and product icons remain business artwork; they are not native Endfield item illustrations.",
+    "videoFindings": [
+      6,
+      15,
+      38
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-007",
+    "title": "Physical HDR, wide-gamut output and monitor transitions",
+    "evidence": [
+      "docs/hdr-rendering.md",
+      "dist/demo/hdr-renderer.js"
+    ],
+    "status": "unverified",
+    "files": [
+      "dist/demo/hdr-renderer.js"
+    ],
+    "notes": "The native WebGPU float16, extended-tone-mapping and independent HDR/P3 branches exist. Physical luminance, OS HDR behavior and moving between real displays have not been verified in the available preview. The WGSL is a browser reconstruction, not recovered game shader code.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-008",
+    "title": "SDR fallback and ordinary HTML controls",
+    "evidence": [
+      "docs/hdr-rendering.md",
+      "tests/hdr-renderer.test.mjs"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/hdr-renderer.js"
+    ],
+    "notes": "The fallback preserves functional HTML/CSS and uses a highlight shoulder plus gamut compression. This is the user-requested browser rendering adaptation; it has no direct game UI counterpart.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-009",
+    "title": "Connected source quantity geometry",
+    "evidence": [
+      "precision-controls-evidence.json",
+      "demo-vector-refinement-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/source-controls.css",
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "Gear and compact owners retain distinct endpoint size/position rules. Smooth vector cap centers and the correct compact endpoint sprite replace the earlier raster/fitted artifacts. Unbounded whole-pack BigInt entry is an explicit ERP extension; true stock bounds remain enforced.",
+    "videoFindings": [
+      17
+    ],
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison",
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification."
+  },
+  {
+    "id": "ERP-010",
+    "title": "Plus/minus glyph and painted-disc centering",
+    "evidence": [
+      "demo-vector-refinement-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/source-controls.css"
+    ],
+    "notes": "Plus/minus use centered rectangular SVG geometry. Shared disc vectors are centered mathematically, including original transparent padding. The source Gear plus and minus background sizes are distinct and remain so; equal radial gaps do not require identical source image rectangles. Earlier browser measurements are historical, not a visual certification of this revision.",
+    "videoFindings": [
+      17
+    ],
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison",
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification.",
+    "historicalVerification": {
+      "method": "Browser review in current ERP preview",
+      "date": "2026-12-10",
+      "scope": "Update output dialog, dark shell",
+      "observed": "Minus/plus marks remained visually centered in the native quantity discs."
+    }
+  },
+  {
+    "id": "ERP-011",
+    "title": "Quantity hover, press and disabled material",
+    "evidence": [
+      "NumberSelector controller 6552666432251093382, target17257",
+      "actual_numberselector_selected_bindings.json"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/source-controls.css"
+    ],
+    "notes": "The referenced f_white_commom_btn controller provides 83.333ms highlight and 100ms normal/pressed blend, with immediate disabled state. Geometry does not move or scale.",
+    "videoFindings": [
+      16,
+      17
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-012",
+    "title": "Held quantity acceleration",
+    "evidence": [
+      "UI/Widgets/NumberSelector.lua",
+      "Video study 18"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "Immediate unit step; repeat1–3 snap by10, 4–6 step100, 7–9 step500, 10+ step1000; interval500ms through repeat12 then250ms. Holds cancel at bounds and inactive owners.",
+    "videoFindings": [
+      18
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-013",
+    "title": "Zero, fractional and invalid ERP quantities",
+    "evidence": [
+      "Video study 19",
+      "UI/Widgets/NumberSelector.lua",
+      "ERP native form constraints"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/source-controls.js",
+      "dist/demo/app.js",
+      "dist/demo/signals.js"
+    ],
+    "notes": "Completed packs may be zero. Fractional prices/weights remain native fields. Direct invalid text stays available for inline validation; it is not a durable notification task. These are explicit business semantics.",
+    "videoFindings": [
+      19
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-014",
+    "title": "ShopDetail slider and complete backing ownership",
+    "evidence": [
+      "precision-controls-evidence.json",
+      "adapted-money-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "Source ShopDetail selector and parent backing are fitted with their complete geometry. The standalone percentage specimen retains source endpoint/slider structure; percentage bounds and exact typed values are explicit business semantics.",
+    "videoFindings": [
+      76
+    ],
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison",
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification."
+  },
+  {
+    "id": "ERP-015",
+    "title": "Crate minimum/maximum endpoint controls",
+    "evidence": [
+      "Video study 30,64",
+      "UsableItemChestPanel"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "The four-button endpoint family and conversion preview are not implemented in current ERP forms. Its source behavior should remain independently inspectable in the reference.",
+    "videoFindings": [
+      30,
+      64
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-016",
+    "title": "Fixed-stock quantity simplification",
+    "evidence": [
+      "Video study 77"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "There is no current ERP purchase modal with fixed stock1 that hides stepping/slider controls while retaining its cost summary. Do not call the general quantity field a complete shop implementation.",
+    "videoFindings": [
+      77
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-017",
+    "title": "White Craft capsule interaction states",
+    "evidence": [
+      "EquipTechPanel BtnMake animator5035978831053275767",
+      "white_btn01 controller−5134658537234352715, target17186",
+      "Normal−6739964970889431627; Highlighted7923513686891181493; Pressed334615529497507253; Disabled−8326073604832021067",
+      "precision-foundations-evidence.json: capsule"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/game-dialog.css",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Explicit white-family ERP actions now use the actual Craft controller states. Normal ink#4a4a4a/icon#444; hover white ink/icon; pressed restores normal ink. Native source geometry remains fixed. This fixes state fidelity, not a claim that an ERP action has the same business meaning as Craft.",
+    "videoFindings": [
+      6,
+      16
+    ],
+    "before": {
+      "normal": "#f3f3f0 (some #e7e8e4 secondary variants)",
+      "hover": "#ffffff / 200ms",
+      "pressed": "#e2e3df",
+      "disabled": "#dfe1dd"
+    },
+    "after": {
+      "normal": "#eeeeee",
+      "hover": "#999999 / 83.333ms",
+      "pressed": "#9a9a9a / 100ms",
+      "disabled": "~#909090, immediate"
+    },
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-018",
+    "title": "Accent confirmation capsule interaction states",
+    "evidence": [
+      "CommonPopUp ConfirmButton animator8638229907366371014",
+      "ShopItemPopUp ConfirmBtn animator7958055145293899276",
+      "yellow_btn controller−1109943407507537305, target17073",
+      "precision-foundations-evidence.json: capsule"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/game-dialog.css",
+      "dist/demo/signals.js",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Popup confirms and explicit ERP result destinations use the correct yellow-family state roles with yellow mapped to peach. Native text/icon normal#4d/#33, hover#80, press#1e; highlight83.333ms, normal/pressed100ms. Peach state values preserve source OKLCH lightness deltas and chroma ratios.",
+    "videoFindings": [
+      6,
+      43,
+      75
+    ],
+    "before": {
+      "normal": "#fdcfbb; ink#292726",
+      "hover": "#fce4d9 / 200ms; ink unchanged",
+      "pressed": "#e5b69f"
+    },
+    "after": {
+      "normal": "#fdcfbb; text#4d4d4d/icon#333333",
+      "hover": "oklch(90.61076% .0477694 44.75653), about#fdd7c7; ink#808080;83.333ms",
+      "pressed": "oklch(64.31049% .0420215 44.75653), about#a48678; ink#1e1e1e;100ms"
+    },
+    "verification": {
+      "method": "Browser computed-state and geometry review",
+      "date": "2026-12-10",
+      "scope": "Update output / Save output, dark shell",
+      "observed": {
+        "normalFill": "rgb(253, 207, 187)",
+        "normalLabel": "rgb(77, 77, 77)",
+        "hoverFill": "oklch(0.906108 0.0477694 44.7565)",
+        "hoverLabel": "rgb(128, 128, 128)",
+        "hoverDurationMs": 83.333,
+        "geometry": "235.515625 × 44 CSS px, unchanged",
+        "transform": "none"
+      },
+      "limit": "This check verified normal/hover in the reviewed dialog, not every controller state or physical HDR output."
+    },
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-019",
+    "title": "Gray Cancel capsule interaction states",
+    "evidence": [
+      "CommonPopUp CancelButton animator−4077223319392854330",
+      "ShopItemPopUp CancelBtn animator4025336237092988428",
+      "gray_btn_01 controller−9157709773775377487, target16858",
+      "precision-foundations-evidence.json: capsule"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/game-dialog.css",
+      "dist/demo/signals.js",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Gray Cancel remains a separate family. Source text/icon#eee stays constant while its surface changes. No extra ring growth, press shadow or displacement is added.",
+    "videoFindings": [
+      6,
+      43
+    ],
+    "before": {
+      "normal": "#444444",
+      "hover": "#666666 / 200ms",
+      "pressed": "#3f3f3f"
+    },
+    "after": {
+      "normal": "#444444",
+      "hover": "rgb(32% 32% 32%), about#525252 / 83.333ms",
+      "pressed": "rgb(18.49057% 18.49057% 18.49057%), about#2f2f2f /100ms"
+    },
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-020",
+    "title": "Used action suffix vectors",
+    "evidence": [
+      "demo-vector-refinement-evidence.json",
+      "erp-icon-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/assets/native-ui/icon_suffix_interactive.png",
+      "dist/assets/native-ui/icon_suffix_confirm.png",
+      "dist/assets/native-ui/icon_suffix_cancel.png",
+      "dist/demo/game-dialog.css",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Confirm/check, cancel, interactive/purchase, search and selection symbols used in this demo are rebuilt from smooth geometric segments. The useful ERP selection is now completed separately in erp-icons.json; game-specific and unfinished archive entries are not offered in the demo gallery. Exact intended shape reconstruction is distinguished from the original raster and from uncorrected catalog traces.",
+    "videoFindings": [
+      6
+    ],
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison",
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification."
+  },
+  {
+    "id": "ERP-021",
+    "title": "Native square reminder checkbox",
+    "evidence": [
+      "CommonPopUpCtrl.lua square+check family",
+      "Video study43"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/assets/center-bloom-markup.js"
+    ],
+    "notes": "Current ERP confirmations do not expose the game reminder checkbox family. The general Center Bloom control is not evidence of this game component.",
+    "videoFindings": [
+      43
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-022",
+    "title": "Round filter marker and pale selected option",
+    "evidence": [
+      "Video study80",
+      "CommonFilterCtrl.lua"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/search-controls.js",
+      "dist/demo/search-controls.css"
+    ],
+    "notes": "ERP multi-select popups remain searchable listboxes/chips. The game Filter modal’s hollow/checked circles, pale selected option, group bars and watermark are a separate missing ERP family, to be shown in the reference.",
+    "videoFindings": [
+      80
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-023",
+    "title": "Original Endfield and sharp Center Bloom comparison",
+    "evidence": [
+      "checkbox-comparison-guide.md",
+      "tests/checkbox-preview.test.mjs"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/assets/center-bloom.css",
+      "dist/assets/center-bloom-markup.js",
+      "dist/demo/suite-ui.js"
+    ],
+    "notes": "The ERP-adapted Checkbox comparison shows original Endfield and approved sharp Center Bloom side by side with shared selected records, select-all/mixed, disabled and workflow states. The adjacent checkbox toggle changes ordinary adapted checkbox artwork without replacing the input. Rounded Cushion is reserved for the separate alternative UI. No final production choice is made.",
+    "videoFindings": [
+      43,
+      80
+    ],
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification.",
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison"
+  },
+  {
+    "id": "ERP-024",
+    "title": "CommonToggle sliding two-state family",
+    "evidence": [
+      "UI/Widgets/CommonToggle.lua",
+      "common_toggle_to_left/right + light01 variants,200ms"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/segmented-selection.js"
+    ],
+    "notes": "The shared ERP selector plaque is not the source CommonToggle, whose SelectedBG anchors/pivot slide over200ms. A standalone game toggle belongs in the reference catalog.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-025",
+    "title": "Sort-menu normal, hover and selected material",
+    "evidence": [
+      "Video study79,11:29–11:33"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/search-controls.js",
+      "dist/demo/search-controls.css"
+    ],
+    "notes": "Only actual single-select Sort-by fields are tagged as the game sort family. They now retain pale normal rows, neutral brighter hover, charcoal selected row, check and slim edge marker in both shell themes. Search/placement remain ERP adaptations.",
+    "videoFindings": [
+      79
+    ],
+    "before": {
+      "darkTheme": "Dark surface, peach selected row, peach-tinted hover",
+      "selectedEdge": "No independent slim selection marker"
+    },
+    "after": {
+      "bothThemes": "#eeeeed normal;#ffffff hover;#292929 selected with#f7f7f5 ink",
+      "selectedEdge": "2px pale inset marker plus existing check"
+    },
+    "verification": {
+      "method": "Browser computed-state review",
+      "date": "2026-12-10",
+      "scope": "cm-po-sort, dark shell",
+      "observed": {
+        "selectedBackground": "rgb(41, 41, 41)",
+        "selectedInk": "rgb(247, 247, 245)",
+        "normalBackground": "rgb(238, 238, 237)",
+        "normalInk": "rgb(41, 41, 41)"
+      },
+      "limit": "This verifies the corrected material in the reviewed menu; the combined criterion/direction and search remain ERP adaptations."
+    },
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-026",
+    "title": "Owning Shop and Gear sort controls",
+    "evidence": [
+      "precision-sort-evidence.json",
+      "adapted-integration-evidence.md",
+      "sort-attachment-guide.md",
+      "precision-sort-assets/menu-background-evidence.json",
+      "tests/sort-menu-connection.test.mjs",
+      "erp-icon-evidence.json: pairAudit.nativeAscending",
+      "capsule-shadow-guide.md",
+      "precision-sort-assets/capsule-surface-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/search-controls.js",
+      "dist/demo/popup-boundary.js",
+      "dist/reference/precision-sort.js",
+      "dist/reference/precision-sort.css",
+      "dist/reference/sort-menu-geometry.js",
+      "dist/reference/sort-menu-background.css",
+      "dist/reference/precision-sort-assets/menu-background-shadow.png",
+      "scripts/vectors/reconstruct-sort-menu-shadow.py",
+      "dist/reference/sort-capsule-surface.css",
+      "dist/reference/precision-sort-assets/capsule-left-shadow.png",
+      "dist/reference/precision-sort-assets/capsule-right-shadow.png",
+      "scripts/vectors/reconstruct-sort-capsule-surface.py"
+    ],
+    "notes": "Native Shop/Gear and adapted sort surfaces paint the enabled List/BG, not the disabled List Image. Live capsule and menu share the source Up/Down attachment geometry. The active shadow now uses the original black-shadow alpha extracted from the98x98 source sprite, with its45-unit slicing and a smooth vector fill. No native blur radius or extra Shadow component was found; the prior Gaussian approximation is historical only. Criterion and direction remain independent, and native ascending reflects the order image vertically. Compact ERP width/containment remain explicit browser adaptations. Revision12 additionally replaces the capsule trigger and direction Gaussian reconstructions with source-constrained opaque SVG contours plus separate original shadow coverage. Source tint/state/slices are retained; no extra blur is applied. The native menu has no option-inventory footer.",
+    "videoFindings": [
+      79
+    ],
+    "statusScope": "The owning source hierarchy, sprite data and SortNode direction rule are identified. Current rendered, responsive and interaction results are recorded in evidence/revision-verification.json; this is not a whole-screen pixel-equivalence claim.",
+    "revision": "2026-12-15-revision-12"
+  },
+  {
+    "id": "ERP-027",
+    "title": "Approved searchable business menu in adapted reference",
+    "evidence": [
+      "adapted-integration-evidence.md",
+      "dist/demo/search-controls.js",
+      "dropdown-context-guide.md",
+      "dropdown-scroll-guide.md",
+      "tests/dropdown-context.test.mjs",
+      "tests/dropdown-search-policy.test.mjs",
+      "dropdown-scroll-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/search-controls.js",
+      "dist/demo/search-controls.css",
+      "dist/reference/adapted-selects.js",
+      "dist/reference/adapted-selects.css",
+      "dist/reference/dropdown-context.js",
+      "dist/reference/dropdown-search-policy.js",
+      "dist/reference/sort-menu-geometry.js"
+    ],
+    "notes": "Both business selection families preserve the real select as form/value owner. Context chooses the approved rectangular ERP treatment beside sharp fields and the Endfield capsule for standalone/capsule groups. Search mode and threshold are code/markup configuration only: auto/always/never, with default8 and an inclusive comparison against the full selectable option count before filtering. Per-control configure() overrides data attributes, which override installation defaults. Legacy appearance settings and URLs cannot override that policy. Native selector sizing measures the full option set, source row/check reserves and any configured search/footer instead of using a short selected caption as the popup width. Single-select footers and option-inventory counts are removed; multi-select retains useful selected counts and actions only. Fitting single-section menus have no scrollbar and no reserved gutter, so option highlights reach their full content edge; their outer width remains stable.",
+    "videoFindings": [
+      71,
+      80,
+      81
+    ],
+    "statusScope": "Scope is the shared adapted-reference selector, its code configuration, intrinsic sizing and documented reusable API. Native source specimens retain their source-owned behavior. Final desktop/mobile rendering and integration results belong to the publishing revision verification.",
+    "revision": "2026-12-15-revision-12"
+  },
+  {
+    "id": "ERP-028",
+    "title": "Generic hover-tip lifecycle and alpha-only animation",
+    "evidence": [
+      "CommonHoverTipCtrl.lua19–40,115–155",
+      "CommonHoverTipPanel TipContent common_hover_tip_in−7676777568832740167/target11886; out3883655418713249673/target11914"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/source-controls.js",
+      "dist/demo/source-controls.css"
+    ],
+    "notes": "Desktop dwell300ms; source in/out333.333ms alpha-only; no touch hover; pending owner canceled on change. Keyboard immediate display and visual-viewport fitting are browser additions. No translational entrance remains.",
+    "videoFindings": [
+      72
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-029",
+    "title": "Item hover rarity rule and type metadata",
+    "evidence": [
+      "CommonHoverTipCtrl.lua50–78",
+      "Video study72"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/source-controls.js"
+    ],
+    "notes": "Generic text tooltips correctly lack an item rarity rule. The ERP does not yet implement the separate itemId/rarity branch with classification line and item type; do not treat its two text lines as a full item tooltip.",
+    "videoFindings": [
+      72
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-030",
+    "title": "Scrollbar targeting and sidebar retract tolerance",
+    "evidence": [
+      "tests/navigation-pointer-boundary.test.mjs",
+      "dist/demo/navigation-pointer-boundary.js",
+      "reference-shell-scroll-evidence.json",
+      "scrollbar-ends-guide.md",
+      "tests/reserved-scrollbar-ends.test.mjs",
+      "navigation-intent-guide.md"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/scrollbars.css",
+      "dist/demo/search-controls.css",
+      "dist/reference/reserved-scrollbar.js",
+      "dist/reference/reserved-scrollbar.css",
+      "dist/reference/reference-scrollbars.js",
+      "dist/demo/navigation-pointer-boundary.js",
+      "dist/demo/terminal-navigation.js",
+      "dist/demo/search-controls.js"
+    ],
+    "notes": "Fresh button-free/key-free hover entry expands the outer panel. Entry while any mouse button or key is held blocks that visit, including release inside and delayed entry after native text selection; a fresh leave/re-entry is needed. Explicit outside click or keypress dismisses against actual panel bounds even inside the retained scrollbar-width buffer. Scrollbar-origin drags keep their protection; an input-origin drag cannot acquire it by crossing the panel. Host and same-origin iframe share the interaction state, while intentional keyboard focus/toggle access remains available. Shared browser rails follow the latest context policy: tables use flush idle lines; single-visible-section dropdowns remove both the idle rail and its physical gutter; separate visible selected/options sections use flush idle lines per fitting section. All moving thumbs retain approved vertical padding. Native internal game ScrollRects remain distinct.",
+    "videoFindings": [
+      14,
+      51,
+      60,
+      81
+    ],
+    "statusScope": "These are explicit ERP/browser interaction rules, with behavioral tests for held inputs, capture/release, iframe coordinates, drag ownership, idle/overflow transitions and cleanup. Executed browser checks are recorded in evidence/revision-verification.json. Native scrollbar appearance can differ by engine.",
+    "revision": "2026-12-15-revision-12"
+  },
+  {
+    "id": "ERP-031",
+    "title": "Keyboard focus and reduced motion",
+    "evidence": [
+      "User focus instruction",
+      "precision-controls-evidence.json: interaction",
+      "Browser review: Update packing at desktop and 393px viewport"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/source-controls.css",
+      "dist/demo/game-dialog.js"
+    ],
+    "notes": "Connected quantity inputs and their endpoints retain native HTML keyboard operation and ARIA without detached visual focus rings. Desktop and phone checks verified typing, Tab, Enter, Escape and focus return. General application controls retain their accessible focus handling; reduced-motion and forced-colors behavior remain browser adaptations.",
+    "videoFindings": [],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-032",
+    "title": "Page readable-plane entry axis and timing",
+    "evidence": [
+      "EquipTechPanel wrapper−4171517942211460489",
+      "equiptech_in_part_1 target16404/object−1022904433551408744",
+      "Video study82"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/experience-motion.js",
+      "dist/demo/experience-motion.css"
+    ],
+    "notes": "Readable planes finish at416.667ms; source position and opacity use separate curves. Headings move vertically, side planes horizontally, center fades in place. Prior mixedX/Y diagonal offsets and generic stagger are absent.",
+    "videoFindings": [
+      9,
+      11,
+      82
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-033",
+    "title": "Mapping game planes onto ERP and mobile",
+    "evidence": [
+      "docs/route-motion-fidelity-2026-12-10.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/experience-motion.js"
+    ],
+    "notes": "Offsets scale by view width/1920. ERP document/index/details/supporting regions map to source tracks; that mapping and portrait layout are authored adaptations, not native game layouts.",
+    "videoFindings": [
+      9,
+      12,
+      82
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-034",
+    "title": "Interrupting arrivals while preserving anchors",
+    "evidence": [
+      "Video study09,11",
+      "docs/route-motion-fidelity-2026-12-10.md"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/experience-motion.js",
+      "dist/demo/suite-ui.js"
+    ],
+    "notes": "Routes cancel obsolete motion, keep their shell steady and settle immediately when a control receives pointer or keyboard interaction. Rapid input does not queue every intermediate arrival.",
+    "videoFindings": [
+      9,
+      11
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-035",
+    "title": "Artificing result header reanchor",
+    "evidence": [
+      "EquipEnhanceResultPanel",
+      "equipenhanceresult_in02 object−3304208306162292839",
+      "part1_analysis/success_lift_original/f0010.jpg"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/signals.css",
+      "dist/demo/signals.js"
+    ],
+    "notes": "The result header reanchors in the1.050–1.066667s interval, with item/value pulses afterward. It is not a long upward glide. Current viewport geometry determines the responsive displacement.",
+    "videoFindings": [
+      22
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-036",
+    "title": "ERP row refresh and FLIP reorder motion",
+    "evidence": [
+      "Video study51 does not prove auto-compaction",
+      "dist/demo/suite-ui.js tableMotion/refresh"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/suite-ui.js"
+    ],
+    "notes": "Business table updates retain authored300/320ms row projection/FLIP behavior. These are not source EquipTech readable-plane tracks. Movement within a changing ERP table is kept explicit as an adaptation.",
+    "videoFindings": [
+      51
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-037",
+    "title": "Shared selector plaque across ERP navigation groups",
+    "evidence": [
+      "dist/demo/segmented-selection.css300ms ease",
+      "CommonToggle source uses distinct200ms anchor tracks"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/segmented-selection.js",
+      "dist/demo/segmented-selection.css"
+    ],
+    "notes": "The same300ms measured plaque serves several ERP group types. It is not a verified match for every Endfield tab, chart toggle, category and stage state. Native families must remain separate in the reference.",
+    "videoFindings": [
+      52,
+      53,
+      82
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-038",
+    "title": "World/menu transition geometry and main menu assembly",
+    "evidence": [
+      "Video study07,13,57"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/experience-motion.js"
+    ],
+    "notes": "ERP routes do not reproduce the full game’s world/menu rectangular/angled reveal planes, ability-matrix spatial move or elliptical main-menu reticle assembly.",
+    "videoFindings": [
+      7,
+      13,
+      57
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-039",
+    "title": "Inventory surface-before-content entrance",
+    "evidence": [
+      "Video study44,45"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/experience-motion.js"
+    ],
+    "notes": "The ERP inventory table is not the paired backpack/depot screen. Native plane-first reveal and source pane proportions need a separate reference specimen.",
+    "videoFindings": [
+      44,
+      45
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-040",
+    "title": "Dedicated loading scene",
+    "evidence": [
+      "Video study08"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/experience-motion.js"
+    ],
+    "notes": "The ERP does not manufacture a game loading scene for routine navigation. Endfield loading’s dark art, stationary tip and bottom progress line should be catalogued separately.",
+    "videoFindings": [
+      8
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-041",
+    "title": "Purchase plane and content entry/exit separation",
+    "evidence": [
+      "precision-controls-evidence.json: animation",
+      "precision-motion-evidence.json"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/game-dialog.css"
+    ],
+    "notes": "The ERP utility surface now follows ShopDetailPanel: background width 40 → 1754 over 200ms; background alpha 83.333ms; mask to 0.8 in 166.667ms; readable alpha 166.667–333.333ms and X-only travel through 416.667ms. Exit clears content in 33.333ms and collapses the background by 133.333ms. ERP width scaling is explicit.",
+    "videoFindings": [
+      78
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-042",
+    "title": "Purchase-family header and separated-arm close",
+    "evidence": [
+      "precision-controls-evidence.json: purchaseStrip, sourceObjects"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "The original four close bars use their 20 × 6 geometry, individual offsets/pivots and rotations inside the 79-unit node. The ERP displays them at uniform half-scale within a 44px hit target. Header content and spacing accommodate business labels; they are not claimed as the full source shop header.",
+    "videoFindings": [
+      6,
+      75
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-043",
+    "title": "CommonPopUp confirmation in adapted workflows",
+    "evidence": [
+      "precision-surfaces-evidence.json",
+      "adapted-integration-evidence.md"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/game-dialog.js",
+      "dist/demo/game-dialog.css"
+    ],
+    "notes": "Archive and warehouse transfer use the recovered CommonPopUp source component and independent entrance/exit channels. Readable browser modal layout, affected-record wording and undo are explicit adaptations. Native viewport geometry remains separately available in the original confirmation specimen.",
+    "videoFindings": [
+      43,
+      78
+    ],
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification.",
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison"
+  },
+  {
+    "id": "ERP-044",
+    "title": "ManualCraft popup distinct500ms family",
+    "evidence": [
+      "manualcraftpopups_in−3916686901167591202/target14050",
+      "manualcraftpopups_out−2028286029488218316/target13882"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/game-dialog.css"
+    ],
+    "notes": "ERP utility forms map to purchase timing. The separate manual-craft normal/selection content tracks, with500ms entry, are not implemented as an ERP dialog family.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-045",
+    "title": "Crate modal conversion and centered heading family",
+    "evidence": [
+      "Video study29,30",
+      "UsableItemChestPanel"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/game-dialog.js"
+    ],
+    "notes": "ERP dialogs do not expose the native crate family’s centered icon/title, conversion structure and four-endpoint number input.",
+    "videoFindings": [
+      29,
+      30
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-046",
+    "title": "Dedicated game Filter modal",
+    "evidence": [
+      "Video study80,81",
+      "CommonFilterCtrl.lua"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/search-controls.js",
+      "dist/demo/game-dialog.js"
+    ],
+    "notes": "No dark Filter plane with uppercase centered heading, grouped options, funnel watermark, fixed count/reset/save and scrolling option body exists in ERP. Searchable business filters remain a separate adaptation.",
+    "videoFindings": [
+      80,
+      81
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-047",
+    "title": "Inventory carry, target-container and stack-match states",
+    "evidence": [
+      "Video study46–50"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/app.js",
+      "dist/demo/movements.js"
+    ],
+    "notes": "ERP stock movement is a transactional form, not drag/carry interaction. Source ghost/source preservation, container-scale highlight, stack-match cue and proactive invalid target hints are absent from ERP and need reference coverage.",
+    "videoFindings": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-048",
+    "title": "Transaction preview and ownership accounting",
+    "evidence": [
+      "Video study20,23,40,64"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/workflow.js",
+      "dist/demo/sales.js",
+      "dist/demo/commerce.js"
+    ],
+    "notes": "ERP confirms quantities/costs/status and preserves record context, but it does not reproduce artificing material selection, stock conversion and returned item grids exactly.",
+    "videoFindings": [
+      20,
+      23,
+      40,
+      64
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-049",
+    "title": "Common feedback strip visual and timing",
+    "evidence": [
+      "precision-feedback-evidence.json: families.common",
+      "CommonToastPanel/ToastCell"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/demo/signals.css",
+      "dist/demo/precision-adaptation.css"
+    ],
+    "notes": "Common feedback now uses the original ToastCell backing sprite and its source nine-slice. Source padding 78/86, vertical 4/2, text size 26 and queue gap 30 scale together to the existing ERP reading size. Extra registration artwork is removed. The independent reference retains the complete source-canvas version.",
+    "videoFindings": [
+      32,
+      33
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-050",
+    "title": "Common feedback queue and lifetime",
+    "evidence": [
+      "CommonToastCtrl.lua",
+      "UIConst/config2.5s and max5",
+      "tests/notifications.test.mjs"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/notifications-core.js"
+    ],
+    "notes": "Five visible messages, pending FIFO, processed-text duplicate restart/reorder and 2500ms lifetime including entrance are implemented. The browser callback boundary is documented separately from Unity.",
+    "videoFindings": [
+      32,
+      33
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-051",
+    "title": "Notification tray retention and field validation",
+    "evidence": [
+      "User requirement: not every popup belongs in tray",
+      "docs/notification-source-and-policy.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/notifications-core.js",
+      "dist/demo/signals.js"
+    ],
+    "notes": "Invalid input, routine save/copy/filter feedback never enter the tray. Actionable tasks and durable receipts do. Read, resolve and dismiss remain distinct; simulator scope cannot modify ERP records. This is required ERP semantics, not source game history.",
+    "videoFindings": [
+      32,
+      34
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-052",
+    "title": "Incoming compact HUD/mail notice",
+    "evidence": [
+      "CommonHudToastCtrl.lua",
+      "mailtoast_in6491855051297484863",
+      "docs/signals-fidelity-2026-12-10.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/signals.css",
+      "dist/demo/notifications-core.js"
+    ],
+    "notes": "The ERP compact notice retains the native lifetime and basic plane/content phase ordering, with business labels and responsive dimensions. The complete CommonHudToastPanel source hierarchy is available in the independent reference; the ERP notice is not claimed as a pixel-identical copy.",
+    "videoFindings": [],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-053",
+    "title": "Feedback channel placement and mobile stacking",
+    "evidence": [
+      "Video study32,36,38,66",
+      "dist/demo/signals.css channel anchors",
+      "CommonToastPC List rect3757385668396107579: top-center(0,-60),width1000",
+      "SystemToast rect3142524654400620347: top-center(0,-425),width600",
+      "CommonItemToast List rect6426486317102056636: left-mid(2.75,-98.5),size600×160"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/signals.css"
+    ],
+    "notes": "Native common feedback is top-center60 source units belowtop, system425 belowtop, and acquisition is left-mid then98.5 units down. Current ERP anchors and mobile collision rules are browser adaptations, with source canvas scaling/ancestor placement not reproduced as literal CSS pixels.",
+    "videoFindings": [
+      32,
+      36,
+      38,
+      66
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-054",
+    "title": "Acquisition feed heading, rows and cadence",
+    "evidence": [
+      "Video study38",
+      "CommonItemToastCtrl.lua",
+      "common_item_toast_in−8933131711076743961",
+      "common_toast_panel_in/out"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/signals.css",
+      "dist/demo/notifications-core.js"
+    ],
+    "notes": "The ERP receipt feed remains a business adaptation. The independent reference now uses CommonToastPanel acquisition geometry, 100ms admission, source row clips and 200ms OutSine list translation. The earlier 666.667ms heading claim described a dormant path and is withdrawn.",
+    "videoFindings": [
+      38
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-055",
+    "title": "Acquisition expiry and business receipt grouping",
+    "evidence": [
+      "CommonItemToastCtrl.lua ScrollToIndex",
+      "docs/signals-fidelity-2026-12-10.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/notifications-core.js",
+      "dist/demo/signals.css"
+    ],
+    "notes": "ERP feed priority and receipt grouping use business item data. One multi-item receipt produces one retained history record. Its row-collapse expiry is an ERP adaptation; the independent native reference uses source list scrolling.",
+    "videoFindings": [
+      38
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-056",
+    "title": "System strip complete three-second sequence",
+    "evidence": [
+      "systemtoast_in5789713908853613625",
+      "CommonToast SystemToast subtree"
+    ],
+    "status": "matched",
+    "files": [
+      "dist/demo/signals.css",
+      "dist/demo/notifications-core.js"
+    ],
+    "notes": "X0→1 atY.1 by250ms; Y→1 by333.333ms; hold to2833.333ms; Ycollapse2916.667ms; Xcollapse3000ms. Native gray text and separate icon node are retained.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-057",
+    "title": "Artificing result ribbon, emblem and flat payload",
+    "evidence": [
+      "Video study22,23",
+      "EquipEnhanceResultPanel",
+      "Original sprite854069307505974122 and glow4427206078757644572"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/source-assets/icon_equip_enhance_result.png",
+      "dist/demo/source-assets/bg_equip_enhance_result_4.png",
+      "dist/demo/signals.css"
+    ],
+    "notes": "ERP completion uses recovered emblem/glow artwork and source phase ordering within a business result layout. The independent artificing result now renders the actual EquipEnhanceResultPanel hierarchy, its success/failure state, full-surface dismissal and optional returned-material region. The ERP destinations remain an adaptation.",
+    "videoFindings": [
+      22,
+      23
+    ],
+    "revision": "2026-12-10-source-ownership-pass",
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-058",
+    "title": "ERP result destinations and dismissal",
+    "evidence": [
+      "EquipEnhanceResultPanel BtnClose anchors0,0→1,1",
+      "docs/signals-fidelity-2026-12-10.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/signals.js",
+      "dist/demo/signals.css"
+    ],
+    "notes": "The game result dismisses through a full-surface close target. ERP retains explicit destination actions, Replay/Skip/Close and mobile stacking. Capsules now use source state families, but their presence remains an ERP adaptation.",
+    "videoFindings": [
+      23
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-059",
+    "title": "Other result/acknowledgment families",
+    "evidence": [
+      "Video study26,41,42",
+      "CommonNewToastCtrl.lua"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/signals.js"
+    ],
+    "notes": "Skill upgrade, generic obtained-reward receipt, reward metadata choices and every first-discovery announcement are not all represented by the existing artificing result. They need separate library examples.",
+    "videoFindings": [
+      26,
+      41,
+      42
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-060",
+    "title": "First-acquisition, PRTS, domain and music announcement families",
+    "evidence": [
+      "UI/Panels/CommonNewToast/CommonNewToastCtrl.lua"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/signals.js"
+    ],
+    "notes": "The current incoming notice/persistent banner is not a universal CommonNewToast reproduction. Several rich queued announcement families are absent from ERP by design.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-061",
+    "title": "Dialogue and portrait cut-in channels",
+    "evidence": [
+      "Video study36,37,73"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/signals.js"
+    ],
+    "notes": "Small right-side speech, masked left portrait cut-ins and deliberate NPC conversation reading mode do not map to current ERP notification cards.",
+    "videoFindings": [
+      36,
+      37,
+      73
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-062",
+    "title": "Mission HUD and directional stage banners",
+    "evidence": [
+      "Video study34,35"
+    ],
+    "status": "missing",
+    "files": [
+      "dist/demo/signals.js"
+    ],
+    "notes": "Persistent mission tracking and stage banner choreography are separate from transient feedback. ERP operational warnings are not labeled as their reproduction.",
+    "videoFindings": [
+      34,
+      35
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-063",
+    "title": "Completion, attention and inspection states",
+    "evidence": [
+      "Video study52–55,58,62",
+      "daily-completion-evidence.json",
+      "daily-progress-guide.md"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/operations.js",
+      "dist/demo/workflow.js",
+      "dist/demo/segmented-selection.js",
+      "dist/reference/daily-progress.js",
+      "dist/reference/vector-assets/primitives/daily-completion.svg"
+    ],
+    "notes": "ERP has status, unread and selected-stage roles. Native event diamonds/checks, completed watermarks, pass-level pulse and reward timeline inspection remain distinct library families, not an exact ERP implementation. Approval and production adaptations reuse the recovered daily-task milestone owner. Their completion circle/check is now a source-measured smooth SVG; independent inspection never advances the workflow, and advancement remains an explicit business action.",
+    "videoFindings": [
+      52,
+      53,
+      54,
+      55,
+      58,
+      62
+    ],
+    "statusScope": "The adapted approval current/inspected states, explicit advancement and shared completion glyph were checked in Chromium. Native source artwork and ERP adaptations remain identified separately.",
+    "revision": "2026-12-14-contextual-dropdowns-domain-icons"
+  },
+  {
+    "id": "ERP-064",
+    "title": "Browsing, selection and durable task context",
+    "evidence": [
+      "Video study10,28,53,67,70,71"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/app.js",
+      "dist/demo/operations.js",
+      "dist/demo/search-controls.js"
+    ],
+    "notes": "Business record selection, search and navigation preserve usable task context. Native portrait/catalog scrolling, acquisition return chains, map representation and database back/close depth are not all implemented literally.",
+    "videoFindings": [
+      10,
+      28,
+      53,
+      67,
+      70,
+      71
+    ],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-065",
+    "title": "Business tables, charts, date pickers and pagers",
+    "evidence": [
+      "dist/demo/directional-controls.css states official-v4 website provenance",
+      "ERP-specific table, analytics and form requirements"
+    ],
+    "status": "adapted",
+    "files": [
+      "dist/demo/directional-controls.css",
+      "dist/demo/date-controls.js",
+      "dist/demo/analytics.js",
+      "dist/demo/table-layout.css"
+    ],
+    "notes": "Directional pagers use the official website’s pagination vocabulary; chart controls, date pickers and ERP tables are authored business components. They are not falsely counted as in-game components.",
+    "videoFindings": [],
+    "statusScope": "This status applies only to the mechanism described in notes. It does not certify a whole screen or all states."
+  },
+  {
+    "id": "ERP-066",
+    "title": "Adjacent independent preview controls",
+    "status": "adapted",
+    "files": [
+      "dist/reference/preview-settings.js",
+      "dist/reference/preview-settings.css",
+      "dist/reference/adapted-guide.md",
+      "dist/reference/source-toggle.js"
+    ],
+    "evidence": [
+      "checkbox-comparison-guide.md",
+      "tests/checkbox-preview.test.mjs",
+      "tests/hdr-renderer.test.mjs",
+      "dropdown-context-guide.md",
+      "scrollbar-ends-guide.md",
+      "tests/adapted-preferences.test.mjs",
+      "tests/dropdown-search-policy.test.mjs"
+    ],
+    "notes": "Adjacent controls use the shared source capsule switch. Theme, motion and shadows remain live; checkbox, dropdown-style and menu-direction comparisons appear only for relevant specimens. Search mode/threshold and scrollbar-endpoint controls are removed from both nearby and advanced UI, settings exports and generated links. Legacy saved or URL values are ignored. Dropdown search belongs to component code; idle rails follow the chosen visible-section policy. HDR controls remain in the dedicated display experiment, and other applicable browser preferences remain in More settings.",
+    "videoFindings": [],
+    "revision": "2026-12-14-revision-11",
+    "statusScope": "Scope is the shared adapted-reference preference owner, removal of obsolete appearance overrides and relevant-control gating. It does not claim that browser-only preferences are native game settings or certify physical HDR output."
+  },
+  {
+    "id": "ERP-067",
+    "title": "Explicit normal motion and reduced hold states",
+    "status": "corrected",
+    "files": [
+      "dist/reference/preview-settings.js",
+      "dist/reference/native-components.js",
+      "dist/reference/precision-tree-motion.js",
+      "dist/reference/precision-feedback-scenes.js"
+    ],
+    "evidence": [
+      "Source animation hold frames and authored notice lifetimes",
+      "Browser normal/reduced comparison"
+    ],
+    "notes": "Explicit normal motion overrides the OS reduce preference in the reference for controlled comparison. Reduced motion retains a visible source hold frame for temporary notices rather than jumping to their hidden terminal frame. Native reference families remount on motion mode changes so stale loops do not survive.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-068",
+    "title": "True output requests and capability limits",
+    "status": "adapted",
+    "files": [
+      "dist/reference/preview-settings.js",
+      "dist/demo/hdr-renderer.js"
+    ],
+    "evidence": [
+      "tests/hdr-renderer.test.mjs",
+      "tests/adapted-preferences.test.mjs"
+    ],
+    "notes": "Dynamic range and color gamut are independent requests and media-query signals. The runtime requires confirmed float16, color-space and extended tone-mapping configuration before reporting HDR configured. Unsupported output remains functional HTML/CSS or tone/gamut-mapped SDR. The available browser verified the HTML/CSS fallback; physical HDR luminance and real monitor migration remain unverified.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-069",
+    "title": "Geometric reconstruction of used controls",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-controls.css",
+      "dist/reference/vector-registry.js",
+      "dist/reference/vector-primitives-evidence.json",
+      "dist/demo/source-controls.css",
+      "dist/reference/adapted-source-controls.js",
+      "dist/reference/daily-completion-evidence.json",
+      "dist/reference/sort-menu-background.css",
+      "dist/reference/precision-sort-assets/menu-background-shadow.png"
+    ],
+    "evidence": [
+      "demo-vector-refinement-evidence.json",
+      "precision-controls-evidence.json",
+      "erp-icon-evidence.json",
+      "precision-sort-assets/menu-background-evidence.json",
+      "daily-completion-evidence.json",
+      "tests/erp-icon-bindings.test.mjs",
+      "capsule-shadow-guide.md",
+      "precision-sort-assets/capsule-surface-evidence.json"
+    ],
+    "notes": "Source bounds, cap centers and circle/rectangle geometry drive the used controls and finished icon reconstruction. Geometric regularization is recorded explicitly. Direction counterparts now derive from the same base model, retaining source canvas dimensions and separating native runtime states from ERP-authored orientations. Pre-oriented exports never replace an untransformed native binding. The active sort background combines exact source shadow samples with smooth vector fill, keeping98x98 bounds and45-unit slicing without a runtime blur approximation. Existing quantity host fitting and the shared daily completion glyph remain unchanged. Revision12 also corrects the source capsule solid edge and replaces its fitted shadow with native alpha coverage across native/adapted dropdowns. Independent surface/shadow layers preserve geometry with Shadow Off.",
+    "videoFindings": [],
+    "revision": "2026-12-15-revision-12",
+    "statusScope": "Reconstruction parameters, original hashes and source-size comparisons are recorded. The new icon additions received enlarged comparison review and deterministic builder checks. Final component rendering results belong in evidence/revision-verification.json; browser/Unity antialiasing can differ."
+  },
+  {
+    "id": "ERP-070",
+    "title": "Source hover backgrounds, masks and text margins",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-source-tree.js",
+      "dist/reference/precision-source-tree.css",
+      "dist/reference/precision-button-behavior-data.js",
+      "dist/reference/precision-source-mask-data.js"
+    ],
+    "evidence": [
+      "precision-button-behavior-evidence.json",
+      "precision-source-mask-evidence.json"
+    ],
+    "notes": "The generic source renderer now retains authored hover-enable nodes and UGUI masks, applies source button controller color states, and respects signed TMP margins. This restores the material source-row gray hover background with white text, clips decorative hatches at their source owners and prevents negative margins from shifting text incorrectly.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-071",
+    "title": "Acquired rewards runtime layout",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-results.js",
+      "dist/reference/precision-source-tree.js"
+    ],
+    "evidence": [
+      "Source loop-list runtime sizing and recorded card placement"
+    ],
+    "notes": "Reward cards receive the runtime loop-list dimensions rather than the serialized zero-size placeholder. Entrance tracks bind to each native AnimationNode instead of translating the entire card root. The native result remains a distinct result family.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-072",
+    "title": "Inventory carried size and native target feedback",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-navigation-native.js",
+      "dist/reference/precision-navigation.css",
+      "dist/reference/precision-navigation-revision-data.js"
+    ],
+    "evidence": [
+      "Inventory source owners, dragging Lua overrides and recorded source/ghost footprint",
+      "Native item-bag drop-hint and depot decoration clips"
+    ],
+    "notes": "The visible carried item preserves its source slot footprint at Fit and 2×, with a single pointer ghost and the native pivot. The target band/text sequence and depot border loop use recovered clips. Browser transfer27+76→103 and occupied slots24/40→23/40 passed; Escape/cancel preserved counts.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-073",
+    "title": "Ability progression camera and native rotation tracks",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-navigation-native.js",
+      "dist/reference/precision-navigation-revision-data.js",
+      "dist/reference/precision-navigation-assets",
+      "dist/reference/precision-talent-detail.js"
+    ],
+    "evidence": [
+      "CharInfoTalent source owners and Xaihi icon assets",
+      "Supplied recording camera calibration",
+      "CharInfoTalentUpgradeCtrl, connecting-line runtime equations and precision-navigation-evidence.json revision2.progression"
+    ],
+    "notes": "Progression uses recovered Xaihi icons, native scene clones and selection tracks. Pure-Z quaternion sampling restores the source return-to-zero orientation. Source-driven connecting lines and the separate detail owner support Combat, Attribute, Passive Talent, Base Skill, Elite and Equipment inspection, next-mastery preview, close and one reversible recorded Ultimate mastery result. Camera endpoints remain measured from the recording. The character model and HG_UI_BEND vertex deformation remain unrendered; missing growth/localization tables, protected cost art and keyword popups constrain further upgrades. The authored detail title expansion is preserved despite the older recording's tighter spacing, with the source-versus-recording discrepancy documented.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-074",
+    "title": "Current authority and independently inspected reward level",
+    "status": "corrected",
+    "files": [
+      "dist/reference/precision-navigation-native.js",
+      "dist/reference/precision-navigation.js",
+      "dist/reference/precision-navigation.css"
+    ],
+    "evidence": [
+      "AdventureReward source controller and pager clips",
+      "Browser level selection, keyboard and ruler drag"
+    ],
+    "notes": "Inspection is interactive through level input, adjacent level buttons, keyboard and ruler dragging. Native snap/draw tracks preserve current authority separately. Browser current60 with inspected48→49, Home2 and continuous drag2→11 passed.",
+    "videoFindings": [],
+    "revision": "2026-12-10-adapted-library-and-vector-pass",
+    "statusScope": "This status covers the described mechanism and verification scope. It does not certify every screen, missing source resource, physical HDR output, or an entire native game implementation."
+  },
+  {
+    "id": "ERP-075",
+    "title": "Isolated ERP-adapted specimen library",
+    "status": "adapted",
+    "files": [
+      "dist/reference/adapted-families.js",
+      "dist/reference/adapted-components.js",
+      "dist/reference/adapted-components.css"
+    ],
+    "evidence": [
+      "adapted-integration-evidence.md",
+      "adapted-guide.md",
+      "shared-control-audit-2026-12-14.md"
+    ],
+    "notes": "Thirty isolated business/browser families reuse shared source factories and preserve deliberate approved alternatives. The shared-control audit traces toggles, actions, quantities, checkboxes, menus, rails, confirmation, progress and temporary feedback to their owners. The mobile toggle correction separates fixed source artwork from the coarse-pointer hit area and removes conflicting toolbar/obsolete geometry rules. This entry describes architecture and the scoped correction, not whole-library pixel equality.",
+    "videoFindings": [],
+    "revision": "2026-12-14-shared-control-ownership",
+    "statusScope": "Static owner/dependency audit and focused interaction tests. Browser rendering is verified separately by the integrating revision; physical-display output is not established by these checks."
+  },
+  {
+    "id": "ERP-076",
+    "title": "Exact live monetary input and local Rp/$ comparison",
+    "status": "adapted",
+    "files": [
+      "dist/reference/adapted-components.js",
+      "dist/reference/vector-assets/primitives/currency-rp.svg",
+      "dist/reference/vector-assets/primitives/currency-usd.svg",
+      "dist/reference/vector-assets/primitives/wuling-bill-evidence.json",
+      "dist/reference/vector-assets/erp/currency-rp.svg",
+      "dist/reference/vector-assets/erp/currency-usd.svg"
+    ],
+    "evidence": [
+      "adapted-money-evidence.json",
+      "adapted-money-guide.md",
+      "vector-assets/primitives/wuling-bill-evidence.json",
+      "erp-icon-evidence.json"
+    ],
+    "notes": "Typed money uses exact decimal coefficient/scale arithmetic, live grouping and either decimal key. Fractions are accepted for IDR and USD without the former whole-IDR, two-fractional-digit or 30-digit limits. Local Rp/$ selection preserves separate drafts and saved values. Currency icons share the smooth Wuling bill frame with ERP glyph substitutions. The dollar is an SVG path, not a font. Its vertical bar is centered in the bill opening and its stroke matches the Rp construction. Monetary fields, curated files and primitive aliases use one canonical currency model.",
+    "videoFindings": [],
+    "revision": "2026-12-14-contextual-dropdowns-domain-icons",
+    "statusScope": "Existing exact decimal behavior is covered by its tests; this revision visually checks the shared currency artwork in the price fixture. The substituted currency marks are explicit ERP adaptations."
+  },
+  {
+    "id": "ERP-077",
+    "title": "Curated ERP icon reconstruction and reusable source identity",
+    "status": "adapted",
+    "files": [
+      "dist/reference/erp-icons.json",
+      "dist/reference/icons.js",
+      "dist/reference/icons.css",
+      "dist/reference/vector-assets/erp",
+      "dist/reference/vector-registry.js",
+      "scripts/vectors/erp-icon-models.json",
+      "scripts/vectors/curate-erp-icons.py",
+      "dist/reference/vector-registry-data.js"
+    ],
+    "evidence": [
+      "erp-icon-evidence.json",
+      "erp-icon-guide.md",
+      "demo-vector-refinement-evidence.json",
+      "tests/erp-icon-bindings.test.mjs",
+      "tests/erp-icon-catalog.test.mjs"
+    ],
+    "notes": "The browsable collection contains174 finished SVGs:166 recovered native sprite reconstructions,1 native runtime direction state,2 currency adaptations and5 explicit ERP direction counterparts. Nine additions complete useful pairs, including native SortNode ascending/descending, the suffix ascending counterpart, caret/arrow/chevron/trend directions, Paste and Export/share. The165 previously approved SVG file bytes remain unchanged. Eighteen counterpart relationships are recorded in the manifest. Native SortNode50x50 and action-suffix52x52 are distinguished; source images, hashes and semantic/provenance information remain intact. Existing domain coverage and franchise exclusions remain. Already-enabled native sources resolve to canonical base SVGs; reflected exports do not override them.",
+    "videoFindings": [],
+    "revision": "2026-12-14-revision-11",
+    "statusScope": "Scope is the reviewed174-icon collection and identified shared bindings. Seven targeted icon tests and the reproducible builder check passed during this work; integrated browser results are recorded separately. This does not claim conversion of the complete game archive, availability of original authoring vectors, or whole-game pixel equivalence."
+  },
+  {
+    "id": "ERP-078",
+    "title": "Shared feedback and business-state isolation",
+    "status": "adapted",
+    "files": [
+      "dist/reference/adapted-components.js",
+      "dist/reference/adapted-families.js"
+    ],
+    "evidence": [
+      "adapted-integration-evidence.md",
+      "adapted-money-evidence.json"
+    ],
+    "notes": "Validation and routine saves use the shared temporary source toast, including forms and editable lines, and never enter the retained tray. Stage inspection does not advance current state. A production target is not a completed-output limit. Transfers conserve stock, document edits invalidate review, and attachment selection has no invented 10 MiB size restriction.",
+    "videoFindings": [],
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison",
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification."
+  },
+  {
+    "id": "ERP-079",
+    "title": "Portable evidence and reproducible reference package",
+    "status": "adapted",
+    "files": [
+      "dist/reference/reference-kit-download.js",
+      "dist/reference/evidence-reader.js",
+      "dist/reference/evidence-documents.json"
+    ],
+    "evidence": [
+      "scripts/package-reference-kit.py",
+      "scripts/compress-reference-documents.py"
+    ],
+    "notes": "Large hosted evidence documents use verified gzip transport while original JSON bytes are retained. The package builder restores original source/evidence bytes and gathers current runtime dependencies, including code-owned dropdown search, visible-section idle scrollbar rules, navigation intent, source-shadow rendering and the current icon counterparts. Its download manifest reuses identical existing media bytes with per-segment integrity checks. A deterministic build validates archive entries against the input snapshot; the publishing pass must rebuild and verify the package after final code changes. The current kit also includes the consolidated Codex handoff and capsule/menu shadow reconstruction tools. The latest single-section no-gutter policy supersedes earlier reserved-idle wording.",
+    "videoFindings": [],
+    "revision": "2026-12-15-revision-12",
+    "statusScope": "This status covers the package mechanism and dependency ownership. Executed build/archive results are recorded by the publishing revision. It does not certify every screen, missing source resource, physical HDR output or an entire native game implementation."
+  },
+  {
+    "id": "ERP-080",
+    "title": "Shared vertical widths and bounded search artwork",
+    "status": "corrected",
+    "files": [
+      "dist/reference/adapted-components.js",
+      "dist/reference/adapted-components.css",
+      "dist/reference/adapted-selects.js",
+      "dist/reference/adapted-selects.css",
+      "dist/reference/sort-menu-geometry.js",
+      "dist/reference/reserved-scrollbar.js"
+    ],
+    "evidence": [
+      "adapted-integration-evidence.md",
+      "dropdown-scroll-evidence.json",
+      "scrollbar-ends-guide.md"
+    ],
+    "notes": "Related vertically stacked actions measure the largest label together and use a shared width; horizontal action groups retain independent widths. Toasts fill their shared column. Search artwork has explicit dimensions and coordinated hover/background states, and fixed table columns retain reading alignment across pages. The table page-size selector now uses the same intrinsic-width owner as other native business menus, accounting for the full option text and selected-state geometry rather than the narrow caption alone. Its search visibility follows component code policy, and table idle/moving rails use the shared stable-width behavior. A fitting single-section popup now uses its full options width without an idle gutter; the full-option intrinsic sizing keeps the outer capsule/popup stable through filtering.",
+    "videoFindings": [],
+    "revision": "2026-12-15-revision-12",
+    "statusScope": "Scope is the shared vertical sizing, bounded artwork, table column ownership and native-selector width mechanism. Final affected desktop/mobile rendering is recorded in evidence/revision-verification.json."
+  },
+  {
+    "id": "ERP-081",
+    "title": "Active source loading sequence and real preparation progress",
+    "evidence": [
+      "source-loading-evidence.json",
+      "tests/source-loading.test.mjs",
+      "tests/adapted-report.test.mjs"
+    ],
+    "status": "corrected",
+    "files": [
+      "dist/reference/source-loading.js",
+      "dist/reference/source-loading-data.js",
+      "dist/reference/precision-navigation-native.js",
+      "dist/reference/adapted-report.js"
+    ],
+    "notes": "The active LoadingWidget/LoadingiconV2 replaces the inactive old loading object. Its original 90-frame sequence runs at 24 fps, with visibility and reduced-motion controls. The adapted report serializes actual records; progress counts completed rows, cancellation aborts and discards a partial result, and completion enables a real CSV download.",
+    "videoFindings": [
+      8
+    ],
+    "statusScope": "Verified source and implementation mechanism only. This revision has no browser rendering or physical-display verification.",
+    "revision": "2026-12-11-shared-controls-and-checkbox-comparison"
+  }
+]

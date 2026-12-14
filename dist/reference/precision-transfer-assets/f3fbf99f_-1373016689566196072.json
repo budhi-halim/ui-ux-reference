@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/f3fbf99f_-1373016689566196072.png",
+  "spriteObject": -1373016689566196072,
+  "spriteName": "icon_dungeonentry_time_1",
+  "cab": "CAB-f3fbf99fd41e0d402f5046b4c55814d7",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/813631cbb7f6a37b93316b9c.ab",
+      "bundleSha256": "15aa3bfd4ded4c1d7555df7856bb5cbdbfd62f2740b8dd9b5ed8c7d3bc8b231a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/dungeon/dungeonsettlementpopuppanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0267510414123535,
+    "width": 30.973249435424805,
+    "height": 34.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4170738980460929384
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    36
+  ],
+  "pngSha256": "c4bce21fd6822cfc84a12bb8b0b4797988d7fb86c3cc09121282404e991f961a"
+}

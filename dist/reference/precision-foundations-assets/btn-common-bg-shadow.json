@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/btn-common-bg-shadow.png",
+  "spriteObject": "6510046744264207605",
+  "spriteName": "btn_common_bg_shadow",
+  "cab": "CAB-9d09a3095f14507b27479bfedf738efb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/40834f089f3d9dc9f862ca5a.ab",
+      "bundleSha256": "914eb90f02416f90b26e346a23f285645f3d60d70bb2a5283b0c45a06475d21a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_bg_shadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 96.0
+  },
+  "border": {
+    "x": 56.0,
+    "y": 0.0,
+    "z": 56.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.98709106445312,
+    "height": 96.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-2213752520326484747"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    116,
+    96
+  ],
+  "pngSha256": "847aa5ef931aa5d8d2b40aaf4f54593c586ea326da11c20f840603a27f5f6927",
+  "slices": [
+    {
+      "role": "left",
+      "file": "btn-common-bg-shadow-left.png",
+      "originalPixelRect": [
+        0,
+        0,
+        56,
+        96
+      ]
+    },
+    {
+      "role": "center",
+      "file": "btn-common-bg-shadow-center.png",
+      "originalPixelRect": [
+        56,
+        0,
+        60,
+        96
+      ]
+    },
+    {
+      "role": "right",
+      "file": "btn-common-bg-shadow-right.png",
+      "originalPixelRect": [
+        60,
+        0,
+        116,
+        96
+      ]
+    }
+  ]
+}

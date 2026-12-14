@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/7cc0c4c3_-5470100850684084469.png",
+  "spriteObject": -5470100850684084469,
+  "spriteName": "bg_walletbar_2",
+  "cab": "CAB-7cc0c4c3efbb92ea3afbed5b876bfbd4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ac8767525b2bc557da48ba10.ab",
+      "bundleSha256": "51a7677de7bfbb13af3d9715420be11223b44adb82416ec467aaf7a9c61e63ea",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/main/bg_walletbar_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 28.0,
+    "y": 0.0,
+    "z": 28.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 50.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7683125525266349835
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    50
+  ],
+  "pngSha256": "92916e90c6ab83bc34771b2c91c2171bb09948084a4c0d4ea093af36273cf8ad"
+}

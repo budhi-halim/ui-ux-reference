@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/2c9650c6_-5992903702800577917.png",
+  "spriteObject": -5992903702800577917,
+  "spriteName": "shopdetail_deco_itembg_weapon",
+  "cab": "CAB-2c9650c61d2c76ddaf06d77b861c9de7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d778eb493b4415e1a45ddd9b.ab",
+      "bundleSha256": "efda1ed46b75dd7d6b26788c9cad52727bc8ced5e5e15ba7b4b8f5c4aaa415ba",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_itembg_weapon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 484.0,
+    "height": 494.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 484.0,
+    "height": 494.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1975019986568202883
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    484,
+    494
+  ],
+  "pngSha256": "b7c96ee748402fe92ee577f0fcba23f6e703b30e5e13570743a198a087aa1ad5"
+}

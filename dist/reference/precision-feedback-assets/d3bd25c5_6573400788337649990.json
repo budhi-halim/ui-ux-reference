@@ -1,0 +1,76 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/d3bd25c5_6573400788337649990.png",
+  "spriteObject": 6573400788337649990,
+  "spriteName": "icon_tab_text_nml",
+  "cab": "CAB-d3bd25c5904b9790e2d252f277fdf1b6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/49bc300b6b99b455844de72e.ab",
+      "bundleSha256": "70a7e5a9685d3ad6afb8dc8f4ebc68cdf3a8671edef0fcccb19f5fdfe460b2d0",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/deco_file01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/deco_file02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/deco_file03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/deco_investigate_filed.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/deco_investigate_underway.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_entrance_audio.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_entrance_knowledge.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_entrance_pivot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_investigate_filed_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_investigate_filed_small.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_investigate_underway_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_investigate_underway_small.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_main01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_main02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_main03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_main04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_main05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_collection_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_collection_slc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_document_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_document_slc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_multi_media_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_multi_media_slc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_text_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/prts/icon_tab_text_slc.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 11.076120376586914,
+    "width": 73.97325134277344,
+    "height": 51.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 10.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8655137479569544890
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "3b7f8578341f31c22ed23d40ae568f8510f594782e23cff3b3ee46ee1da5ab22"
+}

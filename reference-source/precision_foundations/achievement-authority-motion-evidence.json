@@ -1,0 +1,996 @@
+{
+  "clips": [
+    {
+      "scene": "authority",
+      "name": "common_particlecell_loop",
+      "clipObject": "-5964124132216866960",
+      "cab": "CAB-f61800202896f85e80b2184144de2682",
+      "bundle": "Data/Bundles/Windows/main/b548b856ec322d3e4c4b5597.ab",
+      "bundleSHA256": "fb72cdc9aa538ebef6861ec7abfd5c937c48f77c743816b9a3609449bfe47ea8"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_document_select",
+      "clipObject": "-6712830470320056458",
+      "cab": "CAB-54c09f004e5b4b0838fb9b62ec9743dd",
+      "bundle": "Data/Bundles/Windows/main/e1a6c3f8f4cbf8e00d857fdd.ab",
+      "bundleSHA256": "88304348545866aa52948d238a65bfce10fbecec7ebd910e4878353116f546e6"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_document_rotation",
+      "clipObject": "-1280544790021478395",
+      "cab": "CAB-3117303ac9e9af4107c9f0cc368909de",
+      "bundle": "Data/Bundles/Windows/main/5ed02bb8c86e5649ae454233.ab",
+      "bundleSHA256": "4de6a268271902cfcc5d885e0bed5cdfe349233bf85998a31ece4a9338b627cd"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_select_in",
+      "clipObject": "-6131532160021137097",
+      "cab": "CAB-d4602012b3e64c5afd4637fe404f97cf",
+      "bundle": "Data/Bundles/Windows/main/d6c038fa9b7b5fdb76462242.ab",
+      "bundleSHA256": "ccdb879f59cebed03afc4b5188963de02a132a5e8c168163fbea7a45dc3cef97"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_select_out",
+      "clipObject": "4349291310447087060",
+      "cab": "CAB-74a5726511f6cea8c19fa2e3f45e387a",
+      "bundle": "Data/Bundles/Windows/main/1905f8ebd888d6262aa7eb5d.ab",
+      "bundleSHA256": "f3fce0d9da799b02eff64c3d74487ad8cab70287eb7b9894cee433b0a3a31a48"
+    },
+    {
+      "scene": "authority",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "authority",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_panel_in_part_0",
+      "clipObject": "7619350616384614996",
+      "cab": "CAB-ba076047c58d66c1a2f45ecaf8047a95",
+      "bundle": "Data/Bundles/Windows/main/bd04e72eb875b40e336f5a3f.ab",
+      "bundleSHA256": "8302c23dc939ff1e9e567f116b71116ecfa98d08687977c5d9d6cb7b5952946b"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_panel_in_part_1",
+      "clipObject": "-2161978882727087623",
+      "cab": "CAB-d3d89cc290bc0a83f93b69b16f23d69e",
+      "bundle": "Data/Bundles/Windows/main/187e25f74b5887ca30a069bd.ab",
+      "bundleSHA256": "06a1932c414d753cbf252dccfe3473c04c72416c9d7df15b617dbf715e812c90"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_panel_out",
+      "clipObject": "-3594450790123203992",
+      "cab": "CAB-3ec3d42fc7cb07f381b7bf81f4dcd6fd",
+      "bundle": "Data/Bundles/Windows/main/f75da0a5b314f85365bc707d.ab",
+      "bundleSHA256": "bbbba7aeede47f907d01173768f46bb5588c23d156d0c0d80f5a0390c6ee1c18"
+    },
+    {
+      "scene": "authority",
+      "name": "wiki_topwidget_loop",
+      "clipObject": "7884528424736477548",
+      "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9",
+      "bundle": "Data/Bundles/Windows/main/5d48047cd5001975ed1bf0c8.ab",
+      "bundleSHA256": "3e26b258fbd2fd7f9c1ba859492e5cd824feb1f5508cc02e6b7f2548036a579b"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_rewarcolor_loop",
+      "clipObject": "2350305475606796350",
+      "cab": "CAB-69b59462e0b30bb75c671ce65774b901",
+      "bundle": "Data/Bundles/Windows/main/ecf1d6468f4f7893fead025e.ab",
+      "bundleSHA256": "b502b648800e98214ebfba13a3f8d64c5ce1dd55600de1abe8b70c51c7a4cd94"
+    },
+    {
+      "scene": "authority",
+      "name": "common_particle_loop",
+      "clipObject": "-1472136193217248326",
+      "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d",
+      "bundle": "Data/Bundles/Windows/main/0eeb1417493fda18290bf77b.ab",
+      "bundleSHA256": "6fe51e8644d7d1706319134fa4c1c3e1028170c92288e3f6b88012f9ef5ff0c7"
+    },
+    {
+      "scene": "authority",
+      "name": "adv_reward_level_view_effect",
+      "clipObject": "-5712418293264335305",
+      "cab": "CAB-354b2f0f44bf42f3a3e358e58be1634c",
+      "bundle": "Data/Bundles/Windows/main/1f0db01821b7e564a47b55f0.ab",
+      "bundleSHA256": "0124f51d9614c4289b5e4de2a39a0d4e7923d8cbf2ee71b9c07b0bc65d606887"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_change",
+      "clipObject": "1543883568507815955",
+      "cab": "CAB-1cf41d38509d19dd202b7c3a6024fda9",
+      "bundle": "Data/Bundles/Windows/main/a695516f0dc7cdd1e0cb6de2.ab",
+      "bundleSHA256": "76aede87c6c5ed5d1bb4661f0ff1832cab9ca5b4b891d4a742f7922f87217aba"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_change_back",
+      "clipObject": "7810340927324395211",
+      "cab": "CAB-df999c82ff691b299b6e45ff917feab6",
+      "bundle": "Data/Bundles/Windows/main/35e2f64e9d0053dcf64c2bd6.ab",
+      "bundleSHA256": "a3375ae021e33f8bd2000229bbfcc330a60f3becb5dd9a1c3b69967306263651"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_ring_loop",
+      "clipObject": "-8609226954467663769",
+      "cab": "CAB-2fb25842c03406b05780b949129d92b5",
+      "bundle": "Data/Bundles/Windows/main/db4147263855e6ee910058ef.ab",
+      "bundleSHA256": "b506191b5655957180c9b9b433d22bbc4d8b619f7429e818535a832060be6664"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_in_part_0",
+      "clipObject": "284903596261332578",
+      "cab": "CAB-d1ed28cee9cd47ca2dbf9f8524b9da8b",
+      "bundle": "Data/Bundles/Windows/main/410c463f3931c53640fc2415.ab",
+      "bundleSHA256": "d8bed33a0faab4475b455e62b4379d54c0416c97a931d5c6b429f3f2fe5f0c40"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_in_part_1",
+      "clipObject": "6188895427013404028",
+      "cab": "CAB-217d1f6c404fc7752c2684fe3a22542b",
+      "bundle": "Data/Bundles/Windows/main/87fc3c54238b56b77334f04a.ab",
+      "bundleSHA256": "bf3da229012e7fc25a94aba51f1d56fd2e038dddc24ea2ed28dec21ce638eea2"
+    },
+    {
+      "scene": "achievement",
+      "name": "achievementmain_out",
+      "clipObject": "8437850760029134429",
+      "cab": "CAB-f4d3fea9499cc7bf03d039330d2b78ab",
+      "bundle": "Data/Bundles/Windows/main/b4c6b3cf06a6c68f64b9e54a.ab",
+      "bundleSHA256": "ba4e382a833696ee70bec2abda3a4b0ac15e7238e3fc2665aaaec685acb775da"
+    },
+    {
+      "scene": "achievementList",
+      "name": "item_reddot_scrollrect_in",
+      "clipObject": "-7838335443870923086",
+      "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+      "bundle": "Data/Bundles/Windows/main/b273366857bcfe97d2754a90.ab",
+      "bundleSHA256": "9a06886f304dcf24e305a43597d1617835db3f64c40dc52ecdf4b25b1e8a2457"
+    },
+    {
+      "scene": "achievementList",
+      "name": "reddot_loop01",
+      "clipObject": "-8479952991701770679",
+      "cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+      "bundle": "Data/Bundles/Windows/main/674dedf82809d436387db76a.ab",
+      "bundleSHA256": "362c430325e0990fad78fafa7efe61e2b65c6a8fa57a2b249f4f97483ee62ddb"
+    },
+    {
+      "scene": "achievementList",
+      "name": "achievementcell_in",
+      "clipObject": "4287280207568092623",
+      "cab": "CAB-001181c4d0200c794889d23285096fa2",
+      "bundle": "Data/Bundles/Windows/main/423346c9ce67a1f11ca80950.ab",
+      "bundleSHA256": "71f804bc319c78041f24d5cd9c5238271e7fef9034e91de37509941e6111d371"
+    },
+    {
+      "scene": "achievementList",
+      "name": "achievementlist_searchnull_in",
+      "clipObject": "4682259691396255456",
+      "cab": "CAB-76dd9fd0fbfeda2ed715694fc79c7600",
+      "bundle": "Data/Bundles/Windows/main/74f24c40224ea0dcea539ed8.ab",
+      "bundleSHA256": "0791e40f31b0248b202fcfe3deb25aa31f6eb61d9cc57af5eff75db2be8b43d0"
+    },
+    {
+      "scene": "achievementList",
+      "name": "wiki_search_btn_in",
+      "clipObject": "1283883952095563361",
+      "cab": "CAB-b921097439229beb588947df3bbba1b5",
+      "bundle": "Data/Bundles/Windows/main/83e1d393ffe1d18b7e69136b.ab",
+      "bundleSHA256": "24960803c1ba10338f59e3196b00b36f8287650380bc0b9c52f1042ce83a5186"
+    },
+    {
+      "scene": "achievementList",
+      "name": "lefttabcell_on",
+      "clipObject": "531430541795328217",
+      "cab": "CAB-40a921c7ca6d1e501a40cd5860c1941c",
+      "bundle": "Data/Bundles/Windows/main/d23877d92884c6604d48fe76.ab",
+      "bundleSHA256": "2416ea6bca8b87375cf67bd63a5e8b0de189242c1f579fe8367069d0f8371463"
+    },
+    {
+      "scene": "achievementList",
+      "name": "tabcell_on",
+      "clipObject": "8166148104426769803",
+      "cab": "CAB-dde1b16c3b34bf3b717e0fac157f8b3f",
+      "bundle": "Data/Bundles/Windows/main/1ed506c823b3cf5d8ccdfa2b.ab",
+      "bundleSHA256": "04a39b6ee412c33af11dfddc6bc211015e7d07e72c963951c144abe60e990af5"
+    },
+    {
+      "scene": "achievementList",
+      "name": "achievementlist_in",
+      "clipObject": "194419632641913932",
+      "cab": "CAB-004b886da2c99779f1d8b5f56450dc72",
+      "bundle": "Data/Bundles/Windows/main/588cc9b3cac7d3015dae87a1.ab",
+      "bundleSHA256": "703bc9f97eb78a0105d46d7e242ad55bd46dbae6375cd202212fdcd55c37d781"
+    },
+    {
+      "scene": "achievementList",
+      "name": "achievementlist_out",
+      "clipObject": "-3001731064279463142",
+      "cab": "CAB-f6a0ce94740057c530208584d4c8fd0d",
+      "bundle": "Data/Bundles/Windows/main/3322da9555451b1da82d8e7d.ab",
+      "bundleSHA256": "001316cf3cadf6daf5883c815db87f8a25ca9194af7b2c6bc895aff52ee5e6f2"
+    },
+    {
+      "scene": "achievementList",
+      "name": "valuabledepot_tab_select_in_mobile",
+      "clipObject": "7946879071014597553",
+      "cab": "CAB-1324774a758aa983add050ad79ac961b",
+      "bundle": "Data/Bundles/Windows/main/9cbd9bce75330317d13f3014.ab",
+      "bundleSHA256": "7eb3b3ca4335cae27482b89d272a382d9249c3c1313210c32cb05008dfbbac4f"
+    },
+    {
+      "scene": "achievementList",
+      "name": "valuabledepot_tab_select_out_mobile",
+      "clipObject": "4952588329774491947",
+      "cab": "CAB-5173aed14d1454ef72686e5624544842",
+      "bundle": "Data/Bundles/Windows/main/79fdde1c33b5ec2bbf535dac.ab",
+      "bundleSHA256": "68b32f597e4d9ca0aee52aa446cd23db3403ba9a2684ae6f5b55ceaadb7ab8f9"
+    }
+  ],
+  "bindings": {
+    "authority": [
+      {
+        "owner": "-9205675364930012214",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7824796403029165110",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7723270551610573878",
+        "field": "Animation",
+        "clip": "adv_reward_document_select",
+        "clipObject": "-6712830470320056458",
+        "cab": "CAB-54c09f004e5b4b0838fb9b62ec9743dd"
+      },
+      {
+        "owner": "-7723270551610573878",
+        "field": "Animation",
+        "clip": "adv_reward_document_rotation",
+        "clipObject": "-1280544790021478395",
+        "cab": "CAB-3117303ac9e9af4107c9f0cc368909de"
+      },
+      {
+        "owner": "-7149939482851132470",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6994539069530227766",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6621489873758962742",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6221337479305610294",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6201303328319783990",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5857094127350629430",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5366467168960824374",
+        "field": "_animationIn",
+        "clip": "adv_reward_select_in",
+        "clipObject": "-6131532160021137097",
+        "cab": "CAB-d4602012b3e64c5afd4637fe404f97cf"
+      },
+      {
+        "owner": "-5366467168960824374",
+        "field": "_animationOut",
+        "clip": "adv_reward_select_out",
+        "clipObject": "4349291310447087060",
+        "cab": "CAB-74a5726511f6cea8c19fa2e3f45e387a"
+      },
+      {
+        "owner": "-5270659402038428726",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-5270659402038428726",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-4286624371186844726",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3996631595381605430",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3489425053124510774",
+        "field": "Animation",
+        "clip": "adv_reward_panel_in_part_0",
+        "clipObject": "7619350616384614996",
+        "cab": "CAB-ba076047c58d66c1a2f45ecaf8047a95"
+      },
+      {
+        "owner": "-3489425053124510774",
+        "field": "Animation",
+        "clip": "adv_reward_panel_in_part_1",
+        "clipObject": "-2161978882727087623",
+        "cab": "CAB-d3d89cc290bc0a83f93b69b16f23d69e"
+      },
+      {
+        "owner": "-3489425053124510774",
+        "field": "Animation",
+        "clip": "adv_reward_panel_out",
+        "clipObject": "-3594450790123203992",
+        "cab": "CAB-3ec3d42fc7cb07f381b7bf81f4dcd6fd"
+      },
+      {
+        "owner": "-2766587409638802486",
+        "field": "Animation",
+        "clip": "wiki_topwidget_loop",
+        "clipObject": "7884528424736477548",
+        "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9"
+      },
+      {
+        "owner": "-2239117041702913078",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1861087713118635062",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-1861087713118635062",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-1678629124850631734",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1609353176965170230",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1181246464795526198",
+        "field": "Animation",
+        "clip": "adv_rewarcolor_loop",
+        "clipObject": "2350305475606796350",
+        "cab": "CAB-69b59462e0b30bb75c671ce65774b901"
+      },
+      {
+        "owner": "-953763276070765622",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-953503211937907766",
+        "field": "Animation",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "-222074760172323894",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-39441172773848118",
+        "field": "_animationLoop",
+        "clip": "wiki_topwidget_loop",
+        "clipObject": "7884528424736477548",
+        "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9"
+      },
+      {
+        "owner": "315167166002117578",
+        "field": "_animationLoop",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "1138374997612575690",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "1479546560851033034",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "1499842442099964874",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "2766873421068712906",
+        "field": "Animation",
+        "clip": "adv_reward_select_in",
+        "clipObject": "-6131532160021137097",
+        "cab": "CAB-d4602012b3e64c5afd4637fe404f97cf"
+      },
+      {
+        "owner": "2766873421068712906",
+        "field": "Animation",
+        "clip": "adv_reward_select_out",
+        "clipObject": "4349291310447087060",
+        "cab": "CAB-74a5726511f6cea8c19fa2e3f45e387a"
+      },
+      {
+        "owner": "3714130932110474186",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "3865947977082485706",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "3878166371275848650",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "4015402297948584906",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "5064886466024127434",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "5146012411735981002",
+        "field": "_animationLoop",
+        "clip": "adv_rewarcolor_loop",
+        "clipObject": "2350305475606796350",
+        "cab": "CAB-69b59462e0b30bb75c671ce65774b901"
+      },
+      {
+        "owner": "5210522603006475210",
+        "field": "Animation",
+        "clip": "adv_reward_level_view_effect",
+        "clipObject": "-5712418293264335305",
+        "cab": "CAB-354b2f0f44bf42f3a3e358e58be1634c"
+      },
+      {
+        "owner": "6006794500486937546",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6045056168671067082",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6146206870826859466",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6631146055696661450",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8117245818367523786",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8545022307292232650",
+        "field": "_animationIn",
+        "clip": "adv_reward_panel_in_part_0",
+        "clipObject": "7619350616384614996",
+        "cab": "CAB-ba076047c58d66c1a2f45ecaf8047a95"
+      },
+      {
+        "owner": "8545022307292232650",
+        "field": "_animationInEasing",
+        "clip": "adv_reward_panel_in_part_1",
+        "clipObject": "-2161978882727087623",
+        "cab": "CAB-d3d89cc290bc0a83f93b69b16f23d69e"
+      },
+      {
+        "owner": "8545022307292232650",
+        "field": "_animationOut",
+        "clip": "adv_reward_panel_out",
+        "clipObject": "-3594450790123203992",
+        "cab": "CAB-3ec3d42fc7cb07f381b7bf81f4dcd6fd"
+      }
+    ],
+    "achievement": [
+      {
+        "owner": "-8371326827830571892",
+        "field": "Animation",
+        "clip": "achievementmain_change",
+        "clipObject": "1543883568507815955",
+        "cab": "CAB-1cf41d38509d19dd202b7c3a6024fda9"
+      },
+      {
+        "owner": "-8371326827830571892",
+        "field": "Animation",
+        "clip": "achievementmain_change_back",
+        "clipObject": "7810340927324395211",
+        "cab": "CAB-df999c82ff691b299b6e45ff917feab6"
+      },
+      {
+        "owner": "-2356665354523112308",
+        "field": "Animation",
+        "clip": "achievementmain_ring_loop",
+        "clipObject": "-8609226954467663769",
+        "cab": "CAB-2fb25842c03406b05780b949129d92b5"
+      },
+      {
+        "owner": "2348990160213249164",
+        "field": "Animation",
+        "clip": "achievementmain_in_part_0",
+        "clipObject": "284903596261332578",
+        "cab": "CAB-d1ed28cee9cd47ca2dbf9f8524b9da8b"
+      },
+      {
+        "owner": "2348990160213249164",
+        "field": "Animation",
+        "clip": "achievementmain_in_part_1",
+        "clipObject": "6188895427013404028",
+        "cab": "CAB-217d1f6c404fc7752c2684fe3a22542b"
+      },
+      {
+        "owner": "2348990160213249164",
+        "field": "Animation",
+        "clip": "achievementmain_out",
+        "clipObject": "8437850760029134429",
+        "cab": "CAB-f4d3fea9499cc7bf03d039330d2b78ab"
+      },
+      {
+        "owner": "2361457596076919948",
+        "field": "_animationLoop",
+        "clip": "achievementmain_ring_loop",
+        "clipObject": "-8609226954467663769",
+        "cab": "CAB-2fb25842c03406b05780b949129d92b5"
+      },
+      {
+        "owner": "3106856451890351244",
+        "field": "_animationIn",
+        "clip": "achievementmain_in_part_0",
+        "clipObject": "284903596261332578",
+        "cab": "CAB-d1ed28cee9cd47ca2dbf9f8524b9da8b"
+      },
+      {
+        "owner": "3106856451890351244",
+        "field": "_animationInEasing",
+        "clip": "achievementmain_in_part_1",
+        "clipObject": "6188895427013404028",
+        "cab": "CAB-217d1f6c404fc7752c2684fe3a22542b"
+      },
+      {
+        "owner": "3106856451890351244",
+        "field": "_animationOut",
+        "clip": "achievementmain_out",
+        "clipObject": "8437850760029134429",
+        "cab": "CAB-f4d3fea9499cc7bf03d039330d2b78ab"
+      },
+      {
+        "owner": "8846909503871519884",
+        "field": "_animationIn",
+        "clip": "achievementmain_change",
+        "clipObject": "1543883568507815955",
+        "cab": "CAB-1cf41d38509d19dd202b7c3a6024fda9"
+      },
+      {
+        "owner": "8846909503871519884",
+        "field": "_animationOut",
+        "clip": "achievementmain_change_back",
+        "clipObject": "7810340927324395211",
+        "cab": "CAB-df999c82ff691b299b6e45ff917feab6"
+      }
+    ],
+    "achievementList": [
+      {
+        "owner": "-8917329052972525641",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-8885296035990317129",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-8567837725841336393",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-8310116048111577161",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-7943112701230688329",
+        "field": "Animation",
+        "clip": "achievementcell_in",
+        "clipObject": "4287280207568092623",
+        "cab": "CAB-001181c4d0200c794889d23285096fa2"
+      },
+      {
+        "owner": "-7651168489336449097",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-7602823178576373833",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-7319073735939303497",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-6891271031727499337",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-6190300000869394505",
+        "field": "_animationIn",
+        "clip": "achievementlist_searchnull_in",
+        "clipObject": "4682259691396255456",
+        "cab": "CAB-76dd9fd0fbfeda2ed715694fc79c7600"
+      },
+      {
+        "owner": "-5826878945636231241",
+        "field": "Animation",
+        "clip": "achievementlist_searchnull_in",
+        "clipObject": "4682259691396255456",
+        "cab": "CAB-76dd9fd0fbfeda2ed715694fc79c7600"
+      },
+      {
+        "owner": "-5646818563781208137",
+        "field": "Animation",
+        "clip": "wiki_search_btn_in",
+        "clipObject": "1283883952095563361",
+        "cab": "CAB-b921097439229beb588947df3bbba1b5"
+      },
+      {
+        "owner": "-4967033903759665225",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-4877101199381145673",
+        "field": "_animationIn",
+        "clip": "lefttabcell_on",
+        "clipObject": "531430541795328217",
+        "cab": "CAB-40a921c7ca6d1e501a40cd5860c1941c"
+      },
+      {
+        "owner": "-4510876496312379465",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-3917031869451642953",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3641260137941805129",
+        "field": "_animationIn",
+        "clip": "tabcell_on",
+        "clipObject": "8166148104426769803",
+        "cab": "CAB-dde1b16c3b34bf3b717e0fac157f8b3f"
+      },
+      {
+        "owner": "-3466417416328226889",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3009927297465493577",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-2734103415079675977",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-2604476550565701705",
+        "field": "Animation",
+        "clip": "lefttabcell_on",
+        "clipObject": "531430541795328217",
+        "cab": "CAB-40a921c7ca6d1e501a40cd5860c1941c"
+      },
+      {
+        "owner": "-1712383773485738057",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-944744691680454729",
+        "field": "_animationIn",
+        "clip": "achievementlist_in",
+        "clipObject": "194419632641913932",
+        "cab": "CAB-004b886da2c99779f1d8b5f56450dc72"
+      },
+      {
+        "owner": "-944744691680454729",
+        "field": "_animationOut",
+        "clip": "achievementlist_out",
+        "clipObject": "-3001731064279463142",
+        "cab": "CAB-f6a0ce94740057c530208584d4c8fd0d"
+      },
+      {
+        "owner": "-489504187896473673",
+        "field": "Animation",
+        "clip": "achievementlist_in",
+        "clipObject": "194419632641913932",
+        "cab": "CAB-004b886da2c99779f1d8b5f56450dc72"
+      },
+      {
+        "owner": "-489504187896473673",
+        "field": "Animation",
+        "clip": "achievementlist_out",
+        "clipObject": "-3001731064279463142",
+        "cab": "CAB-f6a0ce94740057c530208584d4c8fd0d"
+      },
+      {
+        "owner": "-248304960954607689",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-205374908542068809",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "866256019554916279",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "1213215378866329527",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "2029912126590638007",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "2723848482415925175",
+        "field": "_animationIn",
+        "clip": "valuabledepot_tab_select_in_mobile",
+        "clipObject": "7946879071014597553",
+        "cab": "CAB-1324774a758aa983add050ad79ac961b"
+      },
+      {
+        "owner": "2723848482415925175",
+        "field": "_animationOut",
+        "clip": "valuabledepot_tab_select_out_mobile",
+        "clipObject": "4952588329774491947",
+        "cab": "CAB-5173aed14d1454ef72686e5624544842"
+      },
+      {
+        "owner": "3286980583136843703",
+        "field": "_animationIn",
+        "clip": "achievementcell_in",
+        "clipObject": "4287280207568092623",
+        "cab": "CAB-001181c4d0200c794889d23285096fa2"
+      },
+      {
+        "owner": "5754415269023143863",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "6180144841294436279",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "6196351606069811127",
+        "field": "_animationIn",
+        "clip": "wiki_search_btn_in",
+        "clipObject": "1283883952095563361",
+        "cab": "CAB-b921097439229beb588947df3bbba1b5"
+      },
+      {
+        "owner": "7512943028344805303",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "8047110616210233271",
+        "field": "Animation",
+        "clip": "valuabledepot_tab_select_in_mobile",
+        "clipObject": "7946879071014597553",
+        "cab": "CAB-1324774a758aa983add050ad79ac961b"
+      },
+      {
+        "owner": "8047110616210233271",
+        "field": "Animation",
+        "clip": "valuabledepot_tab_select_out_mobile",
+        "clipObject": "4952588329774491947",
+        "cab": "CAB-5173aed14d1454ef72686e5624544842"
+      },
+      {
+        "owner": "8248282869713229751",
+        "field": "Animation",
+        "clip": "tabcell_on",
+        "clipObject": "8166148104426769803",
+        "cab": "CAB-dde1b16c3b34bf3b717e0fac157f8b3f"
+      },
+      {
+        "owner": "8687562495412492215",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      }
+    ]
+  },
+  "errors": []
+}

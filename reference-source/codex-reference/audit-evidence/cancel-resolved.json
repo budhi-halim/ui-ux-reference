@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Selected",
+    "id": -8280781230557369423,
+    "duration": 1.0,
+    "frames": [],
+    "constants": []
+  },
+  {
+    "name": "Highlighted",
+    "id": -4376387116415980623,
+    "duration": 0.0833333358168602,
+    "frames": [
+      {
+        "time": 0.0,
+        "keys": [
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.r",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -184.31993103027344,
+              23.03999137878418,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.g",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -184.31993103027344,
+              23.03999137878418,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.b",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -184.31993103027344,
+              23.03999137878418,
+              0.0,
+              0.2666666805744171
+            ]
+          }
+        ]
+      },
+      {
+        "time": 0.0833333358168602,
+        "keys": [
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.r",
+            "value": 0.3199999928474426,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.3199999928474426
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.g",
+            "value": 0.3199999928474426,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.3199999928474426
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.b",
+            "value": 0.3199999928474426,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.3199999928474426
+            ]
+          }
+        ]
+      }
+    ],
+    "constants": []
+  },
+  {
+    "name": "Normal",
+    "id": -4171631030032208975,
+    "duration": 0.01666666753590107,
+    "frames": [],
+    "constants": [
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.2666666805744171
+      }
+    ]
+  },
+  {
+    "name": "Disabled",
+    "id": -1997613057547048015,
+    "duration": 0.01666666753590107,
+    "frames": [],
+    "constants": [
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.2666666805744171
+      }
+    ]
+  },
+  {
+    "name": "Pressed",
+    "id": 6537955753587370929,
+    "duration": 0.01666666753590107,
+    "frames": [],
+    "constants": [
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.18490558862686157
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.18490558862686157
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.18490558862686157
+      }
+    ]
+  }
+]

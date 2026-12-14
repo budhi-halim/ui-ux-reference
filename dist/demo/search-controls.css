@@ -1,0 +1,163 @@
+/* Consistent closed controls and a shared, searchable top-layer menu. */
+html[data-st-version="revised"] :is(.an-scope,.an-inline-field) select,
+html[data-st-version="revised"] select.ops-compact-select {
+  border:1px solid var(--line); border-radius:0; background-color:var(--input,var(--surface));
+  min-height:44px; padding:9px 34px 9px 12px; color:var(--ink); font:400 14px/1.4 var(--body);
+}
+html[data-st-version="revised"] .an-scope select { inline-size:280px; max-inline-size:100%; }
+html[data-st-version="revised"] :is(.suite-field,.an-field,.field) > :is(select,input:not([type="checkbox"]):not([type="radio"])) {min-height:44px;}
+html[data-st-version="revised"] :is(.suite-field,.an-field,.field) > .ef-select > select {min-height:44px;}
+.ef-select { display:grid; position:relative; min-inline-size:0; max-inline-size:100%; }
+.ef-select > select.ef-select-source { grid-area:1 / 1; inline-size:100%; pointer-events:none; -webkit-appearance:none!important; appearance:none!important; }
+.ef-select > button.ef-select-trigger {
+  position:absolute; inset:0; margin:0; padding:0; border:0; min-inline-size:0; min-block-size:0;
+  inline-size:100%; block-size:100%; background:transparent; color:inherit; box-shadow:none; cursor:pointer;
+  border-radius:0; outline:none!important; transform:none; display:block;
+}
+.ef-select > button.ef-select-trigger::before,.ef-select > button.ef-select-trigger::after {content:none;}
+.ef-select:has(> .ef-select-trigger:focus) > select.ef-select-source,
+.ef-select.is-multiple:has(> .ef-select-trigger:focus-visible) {
+  outline:var(--focus-ring-width) solid var(--focus-ring-color,var(--focus,currentColor)); outline-offset:var(--focus-ring-gap);
+}
+.ef-select:has(> .ef-select-trigger:hover:not(:disabled)) > select.ef-select-source { border-color:var(--ink); }
+.ef-select > button.ef-select-trigger:disabled {cursor:not-allowed;}
+.ef-select-error {font:400 12px/1.5 var(--body);color:var(--danger,#a6453c);}
+.ef-select-error[hidden] {display:none;}
+
+/* Every closed field is one line. Complete removable selections belong to
+   the open popup, so selecting products never creates a second field area. */
+.ef-select.is-multiple {
+  grid-template-rows:44px; border:1px solid var(--line); background:var(--input,var(--surface));
+  color:var(--ink); min-block-size:44px; block-size:44px; border-radius:0; overflow:visible;
+}
+.ef-select.is-multiple > select.ef-select-source {position:absolute;inline-size:1px;block-size:1px;min-block-size:0;padding:0;margin:0;clip-path:inset(50%);opacity:0;}
+.ef-select-placeholder {font:400 14px/1.5 var(--body);color:var(--muted);padding:6px;}
+.ef-select-chip {display:inline-flex;align-items:center;gap:var(--focus-clearance);min-inline-size:0;max-inline-size:100%;padding:var(--focus-clearance) 7px var(--focus-clearance) 8px;border:1px solid var(--line);background:color-mix(in srgb,var(--peach) 30%,var(--surface));color:var(--ink);font:400 13px/1.4 var(--body);}
+.ef-select-chip > span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ef-select-chip-remove {flex:0 0 24px;inline-size:24px;block-size:24px;border:0;padding:0;display:grid;place-items:center;font:400 20px/1 var(--body);color:inherit;background:transparent;border-radius:0;}
+.ef-select-chip-remove:hover {background:var(--peach);color:#252525;}
+.ef-select-chip-remove:disabled {opacity:.4;cursor:not-allowed;}
+.ef-select.is-multiple > button.ef-select-trigger {position:relative;grid-row:1;inset:auto;block-size:42px;padding:0 34px 0 12px;text-align:left;font:400 14px/1.4 var(--body);border:0;color:var(--ink);background:var(--input,var(--surface));overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ef-select.is-multiple > button.ef-select-trigger::after {content:'';position:absolute;inset-inline-end:15px;top:16px;width:7px;height:7px;border-inline-end:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);}
+.ef-select.is-multiple > button.ef-select-trigger:hover {background:color-mix(in srgb,var(--peach) 18%,var(--surface));}
+.sales-filter-dates:has(.ef-select.is-multiple) {align-items:start;}
+.sales-filter-dates:has(.ef-select.is-multiple) > button {margin-top:29px;}
+
+.ef-select-popup {
+  position:fixed; inset:auto; margin:0; padding:0; z-index:10000; box-sizing:border-box;
+  border:1px solid var(--ef-option-frame,#8b8b88); border-radius:0;
+  color:var(--ink); background:var(--ef-option-surface,var(--surface));
+  box-shadow:var(--ef-option-shadow,0 10px 26px #0003); font:400 14px/1.45 var(--body);
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto; overflow:visible;
+}
+.ef-select-popup[hidden] {display:none!important;}
+.ef-select-popup[data-closing="true"] {pointer-events:none;}
+.ef-select-popup.has-selected-tray {grid-template-rows:auto var(--ef-tray-height,0px) minmax(0,1fr) auto;}
+/* The parent-content boundary is measured in JS; no ancestor clipping hack.
+   In a very short owner, a single scroll surface keeps every control reachable
+   instead of letting auto-sized header/footer tracks escape the popup. */
+.ef-select-popup[data-popup-owner="modal"] {box-shadow:0 2px 4px #0003;}
+.ef-select-popup[data-compact="true"] {display:block;overflow-x:hidden;overflow-y:scroll;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-padding:6px;}
+.ef-select-popup[data-compact="true"] :is(.ef-select-options,.ef-select-selected-tray) {overflow:visible;scrollbar-gutter:auto;}
+.ef-select-popup[data-compact="true"] .ef-select-full-thumb {display:none;}
+.ef-select-popup[data-compact="true"] .ef-select-option-region {min-block-size:64px;}
+.ef-select-scroll-region {position:relative;min-block-size:0;min-inline-size:0;display:grid;}
+.ef-select-scroll-region[hidden] {display:none;}
+.ef-select-selected-region {border-bottom:1px solid var(--line);}
+.ef-select-selected-tray {display:flex;align-items:flex-start;align-content:flex-start;gap:6px;flex-wrap:wrap;overflow-x:hidden;overflow-y:scroll;overscroll-behavior:contain;padding:6px 10px;scroll-padding:6px;min-block-size:0;}
+.ef-select-full-thumb {position:absolute;inset-block:0;inset-inline-end:3px;inline-size:6px;background:var(--ef-scrollbar-thumb,#707070);border-radius:0;pointer-events:none;}
+.ef-select-scroll-region.is-scrollable > .ef-select-full-thumb {display:none;}
+.ef-select-scroll-region[data-scrollbar-idle='hidden'] > .ef-select-full-thumb {display:none;}
+.ef-select-search-row {display:flex;align-items:center;gap:6px;padding:10px;position:relative;border-bottom:1px solid var(--line);}
+.ef-select-popup input.ef-select-search {width:100%;min-width:0;min-height:38px;box-sizing:border-box;padding:8px 34px 8px 10px;border:1px solid var(--line);border-radius:0;background:var(--input,var(--surface));color:var(--ink);font:400 14px/1.4 var(--body);margin:0;}
+.ef-select-search::-webkit-search-cancel-button {display:none;}
+.ef-select-search::selection {background:#FDCFBB;color:#252525;}
+.ef-select-popup button.ef-select-clear-search {position:absolute;right:15px;top:15px;width:28px;height:28px;display:grid;place-items:center;padding:0;border:0;border-radius:0;background:transparent;color:var(--muted);font-size:22px;}
+.ef-select-clear-search[hidden] {display:none!important;}
+.ef-select-options {overflow-x:hidden;overflow-y:scroll;overscroll-behavior:contain;min-height:0;padding:4px 8px;scroll-padding:6px;}
+/* Keyboard focus is shown by the active option's existing inset keyline. */
+.ef-select-options:focus-visible {outline:none;}
+.ef-select-options:focus-visible:not(:has(.ef-select-option.is-active)) {outline:1px solid var(--focus);outline-offset:-6px;}
+.ef-select-options,.ef-select-selected-tray {scrollbar-gutter:stable;}
+.ef-select-option {display:flex;align-items:center;gap:14px;padding:10px 11px;min-height:43px;border-bottom:1px solid var(--line);color:var(--ink);cursor:pointer;transition:background-color 110ms ease-out,color 110ms ease-out;}
+.ef-select-option:last-child {border-bottom-color:transparent;}
+.ef-select-option-label {flex:1;overflow-wrap:anywhere;}
+.ef-select-option-mark {flex:0 0 16px;text-align:center;color:inherit;}
+.ef-select-option[aria-selected="true"] {background:var(--ef-selection);color:var(--ef-selection-ink);}
+.ef-select-option.is-active:not([aria-disabled="true"]) {background:var(--ef-option-hover,#f6dfd3);color:var(--ef-option-hover-ink,#252525);box-shadow:inset 0 0 0 1px var(--ef-option-keyline,var(--focus));}
+.ef-select-option[aria-selected="true"].is-active {background:var(--ef-selection);color:var(--ef-selection-ink);box-shadow:inset 0 0 0 1px var(--peach);}
+.ef-select-option[aria-disabled="true"] {opacity:.5;cursor:not-allowed;}
+.ef-select-group {padding:9px 11px 5px;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);}
+.ef-select-no-results {position:absolute;inset:0;margin:0;padding:20px 18px;color:var(--muted);pointer-events:none;}
+.ef-select-no-results[hidden] {display:none;}
+.ef-select-footer {display:flex;align-items:center;gap:12px;padding:7px 10px;border-top:1px solid var(--line);min-height:44px;background:var(--surface);}
+.ef-select-footer[hidden] {display:none!important;}
+.ef-select-status {flex:1;min-width:0;font-size:12px;color:var(--muted);}
+.ef-select-footer button.ef-select-action {min-height:30px;padding:4px 9px;border:1px solid var(--line);background:transparent;color:var(--ink);font:400 13px/1.4 var(--body);border-radius:0;}
+.ef-select-footer button.ef-select-action:hover:not(:disabled) {background:var(--peach);color:#252525;}
+.ef-select-footer button.ef-select-action:disabled {opacity:.4;cursor:not-allowed;}
+.ef-select-action[hidden] {display:none!important;}
+/* A single visible section uses the entire options width when content fits.
+   Native auto overflow allocates its gutter only when scrolling is necessary.
+   The popup's full-option-set width does not change when filtering removes the
+   rail. Multi-section menus retain their reserved flush idle line. */
+.ef-select-popup[data-compact='true'][data-scrollbar-idle='hidden'],
+.ef-select-popup:not([data-compact='true']) :is(.ef-select-options,.ef-select-selected-tray)[data-scrollbar-idle='hidden']{overflow-y:auto;scrollbar-gutter:auto}
+@media(max-width:760px){.ef-select-popup input.ef-select-search{font-size:16px;}.ef-select-option{min-height:44px;}.ef-select-chip-remove{min-width:28px;min-height:28px;}html[data-st-version="revised"] :is(.an-scope,.an-inline-field) select{font-size:16px;}.sales-filter-dates:has(.ef-select.is-multiple)>button{margin-top:0;}}
+@media(prefers-reduced-motion:reduce){.ef-select-option{transition:none;}}
+html[data-motion="reduced"] .ef-select-option{transition:none;}
+
+/* Recorded SortNode / study 79: pale normal rows, brighter neutral hover,
+   charcoal selected row with both a check and a slim edge marker. The popup
+   material is independent of the ERP shell's light/dark setting. Search,
+   clipping and native form ownership remain explicit browser adaptations. */
+.ef-select-popup[data-source-family="sort"] {
+  --ef-option-surface:#eeeeed;
+  --ef-option-hover:#ffffff;
+  --ef-option-hover-ink:#292929;
+  --ef-option-keyline:#777777;
+  --line:#b9b9b6;
+  --ink:#292929;
+  --muted:#666666;
+  --surface:#eeeeed;
+  --input:#ffffff;
+  --ef-selection:#292929;
+  --ef-selection-ink:#f7f7f5;
+  color:#292929;
+  background:#eeeeed;
+}
+.ef-select-popup[data-source-family="sort"] .ef-select-option {
+  position:relative;
+  background:#eeeeed;
+  color:#292929;
+}
+.ef-select-popup[data-source-family="sort"] .ef-select-option.is-active:not([aria-disabled="true"]):not([aria-selected="true"]) {
+  background:#ffffff;
+  color:#292929;
+  box-shadow:none;
+}
+.ef-select-popup[data-source-family="sort"] .ef-select-option[aria-selected="true"] {
+  background:#292929;
+  color:#f7f7f5;
+  box-shadow:none;
+}
+.ef-select-popup[data-source-family="sort"] .ef-select-option[aria-selected="true"]::before {
+  content:'';
+  position:absolute;
+  inset-block:8px;
+  inset-inline-start:3px;
+  inline-size:2px;
+  background:#f7f7f5;
+}
+.ef-select-popup[data-source-family="sort"] .ef-select-options:focus-visible .ef-select-option.is-active {
+  outline:1px solid currentColor;
+  outline-offset:-4px;
+}
+@media(forced-colors:active){.ef-select-popup,.ef-select-chip{border-color:CanvasText;background:Canvas;color:CanvasText;}.ef-select-option.is-active,.ef-select-option[aria-selected="true"]{background:Highlight;color:HighlightText;}.ef-select-option.is-active{outline:1px solid HighlightText;outline-offset:-2px;}.ef-select > select.ef-select-source{forced-color-adjust:auto;}.ef-select > button.ef-select-trigger{forced-color-adjust:none;}}
+@media(forced-colors:active){
+  .ef-select-popup[data-source-family="sort"],
+  .ef-select-popup[data-source-family="sort"] .ef-select-option{background:Canvas;color:CanvasText;}
+  .ef-select-popup[data-source-family="sort"] .ef-select-option.is-active:not([aria-disabled="true"]),
+  .ef-select-popup[data-source-family="sort"] .ef-select-option[aria-selected="true"]{background:Highlight;color:HighlightText;}
+  .ef-select-popup[data-source-family="sort"] .ef-select-option[aria-selected="true"]::before{background:HighlightText;}
+}

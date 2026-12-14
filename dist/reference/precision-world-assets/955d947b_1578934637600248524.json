@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/955d947b_1578934637600248524.png",
+  "spriteObject": 1578934637600248524,
+  "spriteName": "icon_default_missing",
+  "cab": "CAB-955d947b9f0036ccfa94fc38c5dd4c95",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8da32251810e4982b2a48dea.ab",
+      "bundleSha256": "0685b6b5e9498c3d5aa936fe7ce4ad8d1d0a98baa1ef8efbce62a46b09739a79",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/icon_default_missing.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/icon_sapceshiproom_plant03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 128.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 128.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5640511601522447052
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    128,
+    128
+  ],
+  "pngSha256": "d10b8b82b550c094a27a2a14f163efeba099d9b963ba93f1f13e19566477b2a7"
+}

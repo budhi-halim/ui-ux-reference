@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/2b8218d2_318548377764495449.png",
+  "spriteObject": 318548377764495449,
+  "spriteName": "bg_fac_line_mask",
+  "cab": "CAB-2b8218d2935a23d634349dc7d94374b0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b3981b4f74d5d6b3ac2a39d2.ab",
+      "bundleSha256": "cb00583653344fe978a2f92a218014ff57b9a3feb4526f39df40ad4d43079e77",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/00temporary/bg_fac_line_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 125.0,
+    "height": 94.0
+  },
+  "border": {
+    "x": 60.0,
+    "y": 0.0,
+    "z": 60.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 6.076120376586914,
+    "y": 4.076120376586914,
+    "width": 119.92388153076172,
+    "height": 90.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 5.076120376586914,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2911854362104234073
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    125,
+    94
+  ],
+  "pngSha256": "56fd90589a0ab275322d50976b7f3d87238ee6bbb253a50869a73fb91f4dbde5"
+}

@@ -1,0 +1,76 @@
+/* One selected plane, moving between stationary controls. Geometry follows the
+   measured 300ms ease navigation movement. This enhancement owns decoration
+   only: application state, keyboard behavior and focus remain with each group. */
+html[data-st-version="revised"] .st-segmented {
+  position:relative;
+  isolation:isolate;
+}
+html[data-st-version="revised"] .st-segmented > :is(button,a) {
+  position:relative;
+  z-index:1;
+}
+html[data-st-version="revised"] .st-selection-plaque {
+  position:absolute;
+  top:0;
+  left:0;
+  z-index:0;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:1px;
+  box-sizing:border-box;
+  pointer-events:none;
+  background:var(--st-selection-fill,var(--ef-selection));
+  transform-origin:left top;
+  transition:none;
+}
+html[data-st-version="revised"] .st-selection-plaque[data-moving="true"] {
+  transition:transform 300ms ease,width 300ms ease,height 300ms ease;
+}
+html[data-st-version="revised"] .st-selection-plaque[hidden] { display:none; }
+
+/* The plaque supplies the selected fill and edge. Removing only those paints
+   leaves the original hover, focus, ARIA, disabled state and event target intact. */
+html[data-st-version="revised"] :is(.suite-tabs,.an-view-tabs,.an-chart-types,.suite-subnav).st-segmented > :is(button,a):is([aria-pressed="true"],[aria-selected="true"],[aria-current="page"]) {
+  background:transparent;
+  box-shadow:none;
+}
+html[data-st-version="revised"] .suite-tabs.st-segmented > .st-selection-plaque {
+  box-shadow:inset 3px 0 var(--peach,#FDCFBB);
+}
+html[data-st-version="revised"] .an-view-tabs.st-segmented > .st-selection-plaque {
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ef-selection-ink) 38%,transparent);
+}
+html[data-st-version="revised"] .suite-subnav.st-segmented > .st-selection-plaque {
+  box-shadow:inset 0 -3px var(--peach,#FDCFBB);
+}
+html[data-st-version="revised"] .suite-subnav.st-segmented > a {
+  /* A weight change must not push neighboring tabs while their plane travels. */
+  font-weight:500;
+}
+html[data-st-version="revised"] .suite-subnav.st-segmented > a[aria-current]::after { content:none; }
+
+/* Stage completion and inspection are different states. The existing node
+   colors still convey completion; a restrained moving rail marks inspection. */
+html[data-st-version="revised"] .stage-track.st-segmented > .st-selection-plaque {
+  --st-selection-fill:var(--peach,#FDCFBB);
+  border-radius:0;
+}
+html[data-st-version="revised"] .stage-track.st-segmented .stage-button.is-inspected strong { text-decoration:none; }
+
+html[data-motion="reduced"][data-st-version="revised"] .st-selection-plaque[data-moving="true"] { transition:none; }
+@media(prefers-reduced-motion:reduce) {
+  html[data-st-version="revised"] .st-selection-plaque[data-moving="true"] { transition:none; }
+}
+@media(forced-colors:active) {
+  html[data-st-version="revised"] .st-segmented > .st-selection-plaque {
+    background:Highlight;
+    box-shadow:none;
+    forced-color-adjust:none;
+  }
+  html[data-st-version="revised"] :is(.suite-tabs,.an-view-tabs,.an-chart-types,.suite-subnav).st-segmented > :is(button,a):is([aria-pressed="true"],[aria-selected="true"],[aria-current="page"]) {
+    color:HighlightText;
+    background:transparent;
+    forced-color-adjust:none;
+  }
+}

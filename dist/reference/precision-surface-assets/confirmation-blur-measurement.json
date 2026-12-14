@@ -1,0 +1,27 @@
+{
+  "sourceFrame": "confirmation-context.webp",
+  "referenceFrame": "05-confirmation.webp",
+  "nativeMaskAlpha": 0.5,
+  "fitRegionsPixelXYXY": [
+    [
+      80,
+      80,
+      2100,
+      300
+    ],
+    [
+      80,
+      1040,
+      2100,
+      1380
+    ]
+  ],
+  "bestGaussianSigmaVideoPixels": 21,
+  "rmse": 0.020396736491997483,
+  "rangeTested": [
+    8,
+    60
+  ],
+  "step": 1,
+  "description": "Video measured CSS blur proxy, not a claim about the unavailable native shader kernel."
+}

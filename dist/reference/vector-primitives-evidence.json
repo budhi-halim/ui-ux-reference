@@ -1,0 +1,900 @@
+{
+  "schemaVersion": 1,
+  "status": "Measured SVG reconstructions of original raster sprites; these are not original authoring vectors.",
+  "colorPolicy": "Native source RGBA retained; source Image and Selectable tint remain runtime multipliers.",
+  "records": [
+    {
+      "id": "native-quantity-button",
+      "file": "vector-assets/primitives/quantity-button.svg",
+      "w": 68,
+      "h": 68,
+      "cab": "CAB-cb38a6531d4a4aad4715065fe644e4ea",
+      "object": "3684142045676563168",
+      "border": [
+        34.0,
+        0.0,
+        34.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/quantity-button.png",
+      "originalPngSha256": "0879177503708ac81065f9416a168403d501e855891298a1420e33d94b4b0681",
+      "sourceName": "bg_roundbtnlv3",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/4dc917fa4c32c2ba6d4cc6c1.ab",
+          "bundleSha256": "5ad1d774ed79c33641bf0c417646e497441031f133b89af15a30f9b113824c44",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/button/bg_roundbtnlv3.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-circle-layers",
+      "parameters": {
+        "centerX": 34.15174599114947,
+        "centerY": 34.25792872728737,
+        "outerRadius": 26.99320234735233,
+        "innerRadius": 24.98671453265968,
+        "shadowSigma": 2.226154383723262,
+        "shadowOpacity": 0.34334906536312854,
+        "shadowOffsetX": 0.008516451604127265,
+        "shadowOffsetY": 0.002410932747109003,
+        "shadowRadius": 27.839937301542403
+      },
+      "measurement": "least-squares fit to original premultiplied RGBA; antialias coverage and Gaussian shadow; no authoring-vector claim",
+      "premultipliedRgbaRmse": 0.010521,
+      "alphaRmse": 0.012505,
+      "silhouetteIoU": 0.996974,
+      "maxAbsoluteError": 0.180392,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "e96850f15cba821363b01a5c9cfb8d1531fd2333a5d80f64ce70a7f29ad95b0e"
+    },
+    {
+      "id": "native-endpoint-button",
+      "file": "vector-assets/primitives/endpoint-button.svg",
+      "w": 68,
+      "h": 68,
+      "cab": "CAB-76aece962b8c294db1bc0ac138f9d677",
+      "object": "2220252795395330903",
+      "border": [
+        31.0,
+        0.0,
+        31.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/endpoint-button.png",
+      "originalPngSha256": "2ba250fe63a5591fcb147c6a95c3531ae990f6cc6dadd24e702da07888b8260c",
+      "sourceName": "btn_004_default",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/6d1ab9df68f519ec1a1858dc.ab",
+          "bundleSha256": "4f31ba9f536d30e93a23f767333cd7a4984b0d68b7bb21adafe8dd49168ff46c",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/button/btn_004_default.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-circle-layers",
+      "parameters": {
+        "centerX": 33.99104007078832,
+        "centerY": 34.00772797243,
+        "outerRadius": 26.99891812513659,
+        "innerRadius": 25.015089551764945,
+        "shadowSigma": 2.2147788324705115,
+        "shadowOpacity": 0.3514399067316088,
+        "shadowOffsetX": -0.0036965625092337875,
+        "shadowOffsetY": 0.004889716230895345,
+        "shadowRadius": 27.800848865858118
+      },
+      "measurement": "least-squares fit to original premultiplied RGBA; antialias coverage and Gaussian shadow; no authoring-vector claim",
+      "premultipliedRgbaRmse": 0.009159,
+      "alphaRmse": 0.010659,
+      "silhouetteIoU": 0.997842,
+      "maxAbsoluteError": 0.14902,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "874d536efbe9a682a4b95204fd22af5a54993d9aed86eda2b047c88157bbaedf"
+    },
+    {
+      "id": "native-quantity-track",
+      "file": "vector-assets/primitives/quantity-track.svg",
+      "w": 312,
+      "h": 68,
+      "cab": "CAB-31bbed4b2736e48ebb62f9b1544addf1",
+      "object": "-9171129798509991554",
+      "border": [
+        30.0,
+        0.0,
+        34.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/quantity-track.png",
+      "originalPngSha256": "a967c01e6cc5c8c7a39bfffe8ea135a7e86ea60cff3665bf281ecf1544c1dd2e",
+      "sourceName": "btn_number_bg",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/cc8e22c726f28b2a4c1e967e.ab",
+          "bundleSha256": "371c7e8a9bc9676fff2eae3f0324242dc46679e5e1260fb452a18d2910dbb774",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/factory/workshop/btn_number_bg.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-capsule",
+      "parameters": {
+        "centerX": 155.7617792446681,
+        "centerY": 34.000379687900406,
+        "width": 310.62172544033774,
+        "height": 67.1931270807105,
+        "radius": 33.5997040876492,
+        "opacity": 0.8000039801223947
+      },
+      "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+      "premultipliedRgbaRmse": 0.013235,
+      "alphaRmse": 0.00277,
+      "silhouetteIoU": 0.999745,
+      "maxAbsoluteError": 0.082353,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "019105c891b4b04e2785b83ae9259b51cdeaca6cfa0cc54b4d794bdb30d0e66e"
+    },
+    {
+      "id": "native-compact-track",
+      "file": "vector-assets/primitives/compact-track.svg",
+      "w": 76,
+      "h": 64,
+      "cab": "CAB-c196526691a24f8677e1d00be567bc59",
+      "object": "-9147801001023163794",
+      "border": [
+        33.0,
+        0.0,
+        33.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/compact-track.png",
+      "originalPngSha256": "96e3c35bf2b894b2272120d67c8e332718a962d31a54269ace0e6674ed1a0c2e",
+      "sourceName": "bg_common_r30_p2",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/36211a174da9fa29f12ad5c1.ab",
+          "bundleSha256": "bc3699881e11c7cbd0e0e1c4ada9d89b5570187c5321906f024dfa5fad551951",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_r30_p2.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-capsule",
+      "parameters": {
+        "centerX": 37.9973282720731,
+        "centerY": 31.999963422046367,
+        "width": 71.9689616466818,
+        "height": 59.990491598727026,
+        "radius": 31.290545146458722,
+        "opacity": 0.9999999995540618
+      },
+      "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+      "premultipliedRgbaRmse": 0.005478,
+      "alphaRmse": 0.005478,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.07451,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "431f6004edead1b4678eabc28022cef24e98dc6636ea322495fc38389a42119f"
+    },
+    {
+      "id": "native-quantity-plus",
+      "file": "vector-assets/primitives/quantity-plus.svg",
+      "w": 28,
+      "h": 28,
+      "cab": "CAB-203ac14d689bccbc69624820c2427532",
+      "object": "8352364065856287652",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/quantity-plus.png",
+      "originalPngSha256": "088e99df55dbb34c2c5a90ca4a0bb7ae1309b1ab307273ee81bac35443d1532f",
+      "sourceName": "icon_number_add",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/3e1776035d762b1c5a7dbd53.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part1/files/Data/Bundles/Windows/main/3e1776035d762b1c5a7dbd53.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/icon_number_add.png"
+          ],
+          "nodeBytes": 12804
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "exact-source-rectangles",
+      "measurement": "Every source alpha pixel is binary; plus is union of x12..16 and y12..16 in28\u00d728, minus is the full28\u00d74 rectangle",
+      "premultipliedRgbaRmse": 0.0,
+      "alphaRmse": 0.0,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.0,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "a5c14e053b5b8c43a7f697a75e5ee65380d344d938e453adf72f6e3065fed346"
+    },
+    {
+      "id": "native-quantity-minus",
+      "file": "vector-assets/primitives/quantity-minus.svg",
+      "w": 28,
+      "h": 4,
+      "cab": "CAB-68d1228d24038c8fe9b6717b01eb39ad",
+      "object": "-2879110201305620757",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/quantity-minus.png",
+      "originalPngSha256": "af81d33e62fcb6aab07a436059106650cfded9b9797f991bab9e4cab510d0322",
+      "sourceName": "icon_number_reduce",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/11c0f2d41ac5f694b2a8395f.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part2/files/Data/Bundles/Windows/main/11c0f2d41ac5f694b2a8395f.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/icon_number_reduce.png"
+          ],
+          "nodeBytes": 12792
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "exact-source-rectangles",
+      "measurement": "Every source alpha pixel is binary; plus is union of x12..16 and y12..16 in28\u00d728, minus is the full28\u00d74 rectangle",
+      "premultipliedRgbaRmse": 0.0,
+      "alphaRmse": 0.0,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.0,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "e10dfa223c4011929e313c8ade623e34671ea5ad9d0b5bd296fb28ae93f5f752"
+    },
+    {
+      "id": "native-quantity-endpoint",
+      "file": "vector-assets/primitives/quantity-endpoint.svg",
+      "w": 19,
+      "h": 20,
+      "cab": "CAB-f5abb22e3549e7cc5b4ecf11fe2c7f1a",
+      "object": "-2723426854924688455",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/quantity-endpoint.png",
+      "originalPngSha256": "5cdafefd80b79f686f1b1e00ac4544df32af43b1e66a51097069a6bcc26eb289",
+      "sourceName": "icon_min",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/4dce38cd1af9820e943ac37a.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part2/files/Data/Bundles/Windows/main/4dce38cd1af9820e943ac37a.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/icon_min.png"
+          ],
+          "nodeBytes": 12768
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-chevron-polygon",
+      "parameters": {
+        "topX": 15.72462943080055,
+        "outerX": 18.806496772964035,
+        "tipX": 5.876596158222198,
+        "innerX": 11.797527681457181,
+        "endY": 2.9659941111462826
+      },
+      "measurement": "Source 19\u00d720 alpha and exact four-pixel endpoint bar; symmetric polygon least-squares fit, original direction preserved",
+      "premultipliedRgbaRmse": 0.011307,
+      "alphaRmse": 0.011307,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.070588,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "dca99706ce0b6c8e97926e3b9be055a7323c040a521ae477a9439cb8e35f79d5"
+    },
+    {
+      "id": "native-slider-handle",
+      "file": "vector-assets/primitives/slider-handle.svg",
+      "w": 51,
+      "h": 51,
+      "cab": "CAB-29fdb663abf078b82fca89f63367dd0a",
+      "object": "-4484490858927437344",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/slider-handle.png",
+      "originalPngSha256": "d959a033f131568b2fa42f87b00842af9153b9670d0a443c72a0d9b4733348f2",
+      "sourceName": "prgs_split_handle",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/f4fbe9a4cd19dfd231c034c4.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part2/files/Data/Bundles/Windows/main/f4fbe9a4cd19dfd231c034c4.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/inventory/prgs_split_handle.png"
+          ],
+          "nodeBytes": 12952
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-circle-layers",
+      "parameters": {
+        "centerX": 25.750761151038084,
+        "centerY": 25.28436356623199,
+        "outerRadius": 20.00145030713351,
+        "innerRadius": 19.999415879082104,
+        "shadowSigma": 1.9912739843356255,
+        "shadowOpacity": 0.27215322850991225,
+        "shadowOffsetX": -0.022909022755599535,
+        "shadowOffsetY": 0.0035797023128165345,
+        "shadowRadius": 21.39727281529447
+      },
+      "measurement": "least-squares fit to original premultiplied RGBA; antialias coverage and Gaussian shadow; no authoring-vector claim",
+      "premultipliedRgbaRmse": 0.011316,
+      "alphaRmse": 0.014366,
+      "silhouetteIoU": 0.998425,
+      "maxAbsoluteError": 0.123537,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "b04e6d0174652344a61ba3861447fa03cd4b0b4457fd1a263cbec7f83767a080"
+    },
+    {
+      "id": "native-slider-background",
+      "file": "vector-assets/primitives/slider-background.svg",
+      "w": 58,
+      "h": 54,
+      "cab": "CAB-0d42a4d6ed149fa6829643a59f9fddf4",
+      "object": "475095956772456772",
+      "border": [
+        28.0,
+        0.0,
+        28.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/slider-background.png",
+      "originalPngSha256": "ffb321ed4d6f6d15f81e4b991b3dfbf40ecbaadfb01693914b6b4e23edb0cb9c",
+      "sourceName": "btn_drop_bg",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/a9f791c950bc32cb326e0ee5.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part2/files/Data/Bundles/Windows/main/a9f791c950bc32cb326e0ee5.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/btn_drop_bg.png"
+          ],
+          "nodeBytes": 12896
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-nested-capsules",
+      "outer": {
+        "method": "measured-capsule",
+        "parameters": {
+          "centerX": 29.000312379361677,
+          "centerY": 26.99972107520047,
+          "width": 57.951160205028444,
+          "height": 53.996139411854685,
+          "radius": 26.97906608582125,
+          "opacity": 0.9999999999999917
+        },
+        "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+        "premultipliedRgbaRmse": 0.049397,
+        "alphaRmse": 0.00856,
+        "silhouetteIoU": 1.0,
+        "maxAbsoluteError": 0.258824,
+        "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+      },
+      "inner": {
+        "method": "measured-capsule",
+        "parameters": {
+          "centerX": 28.99999999999571,
+          "centerY": 27.000000261987324,
+          "width": 54.06539323976734,
+          "height": 50.04761339717735,
+          "radius": 26.287253229221914,
+          "opacity": 0.9999999999971397
+        },
+        "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+        "premultipliedRgbaRmse": 0.050927,
+        "alphaRmse": 0.058682,
+        "silhouetteIoU": 0.996324,
+        "maxAbsoluteError": 0.52549,
+        "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+      },
+      "premultipliedRgbaRmse": 0.008979,
+      "alphaRmse": 0.00856,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.094118,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "e66fa5efb7b774e33fc552ed0f61200e15e96f18b4ea72fe789c48fe71f2a2dd"
+    },
+    {
+      "id": "native-slider-fill",
+      "file": "vector-assets/primitives/slider-fill.svg",
+      "w": 52,
+      "h": 50,
+      "cab": "CAB-34f092dfa637088f9a0b9bd643719ab4",
+      "object": "-6340391839140844287",
+      "border": [
+        24.0,
+        0.0,
+        26.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/slider-fill.png",
+      "originalPngSha256": "0a9ee70b6250c3aa5793bea0845267f54462fd72597aac52d34e62d4d6e80afd",
+      "sourceName": "prgs_split_fill",
+      "sources": [
+        {
+          "virtualPath": "Data/Bundles/Windows/main/9f23edf1dd47326d90b5ef5c.ab",
+          "localPath": "/workspace/scratch/5feebae4c366/extracted_part2/files/Data/Bundles/Windows/main/9f23edf1dd47326d90b5ef5c.ab",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/prgs_split_fill.png"
+          ],
+          "nodeBytes": 12944
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-capsule",
+      "parameters": {
+        "centerX": 25.998634447962527,
+        "centerY": 25.00128680618315,
+        "width": 51.97556961853517,
+        "height": 49.96563101290442,
+        "radius": 24.964390872634112,
+        "opacity": 0.9999999999999999
+      },
+      "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+      "premultipliedRgbaRmse": 0.005824,
+      "alphaRmse": 0.005824,
+      "silhouetteIoU": 0.999034,
+      "maxAbsoluteError": 0.066667,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "74207db2b8f01113ebca21ba38561d9fa769fd5aad382c96fcb5324c27156089"
+    },
+    {
+      "id": "native-purchase-strip",
+      "file": "vector-assets/primitives/purchase-strip.svg",
+      "w": 108,
+      "h": 84,
+      "cab": "CAB-34002add8f8d49d1997b8004171f959d",
+      "object": "5162227690380811971",
+      "border": [
+        51.0,
+        0.0,
+        51.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/purchase-strip.png",
+      "originalPngSha256": "7aaec60fbf132bfb26cc1f99267b9d007994da9b145016a5c4ab2991561cf8ea",
+      "sourceName": "bg_common_r40_p2",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/580a4f6c6247088fc212fa62.ab",
+          "bundleSha256": "f4734922146c7174709ee0111ea8bafb33f3d28b98c6f6d8779c4060b19397c2",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_r40_p2.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-capsule",
+      "parameters": {
+        "centerX": 53.50238008468715,
+        "centerY": 41.99834961380933,
+        "width": 104.98897283811475,
+        "height": 79.977465774853,
+        "radius": 41.308182732730124,
+        "opacity": 0.9999999998029905
+      },
+      "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+      "premultipliedRgbaRmse": 0.00554,
+      "alphaRmse": 0.00554,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.109804,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "4cc6ccfad6fa02e27b18ed75aa2fde5d7f7eda3a2f4fb3f86354d1d613980bb4"
+    },
+    {
+      "id": "native-purchase-owned",
+      "file": "vector-assets/primitives/purchase-owned.svg",
+      "w": 50,
+      "h": 40,
+      "cab": "CAB-66b16d1d0b840a756b3ec71d50e4d49f",
+      "object": "7036493032163990620",
+      "border": [
+        24.0,
+        0.0,
+        24.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "original": "precision-controls-assets/purchase-owned.png",
+      "originalPngSha256": "a9a78790eef7ecf47738053890a5887045875cd938b02c2ac55869aa48aad694",
+      "sourceName": "bg_depotbtn_1",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/fd7114558397f99ba484671b.ab",
+          "bundleSha256": "30a0f6aacd6c302c0de819bd352c9140c488ee8235e2b29152f0d61e9ccf9858",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/inventory/bg_depotbtn_1.png"
+          ]
+        }
+      ],
+      "runtimeSafe": true,
+      "method": "measured-capsule",
+      "parameters": {
+        "centerX": 25.000061697148208,
+        "centerY": 20.002021915984322,
+        "width": 49.96964639381466,
+        "height": 39.984206243094754,
+        "radius": 19.992998449949525,
+        "opacity": 0.9999999999564759
+      },
+      "measurement": "least-squares analytic rounded-rectangle fit to original source alpha; source median RGB retained",
+      "premultipliedRgbaRmse": 0.00527,
+      "alphaRmse": 0.00527,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.05098,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "svgSha256": "41156329aeea653a27a3d504770ab31206e7c754effd027d704ad9ed974ed701"
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          58.00442939130471,
+          42.510326900324436,
+          96.1526623403985,
+          76.53807773468235,
+          38.37524815969814
+        ],
+        [
+          58.00438507143229,
+          42.508106453527944,
+          90.19151481487408,
+          70.55108709944193,
+          35.4231931168809
+        ],
+        [
+          58.00811447748156,
+          42.50823811620808,
+          86.22496471966066,
+          66.55773426902928,
+          33.40884818327136
+        ]
+      ],
+      "signedCoverage": [
+        1,
+        -1,
+        1
+      ],
+      "premultipliedRgbaRmse": 0.030987,
+      "alphaRmse": 0.030987,
+      "silhouetteIoU": 0.987746,
+      "maxAbsoluteError": 0.305882,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "btn-common-normal-bg",
+      "original": "precision-foundations-assets/btn-common-normal-bg.png",
+      "id": "native-btn-common-normal-bg",
+      "file": "vector-assets/primitives/btn-common-normal-bg.svg",
+      "w": 116,
+      "h": 96,
+      "cab": "CAB-3a3d2cd2ed058d0d98e49bada92fb616",
+      "object": "3973521261885058101",
+      "border": [
+        57.0,
+        0.0,
+        57.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "d1e38abbc50e1ab9ae52a14c01b3039051f7c566c6ff0b659c1148bd091836d6",
+      "sourceName": "btn_common_normal_bg",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/btn_common_normal_bg.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "svgSha256": "cf924e75b07ba35a182566c6a590319ca21b8b8f700dd8ebd6a6ef99991a3fce"
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          40.00509321056295,
+          35.508148470542295,
+          78.0721841825363,
+          66.51513670938472,
+          33.05343916310254
+        ]
+      ],
+      "signedCoverage": [
+        1
+      ],
+      "premultipliedRgbaRmse": 0.021574,
+      "alphaRmse": 0.021574,
+      "silhouetteIoU": 0.995315,
+      "maxAbsoluteError": 0.266667,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "btn-common-mask",
+      "original": "precision-foundations-assets/btn-common-mask.png",
+      "id": "native-btn-common-mask",
+      "file": "vector-assets/primitives/btn-common-mask.svg",
+      "w": 80,
+      "h": 72,
+      "cab": "CAB-c9375ec5f01cf431ec3a6f67c4e85121",
+      "object": "-5829573748419096031",
+      "border": [
+        39.0,
+        0.0,
+        39.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "040e8ba6f0e5740a40e314228e43e643ab7efb932b218394b215626aa244d6de",
+      "sourceName": "btn_common_mask",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/btn_common_mask.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "svgSha256": "5323937a9ba2b980ae4e66c4b4ef0a02018a48b4345e0a654afa2061522e09c0"
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          50.003443034939515,
+          39.509103289671515,
+          95.98652178457901,
+          76.79304342333062,
+          38.01161120785694
+        ],
+        [
+          50.0056875451553,
+          39.511058659033864,
+          86.0458168598581,
+          66.8197988479767,
+          32.99920010049848
+        ]
+      ],
+      "signedCoverage": [
+        1,
+        -1
+      ],
+      "premultipliedRgbaRmse": 0.03045,
+      "alphaRmse": 0.03045,
+      "silhouetteIoU": 0.964794,
+      "maxAbsoluteError": 0.286275,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "line-common-btn-bg-outline",
+      "original": "precision-foundations-assets/line-common-btn-bg-outline.png",
+      "id": "native-line-common-btn-bg-outline",
+      "file": "vector-assets/primitives/line-common-btn-bg-outline.svg",
+      "w": 100,
+      "h": 80,
+      "cab": "CAB-694670579e9116d621bd923b86bf4c67",
+      "object": "-4134797981448096374",
+      "border": [
+        48.0,
+        0.0,
+        48.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "850bb1b0883e1df3f15f5cd730e9e28bd96e8ae4d0d06643eb8576b18693055e",
+      "sourceName": "line_common_btn_bg_outline",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/circle/line_common_btn_bg_outline.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "svgSha256": "640498e6c7b2734025fd255efcb348df2d7e6c50e0ad84882f8cabfd977df845"
+    },
+    {
+      "name": "deco-btnline",
+      "original": "precision-foundations-assets/deco-btnline.png",
+      "method": "measured-circle-link",
+      "parameters": [
+        5.700845668797469,
+        19.70822229161129,
+        4.419675299342563,
+        2.2768855486108017,
+        2.2736265368324324,
+        1.0105192151362832
+      ],
+      "premultipliedRgbaRmse": 0.036127,
+      "alphaRmse": 0.036127,
+      "silhouetteIoU": 0.953488,
+      "maxAbsoluteError": 0.2,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-deco-btnline",
+      "file": "vector-assets/primitives/deco-btnline.svg",
+      "w": 25,
+      "h": 10,
+      "cab": "CAB-294285c5448345e6c34fa32ed5dfbda8",
+      "object": "-2077120817182422164",
+      "border": [
+        10.0,
+        0.0,
+        12.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "f1c568d6ab51d16c6e66bd2256e42069fa49c533b564958c2d32b002b7a8ebd1",
+      "sourceName": "deco_btnline",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/deco_btnline.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "svgSha256": "9c3f4f04011a12ca5883e4e6a9b75f8cb33ef47a41a0f75f414e5921bb5a948d"
+    },
+    {
+      "name": "icon-suffix-confirm",
+      "original": "precision-information-assets/d42f56a2_-857789033820651021.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        23.000779916871192,
+        21.00274224611955,
+        19.986232506072362
+      ],
+      "premultipliedRgbaRmse": 0.025011,
+      "alphaRmse": 0.025011,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.470588,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-confirm",
+      "file": "vector-assets/primitives/icon-suffix-confirm-full.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-d42f56a20844f5a0753fd8b74ca4ae20",
+      "object": "-857789033820651021",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "d24f0f19049263fde5c65284437fc63259665c8fe17762e6745b8b7bcc86e8f2",
+      "sourceName": "icon_suffix_confirm",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_confirm.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "fullBoundsCorrection": {
+        "fullSpriteRect": [
+          52,
+          52
+        ],
+        "legacyTrimmedPixels": [
+          44,
+          44
+        ],
+        "exactTrimOffset": [
+          3,
+          5
+        ],
+        "evidence": "All44\u00d744 alpha and all visible RGB pixels equal the full Sprite PNG region x3..47/y5..49. Full native renderer keeps this asymmetric transparent padding; CSS legacy mask keeps its existing84.615385% trim compensation."
+      },
+      "svgSha256": "2d3a0ce11c92337c6c644b089751bc97c94252da7f8ecedbaeee972ecd566816",
+      "trimmedFitReference": "../assets/native-ui/icon_suffix_confirm.png",
+      "originalTransport": "png"
+    },
+    {
+      "name": "icon-suffix-interactive",
+      "original": "precision-filter-assets/icon_suffix_interactive.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        22.986456826496212,
+        20.980855756909296,
+        19.997124102057793
+      ],
+      "premultipliedRgbaRmse": 0.043573,
+      "alphaRmse": 0.043573,
+      "silhouetteIoU": 0.988131,
+      "maxAbsoluteError": 0.482353,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-interactive",
+      "file": "vector-assets/primitives/icon-suffix-interactive-full.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-56a62acdd445b871482fcfe261ac7408",
+      "object": "-133638748864550219",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "ff70dde34710e2753b8cbcba56730bb3a0538ee396a478af19977908df163bbf",
+      "sourceName": "icon_suffix_interactive",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_interactive.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "fullBoundsCorrection": {
+        "fullSpriteRect": [
+          52,
+          52
+        ],
+        "legacyTrimmedPixels": [
+          44,
+          44
+        ],
+        "exactTrimOffset": [
+          3,
+          5
+        ],
+        "evidence": "All44\u00d744 alpha and all visible RGB pixels equal the full Sprite PNG region x3..47/y5..49. Full native renderer keeps this asymmetric transparent padding; CSS legacy mask keeps its existing84.615385% trim compensation."
+      },
+      "svgSha256": "4b03653cc996721e82ef46b3e4ad7d572fe615a2b2a2a8c93384ded12d4f2936",
+      "trimmedFitReference": "../assets/native-ui/icon_suffix_interactive.png",
+      "originalTransport": "png"
+    },
+    {
+      "name": "icon-suffix-cancel",
+      "original": "precision-transfer-assets/8360a319_-4508002104649960582.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        23.00077991541284,
+        21.002742248242082,
+        19.986232506051874
+      ],
+      "premultipliedRgbaRmse": 0.032636,
+      "alphaRmse": 0.032636,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.478431,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-cancel",
+      "file": "vector-assets/primitives/icon-suffix-cancel-full.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-8360a31919c74e1a9179b5c48e70d20d",
+      "object": "-4508002104649960582",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "90152c28f4529cd64acd4054b440ec73680260e1f0fc298a8dc42e224b0a2e25",
+      "sourceName": "icon_suffix_cancel",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_cancel.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged.",
+      "fullBoundsCorrection": {
+        "fullSpriteRect": [
+          52,
+          52
+        ],
+        "legacyTrimmedPixels": [
+          44,
+          44
+        ],
+        "exactTrimOffset": [
+          3,
+          5
+        ],
+        "evidence": "All44\u00d744 alpha and all visible RGB pixels equal the full Sprite PNG region x3..47/y5..49. Full native renderer keeps this asymmetric transparent padding; CSS legacy mask keeps its existing84.615385% trim compensation."
+      },
+      "svgSha256": "65c29835106d5d94e370cb24761c076534c8564f4142d1666c326153a509abf0",
+      "trimmedFitReference": "../assets/native-ui/icon_suffix_cancel.png",
+      "originalTransport": "png"
+    }
+  ],
+  "revision20261211": {
+    "source": "demo-vector-refinement-evidence.json",
+    "scope": "Used control primitives only. Circle centers and nested capsule rings regularized analytically; trace-produced serrations removed from used check/cross/interaction/search/chevron glyphs. Original records below preserve the earlier raster-fit evidence, not current path equality.",
+    "scopeLimit": "Remaining catalog icons are held per user instruction."
+  }
+}

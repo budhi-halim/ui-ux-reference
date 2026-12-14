@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n8779482760503953110.png",
+  "spriteObject": -8779482760503953110,
+  "spriteName": "icon_imredot",
+  "cab": "CAB-3b4f98766a5ede262ef76808d3717986",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2e93ff29e18fb385a87d9641.ab",
+      "bundleSha256": "6172f15a36693496d18201796bbb90f9cf4137aa98681614670b23b2d7aec286",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/common/icon_imredot.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 21.0,
+    "height": 23.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 21.0,
+    "height": 23.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7901541097613228330
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    21,
+    23
+  ],
+  "pngSha256": "94f3e17f52764ff5c3c898552a1ee315939dfa93235b28f81dd8024f33b73aed"
+}

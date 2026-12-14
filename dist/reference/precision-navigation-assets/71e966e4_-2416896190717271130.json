@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/71e966e4_-2416896190717271130.png",
+  "spriteObject": -2416896190717271130,
+  "spriteName": "bg_adventure_tag",
+  "cab": "CAB-71e966e40adaddb00d38bc59294a2053",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/78791adc08494e11fb335ac6.ab",
+      "bundleSha256": "a74b3cd7457d8a14eee0901e80c71352108b991eecc56218bd39bb9b5ed8d706",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/bg_adventure_tag.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 12.0,
+    "y": 0.0,
+    "z": 33.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 45.92387771606445,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2966678284209462362
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "ebe3b39f24cf3d75721909616743df2065ab14ce592c96bb1aee8b0e67f6e661"
+}

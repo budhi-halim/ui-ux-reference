@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/03838693_7190905977076188419.png",
+  "spriteObject": 7190905977076188419,
+  "spriteName": "deco_Itemuse_03",
+  "cab": "CAB-03838693211eaaa57895c3436fe4fdf9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/245505980aca1fa650e30de5.ab",
+      "bundleSha256": "76a3a1355d5e60ff845f8d6f786d02218648a8d64dd8f0ed3eb7a0c595f3d01c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battle/battleactionpanel/deco_itemuse_03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 146.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 146.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7027668359266501891
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    146,
+    44
+  ],
+  "pngSha256": "a49ef9320015cdc69fe7052aaf492c83b34588578b6bdb419d06258918664347"
+}

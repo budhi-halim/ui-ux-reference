@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/d29d7207_-5289291704814851202.png",
+  "spriteObject": -5289291704814851202,
+  "spriteName": "btn_common_medium",
+  "cab": "CAB-d29d7207612154d453cd8ea30f5879a6",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f21cb287a6b4cf82d984ab49.ab",
+      "bundleSha256": "b620e63ac790d12b2468370ab1a0109d1fe2b264f49f24f7725f45120a003ca5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/itemtipspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 203.0,
+    "height": 70.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 203.0,
+    "height": 70.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7445175511520367746
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    203,
+    70
+  ],
+  "pngSha256": "e97f6c0391bb2a50ae08821414bd00d47fa6eec3a32743786497a112bf6e11e2"
+}

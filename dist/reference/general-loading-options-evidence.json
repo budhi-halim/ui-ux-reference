@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "revision": "9",
+  "classification": "new creative browser adaptations requested by user; not native Endfield reconstructions",
+  "generalCount": 20,
+  "retained": [
+    "open-circuit",
+    "counterflow",
+    "aperture",
+    "assembly",
+    "relay",
+    "record-scan",
+    "tile-exchange",
+    "signal-wave",
+    "page-fan",
+    "balance"
+  ],
+  "additions": [
+    "quiet-dots",
+    "write-head",
+    "focus-sweep",
+    "packet-transfer",
+    "merge-lanes",
+    "sync-loop",
+    "queue-tickets",
+    "connection-ping",
+    "calculation-grid",
+    "long-rail"
+  ],
+  "waitTypes": [
+    "brief",
+    "save",
+    "search",
+    "sync",
+    "transfer",
+    "import",
+    "prepare",
+    "compute",
+    "connect",
+    "queue"
+  ],
+  "taskSemantics": {
+    "progress": "All options are indeterminate. No percentages, completion times, byte counts, queue counts or success states are manufactured.",
+    "status": "Registry statusLabel is the default only when a caller does not provide label. Explicit labels stay caller-owned.",
+    "removal": "The current general API exposes no letter, wordmark, mascot, or rejected branded artwork."
+  },
+  "designBasis": {
+    "nativeAnalogue": "Shared theme roles and reference visual vocabulary only. Geometry and per-option cycle values are new creative choices.",
+    "sourceLoader": "source-loading-guide.md",
+    "sharedLifecycle": "loading-motion.js",
+    "timings": "general-loading-options.md",
+    "rendering": "Geometric SVG. Transform and opacity motion, plus a normalized dash-offset loop for sync-loop. No raster assets or animation-frame loop.",
+    "thinSignalContrast": "Fine accent signals use an authored 70% accent / 30% ink OKLab mix. Forced colors use Highlight directly. This is not a native constant.",
+    "inlineOpticalSizing": {
+      "reason": "Browser review found that the new Write head frame at 1.4 SVG units became only 0.34 CSSpx in the 44px inline host and was too faint.",
+      "scope": "New ten variants only, inline size only. Stage/card coordinates and the original ten designs retain their weights.",
+      "mainContours": "Mostly 3.2–4 SVG units, equivalent to approximately 0.78–0.98 CSSpx at 44/180 horizontal scale.",
+      "secondaryRules": "2.5–3 SVG units with adjusted opacity. Small filled markers keep lighter outlines.",
+      "connectionWaves": "2.2 SVG units before the existing scale animation; the peer endpoint uses a 3.5-unit contour.",
+      "sync": "Dash lengths, normalized path length, and animation phase unchanged. No non-scaling-stroke is applied."
+    }
+  },
+  "verification": {
+    "test": "tests/loading-indicators.test.mjs",
+    "passedTests": 9,
+    "scope": [
+      "preference precedence",
+      "visibility and pause transitions",
+      "generic motion ownership",
+      "abort/disposal cleanup",
+      "variant replacement retains one paused owner",
+      "general artwork catalogue and retired-ID fallback",
+      "wait-type filtering and complete fallback",
+      "automatic and explicit task announcements"
+    ],
+    "browserReview": "Main revision integration review; this file does not claim a physical-device performance check."
+  },
+  "implementationSha256": {
+    "loading-motion.js": "5a6bac39e551f4930dce9a1461134affc5c84c8b2a0e8429483746dec7cdbde8",
+    "loading-indicators.js": "c1c109f9e4318ba0248b8db1983d7f2c1361a78ce72d6abd71e8f9b8a2e119ff",
+    "loading-indicators.css": "de647bf70b6a32cc6f888107008491ee058f96b989e4eb09eae290c4a7169e59",
+    "general-loading-options.md": "4748d0bbb0356fd4ed21c01fcf8dd871a93f531bedf558a8d6e27f56240bdef5"
+  },
+  "generalApi": "Twenty general indicators. Unknown/retired IDs fall back to Open circuit. Metadata supports task-based filtering; one component owns drawing, labels, visibility and lifecycle."
+}

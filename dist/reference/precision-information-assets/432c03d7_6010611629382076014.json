@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/432c03d7_6010611629382076014.png",
+  "spriteObject": 6010611629382076014,
+  "spriteName": "tab_bar_warehouse",
+  "cab": "CAB-432c03d7c93b8d0133e5e29cfefacab2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1a1d87338ba804dff20e2a8d.ab",
+      "bundleSha256": "72f862769e364507d637d79f737317e32800326ef5d34d4da2ab24cdcc02d34c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/tab_bar_warehouse.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 905355422999086702
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    40
+  ],
+  "pngSha256": "bcdab87ce22755f90521fccd6d9e0342f130bef8e57697f5758ab7a134d34760"
+}

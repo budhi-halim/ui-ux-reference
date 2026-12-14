@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/1ed777ab_-6816174371681496747.png",
+  "spriteObject": -6816174371681496747,
+  "spriteName": "icon_suffix_upgrade",
+  "cab": "CAB-1ed777abe4a8dd69c0692dc709aa734d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ba7576ce07b877912d02b917.ab",
+      "bundleSha256": "c466e7473cb673c21814f5dd223475d6d230218bff6e1e7dea3ae67ee6124791",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_upgrade.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 4.0267510414123535,
+    "width": 43.946495056152344,
+    "height": 43.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 3.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5909673358268797269
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "5ed40e9a4790b764ae0ec4f2032775d3719566b14df9e35c1df5e4b5d5ed2a7a"
+}

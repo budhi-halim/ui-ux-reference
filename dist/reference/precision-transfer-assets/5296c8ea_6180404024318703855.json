@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/5296c8ea_6180404024318703855.png",
+  "spriteObject": 6180404024318703855,
+  "spriteName": "deco_reward_orbit05",
+  "cab": "CAB-5296c8ea91a109b2e56a86c8cc1b5fbf",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/49796fefa15b184b26d80f87.ab",
+      "bundleSha256": "0d29a7642482b1f465b4bfc6dfccc006347bf990be69fb7e37d027b4f34cca55",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeon/deco_reward_orbit05.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 408.0,
+    "height": 408.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 408.0,
+    "height": 408.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2185449508832200465
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    408,
+    408
+  ],
+  "pngSha256": "c77ec37bc9ca16d30c883e0413a456ed5fbec0430baa9c0865cbcde26e4a8461"
+}

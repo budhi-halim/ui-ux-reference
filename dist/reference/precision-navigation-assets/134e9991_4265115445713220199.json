@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/134e9991_4265115445713220199.png",
+  "spriteObject": 4265115445713220199,
+  "spriteName": "etchlist_leftlist_topmask",
+  "cab": "CAB-134e99912dbd8f43015f7f8180783b52",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/44abd201489b5d52e91ea5b4.ab",
+      "bundleSha256": "b5a39423da62a3423562ee85d8f9000af8f2bf7b4836c29b5cab0c07b50ecc14",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_topmask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 92.0
+  },
+  "border": {
+    "x": 32.0,
+    "y": 0.0,
+    "z": 32.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 66.97325134277344,
+    "height": 91.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2664016033956122009
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    92
+  ],
+  "pngSha256": "31755aae6585dd337edb3b2afa276d76b0414e14400e28de18e77b2ea1a1f1c7"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n7199274309161488952.png",
+  "spriteObject": -7199274309161488952,
+  "spriteName": "bg_darkmask_full",
+  "cab": "CAB-5a9b152e1791ae5e0985650735130dd2",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f4bd5d25a639854b5a5da8e1.ab",
+      "bundleSha256": "8c287cf153e7498b97997887a3e3db1b941c6f1173e3f071842d69981ac0b0a1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/workshop/bg_darkmask_full.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 30.0,
+    "height": 860.0
+  },
+  "border": {
+    "x": 13.0,
+    "y": 0.0,
+    "z": 13.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 30.0,
+    "height": 860.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6388021370453856824
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    860
+  ],
+  "pngSha256": "68adc4ab22d16ebd0b161fc57f65e57022d42e03ff0472644a59594ce794a8ea"
+}

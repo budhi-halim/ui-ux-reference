@@ -1,0 +1,1581 @@
+[
+  {
+    "name": "Normal",
+    "id": -6739964970889431627,
+    "duration": 0.03333333507180214,
+    "frames": [],
+    "constants": [
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.9333333373069763
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.9333333373069763
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.9333333373069763
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.r",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.g",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.b",
+        "value": 0.42352941632270813
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.r",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.g",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.b",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.a",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.r",
+        "value": 0.21960784494876862
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.g",
+        "value": 0.21960784494876862
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.b",
+        "value": 0.21960784494876862
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.r",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.g",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.b",
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.r",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.g",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.b",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.r",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.g",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.b",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.r",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.g",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.b",
+        "value": 0.42352941632270813
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.r",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.g",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.b",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.a",
+        "value": 0.7058823704719543
+      },
+      {
+        "path": "",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.a",
+        "value": 0.0
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.a",
+        "value": 0.501960813999176
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.r",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.g",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.b",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.a",
+        "value": 0.20000000298023224
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.b",
+        "value": 0.2666666805744171
+      }
+    ]
+  },
+  {
+    "name": "Disabled",
+    "id": -8326073604832021067,
+    "duration": 0.01666666753590107,
+    "frames": [],
+    "constants": [
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 0.5660377740859985
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.r",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.g",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.b",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.r",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.g",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.b",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "value": 0.42352941632270813
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.r",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.g",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.b",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.r",
+        "value": 0.6235294342041016
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.g",
+        "value": 0.6235294342041016
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.b",
+        "value": 0.6196078658103943
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.a",
+        "value": 1.0
+      }
+    ]
+  },
+  {
+    "name": "Pressed",
+    "id": 334615529497507253,
+    "duration": 0.03333333507180214,
+    "frames": [],
+    "constants": [
+      {
+        "path": "3838655012",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.r",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.g",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.b",
+        "value": 0.19607843458652496
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.r",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.g",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.b",
+        "value": 0.13333334028720856
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "value": 0.10000000149011612
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "value": 0.10000000149011612
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "value": 0.10000000149011612
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.r",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.g",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.b",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.r",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.g",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.b",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.r",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.g",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.b",
+        "value": 0.5764706134796143
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 0.05000000074505806
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.r",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.g",
+        "value": 0.4313725531101227
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.b",
+        "value": 0.42352941632270813
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.r",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.g",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.b",
+        "value": 0.24705883860588074
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.r",
+        "value": 0.6235294342041016
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.g",
+        "value": 0.6235294342041016
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.b",
+        "value": 0.6196078658103943
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.a",
+        "value": 0.05000000074505806
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.a",
+        "value": 0.20000000298023224
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/DecoLine",
+        "attr": "m_Color.a",
+        "value": 0.501960813999176
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/ContentLayout/Text",
+        "attr": "m_fontColor.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.r",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.g",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.b",
+        "value": 0.07058823853731155
+      },
+      {
+        "path": "Root/DecoMask/DecoBg",
+        "attr": "m_Color.a",
+        "value": 0.20000000298023224
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.r",
+        "value": 0.6039215922355652
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.g",
+        "value": 0.6039215922355652
+      },
+      {
+        "path": "Root/NormalBG",
+        "attr": "m_Color.b",
+        "value": 0.6039215922355652
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Root/Icon",
+        "attr": "m_Color.b",
+        "value": 0.2666666805744171
+      }
+    ]
+  },
+  {
+    "name": "Selected",
+    "id": 3797488821540500917,
+    "duration": 1.0,
+    "frames": [],
+    "constants": []
+  },
+  {
+    "name": "Highlighted",
+    "id": 7923513686891181493,
+    "duration": 0.0833333358168602,
+    "frames": [
+      {
+        "time": 0.0,
+        "keys": [
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.r",
+            "value": 0.9333333373069763,
+            "coefficients": [
+              1151.9998779296875,
+              -143.99998474121094,
+              0.0,
+              0.9333333373069763
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.g",
+            "value": 0.9333333373069763,
+            "coefficients": [
+              1151.9998779296875,
+              -143.99998474121094,
+              0.0,
+              0.9333333373069763
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.b",
+            "value": 0.9333333373069763,
+            "coefficients": [
+              1151.9998779296875,
+              -143.99998474121094,
+              0.0,
+              0.9333333373069763
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.r",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.g",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.b",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.r",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.g",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.b",
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.a",
+            "value": 0.501960813999176,
+            "coefficients": [
+              -1721.223388671875,
+              215.15292358398438,
+              0.0,
+              0.501960813999176
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.r",
+            "value": 0.07058823853731155,
+            "coefficients": [
+              -3212.047119140625,
+              401.505859375,
+              0.0,
+              0.07058823853731155
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.g",
+            "value": 0.07058823853731155,
+            "coefficients": [
+              -3212.047119140625,
+              401.505859375,
+              0.0,
+              0.07058823853731155
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.b",
+            "value": 0.07058823853731155,
+            "coefficients": [
+              -3212.047119140625,
+              401.505859375,
+              0.0,
+              0.07058823853731155
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.a",
+            "value": 0.20000000298023224,
+            "coefficients": [
+              -691.2000122070312,
+              86.4000015258789,
+              0.0,
+              0.20000000298023224
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.r",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.g",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.b",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          }
+        ]
+      },
+      {
+        "time": 0.0833333358168602,
+        "keys": [
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.r",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.g",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "Root/NormalBG",
+            "attr": "m_Color.b",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/Text",
+            "attr": "m_fontColor.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/ContentLayout/DecoLine",
+            "attr": "m_Color.a",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/DecoMask/DecoBg",
+            "attr": "m_Color.a",
+            "value": 0.4000000059604645,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.4000000059604645
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Root/Icon",
+            "attr": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "constants": [
+      {
+        "path": "3838655012",
+        "attr": "m_Color.r",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.g",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "3838655012",
+        "attr": "m_Color.b",
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "value": 1.0
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "value": 1.0
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "value": 1.0
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "1704208859",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "3558549888",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "value": 0.3921568691730499
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.r",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.g",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "83635035",
+        "attr": "m_Color.b",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "2165542756",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.r",
+        "value": 0.6886792182922363
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.g",
+        "value": 0.6886792182922363
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.b",
+        "value": 0.6886792182922363
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.r",
+        "value": 1.0
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.g",
+        "value": 1.0
+      },
+      {
+        "path": "2245086059",
+        "attr": "m_fontColor.b",
+        "value": 1.0
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "132733713",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "value": 0.5377358198165894
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "3687761271",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "2113970322",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.r",
+        "value": 0.6037735939025879
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.g",
+        "value": 0.6037735939025879
+      },
+      {
+        "path": "3594497546",
+        "attr": "m_Color.b",
+        "value": 0.6037735939025879
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "1533533261",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "2464812478",
+        "attr": "m_Color.a",
+        "value": 0.20000000298023224
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.a",
+        "value": 0.5
+      }
+    ]
+  }
+]

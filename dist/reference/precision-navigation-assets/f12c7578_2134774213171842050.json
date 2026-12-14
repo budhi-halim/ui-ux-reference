@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f12c7578_2134774213171842050.png",
+  "spriteObject": 2134774213171842050,
+  "spriteName": "icon_arrow_down",
+  "cab": "CAB-f12c7578b996ba849f97009f876c20a9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4e42e9d008d5da9fb94a8f11.ab",
+      "bundleSha256": "da071a93800b8bfb772d1dac2213f6ec3ed4fec606c6458a0002089d192879da",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/icon_arrow_down.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0129125118255615,
+    "y": 14.07103443145752,
+    "width": 43.971920013427734,
+    "height": 36.9289665222168
+  },
+  "textureRectOffset": {
+    "x": 2.0129125118255615,
+    "y": 13.07103443145752
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2232358418251484162
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    50
+  ],
+  "pngSha256": "b2682221b56ec2c1be6e831805ead02ab89e03533ce1bb60ae449c7cd3d2b2ec"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/8360a319_-4508002104649960582.png",
+  "spriteObject": -4508002104649960582,
+  "spriteName": "icon_suffix_cancel",
+  "cab": "CAB-8360a31919c74e1a9179b5c48e70d20d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4f36b5ce90b186feddac325a.ab",
+      "bundleSha256": "7314ad332840cf0c4da6e506febdc3677cee2ea8f1589a51a8f5e58851a14d38",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_cancel.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 4.0267510414123535,
+    "width": 43.946495056152344,
+    "height": 43.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 3.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2225201433697504390
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "90152c28f4529cd64acd4054b440ec73680260e1f0fc298a8dc42e224b0a2e25"
+}

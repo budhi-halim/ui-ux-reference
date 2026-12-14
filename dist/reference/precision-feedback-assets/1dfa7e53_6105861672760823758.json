@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/1dfa7e53_6105861672760823758.png",
+  "spriteObject": 6105861672760823758,
+  "spriteName": "icon_btn_lv3_stop",
+  "cab": "CAB-1dfa7e535f9e9f41223baae0bf4e7de9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d77951db0e20b1786336abc9.ab",
+      "bundleSha256": "0a15961c5f87f1557c0fe12a12bb6586a3cef48cf42b9d27a979672a2af4a9aa",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btniconlv3/icon_btn_lv3_stop.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 9.026750564575195,
+    "y": 9.026750564575195,
+    "width": 35.946495056152344,
+    "height": 35.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 8.026750564575195,
+    "y": 8.026750564575195
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7979536308703014962
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    54,
+    54
+  ],
+  "pngSha256": "4d42fe9b61aa60e72ea5bbab91ce66409ed16e2c737ed12e57a8deb033936e6b"
+}

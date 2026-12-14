@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/91cd4b6f_-1944048035891115911.png",
+  "spriteObject": -1944048035891115911,
+  "spriteName": "deco_wiki_building_triangle",
+  "cab": "CAB-91cd4b6fc01a94e37283cd6dcc5b32af",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/56fc5a875e226f307a4bfb85.ab",
+      "bundleSha256": "cc4dad661ebe37acf8b23f10fdfcc80be075ce591e95704925cd6282a658b2ca",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/deco_wiki_building_triangle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 11.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 11.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -296471811644192647
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    11
+  ],
+  "pngSha256": "fcb1a9f6f2a2032170c1225e8ff4a5217c5ca2c590be809f4ee06ed3ccec77a1"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/a23c81a7_-8254955032865693180.png",
+  "spriteObject": -8254955032865693180,
+  "spriteName": "deco_gem_arrow_3",
+  "cab": "CAB-a23c81a72e6da354059f7e42f55cf13d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c40a1fc41f3124250350a1de.ab",
+      "bundleSha256": "e08b21caa2f7c6ca467ef642fb9cb49d18da01a68209703631bbdfd374477337",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/gemenhance/deco_gem_arrow_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 90.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 90.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7272452570261773820
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    300,
+    90
+  ],
+  "pngSha256": "5527cdde796fb57c70bb322e10757e42bc64073ff21fa6e207eae1de8cce4618"
+}

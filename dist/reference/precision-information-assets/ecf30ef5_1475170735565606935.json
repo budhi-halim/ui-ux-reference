@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ecf30ef5_1475170735565606935.png",
+  "spriteObject": 1475170735565606935,
+  "spriteName": "icon_newbreakmark_01",
+  "cab": "CAB-ecf30ef5694844b6f64b6f57970a3d6b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cf2a7d6b426536ff70756472.ab",
+      "bundleSha256": "b7da628abc3f2cad60cbb98d175e50d970cc9fd3d823108bd9e19bd22480b0cd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/icon_newbreakmark_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 35.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 35.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -765468761175584745
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    35
+  ],
+  "pngSha256": "d0a3243fe64abc08d90c2aaecc644efdf44195f53ecb7c2695ac15eddf504263"
+}

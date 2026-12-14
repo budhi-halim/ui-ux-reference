@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n5462726625324685901.png",
+  "spriteObject": -5462726625324685901,
+  "spriteName": "bg_blur_mask",
+  "cab": "CAB-8e938cd5557d4253bae93cbf7755182c",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c36639687f88623331a1014e.ab",
+      "bundleSha256": "9bf609a7a634a05f865d7c15b0c2fbedbbb49aafba854f9aa14a91a3664b5797",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_blur_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 15.0,
+    "y": 15.0,
+    "z": 15.0,
+    "w": 15.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5687373800377408077
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "69fbef74c7c050011abf5b3c8f77b657ddd32ff96ed0a1602f261f120ca2c3ac"
+}

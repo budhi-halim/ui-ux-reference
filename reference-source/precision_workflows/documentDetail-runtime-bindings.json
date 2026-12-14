@@ -1,0 +1,5175 @@
+[
+  {
+    "path": "PRTSInvestigateDetailPanel",
+    "object": "-7742959035625663032",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8496074664717555144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "categoryList",
+          "closeBtn",
+          "closeNoteBtn",
+          "controllerHintPlaceholder",
+          "descTxt",
+          "getRewardBtn",
+          "gotoReportBtn",
+          "investState",
+          "noteState",
+          "progressTxt",
+          "rewardCell",
+          "rewardListNaviGroup",
+          "titleTxt",
+          "animationWrapper",
+          "progressNode",
+          "investigateAreaDesc",
+          "mapNameCell",
+          "potentialSurveyAreasNode",
+          "noteNode"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -8159329875406121528
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5387109071798299192
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2990048387027003960
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 6366299258854938056
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5311930485621353016
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -7770884541961628216
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1629741568100832712
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3560753869166187976
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8880012649506444744
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -4121310469254703672
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5040931638550948408
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 6247184848806385096
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5624507673832548920
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4117659031566456264
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1777518836173072952
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1134614913993446856
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -7677179949144894008
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4410452523786016200
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1524888017362250296
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel",
+    "object": "6930012372397954504",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8496074664717555144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "MAX_NOT_FOUND_CELL_COUNT",
+          "description": "\u672a\u53d1\u73b0\u4e00\u680f\u6700\u5927\u663e\u793aitem\u6570\u91cf",
+          "valueType": 1,
+          "boolValue": 0,
+          "intValue": 8,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel",
+    "object": "4117659031566456264",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8496074664717555144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 70,
+        "m_PathID": -8015540843469561718
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 86,
+        "m_PathID": -3726764334348147780
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 6
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "Au_UI_Popup_Common_Large_Open",
+      "_audioOnClose": "Au_UI_Popup_Common_Large_Close",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/ControllerHintPlaceholder",
+    "object": "-2959186467955436088",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7122665950708132408
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "PANEL_ORDER_OFFSET",
+          "description": "\u5c42\u7ea7\u504f\u79fb",
+          "valueType": 1,
+          "boolValue": 0,
+          "intValue": 10,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "POS_TYPE",
+          "description": "1=\u5c45\u4e2d\uff1b2=\u5de6\u5bf9\u9f50\uff1b3=\u53f3\u5bf9\u9f50",
+          "valueType": 2,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 3.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "USE_BG",
+          "description": "\u4f7f\u7528\u9ed1\u8272\u80cc\u666f",
+          "valueType": 0,
+          "boolValue": 1,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "IS_MAIN",
+          "description": "\u662f\u5426\u662f\u4e3b\u63d0\u793a\u6761",
+          "valueType": 0,
+          "boolValue": 1,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "USE_FULL_BG",
+          "description": "\u4f7f\u7528\u5168\u62c9\u4f38\u80cc\u666f",
+          "valueType": 0,
+          "boolValue": 1,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "CUSTOM_WIDTH",
+          "description": "\u81ea\u5b9a\u4e49\u5bbd\u5ea6",
+          "valueType": 2,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/DecoNode",
+    "object": "4072007160352314824",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3974651712761664968
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 87,
+        "m_PathID": 7884528424736477548
+      },
+      "_animationOut": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 1
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar",
+    "object": "-727885716652911160",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8872805110257718728
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 100.0,
+      "m_ChildForceExpandWidth": 1,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopLeftNode",
+    "object": "-6660593044270508600",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -3222431514167306808
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 64,
+        "m_Right": 0,
+        "m_Top": -9,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode",
+    "object": "-7820209653312481848",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6438245528597730760
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 49,
+        "m_Top": 7,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": -2.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 1
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode",
+    "object": "5556952093009614280",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7344214824640080440
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content",
+    "object": "2723972845065508296",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6717891654905206216
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell",
+    "object": "-2729714149792180792",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3343589538991347144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell",
+    "object": "4262424783086720456",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3343589538991347144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "addBtn",
+          "text",
+          "icon",
+          "button",
+          "tip",
+          "keyHint",
+          "autoCloseArea",
+          "inputBindingGroupMonoTarget",
+          "selected",
+          "contentNode",
+          "hotArea"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -2327980587287734840
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1488904843718661576
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1580963589251295800
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8763988539004065224
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2880937527442565688
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2408889850212805176
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1595894182546795064
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6920712118859819576
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 962087010486359496
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -3383911003249273400
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 9078370909212612040
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell/ContentNode",
+    "object": "-2337804693499963960",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2020829841117964856
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 60,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell/ContentNode/TipsNode",
+    "object": "-9081455366158772792",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2494175745880004040
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rectTransform",
+          "nextRecoverTime",
+          "fullRecoverTime"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 5441134477362501064
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 797443675831637448
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 9162470066614080968
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell/KeyHint",
+    "object": "-737741135465966136",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2563757750882899400
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/Content/MoneyCell/KeyHint/Content",
+    "object": "-5169573538656840248",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 153425667733689800
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/KeyHint",
+    "object": "-2345543075545180728",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -397983974686222904
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/CommonTopTitlePanel/TopBar/TopRightNode/MoneyNode/KeyHint/Content",
+    "object": "-8377980010325043768",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2439752805312075208
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList",
+    "object": "8776362698599011784",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1145791661036508616
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4290981313537983267
+      },
+      "m_Name": "",
+      "m_Content": {
+        "m_FileID": 0,
+        "m_PathID": 3426472279240381896
+      },
+      "m_Horizontal": 0,
+      "m_Vertical": 1,
+      "m_scrollEnableNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_MovementType": 1,
+      "m_Elasticity": 0.10000000149011612,
+      "m_Inertia": 1,
+      "m_DecelerationRate": 0.13500000536441803,
+      "m_ScrollSensitivity": 45.0,
+      "m_Viewport": {
+        "m_FileID": 0,
+        "m_PathID": 2474048673827362248
+      },
+      "m_HorizontalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_VerticalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_HorizontalScrollbarVisibility": 0,
+      "m_VerticalScrollbarVisibility": 0,
+      "m_HorizontalScrollbarSpacing": 0.0,
+      "m_VerticalScrollbarSpacing": 0.0,
+      "m_OnValueChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "disableScroll": 0,
+      "smoothScrollTweenSpd": 1000.0,
+      "smoothScrollTweenEase": 3,
+      "smoothScrollTweenMaxDur": 2.0,
+      "_useLeftStick": 0,
+      "_stickScrollSpeed": 10.0,
+      "_stickScrollTolerance": 0.0010000000474974513,
+      "_naviGroup": {
+        "m_FileID": 0,
+        "m_PathID": -296151340474329656
+      },
+      "_enableWrapNavigation": 0,
+      "_scrollBindingGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_syncNaviTargetOnStickScroll": 0,
+      "_autoScrollStrategy": 1,
+      "_alignBoundPaddingX": 50.0,
+      "_alignBoundPaddingY": 150.0,
+      "_moveTipsLeftOrTop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_moveTipsRightOrBottom": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableOverScrollEffect": 0,
+      "_overScrollTriggerValue": 0.20000000298023224,
+      "_overScrollEffectPrevNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_overScrollEffectNextNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell",
+    "object": "5237416579771373000",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7884135993676098104
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "collCell",
+          "titleTxt",
+          "noteBtn",
+          "noteBtnState",
+          "noteCountTxt3",
+          "noteCountTxt1",
+          "noteCountTxt2",
+          "titleInputGroup",
+          "animationNode"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -4486354077060786744
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2268549509563181624
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2546075380206103096
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -8749390620465654328
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8728125909656573384
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -4802335785694751288
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 362612945386247624
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5000207688793549368
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6947667894278974008
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell",
+    "object": "-7017065643165575736",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7884135993676098104
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 94,
+        "m_Right": 41,
+        "m_Top": 0,
+        "m_Bottom": 26
+      },
+      "m_ChildAlignment": 1,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 1
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/CollList",
+    "object": "4463892514180404680",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4520292370013918664
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -7415898922364692466
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 87,
+        "m_Right": 0,
+        "m_Top": 24,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_StartCorner": 0,
+      "m_StartAxis": 0,
+      "m_CellSize": {
+        "x": 251.0,
+        "y": 272.0
+      },
+      "m_Spacing": {
+        "x": 24.0,
+        "y": 15.0
+      },
+      "m_Constraint": 0,
+      "m_ConstraintCount": 2
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/CollList/CollCell",
+    "object": "-4486354077060786744",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -14710321900186168
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "gotoBtn",
+          "iconImg",
+          "nameTxt",
+          "redDot"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3939683714615580104
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3921525533259830728
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2883403088188773832
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3242420378428020168
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/CollList/CollCell/RedDot",
+    "object": "-6286445058849270328",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5244257581357099576
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rectTransform",
+          "normal",
+          "new",
+          "content"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1982629062660036040
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6444850252572813880
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -8884663265896065592
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3679563360912709064
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/CollList/CollCell/RedDot",
+    "object": "6417530474892662216",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5244257581357099576
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "LT_MARK_NODE_ANCHOR_AND_PIVOT",
+          "description": "\u9650\u65f6\u7ea2\u70b9\u7ec4\u4ef6\u951a\u70b9\u548c\u8f74\u70b9\u4f4d\u7f6e",
+          "valueType": 4,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/CollList/CollCell/RedDot/Content/New",
+    "object": "8688580020604016072",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1952445560102622664
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 16,
+        "m_Right": 10,
+        "m_Top": -1,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/SelectNode",
+    "object": "-5011655688414849592",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5272843479548521016
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 41,
+        "m_PathID": -5604273511317844677
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 42,
+        "m_PathID": 1941352665010464933
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 1
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode",
+    "object": "-6732974937783495224",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8388250080688707016
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 500,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/AnimationNode",
+    "object": "-6947667894278974008",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5605177904037587512
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 23,
+        "m_PathID": 1686667132188463383
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "autoPlay": 0,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 1
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "Au_UI_Toast_sowupdate",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode",
+    "object": "7189126317165024712",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4689882972218561992
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 39,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 24.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode",
+    "object": "-8749390620465654328",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4689882972218561992
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 5666686608534244987
+      },
+      "m_Name": "",
+      "_states": [
+        {
+          "name": "Normal",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -2615186621363743288
+            }
+          ]
+        },
+        {
+          "name": "HasNew",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -6869255042716035640
+            }
+          ]
+        },
+        {
+          "name": "NoteShown",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": 6268908174588286408
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": -5272843479548521016
+            }
+          ]
+        },
+        {
+          "name": "NoNote",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": 6268908174588286408
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/GrayNode",
+    "object": "9118295613652833736",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6268908174588286408
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 2.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/KeyHint",
+    "object": "1390829694331885000",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5416748010722847288
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/KeyHint/Content",
+    "object": "3577903053914478024",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4424556419642529224
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/NoteBtn",
+    "object": "-2745924590566140472",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -3790150126831102520
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/NoteBtn/AnnotationNode",
+    "object": "6785062809942005192",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2615186621363743288
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 2.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/NoteBtn/AnnotationRenewalNode",
+    "object": "7580124362506343880",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6869255042716035640
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 5,
+      "m_Spacing": 2.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/NoteBtnNode/NoteBtn/AnnotationRenewalNode",
+    "object": "-6137379235681626680",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6869255042716035640
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 19,
+        "m_PathID": 8007900285023171178
+      },
+      "_animationOut": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 6
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/CategoryList/CategoryCell/TitleNode/Top3Image",
+    "object": "8400864963174307272",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5421618354240645688
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 1,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode",
+    "object": "-1524888017362250296",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1169767838122677704
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rectTransform",
+          "noteList",
+          "noteCell",
+          "animationWrapper"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 6716651246398707144
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -7854588084377119288
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 173416108792845768
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -7732976397510470200
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode",
+    "object": "-7732976397510470200",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1169767838122677704
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 12,
+        "m_PathID": -3979281885843822310
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 13,
+        "m_PathID": 7695564869242162806
+      },
+      "autoPlay": 0,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 1
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList",
+    "object": "-6809963711910275640",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1241867113334478280
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4802457890551734400
+      },
+      "m_Name": "",
+      "m_Content": {
+        "m_FileID": 0,
+        "m_PathID": -7492675307348912696
+      },
+      "m_Horizontal": 0,
+      "m_Vertical": 1,
+      "m_scrollEnableNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_MovementType": 1,
+      "m_Elasticity": 0.10000000149011612,
+      "m_Inertia": 1,
+      "m_DecelerationRate": 0.13500000536441803,
+      "m_ScrollSensitivity": 45.0,
+      "m_Viewport": {
+        "m_FileID": 0,
+        "m_PathID": -3648220143782554168
+      },
+      "m_HorizontalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_VerticalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 1818322385632859592
+      },
+      "m_HorizontalScrollbarVisibility": 0,
+      "m_VerticalScrollbarVisibility": 1,
+      "m_HorizontalScrollbarSpacing": 0.0,
+      "m_VerticalScrollbarSpacing": 0.0,
+      "m_OnValueChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "disableScroll": 0,
+      "smoothScrollTweenSpd": 1000.0,
+      "smoothScrollTweenEase": 3,
+      "smoothScrollTweenMaxDur": 2.0,
+      "_useLeftStick": 0,
+      "_stickScrollSpeed": 10.0,
+      "_stickScrollTolerance": 0.0010000000474974513,
+      "_naviGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableWrapNavigation": 0,
+      "_scrollBindingGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_syncNaviTargetOnStickScroll": 0,
+      "_autoScrollStrategy": 1,
+      "_alignBoundPaddingX": 50.0,
+      "_alignBoundPaddingY": 50.0,
+      "_moveTipsLeftOrTop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_moveTipsRightOrBottom": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableOverScrollEffect": 0,
+      "_overScrollTriggerValue": 0.20000000298023224,
+      "_overScrollEffectPrevNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_overScrollEffectNextNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell",
+    "object": "-7494521195702348344",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 5160345142148699592
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 1,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell",
+    "object": "173416108792845768",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 5160345142148699592
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "descTxt",
+          "indexTxt",
+          "animationWrapper",
+          "sourceTxt",
+          "redDot",
+          "stateController"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 5254625768734102984
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -4669638407889775160
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -7633045232090114616
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 5845849066091222472
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 7870917631409755592
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6412621995311327800
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell",
+    "object": "-7633045232090114616",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 5160345142148699592
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 15,
+        "m_PathID": -3972035189835875849
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 16,
+        "m_PathID": -1158376903890602808
+      },
+      "autoPlay": 0,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 6
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell/RedDot",
+    "object": "-1308543728419957304",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -1705972237947464248
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rectTransform",
+          "normal",
+          "new",
+          "content"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 7720896424335939016
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 5842329803352741320
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -718845596355422776
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 6576301551605749192
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell/RedDot",
+    "object": "-4461626099128232504",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -1705972237947464248
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "LT_MARK_NODE_ANCHOR_AND_PIVOT",
+          "description": "\u9650\u65f6\u7ea2\u70b9\u7ec4\u4ef6\u951a\u70b9\u548c\u8f74\u70b9\u4f4d\u7f6e",
+          "valueType": 4,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell/RedDot/Content/New",
+    "object": "-7550774957170453048",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2869717987527191096
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 16,
+        "m_Right": 10,
+        "m_Top": -1,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/NoteNode/NoteList/NoteCell/SourceLayoutNode",
+    "object": "5247373098874672584",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -3631165750842714680
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 1,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode",
+    "object": "1865775600762394056",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4211324559438735928
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 1,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode",
+    "object": "3560753869166187976",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4211324559438735928
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 5666686608534244987
+      },
+      "m_Name": "",
+      "_states": [
+        {
+          "name": "Rewarded",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -8072928192787671608
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 8771670263587509704
+            }
+          ]
+        },
+        {
+          "name": "Complete",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -7786984735734917688
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": -60011592828742200
+            }
+          ]
+        },
+        {
+          "name": "Normal",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -4451091221033675320
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": -5709015848797497912
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode",
+    "object": "8573507045102556616",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4211324559438735928
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 90,
+        "m_PathID": -578564715015980816
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationOut": {
+        "m_FileID": 101,
+        "m_PathID": -7244854938363942233
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 6
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GetRewardBtn/Root/ContentLayout",
+    "object": "6268429366098433480",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 7129541606839981512
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 51,
+        "m_Right": 93,
+        "m_Top": 0,
+        "m_Bottom": 8
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 36.0,
+      "m_ChildForceExpandWidth": 1,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GetRewardBtn/Root/KeyHint",
+    "object": "6978047649882281416",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7846622948788365880
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GetRewardBtn/Root/KeyHint/Content",
+    "object": "1562937756098598344",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6187195258860246472
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GotoReportBtn/Root/ContentLayout",
+    "object": "7861884884901598664",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 5478231953605694920
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 51,
+        "m_Right": 93,
+        "m_Top": 0,
+        "m_Bottom": 8
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 36.0,
+      "m_ChildForceExpandWidth": 1,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GotoReportBtn/Root/KeyHint",
+    "object": "5255962641609430472",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -7785199940018793016
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GotoReportBtn/Root/KeyHint/Content",
+    "object": "-2967508971959380536",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5427348646510684728
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList",
+    "object": "3727527443500602824",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6726946799328728520
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4290981313537983267
+      },
+      "m_Name": "",
+      "m_Content": {
+        "m_FileID": 0,
+        "m_PathID": -409600276031302200
+      },
+      "m_Horizontal": 1,
+      "m_Vertical": 0,
+      "m_scrollEnableNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_MovementType": 1,
+      "m_Elasticity": 0.10000000149011612,
+      "m_Inertia": 1,
+      "m_DecelerationRate": 0.13500000536441803,
+      "m_ScrollSensitivity": 45.0,
+      "m_Viewport": {
+        "m_FileID": 0,
+        "m_PathID": -5054077719837305400
+      },
+      "m_HorizontalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_VerticalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_HorizontalScrollbarVisibility": 0,
+      "m_VerticalScrollbarVisibility": 0,
+      "m_HorizontalScrollbarSpacing": 0.0,
+      "m_VerticalScrollbarSpacing": 0.0,
+      "m_OnValueChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "disableScroll": 0,
+      "smoothScrollTweenSpd": 1000.0,
+      "smoothScrollTweenEase": 3,
+      "smoothScrollTweenMaxDur": 2.0,
+      "_useLeftStick": 0,
+      "_stickScrollSpeed": 10.0,
+      "_stickScrollTolerance": 0.0010000000474974513,
+      "_naviGroup": {
+        "m_FileID": 0,
+        "m_PathID": 6247184848806385096
+      },
+      "_enableWrapNavigation": 0,
+      "_scrollBindingGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_syncNaviTargetOnStickScroll": 0,
+      "_autoScrollStrategy": 1,
+      "_alignBoundPaddingX": 50.0,
+      "_alignBoundPaddingY": 50.0,
+      "_moveTipsLeftOrTop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_moveTipsRightOrBottom": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableOverScrollEffect": 0,
+      "_overScrollTriggerValue": 0.20000000298023224,
+      "_overScrollEffectPrevNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_overScrollEffectNextNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content",
+    "object": "7971530933888980424",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 9074794051764590024
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 15,
+        "m_Right": 0,
+        "m_Top": 7,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 15.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 0,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell",
+    "object": "3246379067172165064",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2208309558676253240
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "animationNode",
+          "button",
+          "content",
+          "count",
+          "countNode",
+          "deco1",
+          "emptyBG",
+          "icon",
+          "name",
+          "nameNode",
+          "normalBG",
+          "rarityLight",
+          "rarityLine",
+          "selectedBG",
+          "simpleStateController",
+          "bottomTxtBgDecoLineActiveHelper",
+          "nonDrawingGraphic"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 3792832353927730632
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 7735466429197358536
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6551454126128065080
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 5608548689871214024
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2185566992616691144
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2367692875401565640
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -6910908309445175864
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5123322629714766392
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5887377012073589304
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1247369805650630088
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3230646992846362056
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 838710736401372616
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 405394151931745736
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4181914488308536776
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 5045748624689370568
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 5524485655882012104
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -4743192154007169592
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -750226521797388856
+        }
+      ],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell",
+    "object": "4079489179157632456",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2208309558676253240
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "USE_EMPTY_BG",
+          "description": "\u4e3a\u7a7a\u65f6\u4f7f\u7528\u4e13\u95e8\u7684BG",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "USE_BIG_ICON",
+          "description": "\u662f\u5426\u4f7f\u7528\u9ad8\u6e05\u56fe\u6807\u8d44\u6e90",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "FORCE_SHOW_COUNT",
+          "description": "\u5f3a\u5236\u663e\u793a\u7269\u54c1\u6570\u91cf",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "SHOW_ITEM_TIPS_ON_R3",
+          "description": "\u624b\u67c4\u4e0a\u53ef\u4ee5\u6309R3\u663e\u793aTips",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "SHOW_HOVER_TIP",
+          "description": "\u5149\u6807\u60ac\u505c\u65f6\u663e\u793aTIP",
+          "valueType": 0,
+          "boolValue": 1,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "HOVER_TIP_DELAY",
+          "description": "\u5149\u6807\u60ac\u505c\u65f6\u663e\u793aTIP\u7684\u5ef6\u8fdf",
+          "valueType": 2,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.30000001192092896,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "FORCE_NO_RARITY",
+          "description": "\u5f3a\u5236\u4e0d\u663e\u793a\u7a00\u6709\u5ea6",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "NOT_PENETRATE_ITEM_TIPS_PANEL",
+          "description": "\u70b9\u51fb\u7a7a\u767d\u5904\u4e0d\u80fd\u7a7f\u900fItemTipsPanel",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "ITEM_TIPS_FORCE_SHOW_OWN_COUNT",
+          "description": "ItemTips\u5f3a\u5236\u53ea\u663e\u793a\u62e5\u6709\u603b\u6570\uff08\u62e5\u6709xxx\uff09",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "LEVEL_TEXT_COLOR",
+          "description": "\u7b49\u7ea7\u6587\u672c\u989c\u8272",
+          "valueType": 6,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "RED_DOT_TRANS_INFO",
+          "description": "\u52a8\u6001\u52a0\u8f7d\u7684\u7ea2\u70b9\u7684 \u4f4d\u7f6e\uff08XY\uff09\u3001\u5927\u5c0f\uff08ZW\uff09",
+          "valueType": 14,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": -10.0,
+            "y": -10.0,
+            "z": 45.0,
+            "w": 39.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "SHOW_ITEM_TIPS_ON_R3_AND_X",
+          "description": "\u624b\u67c4\u4e0a\u53ef\u4ee5\u6309R3/X\u663e\u793aTips",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "EQUIP_ENHANCE_NODE_SCALE",
+          "description": "\u88c5\u5907\u7cbe\u5de5\u89d2\u6807\u7f29\u653e",
+          "valueType": 5,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.8199999928474426,
+            "y": 0.8199999928474426,
+            "z": 0.8199999928474426
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "EQUIP_ENHANCE_NODE_BG_COLOR",
+          "description": "\u88c5\u5907\u7cbe\u5de5\u89d2\u6807\u80cc\u666f\u989c\u8272",
+          "valueType": 6,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 0.2980392277240753
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "HOVER_TIPS_POS_RIGHT_TOP",
+          "description": "\u624b\u67c4\u628aHoverTips\u663e\u793a\u5728\u53f3\u4e0a\u89d2\u800c\u975e\u53f3\u4e0b",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "IS_REWARD_ITEM",
+          "description": "\u4f5c\u4e3a\u5956\u52b1\u7269\u54c1\u5c55\u793a\uff08\u6bd4\u5982\u6b66\u5668\u4f5c\u4e3a\u5956\u52b1\u5c55\u793a\u65f6\u4e0d\u4f1a\u663e\u793a\u6f5c\u80fd\uff09",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "FORCE_USE_BIG_ICON_ON_PC",
+          "description": "\u662f\u5426\u5728PC\u5f3a\u5236\u4f7f\u7528\u9ad8\u6e05\u56fe\u6807\u8d44\u6e90",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "ITEM_REWARD_TYPE_TAG_FONT_SIZE",
+          "description": "\u4f7f\u7528\u4e86RewardTypeTag\u7ec4\u4ef6\u7684\u5b57\u4f53\u5927\u5c0f",
+          "valueType": 1,
+          "boolValue": 0,
+          "intValue": 20,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "SHOW_SKIP_CHAPTER_BUILDING_MARKS",
+          "description": "\u663e\u793a\u8df3\u5173\u76f8\u5173\u4fe1\u606f",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "HIDE_SKIP_CHAPTER_INVALID_MARK",
+          "description": "\u663e\u793a\u8df3\u5173\u76f8\u5173\u4fe1\u606f\u65f6\u4e0d\u663e\u793a\u7981\u7528\u6807\u8bb0",
+          "valueType": 0,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "LEVEL_NODE_STATE",
+          "description": "\u7b49\u7ea7\u8282\u70b9state",
+          "valueType": 3,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "Item",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.699999988079071,
+            "y": 0.699999988079071,
+            "z": 0.699999988079071
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell",
+    "object": "5045748624689370568",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2208309558676253240
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 5666686608534244987
+      },
+      "m_Name": "",
+      "_states": [
+        {
+          "name": "Normal",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": 3836008987574179272
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 5482653264131757512
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 2177061675913418184
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 1791331471437174216
+            }
+          ]
+        },
+        {
+          "name": "6Star",
+          "activeObjects": [
+            {
+              "m_FileID": 0,
+              "m_PathID": -2487384261478541880
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": -1301636553975884344
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 2177061675913418184
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 1791331471437174216
+            }
+          ]
+        },
+        {
+          "name": "NoRarity",
+          "activeObjects": []
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell",
+    "object": "-750226521797388856",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -2208309558676253240
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rewardedCover"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 5928147920124417480
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 0,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell/AnimationNode/Content/Icon",
+    "object": "-5523311468554775096",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8736961064298386888
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "mark",
+          "icon",
+          "bg",
+          "canvasGroup"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -7735236839611787832
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8848483297249564104
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 6799893476370191816
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1776795874045367752
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell/AnimationNode/Content/Icon",
+    "object": "8801335774386689480",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8736961064298386888
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 7829268728939344836
+      },
+      "m_Name": "",
+      "itemList": [
+        {
+          "name": "FORMULA_ICON_SCALE",
+          "description": "ItemIconTransType.Formula \u7684\u7f29\u653e",
+          "valueType": 2,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.7200000286102295,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "FORMULA_ICON_PIVOT",
+          "description": "ItemIconTransType.Formula \u7684 pivot \u5750\u6807",
+          "valueType": 4,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 1.0,
+            "y": 0.5
+          },
+          "vector3Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        },
+        {
+          "name": "ITEM_BIG_GEM_ICON_STANDARD_OFFSET",
+          "description": "ItemIconTransType.ItemBigGem \u7684 GemIcon \u6807\u51c6\u504f\u79fb\uff08size\u4e3a100\u7684\u60c5\u51b5\u4e0b\uff09",
+          "valueType": 5,
+          "boolValue": 0,
+          "intValue": 0,
+          "floatValue": 0.0,
+          "stringValue": "",
+          "vector2Value": {
+            "x": 10.0,
+            "y": 10.0
+          },
+          "vector3Value": {
+            "x": 3.0,
+            "y": 4.0,
+            "z": 0.0
+          },
+          "vector4Value": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 0.0
+          },
+          "colorValue": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "luaValue": "",
+          "gameObjectValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "rectTransformValue": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "curveValue": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "layerMaskValue": {
+            "m_Bits": 0
+          },
+          "material": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "enumTypeAQName": "",
+          "enumTypeFullName": "",
+          "enumAssemblyName": "",
+          "enumValue": 0,
+          "luaTableJson": "",
+          "m_lastLuaValue": ""
+        }
+      ]
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/Content/RewardCell/AnimationNode/SelectedBG",
+    "object": "4181914488308536776",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 4783645412891137480
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 8803230974266453151
+      },
+      "m_Name": "",
+      "_animationIn": {
+        "m_FileID": 94,
+        "m_PathID": -1913119986244732943
+      },
+      "_animationInEasing": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_animationLoop": {
+        "m_FileID": 112,
+        "m_PathID": 1888504429743744791
+      },
+      "_animationOut": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "autoPlay": 1,
+      "_onlyOnce": 0,
+      "_needSyncLoopAnim": 0,
+      "_syncLoopAnimKey": "",
+      "_options": {
+        "animEase": 6
+      },
+      "onAnimationInEasingFinished": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "_audioOnOpen": "",
+      "_audioOnClose": "",
+      "_audioOnLoop": ""
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/KeyHint",
+    "object": "3347120019145135560",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 7558300580786116040
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/RewardScrollList/KeyHint/Content",
+    "object": "-611060021548378680",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8220634471262426568
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 4,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 1,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode",
+    "object": "4818340444122158536",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 7374798730399094216
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 35,
+        "m_Bottom": 20
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 0.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/DecoScrollView",
+    "object": "-8466737809160956472",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2732863902910420424
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4290981313537983267
+      },
+      "m_Name": "",
+      "m_Content": {
+        "m_FileID": 0,
+        "m_PathID": -5118964057526528568
+      },
+      "m_Horizontal": 0,
+      "m_Vertical": 1,
+      "m_scrollEnableNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_MovementType": 1,
+      "m_Elasticity": 0.10000000149011612,
+      "m_Inertia": 1,
+      "m_DecelerationRate": 0.13500000536441803,
+      "m_ScrollSensitivity": 45.0,
+      "m_Viewport": {
+        "m_FileID": 0,
+        "m_PathID": 7456704288273110472
+      },
+      "m_HorizontalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_VerticalScrollbar": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_HorizontalScrollbarVisibility": 2,
+      "m_VerticalScrollbarVisibility": 2,
+      "m_HorizontalScrollbarSpacing": -3.0,
+      "m_VerticalScrollbarSpacing": -3.0,
+      "m_OnValueChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        }
+      },
+      "disableScroll": 0,
+      "smoothScrollTweenSpd": 1000.0,
+      "smoothScrollTweenEase": 3,
+      "smoothScrollTweenMaxDur": 2.0,
+      "_useLeftStick": 0,
+      "_stickScrollSpeed": 10.0,
+      "_stickScrollTolerance": 0.0010000000474974513,
+      "_naviGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableWrapNavigation": 0,
+      "_scrollBindingGroup": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_syncNaviTargetOnStickScroll": 0,
+      "_autoScrollStrategy": 1,
+      "_alignBoundPaddingX": 50.0,
+      "_alignBoundPaddingY": 50.0,
+      "_moveTipsLeftOrTop": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_moveTipsRightOrBottom": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_enableOverScrollEffect": 0,
+      "_overScrollTriggerValue": 0.20000000298023224,
+      "_overScrollEffectPrevNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "_overScrollEffectNextNode": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/DecoScrollView/Viewport/Content",
+    "object": "1951865187246183880",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5001837819712399928
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 17,
+        "m_Right": 73,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 27.5,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/DecoScrollView/Viewport/Content/PotentialSurveyAreasNode",
+    "object": "514071312745993672",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8286099399270230584
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -4621643977240678714
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 0,
+      "m_Spacing": 6.0,
+      "m_ChildForceExpandWidth": 0,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 1,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/DecoScrollView/Viewport/Content/PotentialSurveyAreasNode/MapNameCell",
+    "object": "-7677179949144894008",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1705961609010582984
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "text",
+          "completedImg"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -524076869964229176
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -5919523678044252728
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/SurveyScheduleNode/ProgressNode",
+    "object": "-3980019822157523512",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5574998374397209144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3229211799126679632
+      },
+      "m_Name": "",
+      "m_Padding": {
+        "m_Left": 0,
+        "m_Right": 0,
+        "m_Top": 0,
+        "m_Bottom": 0
+      },
+      "m_ChildAlignment": 3,
+      "m_Spacing": 2.0,
+      "m_ChildForceExpandWidth": 1,
+      "m_ChildForceExpandHeight": 0,
+      "m_ChildControlWidth": 1,
+      "m_ChildControlHeight": 0,
+      "m_ChildScaleWidth": 0,
+      "m_ChildScaleHeight": 0,
+      "m_ReverseArrangement": 0
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/SurveyScheduleNode/ProgressNode",
+    "object": "-1777518836173072952",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5574998374397209144
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "rectTransform",
+          "cell"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -8491291895077235256
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8754927302857430472
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  },
+  {
+    "path": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/SurveyNode/SurveyScheduleNode/ProgressNode/Cell",
+    "object": "8754927302857430472",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8944978687273036344
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -3893951356388347130
+      },
+      "m_Name": "",
+      "refDict": {
+        "_keys": [
+          "image",
+          "fill"
+        ],
+        "_values": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2896688193067062728
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1410504309796334136
+          }
+        ]
+      },
+      "refExtraInfoDict": {
+        "_keys": [],
+        "_values": []
+      },
+      "isRootRef": 1,
+      "subReferences": [],
+      "references": {
+        "version": 2,
+        "RefIds": []
+      }
+    }
+  }
+]

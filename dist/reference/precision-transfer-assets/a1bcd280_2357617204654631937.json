@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/a1bcd280_2357617204654631937.png",
+  "spriteObject": 2357617204654631937,
+  "spriteName": "deco_potential_fnish",
+  "cab": "CAB-a1bcd280e1594e730fdc1f400ead3c7b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8ad0a2b1a594f94ea2320a83.ab",
+      "bundleSha256": "0bcec3c8054d3046b09861b2c9867c6ce1b73c612c0f7cd87b81674f582eaa14",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_potential_fnish.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 317.0,
+    "height": 305.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 317.0,
+    "height": 305.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3039780008432757761
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    317,
+    305
+  ],
+  "pngSha256": "b41b078c2b7af8326e1cd901092c14bb9ccf74efa792aaa2cfe37a672be54a81"
+}

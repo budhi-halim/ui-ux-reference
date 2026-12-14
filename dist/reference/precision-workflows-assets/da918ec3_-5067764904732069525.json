@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/da918ec3_-5067764904732069525.png",
+  "spriteObject": -5067764904732069525,
+  "spriteName": "bg_wiki_building_shadow_r18_p2",
+  "cab": "CAB-da918ec37bd128e3c205f406422c8431",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9ad77d2ec244c5c594f73a7a.ab",
+      "bundleSha256": "dce25487c06b0bad31c5381ddd51c904f7beae9f1842fe4c5926286ab71d5dc2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/bg_wiki_building_shadow_r18_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 21.0,
+    "y": 0.0,
+    "z": 24.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0267510414123535,
+    "width": 46.97324752807617,
+    "height": 46.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -845236924397129365
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "d5ca53b1d9ae97c427d374c8752e021eb62d894444664e5253d143a7d4b055a4"
+}

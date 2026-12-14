@@ -1,0 +1,448 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/c1048417_2352223874953778701.png",
+  "spriteObject": 2352223874953778701,
+  "spriteName": "deco_explore013",
+  "cab": "CAB-c10484173a9a6fd55bae31daddc1918a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8527fb7863685ee845369d01.ab",
+      "bundleSha256": "372a81c2abc48edb73c5ed5860fd7f1bd2c3cf8a6acc37f9b915d12e7dd9f3be",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/level/worldlevelpopuppanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4d196fbcdf12b026691fe1ec.ab",
+      "bundleSha256": "5596180806ed4585820505de64a21be8b33962925e5f44a667d47324b20edbd7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_adventure_halo_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8b0eaaa6639ce24514e2e037.ab",
+      "bundleSha256": "a23eb51876a5e75d322e33451b36d90d6b1fc2322dbeae209856f54b86de5047",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/level/worldlevel/worldlevelpopup_newin.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/24f51d91bb6bf4572b318413.ab",
+      "bundleSha256": "cd76459279e1d38e926be116f55d89e4cf48f4b239d5fde23b07bed70a50a79f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/level/worldlevel/worldlevelpopup_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/24827993e02091cc68d663a9.ab",
+      "bundleSha256": "922bb4f8555d7f0db0ffb971f7f9e4a169f16491478e1d65aa0dbfcd71d524a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_normal_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f7156a5ee2dd990f1f5a42f4.ab",
+      "bundleSha256": "42888c9c8adc5f7c344554707d38e1e5ce47bb4d4b98fcc5bf1a14cb4a935bbf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_btn_bg_outline.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5042215f93a49a02bd9b4c4a.ab",
+      "bundleSha256": "a6d4c68e03470a8b7e24db4ea477fc2ac1fe25fb0d3fe1cbf0b86dae8e0015f8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btnline.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+      "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/17981ea69feb6476a878adfd.ab",
+      "bundleSha256": "b73f4a15fcc8bcd19fb3e53475da9a4d33bfcb1e083f423baaa8d80e33f8d295",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+      "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5e3ea72c4d448a6e5863278e.ab",
+      "bundleSha256": "cdd9a58d6ed0a05e3b3b51ff02a957ec516e0ecbb5a578bedffe4413b160be04",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/fachub/deco_hub_img_07.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/458a93d0dcbff45205de5ca0.ab",
+      "bundleSha256": "61f966d778698643eda1ceaced283cfd459684df797c55c01661838e2c7603fb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_icon09.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/78f68cec4f85b159fcfedcf5.ab",
+      "bundleSha256": "e477207cebcf07a9d28f5085f9d70ac3766b49609a66726f077868963d19bef6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/icon_explore.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8b1fe5aae8d60959e66eddba.ab",
+      "bundleSha256": "6fb22999c49450ce83b2899edde14fe9eb8bc4ed0d6fdc6c44fdee08bf768365",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/button/yellow_btn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/15a4f284dedff4fe6c2a7430.ab",
+      "bundleSha256": "33f6bcc8103d073fdaf6d2c7a0dab79c3d6ee109201d71259003627c08d19cf6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btn_settlement_icon_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+      "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/84cad391560b90626c3f9cf5.ab",
+      "bundleSha256": "30958ae8fe36702411ace66b6bc80a87c0dbc335e6c1b756cbe0ddc944998e6b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/slider_line.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b2b3315f829c5b609c94c073.ab",
+      "bundleSha256": "3b7a26cce20a66ca4a7bf1e107d6d728810739fe5f6e3e6c8cb589b5fc1e0baa",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_adventure_texture37.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6367d80db2f10b4e655e5ce1.ab",
+      "bundleSha256": "b00476b5849cc986938e257869d4d212ad068b9bccd71f5267b20dc65adb9a30",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r25_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/c972416c30251fdd7b042d72.ab",
+      "bundleSha256": "d1e56c1fbcc212b6b54fbd6e44fce21645752a71bbe1db7329ebc09979ff1244",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uidefault.shadervariants",
+        "assets/beyond/shaders/ui/uidefault.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b229247899866d156eae2ef8.ab",
+      "bundleSha256": "b08b58a8019c1c8ff61d7fbd1c7345a88340fa22950bcd35e96c39b2d27ee61e",
+      "assetPaths": [
+        "assets/beyond/arts/effects/ui/sprites/common/t_ui_remote_dilogtext01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9439e17d1afa937aab567a00.ab",
+      "bundleSha256": "74fa96d3807bceb0c2e3fb16fd2e7584afa552a81697474e6287fc3496831602",
+      "assetPaths": [
+        "assets/beyond/arts/effects/commonassets/arts/t_texture/mask/linemask/t_fx_mask_07_m.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/eb8202ad16afef4d78dd1f16.ab",
+      "bundleSha256": "c2791e846c7439d7abcac7c272e5d5b3b83f3cad6e32c1d4a4f621a2014ba2d2",
+      "assetPaths": [
+        "assets/beyond/arts/effects/ui/sprites/common/t_ui_worldlevel_text.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d1367073825fa366ac719ccd.ab",
+      "bundleSha256": "b8847eb2657022c042f890d4d7ada6eeeb795f025ce2ec32805403d4b082df05",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r24_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ceb6073fd04a9dea5d444447.ab",
+      "bundleSha256": "a752678b2c493bf42d1b043fe8d8e7b71401337374a7bffd1f0c7c3e00d97186",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_interactive.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e3ffb9ca47485eb3f8b93fe8.ab",
+      "bundleSha256": "88b489a20659527f3ba887c45577ea13a50cb13b14b9005e1b626f23a415c7b1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r38_s4_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/459df1b4c3f56a05c927fa92.ab",
+      "bundleSha256": "36f365b72e7015e5e295761de38d271862b3da1ff7d38e791052e8256a905ed6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btn_contour_lines.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0c2bb703d1f65c571d5740cc.ab",
+      "bundleSha256": "1573682332bdb3b7f9025dd123c2352bba5e9bbe13f9d94d80edcce90e078cc8",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a765e97958fa503a2d92abfc.ab",
+      "bundleSha256": "fd34088000767ccea27158cbc9d5ba0606f7031629f148f10f3bc7a5c6f03f65",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/watch/watch/ui_main_menu_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ee77fadb4aa5dc8f0430cef8.ab",
+      "bundleSha256": "db0527c59087884e2a3a230476b7dc095a15eced548530c84f59c0f216417bf1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_hover_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2686991c60211ce78b4a7195.ab",
+      "bundleSha256": "300edc98b9419ac36b6cfff14fdaf9314d901424e269f678ed87d39892e862dd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_scroll_bar_handle_p80.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8565196255b3b9fd15b7f329.ab",
+      "bundleSha256": "0dd5ef866a772f35213dc98feb9e7e786f46f2d4c82b0f1501a0ba1a53af1574",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightstick_vertical.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4323bee39bb36a38d4b2d6be.ab",
+      "bundleSha256": "206bbf44db5ad0b754ea81282d42a402bb5c93fbc15be42524c1b1ad0dcd3ad6",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/level/worldlevel/btnwhiteback01.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+      "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5088af8720c3d5310b52874e.ab",
+      "bundleSha256": "e9e6c2917cd66c2aa03596874610904657df9e96652910ed9b7d8aa023d644ac",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_10_10_00_00_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e71bc0374b1e2dc7b43b3325.ab",
+      "bundleSha256": "d6ab34abb39c232b8190cf24e5b37ad5aabfc91cd9df5c7f834cdf7898e6a3f7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_confirm.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+      "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b1f357bb35581b78bc2e6f98.ab",
+      "bundleSha256": "7caa47189cabf8ed0099ad919e6ac592f58d5b7258bfa5f66a9e1974e75308d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r21_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a43326fa2013c74c49deabd4.ab",
+      "bundleSha256": "f0c8738be1a7d3f80dc59e09ceea0357afe7f46c9cb1adcca015ddcb1d2b093b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_mask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/08a80ffd21fccd6ce9b47099.ab",
+      "bundleSha256": "3ed27e3884c685acf6062506834969dc0ae6e8ebf2fc59a8621e58637ca33e17",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_scroll_bar_bg_p20.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2eab3b6a75e7c78edeb150bf.ab",
+      "bundleSha256": "c3b536d5b4abdd8ddfb450020e10ac79e1159b72f936b348e52a00f527600fc1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_explore03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+      "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5ee5832b5862abd046aac911.ab",
+      "bundleSha256": "2d4b4c4459bd9c3fd69b0b019debae74cb661f3b0efd715fd95f8934021e569d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r10_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3a761d6f0188a73b3f30262d.ab",
+      "bundleSha256": "47a582825915cc1e30e075c594d8060aec921c56c5ba919fb866e0b81617e6ec",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/domainitemtransfer/deco_transfer_unactivate.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+      "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dba2db245df40c43d742e4a7.ab",
+      "bundleSha256": "c02e2d25b8f46c65aa8a7d078fde7b17f370c6eec14ff49ad7e710ca4f83d053",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btniconlv3/icon_btn_lv3_warn.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6e9a68cc47076cb71ff6122b.ab",
+      "bundleSha256": "49ab1b565657a89e2dd0bb55c4ac0ff6e3ebd91cb44a8215b5c7b0ddf3f17f6a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_00_00_09_09_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0a5cc0798908e1c3234b1981.ab",
+      "bundleSha256": "962bc6d031b8592af0dff9c4a83b5d1d7aa609ab885e296d86be5df7aa970044",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_explore06.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0567faebba179561be010c39.ab",
+      "bundleSha256": "ae30b28506e9573b09267b01da8ff92ca2ae367ed071ef1e51af295fbcca365a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_commonbg_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/40834f089f3d9dc9f862ca5a.ab",
+      "bundleSha256": "914eb90f02416f90b26e346a23f285645f3d60d70bb2a5283b0c45a06475d21a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_bg_shadow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5c1fc8758e2385065c231eb2.ab",
+      "bundleSha256": "8b2cd1c574a6c265ddb9aa58d5a55163288e1149a79ee14a6cd57917cc934675",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_explore05.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/23856071613ceb6d055fe9e5.ab",
+      "bundleSha256": "771a8142fa59161d04b7b7bf039ad6bc9acb8008f12e81d0b64a7bd257e73fa6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/ship/friendship/deco_friendship_title.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/22694e2c26f6cbb05fb63ef7.ab",
+      "bundleSha256": "8273709798fc42f9976dbcb7d9e9429c57f47297a7e48325095d927fc0cdabd2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r25_s2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/82dcbbc39cb5e8b73cd87a34.ab",
+      "bundleSha256": "238d89e61df2887109daa9bc81a0e91f23f0adf76da84bc8da1a113a9526ff16",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/workshop/deco_workshop_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0eee895bdec375eb303a1ab9.ab",
+      "bundleSha256": "c0847117d514c973d10fb19a49b1829a33239cd732a0b4ce0b2684c8eb991a0e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_explore08.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bd5bfde52734aea04a403f24.ab",
+      "bundleSha256": "9cec3d37d3e3e98268f9fff8cfaee8ae38da25e4673168f8c269fac1991fb4a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_gradient_vertical.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+      "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 156.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 156.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 943055353379231245
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    156,
+    156
+  ],
+  "pngSha256": "9938786848843edfa1764b0caf8dfe8ca2a42bf1a75a065cc425f93283afe7d1"
+}

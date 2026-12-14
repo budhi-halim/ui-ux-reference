@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-skin="field" data-theme="light" data-cb206-motion="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare five shape variations of the Center Bloom checkbox, with the same rotating border, center fill, and reduced-motion behavior.">
+  <title>Center Bloom shapes · Sweet Times</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('sweet-times-checkbox-lab-theme')||localStorage.getItem('sweet-times-theme')||'light';}catch(e){}</script>
+  <link rel="stylesheet" href="assets/terminal-fonts.css">
+  <link rel="stylesheet" href="assets/center-bloom.css">
+  <link rel="stylesheet" href="assets/center-bloom-shapes.css">
+  <link rel="stylesheet" href="checkbox-shapes.css">
+  <link rel="stylesheet" href="demo/select-controls.css">
+  <link rel="stylesheet" href="assets/control-focus.css">
+  <script src="assets/center-bloom-markup.js" defer></script>
+  <script src="assets/center-bloom-shapes.js" defer></script>
+  <script src="checkbox-shapes.js" defer></script>
+  <script src="demo/focus-visibility.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#shape-gallery">Skip to shape comparison</a>
+  <header class="lab-nav">
+    <a class="lab-brand" href="./" aria-label="Sweet Times ERP"><span>S/T</span> Sweet Times</a>
+    <nav aria-label="Reference pages"><a href="./">ERP demo <span aria-hidden="true">↗</span></a><a href="checkbox.html">Original #206 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main class="lab-main">
+    <section class="lab-heading" aria-labelledby="lab-title">
+      <div><p class="eyebrow">Component studies / 206–211</p><h1 id="lab-title">Center Bloom shapes</h1><p class="lead">The same rotating border and center fill, with softer outlines. Try each checkbox enlarged and at form size.</p></div>
+      <div class="reference-note"><span class="note-mark" aria-hidden="true"></span><p><strong>A choice of style.</strong><br>These shapes are aesthetic alternatives, not a ranking of usability.</p></div>
+    </section>
+    <section class="lab-controls" aria-label="Comparison settings">
+      <label><span>Appearance</span><select id="lab-theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <label><span>Motion</span><select id="lab-motion" aria-describedby="motion-note"><option value="system">Follow device</option><option value="full">Full · preview override</option><option value="reduced">Reduced</option></select></label>
+      <label><span>Form size</span><select id="lab-size"><option value="20">20 px · compact</option><option value="24" selected>24 px · reference</option><option value="28">28 px · comfortable</option></select></label>
+      <div class="sample-actions"><span>Compare samples</span><div><button type="button" id="samples-select">Select all</button><button type="button" id="samples-clear">Clear all</button></div></div>
+    </section>
+    <div class="comparison-notes"><p id="motion-note">Motion follows your device setting.</p><p id="corner-note">Checking corner-shape support…</p></div>
+    <section id="shape-gallery" class="shape-gallery" aria-label="Interactive shape comparison"></section>
+
+    <section id="form-preview" class="form-preview" aria-labelledby="form-preview-title">
+      <header class="form-preview-head"><div><p class="eyebrow">In context</p><h2 id="form-preview-title" tabindex="-1">Order preferences</h2><p>Change the outline while keeping the same selections.</p></div><label class="form-shape-label"><span>Checkbox shape</span><select id="form-shape"><option value="rounded">207 · Rounded box</option><option value="squircle">208 · Squircle</option><option value="circle">209 · Circle</option><option value="soft-square">210 · Soft square</option><option value="cushion">211 · Cushion</option></select></label></header>
+      <div class="context-grid">
+        <form id="context-form" class="context-form">
+          <fieldset><legend class="sr-only">Sample order preferences</legend><div id="context-options"></div></fieldset>
+          <p class="policy-note">Finance approval is locked in this example.</p>
+          <button type="reset" class="reset-button">Restore sample selections</button>
+        </form>
+        <aside class="selection-summary" aria-labelledby="selection-title"><p class="eyebrow">Current selection</p><h3 id="selection-title"><span id="selection-count">2</span> options selected</h3><ul id="selection-list"></ul><p id="selection-status" class="sr-only" role="status" aria-live="polite"></p><p class="summary-note">Each option is independent, including the circular version.</p></aside>
+      </div>
+    </section>
+    <details class="construction">
+      <summary>Motion, shape values &amp; browser support</summary>
+      <div class="construction-body">
+        <p>Every variant retains the 90° border turn over 360 ms, a 280 ms center bloom after 40 ms, and the same easing. Border thickness stays constant between selected and unselected states. At the 24 px reference size it is 1.6 px. Reduced motion uses a 150 ms crossfade between complete states.</p>
+        <p>The border keeps two opposing openings. Those openings make rotation visible even on the circle. The center fill follows the outline, and every example remains a native checkbox with independent selection, label clicks, Space-key support, focus indication and a disabled state. A permanent 5 px focus slot surrounds each visual; its detached 2 px ring has a 3 px gap and never changes the component dimensions.</p>
+        <div class="spec-scroll"><table><thead><tr><th>Number</th><th>Shape</th><th>Construction at reference size</th></tr></thead><tbody><tr><td>206</td><td>Original</td><td>Original SVG geometry and motion</td></tr><tr><td>207</td><td>Rounded box</td><td>4.4 px circular corner radius</td></tr><tr><td>208</td><td>Squircle</td><td><code>corner-shape: squircle</code> with 50% radius</td></tr><tr><td>209</td><td>Circle</td><td>50% circular radius</td></tr><tr><td>210</td><td>Soft square</td><td>2 px circular corner radius</td></tr><tr><td>211</td><td>Cushion</td><td><code>corner-shape: superellipse(1.5)</code> with 50% radius</td></tr></tbody></table></div>
+        <p>The squircle and cushion use real CSS corner shaping when supported. On other browsers, they show a rounded fallback, identified above the comparison. Full motion is an explicit preview override; Follow device is the default.</p>
+        <p class="documentation-links"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/corner-shape" target="_blank" rel="noopener">CSS corner-shape reference ↗</a><a href="https://developer.chrome.com/release-notes/139" target="_blank" rel="noopener">Chrome implementation notes ↗</a></p>
+      </div>
+    </details>
+    <footer class="lab-footer"><p>Shape exploration for the existing and new ERP styles.</p><a href="checkbox.html">Open the original Center Bloom example ↗</a></footer>
+    <noscript><p class="no-script">This comparison needs JavaScript to prepare its sample markup. <a href="checkbox.html">The original #206 example works without JavaScript.</a></p></noscript>
+  </main>
+</body>
+</html>

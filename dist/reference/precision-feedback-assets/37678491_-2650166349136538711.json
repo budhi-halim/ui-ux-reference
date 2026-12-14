@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/37678491_-2650166349136538711.png",
+  "spriteObject": -2650166349136538711,
+  "spriteName": "bg_contertips01",
+  "cab": "CAB-376784916065d196b68fc2cf4c1b7c42",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/49d53ecd418e024e5b695669.ab",
+      "bundleSha256": "2dfba599152c010106c05fb55e3e7a2881409d4d3600d772b46b4c4e2fc1f854",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_contertips01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 301.0,
+    "height": 135.0
+  },
+  "border": {
+    "x": 147.0,
+    "y": 0.0,
+    "z": 147.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 301.0,
+    "height": 135.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2926042934734761047
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    301,
+    135
+  ],
+  "pngSha256": "f17cad13dd3042a29c93a0bddf5606f559051bfbce74187b4efe6fb08ecb6e0f"
+}

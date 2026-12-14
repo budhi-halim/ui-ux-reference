@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/90ab2cd7_-5620783462749236435.png",
+  "spriteObject": -5620783462749236435,
+  "spriteName": "bg_common_circle_r25_p2_02",
+  "cab": "CAB-90ab2cd7942071fb727b02f132cbe8f1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5945b74259b3ab41b7bc19a9.ab",
+      "bundleSha256": "b7a3340c01e99c973b847b3126dd53cd2ef800dcf6718b9e4d0f0b8c95db1ceb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_circle_r25_p2_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 32.0,
+    "y": 0.0,
+    "z": 32.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0267510414123535,
+    "width": 66.97325134277344,
+    "height": 53.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5387617276501168941
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    56
+  ],
+  "pngSha256": "1ae5adf7918d3438b1cf855c3a9fabf34d3ff2bed1369c6ce52994f19de938f6"
+}

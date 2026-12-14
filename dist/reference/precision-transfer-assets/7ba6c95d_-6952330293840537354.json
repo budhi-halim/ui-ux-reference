@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/7ba6c95d_-6952330293840537354.png",
+  "spriteObject": -6952330293840537354,
+  "spriteName": "gachapool_bg_dian_1",
+  "cab": "CAB-7ba6c95dffbe85e0e95f0f3f3e4e89f1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fb1d4cbcaf893ba06f53350b.ab",
+      "bundleSha256": "30876b8d1ce3ac4c15204456448ea2bfe81f147e8f263fad1ecd28598283caf3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/gachapool/gachapool_bg_dian_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.92387771606445,
+    "height": 50.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7524536945976960778
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "091bc74ee2ed4c377e1dd978ac41ca3ef98d1aa0d1795d74fdc99f596d6ce15b"
+}

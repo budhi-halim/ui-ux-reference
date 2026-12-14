@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/9252a617_-7281501005663788684.png",
+  "spriteObject": -7281501005663788684,
+  "spriteName": "deco_map_transaction_reminder_2",
+  "cab": "CAB-9252a617215b282ce86c650c0535330a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e89b400b5364c7b18dfeb8e3.ab",
+      "bundleSha256": "37aa6ce732089ff3633fcc060a32b1cc63441b1388973500cae318181c372d35",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/deco_map_transaction_reminder_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 3.0,
+    "y": 0.0,
+    "z": 73.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 78.92388153076172,
+    "height": 55.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6764558962608856716
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    56
+  ],
+  "pngSha256": "7441cc5497cd2bb04e955bc0cae7517362e7d972799ad812168e2ca9d4f290a7"
+}

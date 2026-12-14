@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/55cd4d2a_4440152783544068787.png",
+  "spriteObject": 4440152783544068787,
+  "spriteName": "deco_wiki_search_1",
+  "cab": "CAB-55cd4d2a64d49ed8b1506436d576e15d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4da9bf14b200c39c07b8b00c.ab",
+      "bundleSha256": "c7e43ad3145e3e3e3791e7a005167ae4abd22f3fab8cff7d6b1879d71eae7d39",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/wiki/wikisearchpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 240.0,
+    "height": 4.0
+  },
+  "border": {
+    "x": 8.0,
+    "y": 0.0,
+    "z": 1.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 240.0,
+    "height": 4.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2436096736588278451
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    240,
+    4
+  ],
+  "pngSha256": "14fe327246c08b20a3b0a298a88d51a7487f140ed26866b4a916952ede31ba2e"
+}

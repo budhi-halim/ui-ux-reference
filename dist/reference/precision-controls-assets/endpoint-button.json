@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/endpoint-button.png",
+  "spriteObject": 2220252795395330903,
+  "spriteName": "btn_004_default",
+  "cab": "CAB-76aece962b8c294db1bc0ac138f9d677",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6d1ab9df68f519ec1a1858dc.ab",
+      "bundleSha256": "4f31ba9f536d30e93a23f767333cd7a4984b0d68b7bb21adafe8dd49168ff46c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_004_default.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 31.0,
+    "y": 0.0,
+    "z": 31.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 66.92388153076172,
+    "height": 66.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7794860098328636585
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    68
+  ],
+  "pngSha256": "2ba250fe63a5591fcb147c6a95c3531ae990f6cc6dadd24e702da07888b8260c"
+}

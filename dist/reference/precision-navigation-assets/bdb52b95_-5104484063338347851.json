@@ -1,0 +1,94 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/bdb52b95_-5104484063338347851.png",
+  "spriteObject": -5104484063338347851,
+  "spriteName": "facskill_spaceship_manufacture_efficiency",
+  "cab": "CAB-bdb52b95a478e7f4f1c7fea5b0fc936f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e2cfa13aa53cfaa1d49d978.ab",
+      "bundleSha256": "bce53f6698d5285f3bbc8f6af3a74f716d2366bab4d89f964c850b3546694353",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_all_nor_power1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_20.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_power_red_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_manu_prod_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_manu_prod_spd_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_mfg_exp_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_mfg_exp_spd_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_org_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_org_spd2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_uorg_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_uorg_spd2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_proc_equip_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_proc_gem_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_rec_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_recycle_prod_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_clue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_clue_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_efficiency_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_efficiency_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_physical_power.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_physical_power_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_efficient.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_efficient_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_flower.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_flower_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_fungus.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_fungus_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_mineral.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_mineral_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trade_ord_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_spd_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_spd_cost2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 49.92387771606445,
+    "height": 49.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7133694257502534987
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    50
+  ],
+  "pngSha256": "3fa95d3ec0f5c1a8e7f9cdfa44013e0939b65e54565eac1c270c4af4c3b14ffd"
+}

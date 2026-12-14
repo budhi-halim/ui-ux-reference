@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/e0c0dd81_-6219213658264176379.png",
+  "spriteObject": -6219213658264176379,
+  "spriteName": "icon_arrow_01",
+  "cab": "CAB-e0c0dd810928f23fac42f9a3d542f52c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ff5ed6e6c9d9cb496768b766.ab",
+      "bundleSha256": "473457ee2f1dbf69dae38ee176d1ad927db2e7ea20196f9176174c851f1d473a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/icon_arrow_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 10.0,
+    "height": 13.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 10.0,
+    "height": 13.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2666677609583740667
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    10,
+    13
+  ],
+  "pngSha256": "9ea902aca4cd1cd97171206b43a5acc4faf64bd23cdd338fd9820f50853cda1c"
+}

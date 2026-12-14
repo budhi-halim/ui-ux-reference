@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-square.png",
+  "spriteObject": -6551260970505014763,
+  "spriteName": "friendship_square",
+  "cab": "CAB-46e24924559321e2196dfdbf170ae636",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b3345f29e8952d5e4e1f7e16.ab",
+      "bundleSha256": "6a636ab701f0bf08fad0a8522b1e99b832b116d425c01a8ed071c51cb39d1fa1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/ship/friendship/friendship_square.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 7.0,
+    "y": 5.0,
+    "z": 7.0,
+    "w": 5.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2415466512627331605
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    12
+  ],
+  "pngSha256": "2f4f9463e3dee98d65284baa89f3609685c8e3c57bdeb1bf24a85e614f96f5f5"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/c09ee760_7423890873446458968.png",
+  "spriteObject": 7423890873446458968,
+  "spriteName": "bg_headbar_tacbar_dot_1",
+  "cab": "CAB-c09ee760eb86dc60061dc7b2621140e9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/98b8de2b98a3a348123a8d85.ab",
+      "bundleSha256": "5c2fb36a182b1ad6ecddec22d25fd1fe0e317a92c7bf93953131d8d3660d91e0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battle/squadicon/bg_headbar_tacbar_dot_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 13.0,
+    "height": 13.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 13.0,
+    "height": 13.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8599202140144100952
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    13,
+    13
+  ],
+  "pngSha256": "6a9e1810ae43481f05e70d23c8cb9667b5e2919042cac1ce5301f299582cd6fe"
+}

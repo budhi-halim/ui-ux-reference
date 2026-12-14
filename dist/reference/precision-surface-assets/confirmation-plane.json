@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-plane.png",
+  "spriteObject": -6126507249475097647,
+  "spriteName": "pup_up_bg",
+  "cab": "CAB-abb5a4b926919194abfa61bf688d0474",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e4785b8a09f1c36197b584f6.ab",
+      "bundleSha256": "e21a0e5a5d6eb0e3f2022f1dd550ba9943568f86754c20e27cb3f47db5a13d74",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/pup_up_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 131.0,
+    "height": 262.0
+  },
+  "border": {
+    "x": 37.0,
+    "y": 119.0,
+    "z": 36.0,
+    "w": 94.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 20.076120376586914,
+    "width": 131.0,
+    "height": 228.84774780273438
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 19.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3708882610381679569
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    131,
+    262
+  ],
+  "pngSha256": "9640344b96f52f02e3ae63f59c70837b43340b8aab8dc5489857f5ef76510bb8"
+}

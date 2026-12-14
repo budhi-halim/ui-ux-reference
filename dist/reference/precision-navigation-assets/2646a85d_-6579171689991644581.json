@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/2646a85d_-6579171689991644581.png",
+  "spriteObject": -6579171689991644581,
+  "spriteName": "icon_btn_lv1_rotation",
+  "cab": "CAB-2646a85d46f3b2a9cac92ed9a2af9804",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9cf489786a96dd8ff20a9445.ab",
+      "bundleSha256": "84cbcb3220c1f62526249246e3d94a0b2280ab81e29504ecbee36adc002cc2f5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btniconlv3/icon_btn_lv1_rotation.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.0267510414123535,
+    "y": 5.076120376586914,
+    "width": 38.897125244140625,
+    "height": 44.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 6.0267510414123535,
+    "y": 4.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8806227705345222053
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    54,
+    54
+  ],
+  "pngSha256": "0232e1f18230a628590ca26542a01cb81dfac94dda0306d71e0bcd9389938ec7"
+}

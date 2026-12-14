@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/2e5486b3_-8950706972357109444.png",
+  "spriteObject": -8950706972357109444,
+  "spriteName": "icon_skill_exchange",
+  "cab": "CAB-2e5486b3e08e60030133c3dcd3f4188a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1f67775c902dfaa47c63b253.ab",
+      "bundleSha256": "5cadd3b5082cf333326d931a2cb1bd25c814bb4df0c35f5b40adba6ed5cb8e28",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/icon_skill_exchange.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 38.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 38.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2024531590883039548
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    38
+  ],
+  "pngSha256": "c5a26b6eb1804653d519ba989ece19a437fa05a11dfd29d6671f55240297e3dd"
+}

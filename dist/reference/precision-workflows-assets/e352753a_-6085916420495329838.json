@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/e352753a_-6085916420495329838.png",
+  "spriteObject": -6085916420495329838,
+  "spriteName": "deco_prts_15",
+  "cab": "CAB-e352753a533a926e0c7352b9d8bc75f8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/df2b5cf3a7c942379e477f24.ab",
+      "bundleSha256": "a6bea563e484c4b6adb041df13853649abf4886453a07797dfb2156485172454",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/prts/deco_prts_15.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 387.0,
+    "height": 120.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 387.0,
+    "height": 120.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5492016700617569746
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    387,
+    120
+  ],
+  "pngSha256": "cfb4da2a6e634d509ad7582b1198c7d7671282c9fa9b5941b35e5afa2d978944"
+}

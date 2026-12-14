@@ -1,0 +1,49 @@
+{
+  "nativeScale": 0.96,
+  "rarityTable": "UIUtils.lua909\u2013911 names Tables.rarityColorTable; supplied tables absent after full source index search. Values below are displayed-video estimates, not recovered table entries.",
+  "goldLight": {
+    "frame": "part4_analysis/detail/search_results_015.5.png",
+    "rect": [
+      1126,
+      252,
+      1206,
+      259
+    ],
+    "method": "dominant pixel in solid highlight stripe",
+    "rgb": [
+      246,
+      194,
+      32
+    ]
+  },
+  "tutorialLight": {
+    "frame": "/workspace/scratch/5feebae4c366/precision_workflows/frames/search-tutorial.png",
+    "rect": [
+      1135,
+      213,
+      1195,
+      218
+    ],
+    "method": "median central solid stripe",
+    "rgb": [
+      162,
+      161,
+      161
+    ]
+  },
+  "purpleRim": {
+    "frame": "part4_analysis/detail/search_results_015.5.png",
+    "rect": [
+      70,
+      1316,
+      225,
+      1321
+    ],
+    "method": "dominant purple rim pixel",
+    "rgb": [
+      137,
+      60,
+      233
+    ]
+  }
+}

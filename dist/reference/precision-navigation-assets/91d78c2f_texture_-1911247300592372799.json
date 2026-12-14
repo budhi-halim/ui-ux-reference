@@ -1,0 +1,11 @@
+{
+  "cab": "CAB-91d78c2f4b22da9126abcbf324cc94e6",
+  "textureObject": "-1911247300592372799",
+  "textureName": "deco_skillline_15",
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "bundle": "Data/Bundles/Windows/main/31b2891206915cab09276502.ab",
+  "bundleSHA256": "33f52ded115f21f46be94fec4ae67c7dd4976c2a1453b5ab37aea8f05ad645ce"
+}

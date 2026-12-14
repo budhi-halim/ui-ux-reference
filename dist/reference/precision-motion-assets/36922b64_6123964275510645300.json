@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/36922b64_6123964275510645300.png",
+  "spriteObject": 6123964275510645300,
+  "spriteName": "deco_common_btnline01_p2",
+  "cab": "CAB-36922b64b861456ebccb8092e59e1147",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b52cb23ca3bb1edf19db9c9e.ab",
+      "bundleSha256": "9cce7c882659266d15193bfe10b5ad7a26abf30639e6e952fba09a2077614b46",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_common_btnline01_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": 22.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.97324752807617,
+    "height": 42.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6222913706799033804
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "c6958d5a672edad28d2e69f60dbdd054f4cb0e67262afbb202c7539aca04d1fd"
+}

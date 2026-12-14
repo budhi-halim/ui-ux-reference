@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/9e289a9f_5962896309197402813.png",
+  "spriteObject": 5962896309197402813,
+  "spriteName": "deco_manualcraft_mask_graphic",
+  "cab": "CAB-9e289a9fbbbc3790bc6460d25ca5f98a",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/47fc160343ccd9cc01543354.ab",
+      "bundleSha256": "6696ed49f19a1c57b463fdb6abdbd70b74fa77620e54b53707256482c8c8af49",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/manufacture/manualcraftpopupspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 14.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 75.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 14.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4187348003176123715
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    88,
+    14
+  ],
+  "pngSha256": "7b6f32ce66e31bdf35fdfa94017914ee51ed0cb602ee51c4484c8be522b871ad"
+}

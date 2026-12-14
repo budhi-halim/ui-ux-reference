@@ -1,0 +1,84 @@
+{
+  "kind": "video-measured fallback",
+  "frameBefore": "material-collapsed.png",
+  "frameAfter": "material-description.png",
+  "part": 2,
+  "localBefore": 7.15,
+  "localAfter": 7.6,
+  "nativeScale": 0.96,
+  "patches": [
+    [
+      1425,
+      475,
+      1600,
+      510
+    ],
+    [
+      1790,
+      445,
+      1825,
+      530
+    ]
+  ],
+  "fit": "RGB least-squares gain and Gaussian blur on blank native WindowBlurUI patches; masks exclude icon, labels, and detail gradient",
+  "best": {
+    "rmse8bit": 1.106557167707452,
+    "sigmaVideoPx": 24.0,
+    "sigmaNativePx": 25.0,
+    "gain": 0.2541146266890179
+  },
+  "sourceColorRGB": 0.26666666666666666,
+  "candidates": [
+    {
+      "rmse": 1.106557167707452,
+      "sigma": 24.0,
+      "gain": 0.2541146266890179
+    },
+    {
+      "rmse": 1.1073939977513503,
+      "sigma": 24.5,
+      "gain": 0.2543021907121111
+    },
+    {
+      "rmse": 1.1092566016377003,
+      "sigma": 23.5,
+      "gain": 0.25392328518034846
+    },
+    {
+      "rmse": 1.111432217090328,
+      "sigma": 25.0,
+      "gain": 0.25448588925937715
+    },
+    {
+      "rmse": 1.1158228424229797,
+      "sigma": 23.0,
+      "gain": 0.2537282584325226
+    },
+    {
+      "rmse": 1.1183443047279125,
+      "sigma": 25.5,
+      "gain": 0.25466563581672075
+    },
+    {
+      "rmse": 1.1265723793631317,
+      "sigma": 22.5,
+      "gain": 0.2535296559758921
+    },
+    {
+      "rmse": 1.127806369247808,
+      "sigma": 26.0,
+      "gain": 0.2548413720546099
+    },
+    {
+      "rmse": 1.1395025111988317,
+      "sigma": 26.5,
+      "gain": 0.2550130547487849
+    },
+    {
+      "rmse": 1.1418049967855062,
+      "sigma": 22.0,
+      "gain": 0.25332758346515566
+    }
+  ],
+  "confidence": "Medium: background has mostly uniform color; video compression and source shader differ from CSS Gaussian."
+}

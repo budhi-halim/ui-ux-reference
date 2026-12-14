@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/487e7c5c_6177016734861484247.png",
+  "spriteObject": 6177016734861484247,
+  "spriteName": "bg_blackbtn",
+  "cab": "CAB-487e7c5cf933842421521c90eb2fec6b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92035eb8cf899aadabdd80f5.ab",
+      "bundleSha256": "cb7dcdf1287c6c85ff159d7c0db856087d145795466a5422eb654bed7e0149a5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_blackbtn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 123.0,
+    "height": 77.0
+  },
+  "border": {
+    "x": 39.0,
+    "y": 0.0,
+    "z": 40.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0,
+    "width": 121.84776306152344,
+    "height": 74.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7954452603333386025
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    123,
+    77
+  ],
+  "pngSha256": "d47ba95ec5f14cbe9d02f7f2f106a5ab854a9ad5a4e9e61e4ed828cde084c8aa"
+}

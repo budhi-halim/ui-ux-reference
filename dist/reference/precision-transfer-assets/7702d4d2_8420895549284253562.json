@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/7702d4d2_8420895549284253562.png",
+  "spriteObject": 8420895549284253562,
+  "spriteName": "icon_trader_main_01",
+  "cab": "CAB-7702d4d21f7fac7019aef484450e69f3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7d3f9b3129aad590b0e9e93b.ab",
+      "bundleSha256": "ee31dc545ff36bf2eeb357f1a191c1aed975c291b4f0f1a499daf372ebbc80eb",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/contracttype/icon_trader_main_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/contracttype/icon_trader_main_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 330.0,
+    "height": 330.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 330.0,
+    "height": 330.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6792223476248706938
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    330,
+    330
+  ],
+  "pngSha256": "60c25594078bb2cbb5c1d781df594ce71625095e4ce75b8d6c3d24a19c22b6bf"
+}

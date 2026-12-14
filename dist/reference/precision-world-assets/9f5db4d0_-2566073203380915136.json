@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/9f5db4d0_-2566073203380915136.png",
+  "spriteObject": -2566073203380915136,
+  "spriteName": "bg_formation_shadow",
+  "cab": "CAB-9f5db4d05151019b2df93c4b1c92f156",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6f871d4bdfb9c6ff7ac5b382.ab",
+      "bundleSha256": "47c09d3bf83c371954eea2416e5620b592eb78692c67bcf4e31f58f214b67860",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/charformation/charformationpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 292.0
+  },
+  "border": {
+    "x": 66.0,
+    "y": 96.0,
+    "z": 68.0,
+    "w": 31.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 292.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2041014121593048000
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    300,
+    292
+  ],
+  "pngSha256": "090f831ab98f71d2a6275324554e2f75736ce73654b58cc0ab7538e36e5fbca8"
+}

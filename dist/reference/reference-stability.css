@@ -1,0 +1,28 @@
+/* Approved ERP selection ink. The native reference palette may still be yellow;
+   text selection is the browser interaction shared with the ERP shell. */
+::selection{background:var(--reference-selection,#fdcfbb);color:#242727;text-shadow:none}
+html[data-accent="pink"]{--reference-selection:#efb5c0}
+input::selection,textarea::selection{background:var(--reference-selection,#fdcfbb);color:#242727;text-shadow:none}
+html{scrollbar-gutter:stable}
+.family-browser,.family-list,.adapted-workspace,.specimen-workspace{overflow-anchor:none}
+.family-browser{overflow-x:hidden;scrollbar-gutter:stable}
+.a-stable-table-viewport{overflow-x:auto;overflow-y:scroll;min-block-size:0}
+.a-stable-table-viewport .a-table th{z-index:1}
+.a-stable-table-viewport .a-record-table{table-layout:fixed}
+.a-field small[data-limit="true"]{color:var(--a-ink);font-weight:500}
+@media(min-width:1400px){.workbench-layout{grid-template-columns:270px minmax(0,1fr)}}
+
+/* Browser inspector rails follow the source stage polarity, independently of
+   the surrounding light/dark shell. Colors reuse the approved ERP roles. */
+.specimen-stage[data-surface="dark"]{--ef-scrollbar-track:#191919;--ef-scrollbar-thumb:#858585;--ef-scrollbar-hover:#bdbdbd;--ef-scrollbar-active:#fdcfbb}
+.specimen-stage[data-surface="light"]{--ef-scrollbar-track:#e6e6e6;--ef-scrollbar-thumb:#707070;--ef-scrollbar-hover:#444;--ef-scrollbar-active:#191919}
+
+/* Shell selectors use their measured native face width. These toolbar groups
+   may wrap as a unit rather than shrinking a capsule underneath its arrow.
+   Values come from actual option text and shared source insets, not a second
+   hard-coded shell-control width. */
+.reference-header,.reference-tools,.specimen-toolbar{flex-wrap:wrap}
+.reference-tools,.palette-control,.precision-inspector-zoom{min-inline-size:0;max-inline-size:100%}
+.palette-control,.precision-inspector-zoom{flex-wrap:wrap}
+:is(.reference-tools,.specimen-toolbar) .ef-select[data-dropdown='native']{inline-size:var(--ef-select-required-width);flex:0 1 auto;max-inline-size:100%}
+.specimen-toolbar .basis-label{min-inline-size:0;flex-shrink:1}

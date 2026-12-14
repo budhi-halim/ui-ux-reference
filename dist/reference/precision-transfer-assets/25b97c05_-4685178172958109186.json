@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/25b97c05_-4685178172958109186.png",
+  "spriteObject": -4685178172958109186,
+  "spriteName": "bg_slotitemcircle_light",
+  "cab": "CAB-25b97c056b9e7238d668df50462061f1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d6b674169eb6a4a712eca50e.ab",
+      "bundleSha256": "5590096804302c93f38c8856d6f349b7092e7ef2672de0ea8a3aa242371c8728",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_slotitemcircle_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 174.0,
+    "height": 174.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 174.0,
+    "height": 174.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6649003559836904962
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    174,
+    174
+  ],
+  "pngSha256": "c83c1aeaa35c6a285ff9bcac6d675dbbd87af10b9c5a4cfaf76722559bb1fd64"
+}

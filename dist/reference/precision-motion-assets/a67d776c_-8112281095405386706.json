@@ -1,0 +1,66 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/a67d776c_-8112281095405386706.png",
+  "spriteObject": -8112281095405386706,
+  "spriteName": "icon_item_b_type_common",
+  "cab": "CAB-a67d776ce35f179798356c367d612422",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2e944f94452907e6b1022110.ab",
+      "bundleSha256": "4028e3940735339755203f561af4431941d89c34b9f8e72ba394acb62065acb0",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_all.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_common.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_doodad.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_nurturance.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_plant.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_portable_device.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_product.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_tools_building.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/icon_item_b_type_usable.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_convert.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_dishes.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_field.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_portable.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_tonic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/manualcraft/iconsmall_manualcraft_war.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 70.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0267510414123535,
+    "y": 4.076120376586914,
+    "width": 64.93034362792969,
+    "height": 58.887596130371094
+  },
+  "textureRectOffset": {
+    "x": 0.026751041412353516,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1976668480166282286
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    70,
+    70
+  ],
+  "pngSha256": "bdb58864282ae761ea7bdeaffd042b07c6a05f74cec0c022fc7c64cab1252a70"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/7093325e_8784700730496871015.png",
+  "spriteObject": 8784700730496871015,
+  "spriteName": "icon_map_transaction_reminder",
+  "cab": "CAB-7093325effd3396dd2fc3163685a1188",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3cb1a33a82522dc2e611220d.ab",
+      "bundleSha256": "7914ef5896bd8c4c7c41703cfefd3e9aec607ee8831cd009e77ca079a26de81a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/icon_map_transaction_reminder.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 6.076120376586914,
+    "y": 7.076120376586914,
+    "width": 26.847759246826172,
+    "height": 26.84775733947754
+  },
+  "textureRectOffset": {
+    "x": 5.076120376586914,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3720607035239590503
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "015aa5877c428f5f02f82e27c41eded362f064cc21a850c345d918041538cbaa"
+}

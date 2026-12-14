@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/system-frame.png",
+  "spriteObject": -6365416463167859667,
+  "spriteName": "deco_toast_frame",
+  "cab": "CAB-f34311e8dd342c8a8ae260794618998a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9320f27bb9501207d70ad892.ab",
+      "bundleSha256": "33c253152bcba8ffbe0017d1a12341bdde047eb00bd9f278c1ee4479b5e397ad",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_toast_frame.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 22.0,
+    "height": 22.0
+  },
+  "border": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 8.0,
+    "w": 8.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 22.0,
+    "height": 22.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7738720901904280531
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    22,
+    22
+  ],
+  "pngSha256": "7ce92c25ef1ea6aacf34053465a03ebc6d4ac9b206b85a82eff305be71e6b79a"
+}

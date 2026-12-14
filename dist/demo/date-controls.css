@@ -1,0 +1,194 @@
+/* A real themed calendar replaces browser-owned date popup rendering.
+   The underlying date input retains ISO values and native constraints. */
+html[data-st-version="revised"] {
+  --ef-date-surface: #eeeeed;
+  --ef-date-ink: #252525;
+  --ef-date-muted: #666663;
+  --ef-date-line: #b9b9b6;
+  --ef-date-hover: #f6dfd3;
+  --ef-date-shadow: 0 8px 24px #00000029;
+}
+html[data-st-version="revised"][data-theme="dark"] {
+  --ef-date-surface: #252525;
+  --ef-date-ink: #ededeb;
+  --ef-date-muted: #aaa9a3;
+  --ef-date-line: #575753;
+  --ef-date-hover: #49403a;
+  --ef-date-shadow: 0 10px 28px #00000059;
+}
+.ef-date-field {
+  position: relative;
+  display: inline-flex;
+  inline-size: 100%;
+  min-inline-size: 0;
+  border-radius: 0;
+  color: var(--ink);
+  vertical-align: middle;
+}
+/* Keep a focusable validation source in the same footprint. It is never the
+   visible editor, tab stop, or accessible control. Invalid/focus forwarding is
+   handled synchronously in date-controls.js. */
+html[data-skin] input.ef-date-native {
+  position: absolute !important;
+  inset: 50% auto auto 50% !important;
+  inline-size: 1px !important;
+  block-size: 1px !important;
+  width: 1px !important;
+  height: 1px !important;
+  min-inline-size: 0 !important;
+  min-block-size: 0 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  opacity: 0;
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+html[data-skin] .ef-date-field > .ef-date-input {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding-inline-end: 46px;
+  border-radius: 0;
+  font-variant-numeric: tabular-nums;
+  caret-color: var(--focus, #704b3c);
+  outline: none;
+}
+.ef-date-input::selection { background: #fdcfbb; color: #252525; }
+.ef-date-field:focus-within {
+  outline: var(--focus-ring-width, 2px) solid var(--focus-ring-color, var(--focus, currentColor));
+  outline-offset: var(--focus-ring-gap, 3px);
+}
+.ef-date-field[data-disabled="true"] { opacity: .6; }
+.ef-date-field[data-invalid="true"] > .ef-date-input { box-shadow: inset 0 0 0 1px var(--focus, #704b3c); }
+html[data-skin] .ef-date-open {
+  position: absolute;
+  inset-block: 1px;
+  inset-inline-end: 1px;
+  display: grid;
+  place-items: center;
+  inline-size: 42px;
+  min-inline-size: 42px;
+  min-block-size: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  outline: none;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.ef-date-open svg { inline-size: 19px; block-size: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+html[data-skin] .ef-date-open:is(:hover, :focus-visible):not(:disabled) { background: var(--peach, #fdcfbb); color: #252525; }
+.ef-date-open:disabled { cursor: default; opacity: .55; }
+.ef-date-sr-only { position: absolute !important; inline-size: 1px !important; block-size: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip-path: inset(50%) !important; white-space: nowrap !important; border: 0 !important; }
+
+html[data-skin] .ef-date-panel {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid var(--ef-date-line);
+  border-radius: 0;
+  max-width: calc(100dvw - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: hidden;
+  color: var(--ef-date-ink);
+  background: var(--ef-date-surface);
+  box-shadow: var(--ef-date-shadow);
+  font: 400 14px/1.4 var(--body, sans-serif);
+  text-align: left;
+  color-scheme: light;
+  --focus: #704b3c;
+  --focus-ring-color: #704b3c;
+}
+html[data-theme="dark"] .ef-date-panel { color-scheme: dark; --focus: #fdcfbb; --focus-ring-color: #fdcfbb; }
+.ef-date-panel:popover-open { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+html[data-skin] .ef-date-panel[data-popup-owner="modal"] { box-shadow: 0 2px 4px #0003; }
+html[data-skin] .ef-date-panel[data-compact="true"]:popover-open { display: block; overflow-x: hidden; overflow-y: scroll; overscroll-behavior: contain; scrollbar-gutter: stable; scroll-padding: 6px; }
+.ef-date-panel[data-compact="true"] .ef-date-body { overflow: visible; }
+.ef-date-panel::backdrop { background: transparent; pointer-events: none; }
+.ef-date-panel ::selection { background: #fdcfbb; color: #252525; }
+.ef-date-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--ef-date-line);
+}
+.ef-date-header h3 { margin: 0; font: 600 16px/1.3 var(--body, sans-serif); color: inherit; }
+.ef-date-navigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px;
+  border: 1px solid var(--ef-date-line);
+  border-radius: 999px;
+  background: repeating-linear-gradient(-45deg, transparent 0 2px, color-mix(in srgb, var(--ef-date-ink) 7%, transparent) 2px 3px, transparent 3px 5px);
+}
+html[data-skin] .ef-date-navigation > button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  inline-size: 44px;
+  block-size: 44px;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+  border: 1px solid #d2d4d0;
+  border-radius: 50%;
+  background: #fafafa;
+  box-shadow: inset 0 0 0 2px #eeeeeb;
+  color: #383b3b;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.ef-date-navigation svg { inline-size: 19px; block-size: 19px; stroke: currentColor; stroke-width: 2.8; fill: none; }
+html[data-skin] .ef-date-navigation > button:is(:hover, :focus-visible):not(:disabled) { background: #fdcfbb; }
+html[data-skin] .ef-date-navigation > button:disabled { opacity: .4; cursor: default; }
+.ef-date-body { min-block-size: 0; overflow: auto; overscroll-behavior: contain; padding: 6px; scroll-padding: 6px; }
+.ef-date-weekdays, .ef-date-grid > [role="row"] { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+.ef-date-weekdays { color: var(--ef-date-muted); font-size: 12px; text-align: center; padding-block: 7px 9px; }
+.ef-date-grid { display: grid; gap: 2px; }
+.ef-date-grid [role="gridcell"] { min-inline-size: 0; }
+html[data-skin] .ef-date-day {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 7px 2px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ef-date-ink);
+  font: 500 14px/1.4 var(--body, sans-serif);
+  font-variant-numeric: tabular-nums;
+  outline: none;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+html[data-skin] .ef-date-day[data-outside="true"] { color: var(--ef-date-muted); }
+html[data-skin] .ef-date-day[aria-current="date"] { border-color: var(--ef-date-line); }
+html[data-skin] .ef-date-day:is(:hover, :focus-visible):not(:disabled) { background: var(--ef-date-hover); color: var(--ef-date-ink); }
+html[data-skin] .ef-date-day[data-selected="true"] { background: #fdcfbb; color: #252525; border-color: #a87961; }
+html[data-skin] .ef-date-day:focus-visible { box-shadow: inset 0 0 0 2px var(--focus); }
+html[data-skin] .ef-date-day:disabled { color: var(--ef-date-muted); opacity: .35; cursor: not-allowed; }
+.ef-date-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 12px; border-top: 1px solid var(--ef-date-line); }
+.ef-date-footer > span { font: 400 11px/1.4 var(--body, sans-serif); color: var(--ef-date-muted); letter-spacing: .02em; }
+html[data-skin] .ef-date-footer > button { min-height: 36px; padding: 7px 8px; border: 0; border-radius: 0; background: transparent; color: var(--ef-date-ink); font: 500 14px/1.4 var(--body, sans-serif); }
+html[data-skin] .ef-date-footer > button:is(:hover, :focus-visible):not(:disabled) { background: #fdcfbb; color: #252525; }
+html[data-skin] .ef-date-footer > button:disabled { opacity: .4; cursor: default; }
+
+@media (max-width: 760px) { html[data-skin] .ef-date-field > .ef-date-input { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { .ef-date-open, .ef-date-navigation > button, .ef-date-day { transition: none !important; } }
+html[data-motion="reduced"] :is(.ef-date-open, .ef-date-navigation > button, .ef-date-day) { transition: none !important; }
+@media (forced-colors: active) {
+  html[data-skin] .ef-date-panel { background: Canvas; color: CanvasText; border-color: CanvasText; box-shadow: none; --ef-date-ink: CanvasText; --ef-date-muted: GrayText; --ef-date-line: CanvasText; --focus: Highlight; --focus-ring-color: Highlight; }
+  html[data-skin] .ef-date-day[data-selected="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
+  html[data-skin] .ef-date-day:focus-visible { outline: 2px solid Highlight; outline-offset: -3px; box-shadow: none; }
+}

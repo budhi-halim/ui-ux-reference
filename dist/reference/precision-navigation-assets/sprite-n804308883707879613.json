@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n804308883707879613.png",
+  "spriteObject": -804308883707879613,
+  "spriteName": "btn_dungeontrack",
+  "cab": "CAB-4730a9f501590468a5495155c9f785bd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b8d81b1979ec4272b2637d64.ab",
+      "bundleSha256": "27cfaf3a8ab972700b5858bdef9f73e69d40e23d94e62d05ec6b2cee3f010413",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeon/btn_dungeontrack.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 69.0,
+    "height": 69.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 69.0,
+    "height": 69.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -977242316371091645
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    69,
+    69
+  ],
+  "pngSha256": "9b290499d31a4df7c85899387ea751455a194cf81021e10198395e2b58073261"
+}

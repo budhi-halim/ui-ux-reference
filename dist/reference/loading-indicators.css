@@ -1,0 +1,136 @@
+/* New ERP loading designs. Palette/type come from the current reference theme;
+   geometry and cycle timing are explicitly creative Sweet Times adaptations. */
+.loading-indicator{--li-ink:var(--a-ink,var(--ink,#34352f));--li-muted:var(--a-muted,var(--muted,#77776c));--li-accent:var(--a-accent,var(--accent,#fac5ae));--li-signal:color-mix(in oklab,var(--li-accent) 70%,var(--li-ink));--li-paper:var(--a-panel,var(--panel,#fafaf6));--li-ease:cubic-bezier(.333333333,0,.666666667,1);display:inline-grid;justify-items:center;align-items:center;gap:12px;max-width:100%;color:var(--li-ink);font-family:var(--ef-font-body,var(--body,sans-serif));font-size:16px;line-height:1.5}
+.loading-indicator .li-visual{display:grid;place-items:center;inline-size:240px;max-inline-size:100%;block-size:240px;min-inline-size:0;contain:layout paint}
+.loading-indicator .li-art{display:block;width:100%;height:100%;overflow:visible;flex:none;max-width:none;max-height:none}
+.loading-indicator .li-label{display:block;max-width:30ch;text-align:center;text-wrap:balance;color:var(--li-muted)}
+.loading-indicator[data-size="card"]{gap:0}.loading-indicator[data-size="card"] .li-visual{inline-size:128px;block-size:128px}.loading-indicator[data-size="card"] .li-label{display:none}
+.loading-indicator[data-size="inline"]{display:inline-flex;justify-content:flex-start;gap:12px;font-size:14px}.loading-indicator[data-size="inline"] .li-visual{inline-size:44px;block-size:44px;flex:none}.loading-indicator[data-size="inline"] .li-label{text-align:start;text-wrap:wrap}
+.loading-indicator[data-running="false"] *{animation-play-state:paused!important}
+.loading-indicator[data-motion="reduced"] *{animation:none!important;transition:none!important}
+.li-art g,.li-art path{transform-box:view-box}
+/* A gap orbiting a fixed center; the inner counterweight has its own cadence. */
+.li-orbit-track{stroke:var(--li-ink);stroke-width:1;opacity:.16}.li-orbit-arc{stroke:var(--li-ink);stroke-width:3;stroke-linecap:butt}.li-orbit-cap{stroke:var(--li-accent);stroke-width:3}.li-orbit-inner-arc{stroke:var(--li-accent);stroke-width:2}.li-orbit-inner circle{fill:var(--li-ink)}.li-orbit-center{fill:var(--li-muted)}
+.li-orbit-outer{animation:li-orbit 2.4s linear infinite;transform-origin:0 0}.li-orbit-inner{animation:li-orbit 3.6s linear infinite reverse;transform-origin:0 0}
+@keyframes li-orbit{to{transform:rotate(360deg)}}
+/* Spatial exchange rather than a filling progress bar. */
+.li-rail-track{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-rail-stops{stroke:var(--li-ink);stroke-width:1.5;opacity:.55}.li-rail-top,.li-rail-bottom{stroke:var(--li-ink);stroke-width:4;animation:li-rail-forward 1.8s var(--li-ease) infinite}.li-rail-bottom{stroke:var(--li-accent);animation-name:li-rail-backward}.li-rail-tail{stroke-width:2;opacity:.4}.li-rail-center{stroke:var(--li-ink);stroke-width:2;opacity:.3;animation:li-rail-center 1.8s var(--li-ease) infinite}
+@keyframes li-rail-forward{0%,8%,100%{transform:translateX(0)}45%,58%{transform:translateX(88px)}}
+@keyframes li-rail-backward{0%,8%,100%{transform:translateX(0)}45%,58%{transform:translateX(-88px)}}
+@keyframes li-rail-center{0%,45%,100%{opacity:.3}25%,72%{opacity:1}}
+/* Four independently translated brackets; no rotating square. */
+.li-aperture-axis{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-aperture-center{fill:var(--li-accent)}.li-aperture-corners{stroke:var(--li-ink);stroke-width:3;stroke-linecap:square}.li-aperture-corners path{animation:li-aperture-tl 2s var(--li-ease) infinite}.li-aperture-tr{animation-name:li-aperture-tr!important}.li-aperture-br{animation-name:li-aperture-br!important}.li-aperture-bl{animation-name:li-aperture-bl!important}
+@keyframes li-aperture-tl{0%,100%{transform:translate(0,0)}50%{transform:translate(-11px,-11px)}}
+@keyframes li-aperture-tr{0%,100%{transform:translate(0,0)}50%{transform:translate(11px,-11px)}}
+@keyframes li-aperture-br{0%,100%{transform:translate(0,0)}50%{transform:translate(11px,11px)}}
+@keyframes li-aperture-bl{0%,100%{transform:translate(0,0)}50%{transform:translate(-11px,11px)}}
+/* A three-part construction cycle, with a quiet assembled dwell. */
+.li-assembly-guide{stroke:var(--li-ink);stroke-width:1;opacity:.13}.li-assembly-left,.li-assembly-center,.li-assembly-right{fill:var(--li-ink);animation:li-assemble-left 2.4s var(--li-ease) infinite}.li-assembly-left{transform-origin:63px 55px}.li-assembly-center{fill:var(--li-accent);transform-origin:90px 55px;animation-name:li-assemble-center}.li-assembly-right{transform-origin:118px 55px;animation-name:li-assemble-right}.li-assembly-rule{stroke:var(--li-ink);stroke-width:1;opacity:.45}
+@keyframes li-assemble-left{0%,100%{transform:translate(-17px,0) rotate(-90deg);opacity:.25}30%,65%{transform:none;opacity:1}}
+@keyframes li-assemble-center{0%,100%{transform:translate(0,-18px) rotate(90deg);opacity:.25}40%,65%{transform:none;opacity:1}}
+@keyframes li-assemble-right{0%,100%{transform:translate(17px,0) rotate(90deg);opacity:.25}50%,65%{transform:none;opacity:1}}
+/* Handoffs are cyclic activity, not a simulated completion count. */
+.li-relay-track{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-relay-stops{stroke:var(--li-ink);stroke-width:1;opacity:.45}.li-relay-ring{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1;opacity:.35}.li-relay-core{fill:var(--li-ink);opacity:.55;animation:li-relay-pulse 2.4s var(--li-ease) infinite;animation-delay:calc(var(--li-phase) * .24s - 2.4s)}.li-relay-accent{fill:var(--li-accent)}
+@keyframes li-relay-pulse{0%,52%,100%{opacity:.3}20%,32%{opacity:1}}
+/* A reading beam traverses a record, reverses, and keeps its full frame visible. */
+.li-scan-frame{stroke:var(--li-ink);stroke-width:1.5}.li-scan-rows{stroke:var(--li-ink);stroke-width:2;opacity:.3}.li-scan-index{stroke:var(--li-ink);stroke-width:2;opacity:.4}.li-scan-beam{stroke:var(--li-accent);stroke-width:3}.li-scan-marker{stroke:var(--li-ink);stroke-width:1.5;stroke-linejoin:miter}.li-scan-head{animation:li-record-scan 2.7s var(--li-ease) infinite}
+@keyframes li-record-scan{0%,8%,100%{transform:translateY(0)}48%,58%{transform:translateY(48px)}}
+/* One tile moves at a time into the vacant cell. All three return after twelve
+   moves, so the loop is continuous rather than a snap back or overlapping swap. */
+.li-tile-frame{stroke:var(--li-ink);stroke-width:1;opacity:.35}.li-tile-slots{stroke:var(--li-ink);stroke-width:1;opacity:.14}.li-tile{fill:var(--li-ink);animation:li-tile-a 4.8s cubic-bezier(.2,0,.2,1) infinite}.li-tile-b{fill:var(--li-accent);animation-name:li-tile-b}.li-tile-c{fill:var(--li-muted);animation-name:li-tile-c}
+@keyframes li-tile-a{0%,16.666667%,100%{transform:translate(0,0)}25%,41.666667%{transform:translate(34px,0)}50%,66.666667%{transform:translate(34px,34px)}75%,91.666667%{transform:translate(0,34px)}}
+@keyframes li-tile-b{0%,8.333333%,91.666667%,100%{transform:translate(0,0)}16.666667%,33.333333%{transform:translate(0,34px)}41.666667%,58.333333%{transform:translate(-34px,34px)}66.666667%,83.333333%{transform:translate(-34px,0)}}
+@keyframes li-tile-c{0%,83.333333%,100%{transform:translate(0,0)}8.333333%,25%{transform:translate(-34px,0)}33.333333%,50%{transform:translate(-34px,-34px)}58.333333%,75%{transform:translate(0,-34px)}}
+/* A height pulse passes across thin bars without horizontal layout changes. */
+.li-wave-axis{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-wave-stops{stroke:var(--li-ink);stroke-width:1;opacity:.45}.li-wave-bar{fill:var(--li-ink);transform-box:fill-box;transform-origin:center;animation:li-signal-wave 2.1s var(--li-ease) infinite;animation-delay:calc(var(--li-phase) * -.14s)}.li-wave-accent{fill:var(--li-accent)}
+@keyframes li-signal-wave{0%,65%,100%{transform:scaleY(.38);opacity:.6}28%{transform:scaleY(1);opacity:1}}
+/* The paper fill is the current surface role, so rear rules remain occluded. */
+.li-page-ground{stroke:var(--li-ink);stroke-width:1;opacity:.17}.li-page{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1.6;transform-origin:90px 83px;animation:li-page-back 2.8s var(--li-ease) infinite}.li-page-back{transform:translate(-9px,0) rotate(-12deg)}.li-page-middle{animation-name:li-page-middle;transform:translate(9px,0) rotate(12deg)}.li-page-front{animation-name:li-page-front}.li-page-rule{fill:none;stroke-width:1;opacity:.5}.li-page-accent{stroke:var(--li-accent);stroke-width:3}
+@keyframes li-page-back{0%,100%{transform:translate(-3px,0) rotate(-4deg)}42%,64%{transform:translate(-9px,0) rotate(-12deg)}}
+@keyframes li-page-middle{0%,100%{transform:translate(3px,0) rotate(4deg)}42%,64%{transform:translate(9px,0) rotate(12deg)}}
+@keyframes li-page-front{0%,100%{transform:translateY(0)}42%,64%{transform:translateY(-3px)}}
+/* A single linked mechanism: the weights counter-rotate at their suspension
+   points, staying upright as the beam tilts. Reduced motion shows equilibrium. */
+.li-balance-stand{stroke:var(--li-ink);stroke-width:1.5;opacity:.5}.li-balance-arm{stroke:var(--li-ink);stroke-width:2}.li-balance-wire{stroke:var(--li-ink);stroke-width:1}.li-balance-weight{fill:var(--li-ink)}.li-balance-accent{fill:var(--li-accent);stroke:var(--li-ink);stroke-width:1}.li-balance-pivot{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:2}.li-balance-beam{transform-origin:90px 46px;animation:li-balance-beam 3.2s var(--li-ease) infinite}.li-balance-left{transform-origin:52px 46px;animation:li-balance-counter 3.2s var(--li-ease) infinite}.li-balance-right{transform-origin:128px 46px;animation:li-balance-counter 3.2s var(--li-ease) infinite}
+@keyframes li-balance-beam{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes li-balance-counter{0%,100%{transform:rotate(8deg)}50%{transform:rotate(-8deg)}}
+/* Short inline waits keep the content quiet: three dots, no completion signal. */
+.li-quiet-dot{fill:var(--li-ink);opacity:.65;animation:li-quiet-dot 1.8s var(--li-ease) infinite;animation-delay:calc(var(--li-phase) * .22s - 1.8s)}.li-quiet-accent{fill:var(--li-accent);stroke:var(--li-ink);stroke-width:.5}
+@keyframes li-quiet-dot{0%,64%,100%{transform:translateY(0);opacity:.4}28%{transform:translateY(-7px);opacity:1}}
+/* The written rows are permanent. Only the caret visits them, so a repeat
+   never erases a purportedly completed record or flashes a success check. */
+.li-write-frame{stroke:var(--li-ink);stroke-width:1.4;opacity:.6}.li-write-rows{stroke:var(--li-ink);stroke-width:1.5;opacity:.25}.li-write-index{stroke:var(--li-ink);stroke-width:1.5;opacity:.45}.li-write-head{transform:translate(22px,17px);animation:li-write-head 4.6s linear infinite}.li-write-tail{stroke:var(--li-accent);stroke-width:3}.li-write-caret{stroke:var(--li-ink);stroke-width:1.6}
+@keyframes li-write-head{0%,4%{transform:translate(0,0);opacity:0}8%{opacity:1}30%{transform:translate(44px,0);opacity:1}34%{transform:translate(44px,0);opacity:0}37%{transform:translate(0,17px);opacity:0}41%{opacity:1}63%{transform:translate(44px,17px);opacity:1}67%{transform:translate(44px,17px);opacity:0}70%{transform:translate(0,34px);opacity:0}74%{opacity:1}96%{transform:translate(34px,34px);opacity:1}100%{transform:translate(34px,34px);opacity:0}}
+/* The beam stays inside a true circular lens; no masked/oversized overlay. */
+.li-focus-lens{stroke:var(--li-ink);stroke-width:2.6}.li-focus-handle{stroke:var(--li-ink);stroke-width:6;stroke-linecap:butt}.li-focus-axis{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-focus-beam{stroke:var(--li-signal,var(--li-accent));stroke-width:3;animation:li-focus-sweep 2.6s var(--li-ease) infinite}
+@keyframes li-focus-sweep{0%,100%{transform:translateX(-13px)}50%{transform:translateX(13px)}}
+/* Fixed-size packets indicate traffic, not bytes transferred or throughput. */
+.li-packet-rail{stroke:var(--li-ink);stroke-width:1;opacity:.18}.li-packet-gate{stroke:var(--li-ink);stroke-width:1.5;opacity:.65}.li-packet{fill:var(--li-ink);transform:translateX(calc(var(--li-phase) * 32px));animation:li-packet-transfer 3.3s linear infinite;animation-delay:calc(var(--li-phase) * -1.1s)}.li-packet-accent{fill:var(--li-accent);stroke:var(--li-ink);stroke-width:.6}
+@keyframes li-packet-transfer{0%{transform:translateX(0);opacity:0}12%,86%{opacity:1}100%{transform:translateX(84px);opacity:0}}
+/* Separate incoming paths share a junction. No counters or rows are committed
+   by the animation; an actual importer owns validation and row progress. */
+.li-merge-track{stroke:var(--li-ink);stroke-width:1.2;opacity:.25}.li-merge-stops{stroke:var(--li-ink);stroke-width:1.3;opacity:.5}.li-merge-node{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1.2}.li-merge-packet{fill:var(--li-ink);animation:li-merge-top 3.6s linear infinite}.li-merge-top{transform:translateX(16px)}.li-merge-middle{fill:var(--li-accent);stroke:var(--li-ink);stroke-width:.5;transform:translateX(64px);animation-name:li-merge-middle;animation-delay:-1.2s}.li-merge-bottom{transform:translateX(16px);animation-name:li-merge-bottom;animation-delay:-2.4s}
+@keyframes li-merge-top{0%{transform:translate(0,0);opacity:0}8%{opacity:1}28%{transform:translate(26px,0)}58%{transform:translate(50px,24px)}88%{opacity:1}100%{transform:translate(98px,24px);opacity:0}}
+@keyframes li-merge-middle{0%{transform:translateX(0);opacity:0}8%,88%{opacity:1}100%{transform:translateX(98px);opacity:0}}
+@keyframes li-merge-bottom{0%{transform:translate(0,0);opacity:0}8%{opacity:1}28%{transform:translate(26px,0)}58%{transform:translate(50px,-24px)}88%{opacity:1}100%{transform:translate(98px,-24px);opacity:0}}
+/* The same normalized route carries two separate signals. A full cycle stays
+   continuous, and the paired records remain stationary in reduced motion. */
+.li-sync-track{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-sync-link{stroke:var(--li-ink);stroke-width:1;opacity:.3}.li-sync-record{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1.5}.li-sync-signal{stroke:var(--li-ink);stroke-width:3;stroke-linecap:butt;stroke-dasharray:90px 910px;stroke-dashoffset:0;animation:li-sync-loop 3.2s linear infinite}.li-sync-return{stroke:var(--li-signal,var(--li-accent));stroke-dashoffset:-500px;animation-name:li-sync-return}
+@keyframes li-sync-loop{to{stroke-dashoffset:-1000px}}
+@keyframes li-sync-return{to{stroke-dashoffset:-1500px}}
+/* The three tickets are artwork, never a queue-size estimate. The actual
+   background job decides whether waiting, processing, retry or cancel applies. */
+.li-queue-rail{stroke:var(--li-ink);stroke-width:1;opacity:.25}.li-queue-stops{stroke:var(--li-ink);stroke-width:1;opacity:.4}.li-queue-ticket{transform:translate(calc(41px + var(--li-phase) * 38px),47px);animation:li-queue-ticket 4.2s linear infinite;animation-delay:calc(var(--li-phase) * -1.4s)}.li-queue-paper{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1.5}.li-queue-accent .li-queue-paper{fill:var(--li-accent)}.li-queue-rule{stroke:var(--li-ink);stroke-width:1;opacity:.55}
+@keyframes li-queue-ticket{0%{transform:translate(30px,47px);opacity:0}12%,88%{opacity:1}100%{transform:translate(128px,47px);opacity:0}}
+/* Broadcast arcs recede before the peer endpoint; there is no fabricated
+   connected state. Three static arcs remain legible with motion reduced. */
+.li-ping-link{stroke:var(--li-ink);stroke-width:1;opacity:.18}.li-ping-source{fill:var(--li-ink)}.li-ping-target{fill:var(--li-paper);stroke:var(--li-ink);stroke-width:1.8}.li-ping-wave{stroke:var(--li-signal,var(--li-accent));stroke-width:1.1;transform-origin:60px 60px;transform:scale(calc(1 + var(--li-phase) * .5));opacity:.8;animation:li-connection-ping 3s var(--li-ease) infinite;animation-delay:calc(var(--li-phase) * -1s)}
+@keyframes li-connection-ping{0%{transform:scale(.75);opacity:0}18%{opacity:1}70%{opacity:.65}100%{transform:scale(2.5);opacity:0}}
+/* A grid scan is work-in-progress, not a fabricated graph of calculation data. */
+.li-calc-grid{stroke:var(--li-ink);stroke-width:1;opacity:.22}.li-calc-axis{stroke:var(--li-signal,var(--li-accent));stroke-width:2}.li-calc-row{stroke:var(--li-ink);stroke-width:1.4;opacity:.55}.li-calc-intersection{fill:var(--li-ink);stroke:var(--li-paper);stroke-width:1}.li-calc-x{transform:translateX(20px);animation:li-calculation-x 3.2s var(--li-ease) infinite}.li-calc-y{transform:translateY(20px);animation:li-calculation-y 4.8s var(--li-ease) infinite}
+@keyframes li-calculation-x{0%,100%{transform:translateX(0)}50%{transform:translateX(40px)}}
+@keyframes li-calculation-y{0%,100%{transform:translateY(0)}50%{transform:translateY(40px)}}
+/* This quiet rail has a fixed-length travelling segment; it never fills and
+   never suggests a percentage or an estimated completion time. */
+.li-long-track{stroke:var(--li-ink);stroke-width:1;opacity:.2}.li-long-stops{stroke:var(--li-ink);stroke-width:1;opacity:.45}.li-long-tail{stroke:var(--li-ink);stroke-width:2;opacity:.4}.li-long-head{stroke:var(--li-signal,var(--li-accent));stroke-width:3}.li-long-signal{transform:translateX(45px);animation:li-long-rail 4.8s var(--li-ease) infinite}
+@keyframes li-long-rail{0%,100%{transform:translateX(0);opacity:.45}44%,56%{transform:translateX(90px);opacity:1}}
+/* Inline optical weights for the new general options only. A 44px-wide
+   specimen maps 180 SVG units to 44 CSS pixels, so a 3.2–4 unit main contour
+   lands at about .78–.98 CSSpx. Stage/card drawings and the first ten approved
+   designs retain their original geometry. No non-scaling stroke is used. */
+.loading-indicator[data-size="inline"] .li-quiet-accent{stroke-width:1.5}
+.loading-indicator[data-size="inline"] .li-write-frame{stroke-width:3.5;opacity:.85}
+.loading-indicator[data-size="inline"] .li-write-rows{stroke-width:2.5;opacity:.48}
+.loading-indicator[data-size="inline"] .li-write-index{stroke-width:3;opacity:.65}
+.loading-indicator[data-size="inline"] .li-write-caret{stroke-width:3.4}
+.loading-indicator[data-size="inline"] .li-write-tail{stroke-width:3.6}
+.loading-indicator[data-size="inline"] .li-focus-lens{stroke-width:3.5}
+.loading-indicator[data-size="inline"] .li-focus-axis{stroke-width:2.6;opacity:.4}
+.loading-indicator[data-size="inline"] .li-focus-beam{stroke-width:4}
+.loading-indicator[data-size="inline"] .li-packet-rail{stroke-width:2.8;opacity:.4}
+.loading-indicator[data-size="inline"] .li-packet-gate{stroke-width:3.5;opacity:.8}
+.loading-indicator[data-size="inline"] .li-packet-accent{stroke-width:1.2}
+.loading-indicator[data-size="inline"] .li-merge-track{stroke-width:3.2;opacity:.5}
+.loading-indicator[data-size="inline"] .li-merge-stops{stroke-width:3.2;opacity:.75}
+.loading-indicator[data-size="inline"] .li-merge-node{stroke-width:3}
+.loading-indicator[data-size="inline"] .li-merge-middle{stroke-width:1.5}
+.loading-indicator[data-size="inline"] .li-sync-track{stroke-width:2.8;opacity:.4}
+.loading-indicator[data-size="inline"] .li-sync-link{stroke-width:2.5;opacity:.5}
+.loading-indicator[data-size="inline"] .li-sync-record{stroke-width:3.2}
+.loading-indicator[data-size="inline"] .li-sync-signal{stroke-width:4}
+.loading-indicator[data-size="inline"] .li-queue-rail{stroke-width:2.8;opacity:.4}
+.loading-indicator[data-size="inline"] .li-queue-stops{stroke-width:3.2;opacity:.6}
+.loading-indicator[data-size="inline"] .li-queue-paper{stroke-width:3.3}
+.loading-indicator[data-size="inline"] .li-queue-rule{stroke-width:2.2;opacity:.7}
+.loading-indicator[data-size="inline"] .li-ping-link{stroke-width:2.5;opacity:.4}
+.loading-indicator[data-size="inline"] .li-ping-target{stroke-width:3.5}
+.loading-indicator[data-size="inline"] .li-ping-wave{stroke-width:2.2}
+.loading-indicator[data-size="inline"] .li-calc-grid{stroke-width:2.5;opacity:.35}
+.loading-indicator[data-size="inline"] .li-calc-axis{stroke-width:3.5}
+.loading-indicator[data-size="inline"] .li-calc-row{stroke-width:3.2;opacity:.7}
+.loading-indicator[data-size="inline"] .li-calc-intersection{stroke-width:1.3}
+.loading-indicator[data-size="inline"] .li-long-track{stroke-width:3;opacity:.4}
+.loading-indicator[data-size="inline"] .li-long-stops{stroke-width:3.2;opacity:.6}
+.loading-indicator[data-size="inline"] .li-long-tail{stroke-width:3.2;opacity:.6}
+.loading-indicator[data-size="inline"] .li-long-head{stroke-width:4}
+@media(forced-colors:active){.loading-indicator{--li-ink:CanvasText;--li-muted:CanvasText;--li-paper:Canvas;--li-accent:Highlight;--li-signal:Highlight}}

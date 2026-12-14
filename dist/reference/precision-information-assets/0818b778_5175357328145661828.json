@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/0818b778_5175357328145661828.png",
+  "spriteObject": 5175357328145661828,
+  "spriteName": "common_item_owner_img",
+  "cab": "CAB-0818b778ecd36a9fa2345b9a03fb333b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a39b5df6577e9b118bc9ff41.ab",
+      "bundleSha256": "ee6ffdb3e1fc38249e20dc54b1b569a4cd439249534e2dfd2efbe067cbc35739",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/equip/common_item_owner_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 88.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 82.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7090716169733193852
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    82,
+    88
+  ],
+  "pngSha256": "50d22acba16526979c8180e2674e46b8fa41f6629cf523f3d7084f549a095c82"
+}

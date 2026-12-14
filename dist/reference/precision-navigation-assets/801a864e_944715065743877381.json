@@ -1,0 +1,62 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/801a864e_944715065743877381.png",
+  "spriteObject": 944715065743877381,
+  "spriteName": "achv_type_adventure",
+  "cab": "CAB-801a864ee0e17b66c182c62530000f1b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c0f32ab949eebf714c9aa795.ab",
+      "bundleSha256": "1437bf2a745df89985a825e59214e5fd4eb7f5e933d93af59dc4629b9860b053",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_adventure.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_battle.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_event.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_growth.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_hide.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_quest.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_social.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 29.923879623413086,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6307670203026332411
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "aa2de3c4e97e92c4d6e5b2194cab245849594618cea3d1461f3195f490383d69"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/d5f27401_-5194184151075671944.png",
+  "spriteObject": -5194184151075671944,
+  "spriteName": "icon_dungeon_time",
+  "cab": "CAB-d5f2740198a912dfb931ec26f6728cdb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/57a5f809e5f3c85cea00eb5c.ab",
+      "bundleSha256": "ebc0e9f21ed574a14f702aaace64559f6f14695ead08d405798cb604b239f349",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/racingdungeonentry/icon_dungeon_time.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4693102086578024568
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "56ebc59b8150ebd0f2e8d422d74e8c6eb0de5c264d8ccc9d4335e3bb2f7cd706"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/cc9ec3ae_4871120500680642564.png",
+  "spriteObject": 4871120500680642564,
+  "spriteName": "deacl_arrow",
+  "cab": "CAB-cc9ec3aee8504be4d2ec895ee3e861a9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e1dc0f70cddac2c7e80521b3.ab",
+      "bundleSha256": "b95f7c70c464892a604bb26b734e3c4fa4ea4d2cf4accf41af0065cd14c93e24",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/deacl_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 13.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 13.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6419872967764520956
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    14,
+    13
+  ],
+  "pngSha256": "eba5e5214458b153e2fcf31cfed9045b3a1e419bb770f663b42a82158bbe0f9d"
+}

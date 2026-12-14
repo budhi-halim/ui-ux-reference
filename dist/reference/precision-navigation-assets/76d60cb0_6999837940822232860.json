@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/76d60cb0_6999837940822232860.png",
+  "spriteObject": 6999837940822232860,
+  "spriteName": "icon_talent_line01",
+  "cab": "CAB-76d60cb0391723ab6faaff293e51a23a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2cc0bc4258448009071276bc.ab",
+      "bundleSha256": "635f786cd7a105bdcea36151c28a92ba1779647fc94698f29e1abe334185b3ea",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_talent_line01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 6.0,
+    "height": 76.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0,
+    "w": 1.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 6.0,
+    "height": 76.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2926005759465279260
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    6,
+    76
+  ],
+  "pngSha256": "8663f6de955ab9769a8864caa468119c565e7ba62bfbadf411882f7e878aca5a"
+}

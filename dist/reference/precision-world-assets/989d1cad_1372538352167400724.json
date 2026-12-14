@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/989d1cad_1372538352167400724.png",
+  "spriteObject": 1372538352167400724,
+  "spriteName": "icon_common_warn",
+  "cab": "CAB-989d1cad3bea7ad24504a988eaab3301",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/20f8f5a42abdeac77146fdc5.ab",
+      "bundleSha256": "c9e4f341673fa31834ac192b47316f69da5e581abadcbc2ad15028d0bd77ad06",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/icon_common_warn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 3.076120376586914,
+    "width": 37.97324752807617,
+    "height": 33.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 2.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6841486316473764588
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "1ace5e5f6001e6b1cc16ea72e1c61b779d230fca5c933ba72124259e8c331803"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/12e58bd5_-4315978708701726900.png",
+  "spriteObject": -4315978708701726900,
+  "spriteName": "icon_equipmentlocked",
+  "cab": "CAB-12e58bd5e15fe81acf57d89ff2abe516",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f12104c493af2dcbdb2c3a08.ab",
+      "bundleSha256": "518d33f9ac9130a1cccfbc586f610c4d6dd6cf5ba18760c0e7e13eaffff5f1be",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_equipmentlocked.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7196574971848570700
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    44
+  ],
+  "pngSha256": "dcfd2655b46d5f2f7aa00c763ea1adb11fd42c4080a4f2462be2847c4c83749e"
+}

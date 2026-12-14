@@ -1,0 +1,11 @@
+{
+  "cab": "CAB-c72804665b2852350db3ebb47ddcfb93",
+  "textureObject": "6301796091359327236",
+  "textureName": "login_deco_line01",
+  "dimensions": [
+    908,
+    40
+  ],
+  "bundle": "Data/Bundles/Windows/initial/9ad1341f002a256ae7ec05cf.ab",
+  "bundleSHA256": "fb4dbffe0684523fa9d7e1049d5e6611dd2957f417d14fda0d63febf6c97cff8"
+}

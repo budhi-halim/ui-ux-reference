@@ -1,0 +1,556 @@
+[
+  {
+    "name": "Highlighted",
+    "file": "endfield-file-study/ui_assets_pass3/unity_decode/numberselector_controller/-1674897494113525370_actual_AnimationClip.json",
+    "muscle_stop_time": 0.0833333358168602,
+    "frames": [
+      {
+        "time": 0.0,
+        "keys": [
+          {
+            "path": "<root>",
+            "attribute": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "<root>",
+            "attribute": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "<root>",
+            "attribute": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.r",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.g",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.b",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.r",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.g",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.b",
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "time": 0.0833333358168602,
+        "keys": [
+          {
+            "path": "<root>",
+            "attribute": "m_Color.r",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "<root>",
+            "attribute": "m_Color.g",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "<root>",
+            "attribute": "m_Color.b",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Icon",
+            "attribute": "m_Color.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.r",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.g",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "Text",
+            "attribute": "m_fontColor.b",
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.r",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.g",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "BG",
+            "attribute": "m_Color.b",
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          }
+        ]
+      }
+    ],
+    "constants": [
+      {
+        "path": "BG",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      }
+    ]
+  },
+  {
+    "name": "Normal",
+    "file": "endfield-file-study/ui_assets_pass3/unity_decode/numberselector_controller/5298068198081290630_actual_AnimationClip.json",
+    "muscle_stop_time": 0.03333333507180214,
+    "frames": [],
+    "constants": [
+      {
+        "path": "<root>",
+        "attribute": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.b",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.b",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      }
+    ]
+  },
+  {
+    "name": "Pressed",
+    "file": "endfield-file-study/ui_assets_pass3/unity_decode/numberselector_controller/-6514235436972383866_actual_AnimationClip.json",
+    "muscle_stop_time": 0.03333333507180214,
+    "frames": [],
+    "constants": [
+      {
+        "path": "<root>",
+        "attribute": "m_Color.r",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.g",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.b",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.b",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.b",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.r",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.g",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.b",
+        "value": 0.47843137383461
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.a",
+        "value": 1.0
+      }
+    ]
+  },
+  {
+    "name": "Disabled",
+    "file": "endfield-file-study/ui_assets_pass3/unity_decode/numberselector_controller/-2262049886424407674_actual_AnimationClip.json",
+    "muscle_stop_time": 0.03333333507180214,
+    "frames": [],
+    "constants": [
+      {
+        "path": "<root>",
+        "attribute": "m_Color.r",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.g",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.b",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.r",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.g",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.b",
+        "value": 0.6470588445663452
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.r",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.g",
+        "value": 1.0
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.b",
+        "value": 1.0
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.r",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.g",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Text",
+        "attribute": "m_fontColor.b",
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "Icon",
+        "attribute": "m_Color.a",
+        "value": 0.20000000298023224
+      },
+      {
+        "path": "BG",
+        "attribute": "m_Color.a",
+        "value": 0.30000001192092896
+      },
+      {
+        "path": "<root>",
+        "attribute": "m_Color.a",
+        "value": 0.30000001192092896
+      }
+    ]
+  },
+  {
+    "name": "Selected",
+    "file": "endfield-file-study/ui_assets_pass3/unity_decode/numberselector_controller/-4449760055305182842_actual_AnimationClip.json",
+    "muscle_stop_time": 1.0,
+    "frames": [],
+    "constants": []
+  }
+]

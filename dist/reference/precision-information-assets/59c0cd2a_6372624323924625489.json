@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/59c0cd2a_6372624323924625489.png",
+  "spriteObject": 6372624323924625489,
+  "spriteName": "deco_hub_point",
+  "cab": "CAB-59c0cd2a29fbbed3b19277744d629e46",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9f37e76cbe9f42268bbf90c1.ab",
+      "bundleSha256": "b723fcfabecd9fe08abd9a9047969c50429e1907ff5921eb3bccee9593e27a47",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_hub_point.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2856361660814035025
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    12,
+    12
+  ],
+  "pngSha256": "57f2f82696cbc06ffab5f73a91429b99dbd3ae36a590fc10f8b76f790032f035"
+}

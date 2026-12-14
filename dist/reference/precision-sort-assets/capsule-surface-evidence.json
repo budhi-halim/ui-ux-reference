@@ -1,0 +1,118 @@
+{
+  "revision": 12,
+  "sourceCaps": {
+    "left": {
+      "source": "dist/reference/precision-sort-assets/btn_leftdrop_bg.png",
+      "sourceSha256": "3aba2b6aa7c2a1f88fb70fa085fd354af30c495349f722966ddb6c64a92f90a0",
+      "canvas": [
+        34,
+        63
+      ],
+      "straightOpaqueWhiteRows": [
+        5,
+        6,
+        57,
+        58
+      ],
+      "shadow": "dist/reference/precision-sort-assets/capsule-left-shadow.png",
+      "shadowSha256": "97df94a9b2e9d7f646b1a1d9cdcd3ce398684099ed782b2da21b143d95366cdc",
+      "unoccludedShadowAlphaMaxError": 0
+    },
+    "right": {
+      "source": "dist/reference/precision-sort-assets/btn_rightdrop_bg.png",
+      "sourceSha256": "6d424ee1cdd5fc2d77b878b9881a2cb3270e78db44b56b9373cb4f02d7e1f666",
+      "canvas": [
+        34,
+        63
+      ],
+      "straightOpaqueWhiteRows": [
+        5,
+        6,
+        57,
+        58
+      ],
+      "shadow": "dist/reference/precision-sort-assets/capsule-right-shadow.png",
+      "shadowSha256": "00c0f2e3cceb4c4e2cdd4685c3c7e836820e30c1345200eb6e565be5f2c5858b",
+      "unoccludedShadowAlphaMaxError": 0
+    }
+  },
+  "sourceRule": {
+    "materialPathId": "0",
+    "imageType": "Sliced",
+    "height": 63,
+    "leftSlice": [
+      0,
+      1,
+      0,
+      31
+    ],
+    "rightSlice": [
+      0,
+      31,
+      0,
+      1
+    ],
+    "pixelsPerUnitMultiplier": 1,
+    "blurParameter": null
+  },
+  "surface": {
+    "method": "Analytic circular ends constrained by original fully opaque straight-edge runs; white two-pixel keyline; no traced pixel stair steps.",
+    "top": 5,
+    "bottomExclusive": 59,
+    "circleRadius": 27.0,
+    "centerY": 32.0,
+    "leftCenterX": 32.0,
+    "ringThickness": 2,
+    "qualification": "Reconstructed source-pixel geometry; these are not claimed to be recovered vector-authoring parameters."
+  },
+  "shadow": {
+    "method": "Separate original grayscale RGBA black-shadow coverage S=(A-C*A)/(1-C*A); retain every unoccluded black alpha sample; omit hidden opaque-interior samples.",
+    "gaussianFilter": false,
+    "cssBoxShadow": false,
+    "qualification": "Authored soft shadow remains raster coverage; only the solid surface/contour is SVG. No image is embedded inside the SVG."
+  },
+  "erpFullCapsule": {
+    "canvas": [
+      100,
+      63
+    ],
+    "caps": [
+      34,
+      34
+    ],
+    "centerStripWidth": 32,
+    "method": "Join the two native caps and repeat the source straight-edge column; slice all layers identically."
+  },
+  "quality": {
+    "left": {
+      "premultipliedRgbaRmse": 0.008325,
+      "historicalGaussianRmse": 0.03167,
+      "straightOpaqueEdgeAlpha": 1,
+      "comparison": "librsvg at34x63; premultiplied sRGB RGBA. Full new surface over source shadow compared with original PNG and previous fitted full SVG."
+    },
+    "right": {
+      "premultipliedRgbaRmse": 0.008571,
+      "historicalGaussianRmse": 0.030733,
+      "straightOpaqueEdgeAlpha": 1,
+      "comparison": "librsvg at34x63; premultiplied sRGB RGBA. Full new surface over source shadow compared with original PNG and previous fitted full SVG."
+    }
+  },
+  "oldFit": {
+    "top": 5.247,
+    "bottom": 58.644,
+    "gaussianSigma": 2.25,
+    "firstStraightSurfaceRowAlpha": "Approximately 0.77 at y=5; source row is fully opaque."
+  },
+  "activeOwners": [
+    "precision-sort.js: shared ShopPanel/EquipTechPanel sort owner, original and adapted tabs",
+    "adapted-selects.css: native-style standalone/context selects"
+  ],
+  "outputs": {
+    "dist/reference/precision-sort-assets/capsule-left-shadow.png": "97df94a9b2e9d7f646b1a1d9cdcd3ce398684099ed782b2da21b143d95366cdc",
+    "dist/reference/precision-sort-assets/capsule-right-shadow.png": "00c0f2e3cceb4c4e2cdd4685c3c7e836820e30c1345200eb6e565be5f2c5858b",
+    "dist/reference/vector-assets/primitives/demo-sort-left-flat.svg": "d75eca0880c848afa6af2d8ca4892f426b9143041abbb770d1137a20d6433d53",
+    "dist/reference/vector-assets/primitives/demo-sort-right-flat.svg": "74aaf75e8ce341a0e9c7878fa84bbb9a2681927c4bdce75a84831cbc0a5c6e78",
+    "dist/reference/vector-assets/primitives/demo-select-capsule.svg": "0577f6b8cf35832479641ccf2c4b799167dfe20a34bf0cf0b21fbe9b279325fa",
+    "dist/reference/precision-sort-assets/capsule-complete-shadow.png": "96fbb114c11d494b1b102eedc9a1e216d8112c55b1786122a9407f8de812ab02"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/96bd7a99_4638324044124518951.png",
+  "spriteObject": 4638324044124518951,
+  "spriteName": "icon_common_playstation_triangle_press",
+  "cab": "CAB-96bd7a998f102fba846f03f62fb94265",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+      "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4608616046885796391
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "211f78a261725372759c4302d6e01789abd5e645dc7b8661df1f46ba8a3488a0"
+}

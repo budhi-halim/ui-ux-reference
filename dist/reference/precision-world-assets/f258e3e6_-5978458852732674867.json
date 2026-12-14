@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/f258e3e6_-5978458852732674867.png",
+  "spriteObject": -5978458852732674867,
+  "spriteName": "bg_common_shadow_01",
+  "cab": "CAB-f258e3e60ae9f19beffe0cb649fe2df9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f211ae1c95b0394f7228518c.ab",
+      "bundleSha256": "27847f7a98b73116969e08b70cad33c12a49613e78ff51b6c9bd06dd47c5bac4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.0,
+    "height": 42.0
+  },
+  "border": {
+    "x": 20.0,
+    "y": 21.0,
+    "z": 18.0,
+    "w": 17.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.97324752807617,
+    "height": 40.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6384747408493617971
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    42,
+    42
+  ],
+  "pngSha256": "2a973a0dad36c4711cdbbc67c1e157c06b82cacedf77c1e9869036bfe7ccbf02"
+}

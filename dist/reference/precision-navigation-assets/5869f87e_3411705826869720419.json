@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/5869f87e_3411705826869720419.png",
+  "spriteObject": 3411705826869720419,
+  "spriteName": "bg_common_shadow_r8_p14",
+  "cab": "CAB-5869f87e772756d51cdc037d68cfdf9d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c351b016b9e824d0af6c1a80.ab",
+      "bundleSha256": "0b83df8ddf7f6dcb7294b8f5e1756c9d914c16224dd367e9cb84867cc78159d1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r8_p14.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 77.0
+  },
+  "border": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 30.0,
+    "w": 30.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 6.076120376586914,
+    "y": 1.0,
+    "width": 69.84776306152344,
+    "height": 67.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 5.076120376586914,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8859983865161960093
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    77
+  ],
+  "pngSha256": "9533cacb14d9b7182771ace96a91058e6e87d79ae5424e21c091303827ed498f"
+}

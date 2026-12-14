@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/b936ddb9_-8620040828212219275.png",
+  "spriteObject": -8620040828212219275,
+  "spriteName": "icon_settlement_23_p2",
+  "cab": "CAB-b936ddb98dd284e70546e6bcb6dc989f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e0cbdcfdfa5013bdca888c45.ab",
+      "bundleSha256": "975059fd79dcdadb95fdc021ef3d11028f950818cf5c04a9d40a70b42453b5de",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/icon_settlement_23_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 72.0,
+    "height": 88.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 11.026750564575195,
+    "y": 9.076120376586914,
+    "width": 61.97325134277344,
+    "height": 79.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 10.026750564575195,
+    "y": 8.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5237813687083601291
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    72,
+    88
+  ],
+  "pngSha256": "deac8d172acf75d88271e71a20a39aaac16e755f6709f0eb851476a0d50e2c9e"
+}

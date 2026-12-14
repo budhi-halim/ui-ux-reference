@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-8927718692763910907.png",
+  "spriteObject": 8927718692763910907,
+  "spriteName": "bg_commonbg_6",
+  "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+      "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 34.0,
+    "y": 34.0,
+    "z": 34.0,
+    "w": 4.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8733762022563986693
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    70,
+    40
+  ],
+  "pngSha256": "f0c2c6f4afb4531867c83382ac33101095d0e8c467cf12ee76fe1e399231e6f1"
+}

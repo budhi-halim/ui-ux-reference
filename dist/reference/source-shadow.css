@@ -1,0 +1,9 @@
+/* CommonBtn/DecoShadow is a black, soft RGBA sprite multiplied by a white tint.
+   Masking its alpha with white inverted its meaning and flattened vector contours
+   removed the authored softness. Retain all source alpha levels and9-slice caps.
+   Source: precision-foundations-evidence.json, sprite6510046744264207605,
+   116×96 with left/right56, original max alpha108/255. No inferred CSS blur. */
+.ef-action-shadow.ef-sprite-btn-common-bg-shadow{background:#000;mask-image:url('precision-foundations-assets/btn-common-bg-shadow-left.png'),url('precision-foundations-assets/btn-common-bg-shadow-center.png'),url('precision-foundations-assets/btn-common-bg-shadow-right.png');-webkit-mask-image:url('precision-foundations-assets/btn-common-bg-shadow-left.png'),url('precision-foundations-assets/btn-common-bg-shadow-center.png'),url('precision-foundations-assets/btn-common-bg-shadow-right.png')}
+html[data-shadow="off"] :is(.ef-action-shadow,.ps-menu-shadow,[data-shadow-layer]){visibility:hidden}
+html[data-shadow="off"] :is(.a-dialog,.ps-content){box-shadow:none}
+@media(forced-colors:active){.ef-action-shadow{visibility:hidden}}

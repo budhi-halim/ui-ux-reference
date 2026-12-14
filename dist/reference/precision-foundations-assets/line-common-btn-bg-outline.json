@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/line-common-btn-bg-outline.png",
+  "spriteObject": "-4134797981448096374",
+  "spriteName": "line_common_btn_bg_outline",
+  "cab": "CAB-694670579e9116d621bd923b86bf4c67",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f7156a5ee2dd990f1f5a42f4.ab",
+      "bundleSha256": "42888c9c8adc5f7c344554707d38e1e5ce47bb4d4b98fcc5bf1a14cb4a935bbf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_btn_bg_outline.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 100.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 48.0,
+    "y": 0.0,
+    "z": 48.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 98.92388153076172,
+    "height": 79.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-3488478485040482934"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    100,
+    80
+  ],
+  "pngSha256": "850bb1b0883e1df3f15f5cd730e9e28bd96e8ae4d0d06643eb8576b18693055e",
+  "slices": [
+    {
+      "role": "left",
+      "file": "line-common-btn-bg-outline-left.png",
+      "originalPixelRect": [
+        0,
+        0,
+        48,
+        80
+      ]
+    },
+    {
+      "role": "center",
+      "file": "line-common-btn-bg-outline-center.png",
+      "originalPixelRect": [
+        48,
+        0,
+        52,
+        80
+      ]
+    },
+    {
+      "role": "right",
+      "file": "line-common-btn-bg-outline-right.png",
+      "originalPixelRect": [
+        52,
+        0,
+        100,
+        80
+      ]
+    }
+  ]
+}

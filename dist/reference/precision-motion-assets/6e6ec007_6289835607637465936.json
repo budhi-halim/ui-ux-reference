@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/6e6ec007_6289835607637465936.png",
+  "spriteObject": 6289835607637465936,
+  "spriteName": "bg_combo_skill_circle",
+  "cab": "CAB-6e6ec0074250c864d5e859ba2210fa03",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b5dc2dea7324dc279e039597.ab",
+      "bundleSha256": "f0ec67438cd5317948034688626a3596ccb0b7602c33a2fe1f5408fdc5ea283d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battle/battleactionpanel/bg_combo_skill_circle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 116.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 115.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -636713142446220464
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    116,
+    116
+  ],
+  "pngSha256": "f988fe59c4d74185c7d80bea233d461a131b8a34a476641a0b9fa089b1f0fb2b"
+}

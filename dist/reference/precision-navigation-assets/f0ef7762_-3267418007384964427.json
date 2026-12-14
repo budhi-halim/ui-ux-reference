@@ -1,0 +1,76 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f0ef7762_-3267418007384964427.png",
+  "spriteObject": -3267418007384964427,
+  "spriteName": "icon_skilltype_01",
+  "cab": "CAB-f0ef7762ed484c9b6237f8a75b362815",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fdb1a9be841200577cda3cc4.ab",
+      "bundleSha256": "915b8451fdd6f6958bbf3dc41609f33df092e0a06308d8e63854f48f3af1204d",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_grey02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_yellow02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_agile_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_knowledge_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_06.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_07.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_locked.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_power_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_power_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_will_big.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 62.0,
+    "height": 62.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 61.92387771606445,
+    "height": 62.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 534905444595450549
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    62,
+    62
+  ],
+  "pngSha256": "2af58ed2e60fc59dabeb50a9d93bf3ef8837063c62cf0a75270c4d09176c557f"
+}

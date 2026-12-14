@@ -1,0 +1,97 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/0194b1a0_-4513300850843864651.png",
+  "spriteObject": -4513300850843864651,
+  "spriteName": "icon_suit_atkup",
+  "cab": "CAB-0194b1a034d86f7b899f78ea424a43a8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/185c6a4e05cf0b0f2d981e9f.ab",
+      "bundleSha256": "af77ea3c2e5e5203736ddcea6e8f845683554914ceb10e4ab0cc6bb336476908",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_parts_tundra01_t0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_parts_tundra01_t1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_parts_tundra01_t2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_parts_tundra01_t3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_parts_wuling01_t4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_agi01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_atk01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_str01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_stragi01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_usp01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_will01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_wisd01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_tundra_suit_wisdwill01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_atb01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_atk02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_attri01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_burst01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_criti01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_fire_natr01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_heal01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_phy01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_poise01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_pulse_cryst01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_pack_wuling_suit_usp02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_agi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_atb_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_atkup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_attri_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_criti_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_critmulti.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_crystup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_defup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_fire_natr_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_fireup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_heal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_hpup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_knockdownup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_penup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_phy_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_poise_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_pulse_cryst_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_pulseup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_receivehealup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_str_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_will_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobig/icon_suit_wisd_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 145.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 145.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1081267723159646645
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    254,
+    145
+  ],
+  "pngSha256": "5056df5f13a72ba78fb7826fecbe570e3219930e95a10b87d1895a4cc453520e"
+}

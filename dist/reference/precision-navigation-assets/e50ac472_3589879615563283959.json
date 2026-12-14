@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e50ac472_3589879615563283959.png",
+  "spriteObject": 3589879615563283959,
+  "spriteName": "btn_common_return",
+  "cab": "CAB-e50ac47292945702adcc9e5ab6bb2d60",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/10db16dd23b58b65b2383465.ab",
+      "bundleSha256": "147e5a0cf43265c7d46efd2289d02b81d26ecd5f857631d97ad916de62728972",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_return.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 78.0,
+    "height": 78.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.0129125118255615,
+    "y": 3.0267510414123535,
+    "width": 72.97418212890625,
+    "height": 71.94650268554688
+  },
+  "textureRectOffset": {
+    "x": 1.0129125118255615,
+    "y": 2.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4787324101183488521
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    78,
+    78
+  ],
+  "pngSha256": "dce2547d466327d20b6fe80ad5e62c2b0378d99ac6f3b5a0405c681a16c5508c"
+}

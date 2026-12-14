@@ -1,0 +1,225 @@
+{
+  "gradient": {
+    "frame": "reward-choice-076.5.png",
+    "baselineRGB": [
+      237.0,
+      235.0,
+      236.0
+    ],
+    "samples": [
+      {
+        "position": 0.0009881422924901185,
+        "maskAlpha": 0.025324415875221145,
+        "sampleRGB": [
+          236.0,
+          236.0,
+          233.0
+        ]
+      },
+      {
+        "position": 0.06324110671936758,
+        "maskAlpha": 0.0,
+        "sampleRGB": [
+          237.0,
+          235.0,
+          236.0
+        ]
+      },
+      {
+        "position": 0.12549407114624506,
+        "maskAlpha": 0.025324415875221145,
+        "sampleRGB": [
+          237.0,
+          235.0,
+          233.0
+        ]
+      },
+      {
+        "position": 0.18774703557312253,
+        "maskAlpha": 0.04220735979203524,
+        "sampleRGB": [
+          237.0,
+          235.0,
+          231.0
+        ]
+      },
+      {
+        "position": 0.25,
+        "maskAlpha": 0.07597324762566343,
+        "sampleRGB": [
+          237.0,
+          236.0,
+          227.0
+        ]
+      },
+      {
+        "position": 0.31225296442687744,
+        "maskAlpha": 0.11818060741769867,
+        "sampleRGB": [
+          238.0,
+          235.0,
+          222.0
+        ]
+      },
+      {
+        "position": 0.37450592885375494,
+        "maskAlpha": 0.16038796720973392,
+        "sampleRGB": [
+          237.0,
+          235.0,
+          217.0
+        ]
+      },
+      {
+        "position": 0.4367588932806324,
+        "maskAlpha": 0.20259532700176916,
+        "sampleRGB": [
+          238.0,
+          237.0,
+          212.0
+        ]
+      },
+      {
+        "position": 0.4990118577075099,
+        "maskAlpha": 0.25324415875221146,
+        "sampleRGB": [
+          239.0,
+          237.0,
+          206.0
+        ]
+      },
+      {
+        "position": 0.5612648221343873,
+        "maskAlpha": 0.3292174063778749,
+        "sampleRGB": [
+          240.0,
+          237.0,
+          197.0
+        ]
+      },
+      {
+        "position": 0.6235177865612648,
+        "maskAlpha": 0.39674918204513127,
+        "sampleRGB": [
+          240.0,
+          238.0,
+          189.0
+        ]
+      },
+      {
+        "position": 0.6857707509881423,
+        "maskAlpha": 0.46428095771238764,
+        "sampleRGB": [
+          241.0,
+          239.0,
+          181.0
+        ]
+      },
+      {
+        "position": 0.7480237154150198,
+        "maskAlpha": 0.5655786212132722,
+        "sampleRGB": [
+          239.0,
+          239.0,
+          169.0
+        ]
+      },
+      {
+        "position": 0.8102766798418972,
+        "maskAlpha": 0.7344080603814132,
+        "sampleRGB": [
+          227.0,
+          225.5,
+          149.0
+        ]
+      },
+      {
+        "position": 0.8725296442687747,
+        "maskAlpha": 0.8399264598615013,
+        "sampleRGB": [
+          228.0,
+          226.0,
+          136.5
+        ]
+      },
+      {
+        "position": 0.9347826086956522,
+        "maskAlpha": 0.8610301397575189,
+        "sampleRGB": [
+          243.0,
+          242.0,
+          134.0
+        ]
+      },
+      {
+        "position": 0.9970355731225297,
+        "maskAlpha": 0.9623278032584035,
+        "sampleRGB": [
+          245.0,
+          243.0,
+          122.0
+        ]
+      }
+    ]
+  },
+  "walletMasks": [
+    {
+      "file": "permit-wallet-video-mask.png",
+      "frame": "/workspace/scratch/5feebae4c366/precision_transfer/reward-choice-076.5.png",
+      "box": [
+        1716,
+        19,
+        1774,
+        77
+      ],
+      "nativeCellRect": {
+        "width": 60,
+        "height": 60
+      },
+      "extraction": "Brightness above measured wallet background, subtract one edge-noise standard deviation, normalize98th-percentile foreground. Original58pxcrop retained for60-unit source rect.",
+      "backgroundRGB": [
+        105.0,
+        85.0,
+        92.0
+      ],
+      "edgeNoise": 12.323756790075317,
+      "foregroundLevel": 170.0,
+      "status": "recording-estimated mask; exact WalletIcon bundle protected0x80"
+    },
+    {
+      "file": "sanity-wallet-video-mask.png",
+      "frame": "/workspace/scratch/5feebae4c366/precision_transfer/reward-choice-076.5.png",
+      "box": [
+        1998,
+        19,
+        2056,
+        77
+      ],
+      "nativeCellRect": {
+        "width": 60,
+        "height": 60
+      },
+      "extraction": "Brightness above measured wallet background, subtract one edge-noise standard deviation, normalize98th-percentile foreground. Original58pxcrop retained for60-unit source rect.",
+      "backgroundRGB": [
+        64.0,
+        72.0,
+        79.0
+      ],
+      "edgeNoise": 4.747705419244031,
+      "foregroundLevel": 191.0,
+      "status": "recording-estimated mask; exact WalletIcon bundle protected0x80"
+    }
+  ],
+  "inlineSanity": {
+    "box": [
+      984,
+      625,
+      1023,
+      659
+    ],
+    "widthNative": 40.625,
+    "heightNative": 35.41666666666667,
+    "baselineBelowNative": 6.25,
+    "status": "Estimated from video after exact inline TMP spriteasset/localization unavailable."
+  }
+}

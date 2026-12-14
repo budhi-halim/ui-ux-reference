@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/10923cd8_4689469983117646403.png",
+  "spriteObject": 4689469983117646403,
+  "spriteName": "toast_mail_bg",
+  "cab": "CAB-10923cd8e551a7222989bcc4329450c5",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/12d3faad08a980785dc99886.ab",
+      "bundleSha256": "52cf452113495ca6a8ec6c6f02a057b54bb757e6f191a4d604f768592d9d2161",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/toast_mail_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 18.0
+  },
+  "border": {
+    "x": 8.0,
+    "y": 6.0,
+    "z": 8.0,
+    "w": 6.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 18.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3552752034491688381
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    18
+  ],
+  "pngSha256": "dc974085618b4adda6d154e773645de035d71d0e8fce3c7a9f8f780880238523"
+}

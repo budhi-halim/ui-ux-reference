@@ -1,0 +1,15 @@
+/* Browser evidence reader; these are utility-page styles, not native game UI. */
+:root{color-scheme:light;font-family:system-ui,sans-serif;color:#262723;background:#efeee8;font-synthesis:none}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0}header,main{width:min(100% - 2rem,78rem);margin-inline:auto}
+header{display:flex;justify-content:space-between;gap:1rem;padding-block:1.25rem;border-bottom:1px solid #c7c8bf}
+a{color:inherit;text-underline-offset:.2em}main{padding-block:2rem 3rem}
+.eyebrow{font-size:.75rem;letter-spacing:.1em}h1{font-size:1.75rem;font-weight:600;margin:.5rem 0;overflow-wrap:anywhere}
+#source-identity{font-size:.875rem;overflow-wrap:anywhere;color:#56594f}#source-status{line-height:1.5}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.5rem 1rem;font-size:.875rem;line-height:1.5}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+.source-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin-block:1.5rem}
+#source-download,button{font:inherit;color:inherit;background:#fff;border:1px solid #8f9285;padding:.7rem 1rem;text-decoration:none;cursor:pointer}
+h2{font-size:1.125rem;font-weight:600}#source-preview-note{font-size:.875rem;line-height:1.5}
+pre{max-height:70vh;overflow:auto;margin:0;padding:1rem;background:#fafaf7;border:1px solid #c7c8bf;font: .8125rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4;white-space:pre}
+#source-reader[data-state=error] #source-status{color:#8c3d2b}
+@media(max-width:40rem){header{font-size:.875rem}main{padding-block:1.5rem}h1{font-size:1.5rem}dl{grid-template-columns:1fr;gap:.25rem}dd+dt{margin-top:.5rem}.source-actions{align-items:flex-start;flex-direction:column}}

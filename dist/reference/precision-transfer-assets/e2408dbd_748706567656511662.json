@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/e2408dbd_748706567656511662.png",
+  "spriteObject": 748706567656511662,
+  "spriteName": "deco_adventure_texture08",
+  "cab": "CAB-e2408dbd94dcf771b66d0d3521a4dea7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3ff9d67e62d03f7c0feebc57.ab",
+      "bundleSha256": "50bbd052c62013d62100f4aa79e817fd29b2339e091de7ceb0e355291db605d8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_adventure_texture08.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 165.0,
+    "height": 165.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.076120376586914,
+    "y": 1.0,
+    "width": 163.9238739013672,
+    "height": 165.0
+  },
+  "textureRectOffset": {
+    "x": 1.076120376586914,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8138283170553469102
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    165,
+    165
+  ],
+  "pngSha256": "d3fae2c6618d2018381b3acc3f1b3c1b47677a2fe6825d95e755c1a5cffc5573"
+}

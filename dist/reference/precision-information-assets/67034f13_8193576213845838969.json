@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/67034f13_8193576213845838969.png",
+  "spriteObject": 8193576213845838969,
+  "spriteName": "icon_pinupcommon",
+  "cab": "CAB-67034f1325133e82be872ce6f3ae21ca",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5052c90af9dc1464197250bb.ab",
+      "bundleSha256": "83762e988217c62e38d0c6fac9d46c7d6ea1673d374af787674d010dd5ff655d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/icon_pinupcommon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7365038520227794041
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    48
+  ],
+  "pngSha256": "276cc58c416dd0e8bf15dd17442f84fd895c0852d8c17e954a15d3c3ea8095e0"
+}

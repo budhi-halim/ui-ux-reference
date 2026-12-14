@@ -1,0 +1,12 @@
+{
+  "transport": "gzip",
+  "description": "The full unchanged evidence document is available through the verified reader or gzip transport. The portable kit contains the original JSON directly.",
+  "reader": "evidence-reader.html?document=precision-motion-evidence.json",
+  "path": "precision-motion-evidence.json",
+  "encoding": "gzip",
+  "publicPath": "evidence/documents/precision-motion-evidence.json.gz",
+  "bytes": 2149957,
+  "sha256": "28953e8b3427c8e0c5c08eff78ca86501e99366fc607527d0a0992aa7a9ec073",
+  "compressedBytes": 135947,
+  "compressedSha256": "0b8f1bc7029b749c413152f3296920f4f3cc09dcb4561cafefae43d0fe4ea046"
+}

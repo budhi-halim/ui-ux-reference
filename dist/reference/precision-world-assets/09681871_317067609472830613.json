@@ -1,0 +1,69 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/09681871_317067609472830613.png",
+  "spriteObject": 317067609472830613,
+  "spriteName": "icon_mission_diffusion_yellow",
+  "cab": "CAB-096818715ddcd15fb0c2353fbf57fce4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dd97f33317cfd15d5f03072d.ab",
+      "bundleSha256": "5f1808397df44f549a25ef449e3abd5c15615e3d456d1fba4067222cb2f46f90",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_blue_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_green_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_yellow_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_yellow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 76.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 76.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -444779815856960363
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    76
+  ],
+  "pngSha256": "9ba4ff140bd4e925e7e226b4dd6d8704c8ac4b23eb39098794d87d4e57780372"
+}

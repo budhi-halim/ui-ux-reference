@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/13aee4fc_3487929393304876517.png",
+  "spriteObject": 3487929393304876517,
+  "spriteName": "icon_proficient",
+  "cab": "CAB-13aee4fcb17f4f3383ccd31110e6c24e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7ea9feec460d02640ba21680.ab",
+      "bundleSha256": "dcc9ffc12c41e3147c199e4a4248d796f21edcb48920916a6de5e4cbd04e78bb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_proficient.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 39.0,
+    "height": 39.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 39.0,
+    "height": 39.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7673154251477633563
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    39,
+    39
+  ],
+  "pngSha256": "98058061735ecedbe663743416fcec2d0b4bbd83478d2dd56248336660aed00e"
+}

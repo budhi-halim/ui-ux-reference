@@ -1,0 +1,62 @@
+/* Browser preview layout. Toggle artwork/geometry comes from CommonToggle;
+   utility labels, responsive fit and ERP theme roles are explicit adaptations. */
+html[data-theme="dark"]{color-scheme:dark;--paper:oklch(23% .009 80);--panel:oklch(28% .008 80);--ink:oklch(93% .008 80);--muted:oklch(74% .009 80);--rule:oklch(64% .012 80/.5)}
+html[data-theme="light"]{color-scheme:light}
+.preview-settings-host{container-type:inline-size;min-width:0;position:sticky;top:0;z-index:30}
+.preview-settings{position:relative;margin:0;border:1px solid var(--rule);background:var(--panel);color:var(--ink);font-family:'Endfield Sans',sans-serif}
+.ps-quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px 16px;padding:12px 16px 4px}
+.ps-quick-group{display:grid;grid-template-columns:1fr;justify-items:center;align-content:start;gap:8px;min-width:0}
+.ps-quick-label{font-size:14px;line-height:1.2;color:var(--ink)}
+.ps-quick-detail{font-size:12px;line-height:1.2;min-height:1.2em;text-align:center;color:var(--muted)}
+.preview-settings .ps-quick-toggle[data-native-toggle]{--native-unit:1px;color:var(--ink);margin:4px;flex:none}
+.ps-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 16px 10px;min-height:38px}
+.ps-live-output{font-size:12px;color:var(--muted);line-height:1.4}
+.ps-more{min-width:0;flex:none}
+.ps-more>summary{padding:5px 0;list-style:none;cursor:pointer;font-size:14px;border-bottom:1px solid currentColor}
+.ps-more>summary::-webkit-details-marker{display:none}
+.ps-more[open]>summary{color:var(--ink)}
+.ps-content{position:absolute;inset-inline-end:0;top:100%;z-index:60;box-sizing:border-box;width:min(52rem,calc(100vw - 32px));max-width:100%;max-height:70dvh;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:18px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);box-shadow:0 12px 30px #0003}
+.ps-scope,.ps-note{font-size:13px;line-height:1.6;color:var(--muted);margin:0 0 16px}
+.ps-note{margin:16px 0 0}
+.ps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px}
+.ps-grid label{display:grid;gap:6px;font-size:14px;min-width:0}
+.ps-direction-group select,.ps-grid select{font:inherit;padding:9px 34px 9px 11px;min-height:44px;border:1px solid var(--rule);border-bottom:2px solid var(--ink);border-radius:0;color:var(--ink);background:var(--paper);max-width:100%}
+.ps-output{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0;padding:14px;background:var(--paper);border-inline-start:3px solid var(--accent,#fac5ae)}
+.ps-output div{display:grid;gap:4px;min-width:0}
+.ps-output span{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.ps-output strong{font-size:14px;font-weight:400;overflow-wrap:anywhere}
+.ps-output p{grid-column:1/-1;margin:2px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+.ps-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ps-actions button{background:var(--paper);border:1px solid var(--rule);color:var(--ink);font:inherit;font-size:14px;padding:9px 13px;min-height:44px;cursor:pointer}
+.ps-actions button:hover{background:var(--ink);color:var(--paper)}
+.ps-feedback{font-size:13px}
+.preview-settings [hidden]{display:none!important}
+html[data-theme="dark"] :is(.family-browser,.specimen-toolbar,.specimen-contract,.finding-row,.implementation-guide,.implementation-downloads,.finding-notes){background:var(--panel);color:var(--ink)}
+html[data-contrast="high"]{--rule:var(--ink);--muted:var(--ink)}
+html[data-focus="always"] .preview-settings :is(button,select,input,summary):where(:not([data-source-control])):focus{outline:2px solid var(--ink);outline-offset:2px}
+.reference-tabs{flex-wrap:wrap}.reference-tabs button{white-space:nowrap}.reference-tabs button[aria-current]{color:var(--accent-ink)}
+html[data-reference-panel="adapted"],html[data-reference-panel="icons"]{--accent:oklch(87% .085 45);--accent-ink:oklch(27% .035 35)}
+html[data-reference-panel="adapted"][data-accent="pink"],html[data-reference-panel="icons"][data-accent="pink"]{--accent:oklch(85% .09 5)}
+@container(max-width:660px){
+  .ps-quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:12px 12px 2px}
+  .preview-settings .ps-quick-toggle[data-native-toggle]{--native-unit:.8px}
+  .ps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ps-content{max-height:65dvh;padding:14px}
+}
+@container(max-width:660px){
+  .ps-quick{grid-template-columns:1fr}
+  .ps-quick-group{grid-template-columns:minmax(70px,1fr) max-content;gap:0 8px;align-items:center;justify-items:start}
+  .ps-quick-label{font-size:13px}.ps-quick-detail{grid-column:1/-1;min-height:0;font-size:12px;text-align:start}
+  .ps-quick-detail:empty{display:none}.ps-bottom{padding:8px 12px;flex-wrap:wrap}
+  .ps-grid,.ps-output{grid-template-columns:1fr}.ps-output p{grid-column:auto}.ps-actions button{width:100%}
+}
+@media(pointer:coarse){.ps-more>summary{min-height:44px;display:flex;align-items:center}}
+@media(forced-colors:active){.preview-settings,.ps-content,.ps-output,.ps-direction-group select,.ps-grid select{border:1px solid CanvasText}.ps-actions button{border:1px solid ButtonText}}
+
+.ps-quick-group>select{width:100%;max-width:15rem;font-family:var(--ef-font-body);font-size:16px;align-self:center}.ps-quick-group>.ef-select{max-width:15rem;align-self:center;justify-self:stretch;width:100%}
+
+@container(max-width:660px){.ps-quick-group:has(> :is(select,.ef-select)){grid-template-columns:1fr}.ps-quick-group>select,.ps-quick-group>.ef-select{max-width:100%}}
+
+/* Use the established mobile shell breakpoint. A growing comparison toolbar
+   must scroll away with the document instead of covering its live specimen. */
+@media(max-width:720px){.preview-settings-host{position:relative;top:auto}}

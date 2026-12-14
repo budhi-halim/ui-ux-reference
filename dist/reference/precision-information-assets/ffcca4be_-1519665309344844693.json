@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ffcca4be_-1519665309344844693.png",
+  "spriteObject": -1519665309344844693,
+  "spriteName": "bg_roundmask",
+  "cab": "CAB-ffcca4be08be5518c73195d883819ba2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b5a25a04cc321d07311f6c27.ab",
+      "bundleSha256": "df8dae3e1244d79b0169a128c1f8f80d073a13f213fbdd6b02a36e513f209fff",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/level/quickmenu/bg_roundmask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 220.0,
+    "height": 220.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 220.0,
+    "height": 220.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5077359203140383851
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    220,
+    220
+  ],
+  "pngSha256": "4e9bcf48e417fd28b11c878b3140da2805ad7c067dc7ea202e635cce5acdbe36"
+}

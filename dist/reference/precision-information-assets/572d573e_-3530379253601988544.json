@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/572d573e_-3530379253601988544.png",
+  "spriteObject": -3530379253601988544,
+  "spriteName": "icon_btn_lv3_warn",
+  "cab": "CAB-572d573e23a87f16d5ba27787b38f467",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dba2db245df40c43d742e4a7.ab",
+      "bundleSha256": "c02e2d25b8f46c65aa8a7d078fde7b17f370c6eec14ff49ad7e710ca4f83d053",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btniconlv3/icon_btn_lv3_warn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.0267510414123535,
+    "y": 7.0267510414123535,
+    "width": 39.946495056152344,
+    "height": 39.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 6.0267510414123535,
+    "y": 6.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6806378507205873728
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    54,
+    54
+  ],
+  "pngSha256": "134ff77b130086b9c00975613be2aa97ef3cc65990c979682361dead40052eda"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/82ff8181_1740742758469252891.png",
+  "spriteObject": 1740742758469252891,
+  "spriteName": "icon_common_reason",
+  "cab": "CAB-82ff818187f7868606b2e20523691dbb",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ce2d287ffb1b47dc191a14c9.ab",
+      "bundleSha256": "2c97d9bbcbc0f101dd349dca0c99244443b1822732cf3636e9b5053248466379",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/staminapopuppanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 102.0,
+    "height": 102.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 2.0129125118255615,
+    "width": 101.96371459960938,
+    "height": 100.98709106445312
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 1.0129125118255615
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3361347983276488475
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    102,
+    102
+  ],
+  "pngSha256": "d2b9d4a8bcd88a413729921bf31f5deb7dc7c071873969e195f089c3bae9c35c"
+}

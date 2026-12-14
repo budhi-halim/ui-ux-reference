@@ -1,0 +1,126 @@
+/* Comparison chrome only. Each edition keeps its own application source. */
+html.st-version-enabled {
+  --st-version-height: 56px;
+  scroll-padding-top: calc(var(--st-version-height) + 6px);
+}
+
+html.st-version-enabled body {
+  padding-top: var(--st-version-height);
+}
+
+.st-version-switch {
+  --focus-ring-color: #fdcfbb;
+  position: fixed;
+  z-index: 500;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  box-sizing: border-box;
+  height: var(--st-version-height, 56px);
+  padding: 6px max(12px, env(safe-area-inset-right)) 6px max(12px, env(safe-area-inset-left));
+  border-bottom: 1px solid #77817c;
+  color: #f1f3f1;
+  background: #202624;
+  font-family: 'HarmonyOS Sans', Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+}
+
+.st-version-switch__caption {
+  flex: 0 0 auto;
+  color: #d5dbd7;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: .03em;
+}
+
+.st-version-switch__links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.st-version-switch__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid #7b8780;
+  border-radius: 3px;
+  color: #edf1ee;
+  background: #303a34;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 130ms linear, color 130ms linear, border-color 130ms linear;
+}
+
+.st-version-switch__link:hover {
+  color: #fff;
+  border-color: #e1e8e3;
+  background: #414e46;
+}
+
+.st-version-switch__link[aria-current="page"] {
+  color: #242a27;
+  border-color: #fdcfbb;
+  background: #fdcfbb;
+  font-weight: 650;
+}
+
+.st-version-switch__link:focus-visible {
+  outline: 2px solid #fdcfbb;
+  outline-offset: 3px;
+}
+
+/* Mobile rail and topbar remain in document flow; body padding is sufficient. */
+@media (min-width: 761px) {
+  html.st-version-enabled {
+    scroll-padding-top: calc(var(--st-version-height) + 72px);
+  }
+  html.st-version-enabled .rail {
+    top: var(--st-version-height);
+    height: calc(100vh - var(--st-version-height));
+    height: calc(100dvh - var(--st-version-height));
+  }
+  html.st-version-enabled .topbar {
+    top: var(--st-version-height);
+  }
+}
+
+/* Revised receipts are anchored below its toolbar. Approved receipts retain
+   their original bottom-right placement; inline modal receipts are untouched. */
+html.st-version-enabled[data-st-version="revised"] .tm-receipt:not([data-receipt-inline]) {
+  top: max(calc(var(--tm-receipt-top, 82px) + var(--st-version-height)), calc(env(safe-area-inset-top) + var(--st-version-height) + 16px));
+}
+
+@media (max-width: 620px) {
+  .st-version-switch { gap: 0; }
+  .st-version-switch__caption { display: none; }
+  .st-version-switch__link { padding-inline: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st-version-switch__link { transition: none; }
+}
+
+@media (forced-colors: active) {
+  .st-version-switch { color: CanvasText; background: Canvas; border-color: CanvasText; }
+  .st-version-switch__caption { color: CanvasText; }
+  .st-version-switch__link { color: LinkText; background: Canvas; border-color: LinkText; }
+  .st-version-switch__link[aria-current="page"] { color: HighlightText; background: Highlight; border-color: Highlight; }
+  .st-version-switch__link:focus-visible { outline-color: Highlight; }
+}
+
+@media print {
+  .st-version-switch { display: none; }
+  html.st-version-enabled body { padding-top: 0; }
+}

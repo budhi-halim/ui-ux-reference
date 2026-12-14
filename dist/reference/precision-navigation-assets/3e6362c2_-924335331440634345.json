@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/3e6362c2_-924335331440634345.png",
+  "spriteObject": -924335331440634345,
+  "spriteName": "deco_skill_stance_switch",
+  "cab": "CAB-3e6362c2ad2a2a0104df17a0bf27f9fb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92e0915e430ee387c4cec7b5.ab",
+      "bundleSha256": "58ff8175c179417d10c165d3d18c5f648220b83000fd02e359db194bd92992df",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skill_stance_switch.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 998149312718853655
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    12,
+    20
+  ],
+  "pngSha256": "455a302952da23ea39b10903481103a7aa35bde14f75847c6ae114a984060f2a"
+}

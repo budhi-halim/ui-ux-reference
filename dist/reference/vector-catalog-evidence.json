@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "candidates": 9372,
+  "recovered": 6223,
+  "recoveredSprites": 6219,
+  "recoveredTextures": 4,
+  "unavailable": 4411,
+  "related": 144,
+  "precomputed": 4484,
+  "onDemand": 1739,
+  "nativeRuntimeBindings": 337,
+  "totalIdentities": 10780,
+  "supplementalSourceSprites": 1262,
+  "uniqueRecoveredImages": 6028,
+  "erpAdaptations": 2,
+  "originalComparisonTransport": "Existing PNGs reused; new WebP files are verified lossless RGBA, not source-byte-identical PNG files.",
+  "vectorPolicy": "No original authoring SVG was supplied. Native primitives are measured analytic reconstructions; glyphs are measured contours; complex art traces are generated only on explicit inspection.",
+  "inventoryScope": "Every supplied UI path whose basename or directory contains icon, plus source-bound native graphics already used by the reference. Related animation/prefab/shader paths are retained as non-image records.",
+  "methodology": [
+    "Original bundle containers and exact Sprite or Texture2D objects resolved; protected blocks are never substituted.",
+    "Original full Sprite m_Rect, transparent padding, border and PPU preserved. Texture2D-only originals explicitly have no Sprite border or PPU.",
+    "Each new comparison WebP was decoded and compared byte-for-byte in RGBA against the exported PNG.",
+    "Potrace contour reconstruction and analytic least-squares primitives are measured at native dimensions; they are not claimed to be original authoring paths.",
+    "Complex source artwork keeps native raster rendering and offers an isolated, on-demand contour worker; its displayed quality is measured after reconstruction.",
+    "Reconstruction tolerances and color-palette limits are engineering settings, not native design constants."
+  ],
+  "geometryEvidence": "vector-primitives-evidence.json",
+  "transportBytes": {
+    "originalComparisonFiles": 23618550,
+    "precomputedVectorFiles": 5301370,
+    "catalogGzip": 1344796,
+    "runtimeRegistry": 321724,
+    "allVectorAssetFiles": 28919920,
+    "catalogAndRuntimeFiles": 1698881,
+    "totalPublishedVectorCollection": 30618801
+  },
+  "verificationEvidence": "vector-verification.json",
+  "artifactHashes": {
+    "vector-registry.js": "0359617ed4e228d6e52e0c34d55a92d302fd44aeed93c68ce62f637cd37d56a0",
+    "vector-registry-data.js": "4a6e4228b767feabf10d173fdc22e2ab2f2d2e5331efc908ed1a3218dd9f3789",
+    "vector-trace-worker.js": "d65e3b83c51995968b6ba702d541683f33304954fe145add65c8929eeacbb372",
+    "icons.js": "7db743701ad5366dabf859d5a1e1eb77682be953eb0d1b7ab1091ccc693e5f13",
+    "icons.css": "e20cd4798e9a580f9eecd8dbe3f60edc78ff6b9d1271439834507446589bdb79",
+    "icons-catalog.json.gz": "a9162e13c51e74d44134fae795b0490db55caec477ffab80d37844ab44868b1a",
+    "precision-controls.js": "132549575cc042d1999f96fcd0839977df0c85a1c3ac918e63a787aec2df1d1b",
+    "precision-controls.css": "a68de01b0e875ded4552abedad11db18bd02f5258d9857985b103f009ce9ceae",
+    "adapted-source-controls.js": "9ce7b3ace7d6ce8eb73725c7e2ecc4ad564eeb3a7f72992faf2c41843d34c599",
+    "native-components.css": "9af5087bf7ed928b8300779207870fe675bb62984d86bd95e46db3da611124b0",
+    "precision-foundations.css": "fcc77d4132e12e63cfc276ed285631b1482a2509b0e29394c02be136a122fbd4",
+    "precision-surfaces.css": "414aa50bf579b066c403506c4236516e70e3f912025c7a932c8c409a5d8bc39c",
+    "precision-feedback.css": "fd1031fc0e8324fc4f93da6bd1d8fb095b2b89c3ab1e66831ffd8b435c0b431f",
+    "precision-navigation.css": "d237bf71b6150991d2577ae2008005a2caf8f8514838ce6591005c3dafa19813",
+    "precision-filter.css": "83e7abe286522655e7e07d0f6b095216673a50a1cbcd5af3f09127193bafeed3",
+    "../demo/source-controls.js": "7168b3e8b88b70c504aa41b9615e8dc8238f19211ac33a07e3f9f9104b5d1461",
+    "../demo/source-controls.css": "7cf4daf61ac95b357c4ccb30f6f2e8fd41617ef01377c60dd880e452c509b00a",
+    "../demo/game-dialog.css": "772f39d6fa06ad52c0dee97dc699ccf77ff32fa66d0bf207751b24039e1d8945"
+  },
+  "unavailableReasons": {
+    "protectedOriginalBundleBlock": 4411
+  }
+}

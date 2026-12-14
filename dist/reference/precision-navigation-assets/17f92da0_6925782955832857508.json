@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/17f92da0_6925782955832857508.png",
+  "spriteObject": 6925782955832857508,
+  "spriteName": "achievement_slot_iconshdown0",
+  "cab": "CAB-17f92da0fd1970b88fa626b1610c3506",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5ef518d92e632b68206863a2.ab",
+      "bundleSha256": "837906fe848380bf008ece4a37ab41fbb9957cfbe11adf506ac36282dfd3a401",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/achievement_slot_iconshdown0.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 392.0,
+    "height": 436.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 392.0,
+    "height": 436.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3642024815556275292
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    392,
+    436
+  ],
+  "pngSha256": "40eabe5ece5b897436bfaa7017e3e23ddeb6d5cdbfb8a17e3dcd2b92d2c4a839"
+}

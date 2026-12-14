@@ -1,0 +1,352 @@
+[
+  {
+    "file": "exchange-origeometry.png",
+    "sha256": "fcbf408b6b5212fbcad30a8bbb183fa5e68799eb40b89405b9b00cd0dd6fa3cd",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_139_4.png",
+    "sourceFrameSha256": "0e14075dfdf8e0ec91eaaea83371b87255e80029a3c0ff561ce20bd0c1a1221c",
+    "cropBox": [
+      829,
+      542,
+      989,
+      697
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 139.4,
+    "globalTimeSeconds": 562.8451,
+    "fallbackReason": "Bound item texture protected0x80; export failed closed."
+  },
+  {
+    "file": "exchange-oroberyl.png",
+    "sha256": "b71e828586b8dddf08bc1badd0d70df93b5fc8158c51354995331ae1cb542e3e",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_139_4.png",
+    "sourceFrameSha256": "0e14075dfdf8e0ec91eaaea83371b87255e80029a3c0ff561ce20bd0c1a1221c",
+    "cropBox": [
+      1589,
+      545,
+      1802,
+      698
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 139.4,
+    "globalTimeSeconds": 562.8451,
+    "fallbackReason": "Bound item texture protected0x80; export failed closed."
+  },
+  {
+    "file": "recovery-card-0.png",
+    "sha256": "d51328ecf9dd2c5a1fd73db28c3feb1453639c54db3358ab1f0985bfd770334d",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      660,
+      696,
+      833,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "recovery-card-1.png",
+    "sha256": "0b8dee506f83abd50698ba3f0c756bdfc5b1f55b9ebe5dd8f6431ed43ab0c278",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      867,
+      696,
+      1040,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "recovery-card-2.png",
+    "sha256": "d1940e24be304b7103b5b0d5d1a892b7449cb6e85743e0f9b2db91623f197447",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      1073,
+      696,
+      1246,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "recovery-card-3.png",
+    "sha256": "d2b0a19713083ccde592d07ffab16a237237a368c34f026035f138c0569bada6",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      1280,
+      696,
+      1453,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "recovery-card-4.png",
+    "sha256": "3b5e927687fb3e86c75a1dcee5856a24c5a6cd3e50276dcc3351d8ff4779d6fe",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      1487,
+      696,
+      1660,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "recovery-card-5.png",
+    "sha256": "641226f03b52f622c5defe9ed2c2c690d126d230577d1c4ccffbf33f7949bb86",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_135_6.png",
+    "sourceFrameSha256": "02af533974df5ecd3af82bb7ed1c7d92e30aa579b02a832b6d73339580d26b19",
+    "cropBox": [
+      1694,
+      696,
+      1867,
+      869
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 135.6,
+    "globalTimeSeconds": 559.0451,
+    "fallbackReason": "Bound ap_supply ItemIcon textures protected0x80; card artwork backing retained with native live count/selection overlays."
+  },
+  {
+    "file": "crate-art.png",
+    "sha256": "82d80257201c3f6360fd0aab5be67822792b3b22214450625a772935cf954b2b",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_root_detail/full_368.8.png",
+    "sourceFrameSha256": "6486dea3a01109029aef9a4ac9acf28065f744a96c16e8203c9778d96c860417",
+    "cropBox": [
+      394,
+      609,
+      604,
+      838
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 2,
+    "localTimeSeconds": 154.78226700000002,
+    "globalTimeSeconds": 368.8,
+    "fallbackReason": "Runtime crate art binding absent; ItemIcon resources protected0x80."
+  },
+  {
+    "file": "crate-output-art.png",
+    "sha256": "1641c8612b812efb89745caaf3542518bad0712f5e87d364a682402bb82eb8ed",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_root_detail/full_368.8.png",
+    "sourceFrameSha256": "6486dea3a01109029aef9a4ac9acf28065f744a96c16e8203c9778d96c860417",
+    "cropBox": [
+      992,
+      635,
+      1137,
+      758
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 2,
+    "localTimeSeconds": 154.78226700000002,
+    "globalTimeSeconds": 368.8,
+    "fallbackReason": "Only the item icon crop is used; count is native live text. Runtime reward artwork binding absent."
+  },
+  {
+    "file": "reward-art-0.png",
+    "sha256": "4116120a4f92d9b43e0b134ba223fea597d8ed36afaaa2881cbe3c12c2280754",
+    "sourceFrame": "/workspace/scratch/5feebae4c366/precision_transfer/rewards-090.6.png",
+    "sourceFrameSha256": "bf9992f7fca5efb63462ea8722120b806472334696d3c4a5e4197af33b064b73",
+    "cropBox": [
+      875,
+      641,
+      1008,
+      748
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 2,
+    "localTimeSeconds": 90.6,
+    "globalTimeSeconds": 304.617733,
+    "fallbackReason": "Runtime reward item table/artwork absent/protected. Native cell backing, count, tag, name and reveal remain separate."
+  },
+  {
+    "file": "reward-art-1.png",
+    "sha256": "5fec52ac22d7b291066b2b4c00fddae4da21f4b8ec728cb83b245e61cb0f58f7",
+    "sourceFrame": "/workspace/scratch/5feebae4c366/precision_transfer/rewards-090.6.png",
+    "sourceFrameSha256": "bf9992f7fca5efb63462ea8722120b806472334696d3c4a5e4197af33b064b73",
+    "cropBox": [
+      1094,
+      639,
+      1210,
+      750
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 2,
+    "localTimeSeconds": 90.6,
+    "globalTimeSeconds": 304.617733,
+    "fallbackReason": "Runtime reward item table/artwork absent/protected. Native cell backing, count, tag, name and reveal remain separate."
+  },
+  {
+    "file": "reward-art-2.png",
+    "sha256": "fe205a44e05bbdce0199e007627981cbb90f55ba1c4254e75db606e9da08163a",
+    "sourceFrame": "/workspace/scratch/5feebae4c366/precision_transfer/rewards-090.6.png",
+    "sourceFrameSha256": "bf9992f7fca5efb63462ea8722120b806472334696d3c4a5e4197af33b064b73",
+    "cropBox": [
+      1303,
+      641,
+      1429,
+      748
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 2,
+    "localTimeSeconds": 90.6,
+    "globalTimeSeconds": 304.617733,
+    "fallbackReason": "Runtime reward item table/artwork absent/protected. Native cell backing, count, tag, name and reveal remain separate."
+  },
+  {
+    "file": "menu-context.webp",
+    "sha256": "1b0071628ff6883f6b34bd57c52bc78c1afa81915f3948e0395a70ea5bd839d8",
+    "sourceFrame": "/workspace/scratch/5feebae4c366/precision_transfer/recovery-origeometry-136.5.png",
+    "sourceFrameSha256": "f9fa0890d81fd10c8b3091918b94a074e7e8f82f5fac8447b3a5ec98458ade3a",
+    "cropBox": [
+      0,
+      0,
+      2304,
+      1440
+    ],
+    "videoDimensions": [
+      2304,
+      1440
+    ],
+    "nativeCanvas": [
+      2400,
+      1500
+    ],
+    "videoPerNativeUnit": 0.96,
+    "part": 3,
+    "localTimeSeconds": 136.5,
+    "globalTimeSeconds": 559.9451,
+    "fallbackReason": "Unobscured menu context from the same recording; native exchange mask overlays it. No unsupported blur added."
+  }
+]

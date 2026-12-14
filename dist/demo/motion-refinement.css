@@ -1,0 +1,268 @@
+/*
+ * ERP motion study, November 2026.
+ * These timings and curves are OUR adaptation, not measurements of the game.
+ * A local reveal establishes hierarchy; a one-shot wipe explains a data change.
+ * Forms, hit areas, and the selected Center bloom checkbox remain independent.
+ */
+:root {
+  --erp-motion-ease: cubic-bezier(.2, .75, .25, 1);
+  --erp-motion-header-duration: 220ms;
+  --erp-motion-panel-duration: 200ms;
+  --erp-motion-detail-duration: 160ms;
+  --erp-motion-dialog-duration: 220ms;
+  --erp-motion-wipe-duration: 280ms;
+  --erp-motion-fade-duration: 110ms;
+  --erp-motion-progress-duration: 360ms;
+  --erp-motion-title-delay: 35ms;
+  --erp-motion-index-delay: 65ms;
+  --erp-motion-heading-animation: erp-heading-settle;
+  --erp-motion-index-animation: erp-heading-settle;
+  --erp-motion-panel-animation: erp-panel-settle;
+  --erp-motion-dialog-animation: erp-dialog-reveal;
+  --erp-motion-wipe-animation: erp-accent-pass;
+  --erp-motion-header-wipe-animation: erp-header-pass;
+  --erp-motion-palette-duration: 140ms;
+}
+
+/* The workspace itself is a stable plane, including when it receives focus. */
+html[data-motion] .view.is-entering,
+html[data-motion] .view.erp-initial-entry {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+/* One short header sequence: marker, title, then the supporting index. */
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .page-heading h1 {
+  animation: var(--erp-motion-heading-animation) var(--erp-motion-header-duration)
+    var(--erp-motion-ease) var(--erp-motion-title-delay) both;
+}
+
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .page-heading .heading-meta,
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) > .workspace-tabs .tab-index {
+  animation: var(--erp-motion-index-animation) var(--erp-motion-header-duration)
+    var(--erp-motion-ease) var(--erp-motion-index-delay) both;
+}
+
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .page-description {
+  animation: erp-endpoint var(--erp-motion-header-duration) linear
+    var(--erp-motion-title-delay) both;
+}
+
+.page-heading .eyebrow {
+  isolation: isolate;
+}
+
+.page-heading .signal-square {
+  position: relative;
+}
+
+/* A small accent block passes behind the micro label, never across the form. */
+.page-heading .signal-square::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 86px;
+  height: 6px;
+  background: var(--accent, #FDCFBB);
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+}
+
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .page-heading .signal-square::after {
+  animation: var(--erp-motion-header-wipe-animation) var(--erp-motion-wipe-duration)
+    var(--erp-motion-ease) both;
+}
+
+/* Bodies settle together by contrast only. No cascading card/field movement. */
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .production-canvas > .surface,
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .production-canvas > .surface:nth-child(2),
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .operations-grid,
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .inventory-document {
+  animation: var(--erp-motion-panel-animation) var(--erp-motion-panel-duration) linear both;
+  transform: none;
+}
+
+/* Direction belongs to the noninteractive panel heading, not its input fields. */
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .panel-topline,
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .document-heading,
+html[data-motion] .view:is(.is-entering, .erp-initial-entry) .inventory-heading > .inventory-totals {
+  animation: var(--erp-motion-heading-animation) var(--erp-motion-panel-duration)
+    var(--erp-motion-ease) both;
+}
+
+html[data-motion] .stage-inspector.is-updating {
+  animation: erp-endpoint var(--erp-motion-detail-duration) linear both;
+  transform: none;
+}
+
+html[data-motion] .stage-inspector.is-updating .stage-detail-heading {
+  animation: var(--erp-motion-heading-animation) var(--erp-motion-detail-duration)
+    var(--erp-motion-ease) both;
+}
+
+/* The radial fill changes only with the actual output value. */
+html[data-motion] .dial-progress {
+  transition: stroke-dasharray var(--erp-motion-progress-duration) var(--erp-motion-ease);
+}
+
+html[data-motion] #output-value.is-changing {
+  animation: erp-endpoint var(--erp-motion-fade-duration) linear both;
+  transform: none;
+}
+
+#output-value {
+  position: relative;
+}
+
+#output-value::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -7px;
+  height: 3px;
+  background: var(--accent, #FDCFBB);
+  opacity: 0;
+  pointer-events: none;
+}
+
+#output-value.erp-output-updated::after {
+  animation: var(--erp-motion-wipe-animation) var(--erp-motion-wipe-duration)
+    var(--erp-motion-ease) both;
+}
+
+/* Modal geometry stays fixed; a small edge reveal establishes the new layer. */
+html[data-motion] .dialog[open] {
+  animation: var(--erp-motion-dialog-animation) var(--erp-motion-dialog-duration)
+    var(--erp-motion-ease) both;
+  transform: none;
+}
+
+html[data-motion] .dialog[open]::backdrop {
+  animation: erp-backdrop-in var(--erp-motion-detail-duration) linear both;
+}
+
+html[data-motion] .toast,
+html[data-motion] .toast.is-visible {
+  transform: translateX(-50%);
+  transition: opacity var(--erp-motion-fade-duration) linear;
+}
+
+.toast::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: var(--accent, #FDCFBB);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.toast.erp-saved-feedback::after {
+  animation: var(--erp-motion-wipe-animation) var(--erp-motion-wipe-duration)
+    var(--erp-motion-ease) both;
+}
+
+html[data-motion].palette-changing .application {
+  animation: erp-endpoint var(--erp-motion-palette-duration) linear both;
+}
+
+/* Swap contrasting materials and their ink as a pair. Individual hover
+   transitions must not briefly leave white text on a newly pale surface. */
+html.palette-changing :is(button, a, input, select, textarea, .stage-node) {
+  transition: none;
+}
+
+@keyframes erp-heading-settle {
+  from { opacity: .55; transform: translateX(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes erp-panel-settle {
+  from { opacity: .7; }
+  to { opacity: 1; }
+}
+
+@keyframes erp-endpoint {
+  from { opacity: .68; }
+  to { opacity: 1; }
+}
+
+@keyframes erp-dialog-reveal {
+  from { opacity: .45; clip-path: inset(0 0 8px 0); }
+  to { opacity: 1; clip-path: inset(0); }
+}
+
+@keyframes erp-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes erp-header-pass {
+  0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+  42% { opacity: 1; clip-path: inset(0); }
+  100% { opacity: 1; clip-path: inset(0 0 0 100%); }
+}
+
+@keyframes erp-accent-pass {
+  0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+  50% { opacity: 1; clip-path: inset(0); }
+  100% { opacity: 1; clip-path: inset(0 0 0 100%); }
+}
+
+/* One gentle endpoint fade retains the local accent cue without travel. */
+@keyframes erp-accent-endpoint {
+  from { opacity: .65; clip-path: none; }
+  to { opacity: 0; clip-path: none; }
+}
+
+/* These token overrides cover OS preference, including mid-animation changes. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --erp-motion-ease: linear;
+    --erp-motion-header-duration: 110ms;
+    --erp-motion-panel-duration: 110ms;
+    --erp-motion-detail-duration: 110ms;
+    --erp-motion-dialog-duration: 110ms;
+    --erp-motion-wipe-duration: 110ms;
+    --erp-motion-progress-duration: 0ms;
+    --erp-motion-title-delay: 0ms;
+    --erp-motion-index-delay: 0ms;
+    --erp-motion-heading-animation: erp-endpoint;
+    --erp-motion-index-animation: erp-endpoint;
+    --erp-motion-panel-animation: erp-endpoint;
+    --erp-motion-dialog-animation: erp-endpoint;
+    --erp-motion-wipe-animation: erp-accent-endpoint;
+    --erp-motion-header-wipe-animation: none;
+    --erp-motion-palette-duration: 110ms;
+  }
+}
+
+html[data-motion=reduced] {
+  --erp-motion-ease: linear;
+  --erp-motion-header-duration: 110ms;
+  --erp-motion-panel-duration: 110ms;
+  --erp-motion-detail-duration: 110ms;
+  --erp-motion-dialog-duration: 110ms;
+  --erp-motion-wipe-duration: 110ms;
+  --erp-motion-progress-duration: 0ms;
+  --erp-motion-title-delay: 0ms;
+  --erp-motion-index-delay: 0ms;
+  --erp-motion-heading-animation: erp-endpoint;
+  --erp-motion-index-animation: erp-endpoint;
+  --erp-motion-panel-animation: erp-endpoint;
+  --erp-motion-dialog-animation: erp-endpoint;
+  --erp-motion-wipe-animation: erp-accent-endpoint;
+  --erp-motion-header-wipe-animation: none;
+  --erp-motion-palette-duration: 110ms;
+}
+
+/* Static screenshot previews also suppress pseudo-element motion. */
+html[data-preview=true] .page-heading .signal-square::after,
+html[data-preview=true] #output-value::after,
+html[data-preview=true] .toast::after,
+html[data-preview=true] .dialog[open]::backdrop {
+  animation: none !important;
+}

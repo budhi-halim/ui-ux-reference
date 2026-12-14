@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-4837584582932133614.png",
+  "spriteObject": 4837584582932133614,
+  "spriteName": "btn_common_exchange_icon_p2",
+  "cab": "CAB-9bfb05ec62ed0da66d66958a4773c604",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/53f6c05dfabdc469594fb154.ab",
+      "bundleSha256": "74910551301345eb8ee20dd2f3305aec97d45a80f523c9a362411d2e9c181676",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btn_common_exchange_icon_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 10.026750564575195,
+    "y": 13.051316261291504,
+    "width": 50.97325134277344,
+    "height": 47.94868469238281
+  },
+  "textureRectOffset": {
+    "x": 9.026750564575195,
+    "y": 12.051316261291504
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8485354668568311534
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "4fc8441cae9ddbc0c8d95f5666953b6bf8b54189d9cd59839fa58685ab20541b"
+}

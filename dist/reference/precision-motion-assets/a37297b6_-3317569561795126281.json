@@ -1,0 +1,58 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/a37297b6_-3317569561795126281.png",
+  "spriteObject": -3317569561795126281,
+  "spriteName": "inn_recipe_type_premium",
+  "cab": "CAB-a37297b69e3179401456d0de9e954e71",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a780b27b1e27463f5e8a7c0.ab",
+      "bundleSha256": "f28f31029299c1e53c72bd5221fdd61ff7abd34139d2b645a7d1c37c0a69a8be",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_all.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_beverages.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_cake.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_dishes.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_premium.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_rice.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/inn/recipetypetabicon/inn_recipe_type_soup.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 7.076120376586914,
+    "width": 45.847755432128906,
+    "height": 37.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5407977181457587191
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "5c986e7bf908f8127181e31627f62508d8b9c67801213876bb40112923a7a3a6"
+}

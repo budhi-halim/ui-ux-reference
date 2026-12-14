@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/1df08af2_-5961113363608734420.png",
+  "spriteObject": -5961113363608734420,
+  "spriteName": "deco_skill_stance_tips_arrow",
+  "cab": "CAB-1df08af27765b46d338fb95be6b255f5",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/06de45b5ef3188af9d30b367.ab",
+      "bundleSha256": "56bcf2d0e781ede0b5da7067d85c7011cd71afab4c2053eb238c80fd70c3adb9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skill_stance_tips_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8127658910038258988
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    12
+  ],
+  "pngSha256": "aa94095fa919c6fd1d5378e0037ca1076c3d26363132b227c173bc556ae48fa0"
+}

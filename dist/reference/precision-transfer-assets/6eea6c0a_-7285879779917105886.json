@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/6eea6c0a_-7285879779917105886.png",
+  "spriteObject": -7285879779917105886,
+  "spriteName": "btn_numberdown",
+  "cab": "CAB-6eea6c0a8e02ccfdd9e0dc97768c6436",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9031ca5305bd68fe9b2a81e1.ab",
+      "bundleSha256": "07f43bb34d3e737639e5a9469c9aefcd18f932a38dba8fe52224fac5caf7b891",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_numberdown.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 66.0,
+    "height": 66.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 6.0267510414123535,
+    "y": 6.0267510414123535,
+    "width": 53.946495056152344,
+    "height": 53.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 5.0267510414123535,
+    "y": 5.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 431522969152976162
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    66,
+    66
+  ],
+  "pngSha256": "5f4b2c4cde9723586fef55aebae0a7f2dcde6b0ced9c7da7fd007ca24cc692e5"
+}

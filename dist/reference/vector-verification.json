@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "coverage": {
+    "totalIdentities": 10780,
+    "candidates": 9372,
+    "recovered": 6223,
+    "recoveredSprites": 6219,
+    "recoveredTextures": 4,
+    "unavailable": 4411,
+    "related": 144,
+    "precomputed": 4484,
+    "onDemand": 1739,
+    "nativeRuntimeBindings": 337,
+    "supplementalSourceSprites": 1262,
+    "uniqueRecoveredImages": 6028,
+    "erpAdaptations": 2
+  },
+  "sourcePolicy": "Native authoring SVG was not supplied. All native SVGs are measured reconstructions; original source pixels, identity and bounds remain available. ERP substitutions are separate records.",
+  "coreControlGeometry": {
+    "records": 12,
+    "premultipliedRgbaRmseMin": 0.0,
+    "premultipliedRgbaRmseMax": 0.013235,
+    "silhouetteIoUMin": 0.996974,
+    "exactSourceRectangles": [
+      "quantity-plus",
+      "quantity-minus"
+    ],
+    "evidence": "vector-primitives-evidence.json"
+  },
+  "browserChecks": [
+    {
+      "case": "Native endpoint selector at Fit and 2\u00d7",
+      "observed": [
+        "Min glyph points left; Max glyph points right.",
+        "Max sets100 and disables plus/max; Min sets1 and disables minus/min.",
+        "Fill50 then Tab keeps all buttons enabled, native48px font and no outline or box shadow.",
+        "Circular backing, rail and glyph SVGs remain crisp when enlarged."
+      ]
+    },
+    {
+      "case": "Icon original/SVG comparison and download",
+      "observed": [
+        "bg_roundbtnlv3 original and reconstructed SVG displayed at enlarged size.",
+        "SVG download completed.",
+        "Catalog dark text corrected to preview theme tokens; readable dark/light inspector roles.",
+        "10,780 identities available with recovered geometry and symbolic assets sorted first."
+      ]
+    },
+    {
+      "case": "Complex source icon worker",
+      "sourceName": "icon_bpshowcase_pay",
+      "nativeSize": [
+        900,
+        900
+      ],
+      "browserPremultipliedRgbaRmse": 0.046975,
+      "browserSilhouetteIoU": 0.9976,
+      "observed": [
+        "Worker completed without UI blocking or app errors.",
+        "Editable paths only; no embedded bitmap.",
+        "Complex art remains original raster in native runtime."
+      ]
+    },
+    {
+      "case": "Adapted native Gear pack selector",
+      "observed": [
+        "Source400\u00d7105 canvas and48px font retained.",
+        "119 plus\u2192120 disables plus; Home\u21921 disables minus.",
+        "No focused input rectangle or endpoint ring.",
+        "Business bounds1..120 and labels are explicit adaptations."
+      ]
+    },
+    {
+      "case": "Adapted native ShopDetail percentage selector",
+      "observed": [
+        "Native604.7000122070312\u00d780 selector and84-unit parent strip retained. Browser layout quantizes CSS width to604.688; uniform fitting uses the unrounded source width.",
+        "End\u2192100% gives zero payable. Home then ArrowRight\u21920.01%.",
+        "Typed12.34% remains1234 integer ticks after Indonesian\u2192English and IDR\u2192USD formatting changes; payable becomes$876.60.",
+        "No runtime initialization errors."
+      ]
+    }
+  ],
+  "tests": {
+    "command": "node --test tests/vector-assets.test.mjs",
+    "passed": 3,
+    "failed": 0,
+    "assertions": [
+      "Every recovered original transport SHA-256 matches and has a stored SVG or explicit contour-worker route.",
+      "Stored SVG hashes, native dimensions and stretch behavior agree; embedded bitmap/image elements are rejected.",
+      "Closed rectangular worker contour stays within its source bounds."
+    ]
+  },
+  "limitations": [
+    "Protected original bundles remain unavailable; no placeholder is claimed to be a recovered icon.",
+    "Source Texture2D-only images have no authored Sprite border, pivot or pixels-per-unit; metadata leaves these absent.",
+    "SVG rasterization and fitted contours can differ from raster antialiasing; per-icon measured comparison is exposed.",
+    "Large painted artwork is traced only on explicit inspection/download to keep initial payload and browser work bounded.",
+    "Forced HDR and gamut settings cannot add hardware output capabilities; controls use the existing resolved preview preferences."
+  ],
+  "transportBytes": {
+    "originalComparisonFiles": 23618550,
+    "precomputedVectorFiles": 5301370,
+    "catalogGzip": 1344796,
+    "runtimeRegistry": 321724,
+    "allVectorAssetFiles": 28919920,
+    "catalogAndRuntimeFiles": 1698881,
+    "totalPublishedVectorCollection": 30618801
+  }
+}

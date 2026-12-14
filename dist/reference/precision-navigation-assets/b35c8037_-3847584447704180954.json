@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/b35c8037_-3847584447704180954.png",
+  "spriteObject": -3847584447704180954,
+  "spriteName": "deco_adventure_17",
+  "cab": "CAB-b35c8037daa4b86883a0da85b36e4391",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/319d082b5c1e44bf430c5c2d.ab",
+      "bundleSha256": "86a062be444ba8bfe42b7b46b0c2b992d94e1c4ce9ad2969e42f38efbf035748",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/adventure/adventurerewardpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 21.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 21.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -789840466676394202
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    70,
+    21
+  ],
+  "pngSha256": "748ffcdd0a2dc377b9639adea87e145e3e17ae43e27fc770b3d2f23243cc3724"
+}

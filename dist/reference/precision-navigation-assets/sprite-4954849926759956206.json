@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-4954849926759956206.png",
+  "spriteObject": 4954849926759956206,
+  "spriteName": "bg_btn_valuable_depot_equip",
+  "cab": "CAB-8436c93cc564a73c84dd9eb5e57d6886",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/972fe5aa9e567044dca20b58.ab",
+      "bundleSha256": "245249fd1cb8e27178d8d77b7b84259dc4fee0bb68c58499ac3ae321eebd04c0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/valuabledepot/bg_btn_valuable_depot_equip.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 320.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 122.0,
+    "y": 0.0,
+    "z": 82.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 320.0,
+    "height": 54.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1583169736470937326
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    320,
+    54
+  ],
+  "pngSha256": "a177cdbc6fafb629b28e5a974e56c9cefa480f6d30c0dac254cb7ebed1fd1860"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-1102254131349831205.png",
+  "spriteObject": 1102254131349831205,
+  "spriteName": "icon_playstation_x",
+  "cab": "CAB-eaf1e3a8604c1309a652f4d95f6c1f21",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/50634f9f662a891d1083698a.ab",
+      "bundleSha256": "bee434455272a3d2676e56f04dfc1f9b09967f05657c6e66599fbdc2409d53ab",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_x.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.076120376586914,
+    "y": 4.076120376586914,
+    "width": 65.84776306152344,
+    "height": 65.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 3.076120376586914,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3230648845656113627
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "3663ffdce5b1651d0d0921ab0f65b46730fa1326de9e3d2169bcab2c5dbea861"
+}

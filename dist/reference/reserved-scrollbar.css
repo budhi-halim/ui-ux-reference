@@ -1,0 +1,47 @@
+/* Approved ERP geometry: 12px reserved rail, 6px ink, 3px inset, 2px track
+   endpoints and 32px minimum moving thumb. Native browser scrolling remains. */
+.rs-scroller,.rs-scroll-surface{
+  --rs-track:12px;--rs-inset:3px;--rs-margin:2px;--rs-vertical-margin:var(--rs-margin);--rs-end-inset:var(--rs-inset);--rs-minimum:32px;
+  --rs-rail:var(--ef-scrollbar-track,#e6e6e6);--rs-thumb:var(--ef-scrollbar-thumb,#707070);
+  --rs-hover:var(--ef-scrollbar-hover,#444);--rs-active:var(--ef-scrollbar-active,#191919);--rs-inactive:var(--ef-scrollbar-inactive,#777);
+  scrollbar-width:thin;scrollbar-color:var(--rs-thumb) var(--rs-rail);
+}
+.rs-scroller{overflow-y:scroll;scrollbar-gutter:stable;overscroll-behavior:contain}
+/* Full-height idle lines are flush; moving thumbs retain the approved padded
+   endpoints. The shared owner resolves state without changing rail geometry. */
+:is(.rs-scroller,.rs-scroll-surface)[data-scrollbar-state-ends='flush']{--rs-vertical-margin:0px;--rs-end-inset:0px}
+html[data-theme='dark'].rs-scroller,html[data-theme='dark'] :is(.rs-scroller,.rs-scroll-surface){--rs-rail:var(--ef-scrollbar-track,#191919);--rs-thumb:var(--ef-scrollbar-thumb,#858585);--rs-hover:var(--ef-scrollbar-hover,#bdbdbd);--rs-active:var(--ef-scrollbar-active,#fdcfbb)}
+/* Single-section dropdowns let native overflow decide whether a vertical rail
+   exists. When all content fits, the full scrollport belongs to the options: no
+   invisible gutter remains. Outer popup width is owned by its full option set,
+   independently of this inner allocation. Tables/multi-section menus retain the
+   stable rail above and their flush idle line. */
+.rs-scroller[data-scrollbar-idle='hidden']{overflow-y:auto;scrollbar-gutter:auto}
+.rs-full-thumb{position:absolute;display:block;z-index:2;border-radius:0;pointer-events:none;user-select:none}
+.rs-full-thumb[hidden]{display:none!important}
+@supports selector(::-webkit-scrollbar){
+ @media(forced-colors:none){
+  :is(.rs-scroller,.rs-scroll-surface){scrollbar-width:auto;scrollbar-color:auto}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar{width:var(--rs-track);height:var(--rs-track);background:var(--rs-rail)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-track{background:var(--rs-rail);border-radius:0}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-track:vertical{margin-block:var(--rs-vertical-margin)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-track:horizontal{margin-inline:var(--rs-margin)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-thumb{min-width:var(--rs-minimum);min-height:var(--rs-minimum);border:var(--rs-inset) solid transparent;border-radius:2px;background:var(--rs-thumb);background-clip:padding-box}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-thumb:vertical{border-block-width:var(--rs-end-inset)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-thumb:hover{background-color:var(--rs-hover)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-thumb:active{background-color:var(--rs-active)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-thumb:window-inactive{background-color:var(--rs-inactive)}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-button{display:none;width:0;height:0}
+  :is(.rs-scroller,.rs-scroll-surface)::-webkit-scrollbar-corner{background:var(--rs-rail)}
+  /* Paint the inactive line inside the actual gutter, including the document
+     gutter, top-layer panels and clipped inspection surfaces. The idle line uses
+     the same lateral inset while its vertical endpoints are flush by default. */
+  .rs-scroller[data-scrollable='false']::-webkit-scrollbar-track:vertical{
+    background:linear-gradient(var(--rs-thumb),var(--rs-thumb)) center /
+      calc(var(--rs-track) - var(--rs-inset) * 2) calc(100% - var(--rs-end-inset) * 2)
+      no-repeat var(--rs-rail);
+  }
+  .rs-full-thumb{display:none}
+ }
+}
+@media(forced-colors:active){:is(.rs-scroller,.rs-scroll-surface){scrollbar-color:auto;scrollbar-width:auto}.rs-full-thumb{background:CanvasText!important}}

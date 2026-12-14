@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/aa406b2e_-7781483052523279286.png",
+  "spriteObject": -7781483052523279286,
+  "spriteName": "deco_range",
+  "cab": "CAB-aa406b2ef668d90e2c627cea41fec807",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8668b82c068f524fc90bb606.ab",
+      "bundleSha256": "38c80a85842987cd4f3627b62ffd29a1232cbe04ce05f7e82a728b53e3441320",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/deco_range.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 300.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 300.0,
+    "height": 300.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1252527583890265014
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    300,
+    300
+  ],
+  "pngSha256": "607bbab97a47a7b6ba3b8b72260f44faf0dd73329428249c5a0de0610e3dfdfe"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-sort-assets/bg_common_basemap.png",
+  "spriteObject": -4694853232896180352,
+  "spriteName": "bg_common_BaseMap",
+  "cab": "CAB-370e1157d3dd575e277fed8a0e4db6d2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0a3b6ed7f7d54e5248c25726.ab",
+      "bundleSha256": "54668f0f359bb696814e6b48bf6b31bec30dc270d1d60496bc7a21bca7dcdd02",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_basemap.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 4.0
+  },
+  "border": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0,
+    "w": 1.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 4.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8069244279189340032
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    4,
+    4
+  ],
+  "pngSha256": "d0fb55b22cf2ca0488497f2b25e99ae529aba7fa8c57b3d7615efd7b5c24746a"
+}

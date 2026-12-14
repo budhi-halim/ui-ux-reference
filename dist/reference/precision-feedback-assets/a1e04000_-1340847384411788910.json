@@ -1,0 +1,63 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/a1e04000_-1340847384411788910.png",
+  "spriteObject": -1340847384411788910,
+  "spriteName": "char_mission_icon_gray",
+  "cab": "CAB-a1e04000f618b4bff106724a95085eb3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1027840ee46eded49f6f4bb3.ab",
+      "bundleSha256": "04595b40af385dc5fba1076cf9b887c90e0b73e74412554cd7c1513c02ee8d0a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/activity_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/activity_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/all_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/all_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/char_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/char_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/fac_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/fac_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/main_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/main_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/misc_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/misc_mission_icon_gray_shadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 8.076120376586914,
+    "width": 76.97325134277344,
+    "height": 72.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 7.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5799285134450447982
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    80
+  ],
+  "pngSha256": "363403727cb21285d04596ff7d226d4e3c82aef8c8d899d237d4a7064ecf5088"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/e0849476_6325489864760309090.png",
+  "spriteObject": 6325489864760309090,
+  "spriteName": "deco_puzzletrack_texture05",
+  "cab": "CAB-e08494769eb175407f151e0d6b28d08f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f96cd71382e54ce67358aace.ab",
+      "bundleSha256": "6a3e31e46b9ca9a5fc9d6690a7fc4f5186910cdb23114c022b03b1eb81b9e795",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/puzzletrack/deco_puzzletrack_texture05.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 9.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 9.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8150255040435533154
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    46,
+    9
+  ],
+  "pngSha256": "7a80e640240d90c00d016427ebbea0556b5aa6c50a3254b5539e5ae45e4b16e5"
+}

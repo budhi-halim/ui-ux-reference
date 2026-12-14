@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e63ff61b_-2676131365657236147.png",
+  "spriteObject": -2676131365657236147,
+  "spriteName": "loging_popup_btn_icon",
+  "cab": "CAB-e63ff61b810bd60195833e30a692c385",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/7b55b32084520e2276cb24ca.ab",
+      "bundleSha256": "c93c8a0492fe628dbd5bf9ddf1bfaee46473a86983b570bbd18ce723d909c8a7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/loging_popup_btn_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 35.0,
+    "height": 35.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.97324752807617,
+    "height": 34.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2601724055285191347
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    35,
+    35
+  ],
+  "pngSha256": "c6ac72180ca99d0174c7a6b20c34744923f10b168cc41abdf4578729789d7c74"
+}

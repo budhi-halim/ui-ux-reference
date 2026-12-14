@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/2bfc71ea_-8680111205709929425.png",
+  "spriteObject": -8680111205709929425,
+  "spriteName": "etchlist_rightlist_promoteicon3",
+  "cab": "CAB-2bfc71eaa97944c11999129cb433f4df",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fe6601f00b40240cdf6b537f.ab",
+      "bundleSha256": "686d18164ec2d45ec2f154b51c0a2f59c35fbe902f7175f7ec0b7c3373b593c9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_promoteicon3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.076120376586914,
+    "y": 1.0,
+    "width": 31.84775733947754,
+    "height": 34.94868469238281
+  },
+  "textureRectOffset": {
+    "x": 1.076120376586914,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1426552482054691793
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "16cc93c0872ad4678727704dc06271f4a72a7f8628fce64531f492c880ac2990"
+}

@@ -1,0 +1,840 @@
+/* Endfield-informed controls, shared by every skin and theme.
+   Load after endfield-refinement.css. Native fields and the Center Bloom
+   component keep their existing behavior; this file styles their surroundings.
+   Motion values here are ERP adaptations, not measurements of the game. */
+
+:root {
+  /* This is the bright utility-control material in both modes. The shell's
+     --ef-paper follows the canvas theme and must not drive this role. */
+  --control-paper: #f3f3f0;
+  --control-paper-ink: #26292b;
+  --control-paper-edge: #898c8c;
+  --control-action-fill: var(--control-paper);
+  --control-action-hover: #ffffff;
+  --control-action-pressed: #e2e3df;
+  --control-action-ink: var(--control-paper-ink);
+  --control-entry-fill: color-mix(in srgb, var(--input) 94%, var(--ink) 6%);
+  --control-entry-line: color-mix(in srgb, var(--ink) 27%, var(--surface) 73%);
+  --control-row-hover: color-mix(in srgb, var(--ink) 6%, transparent);
+  --control-row-checked: color-mix(in srgb, var(--ink) 9%, var(--surface) 91%);
+  --control-selected-fill: var(--ink);
+  --control-selected-ink: var(--page);
+  --control-plane: var(--surface);
+  --control-plane-header: color-mix(in srgb, var(--surface-alt) 88%, var(--ink) 12%);
+  --control-plane-rule: color-mix(in srgb, var(--ink) 23%, var(--surface) 77%);
+  --control-duration: 200ms;
+}
+
+/* Report values carry the display scale; the inspector title stays practical. */
+html[data-skin] .summary-block h2 {
+  font: 550 25px/1.25 var(--body);
+  letter-spacing: -.045em;
+  margin: 18px 0 24px;
+}
+html[data-skin] .summary-block { --focus: var(--inverse-ink); }
+
+html[data-skin] .summary-note,
+html[data-skin] .save-note {
+  font-size: 10px;
+  opacity: .85;
+}
+
+html[data-skin] .summary-breakdown dt { opacity: .82; }
+
+html[data-skin] .document-heading h2 {
+  font: 550 23px/1.25 var(--body);
+  letter-spacing: -.035em;
+}
+
+/* Bright, neutral action capsules. The thin inner contour is always present;
+   interaction changes its contrast, never its thickness or layout. */
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action) {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-block-size: 46px;
+  padding: 8px 10px 8px 20px;
+  border: 1px solid var(--control-paper-edge);
+  border-radius: 999px;
+  color: var(--control-action-ink);
+  background: var(--control-action-fill);
+  background-image: none;
+  box-shadow: none;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  isolation: isolate;
+  transition: background-color var(--control-duration) linear,
+    border-color var(--control-duration) linear,
+    box-shadow var(--control-duration) linear,
+    transform 80ms ease-out;
+}
+
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action)::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px solid color-mix(in srgb, var(--control-action-ink) 23%, transparent);
+  border-radius: inherit;
+  pointer-events: none;
+  transition: border-color var(--control-duration) linear;
+}
+
+/* A quiet connector runs from the label toward the terminal action glyph.
+   It is a flexible part of the button, so it yields before text is crowded. */
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action)::before {
+  content: '';
+  position: relative;
+  order: 1;
+  flex: 1 1 20px;
+  min-inline-size: 12px;
+  max-inline-size: 72px;
+  block-size: 4px;
+  background:
+    radial-gradient(circle, currentColor 0 1.25px, transparent 1.5px) left center / 4px 4px no-repeat,
+    radial-gradient(circle, currentColor 0 1.25px, transparent 1.5px) right center / 4px 4px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat;
+  opacity: .35;
+  pointer-events: none;
+}
+
+html[data-skin] :is(.primary-button, .secondary-button) > span[aria-hidden="true"]:last-child,
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action) > svg {
+  order: 2;
+  display: grid;
+  place-items: center;
+  flex: 0 0 28px;
+  inline-size: 28px;
+  block-size: 28px;
+  padding: 5px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+}
+
+html[data-skin] :is(.primary-button, .secondary-button) > span[aria-hidden="true"]:last-child > svg {
+  inline-size: 16px;
+  block-size: 16px;
+}
+
+html[data-skin] .secondary-button {
+  --control-action-fill: #e7e8e4;
+  --control-action-hover: #f6f6f3;
+  border-color: #929594;
+  font-weight: 400;
+}
+
+html[data-skin] .instrument-action {
+  inline-size: 100%;
+  width: 100%;
+  margin: 6px 0 18px;
+}
+
+@media (hover: hover) {
+  html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):not(:disabled):hover {
+    background: var(--control-action-hover);
+    color: var(--control-action-ink);
+    border-color: var(--control-action-ink);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--control-action-ink) 12%, transparent);
+  }
+
+  html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):not(:disabled):hover::after {
+    border-color: color-mix(in srgb, var(--control-action-ink) 52%, transparent);
+  }
+}
+
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):not(:disabled):active {
+  background: var(--control-action-pressed);
+  border-color: var(--control-action-ink);
+  box-shadow: inset 0 1px 2px #20242620;
+  transform: translateY(1px);
+}
+
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):disabled {
+  opacity: 1;
+  color: #727675;
+  background: #dfe1dd;
+  border-color: #adb1ae;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):disabled::after {
+  border-color: #bfc3be;
+}
+
+html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):disabled::before {
+  opacity: .2;
+}
+
+/* Small actions retain a lighter visual rank and have their own press state. */
+.text-button,
+.stock-alert,
+.stock-row-button,
+.close-button {
+  transition: background-color var(--control-duration) linear,
+    color var(--control-duration) linear,
+    border-color var(--control-duration) linear,
+    box-shadow var(--control-duration) linear,
+    transform 80ms ease-out;
+}
+
+.text-button {
+  min-block-size: 36px;
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.text-button.add-button {
+  padding-inline: 12px;
+  border-color: var(--control-entry-line);
+  color: var(--ink);
+  background: var(--control-row-hover);
+}
+
+@media (hover: hover) {
+  .text-button:not(:disabled):hover {
+    color: var(--ink);
+    background: var(--control-row-hover);
+    border-color: var(--line);
+  }
+}
+
+.text-button:not(:disabled):active {
+  background: var(--control-row-checked);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.text-button:disabled {
+  opacity: 1;
+  color: var(--muted);
+  background: transparent;
+  border-color: transparent;
+  cursor: not-allowed;
+}
+
+/* Entry fields stay quiet; selectors are brighter capsules, as in the game's
+   utility screens. Keep native option behavior and date controls. */
+.field {
+  gap: 8px;
+}
+
+.field > span {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.field .optional-label {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.field input,
+.field textarea,
+.line-input {
+  color: var(--ink);
+  background: var(--control-entry-fill);
+  border: 1px solid var(--control-entry-line);
+  border-bottom-color: color-mix(in srgb, var(--ink) 48%, var(--surface) 52%);
+  border-radius: 1px;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--surface) 40%, transparent);
+  font-size: 14px;
+  transition: background-color var(--control-duration) linear,
+    border-color var(--control-duration) linear,
+    box-shadow var(--control-duration) linear;
+}
+
+.field input,
+.field textarea {
+  min-block-size: 42px;
+  padding: 10px 12px;
+}
+
+.field textarea {
+  border-radius: 0;
+  line-height: 1.6;
+}
+
+.field select {
+  min-block-size: 42px;
+  padding: 9px 14px;
+  border: 1px solid var(--control-paper-edge);
+  border-radius: 999px;
+  color: var(--control-paper-ink);
+  background-color: var(--control-paper);
+  box-shadow: inset 0 0 0 2px #ffffff4d;
+  font-size: 14px;
+  color-scheme: light;
+}
+
+.field select option {
+  color: var(--control-paper-ink);
+  background: #e7e8e5;
+}
+
+.field select option:checked {
+  color: #f5f5f1;
+  background: #4e5252;
+}
+
+.field input::placeholder,
+.field textarea::placeholder,
+.inventory-search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .field :is(input, textarea):not(:disabled):hover,
+  .line-input:not(:disabled):hover {
+    border-color: color-mix(in srgb, var(--ink) 55%, var(--surface) 45%);
+  }
+
+  .field select:not(:disabled):hover {
+    border-color: var(--control-paper-ink);
+    background-color: #ffffff;
+  }
+}
+
+.field :is(input, textarea):focus,
+.line-input:focus {
+  background: var(--input);
+  border-color: var(--ink);
+}
+
+.field :is(input, select, textarea):disabled,
+.line-input:disabled {
+  opacity: 1;
+  color: var(--muted);
+  background: var(--surface-alt);
+  border-color: var(--line);
+  cursor: not-allowed;
+}
+
+.field :is(input, select, textarea):user-invalid,
+.line-input:user-invalid {
+  border-bottom-width: 1px;
+  border-bottom-color: var(--ink);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.line-input {
+  min-block-size: 38px;
+  padding: 7px 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.inventory-search {
+  min-block-size: 44px;
+  padding-inline: 15px;
+  border: 1px solid var(--control-entry-line);
+  border-radius: 999px;
+  background: var(--control-entry-fill);
+}
+
+.inventory-search input {
+  min-block-size: 42px;
+  font-size: 13px;
+  color: var(--ink);
+  background: transparent;
+}
+
+.inventory-search:focus-within {
+  border-color: var(--ink);
+}
+
+/* Flat data planes, stable row rhythm, and separate selected versus checked
+   treatments. Inspection is neutral inversion; bulk selection stays quieter. */
+html[data-skin] :is(.material-panel, .checklist-panel, .inventory-document) {
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.material-panel .section-head,
+.checklist-panel .section-head {
+  min-block-size: 62px;
+  background: color-mix(in srgb, var(--surface-alt) 72%, transparent);
+  border-bottom-color: var(--line);
+}
+
+.material-panel .section-head .text-button {
+  font-size: 11px;
+}
+
+.material-table thead,
+.stock-table thead,
+.line-table thead {
+  background: color-mix(in srgb, var(--surface-alt) 76%, transparent);
+}
+
+.material-table th,
+.stock-table th,
+.line-table th {
+  color: var(--muted);
+  background: transparent;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .65px;
+  line-height: 1.4;
+}
+
+.material-table td,
+.stock-table td,
+.line-table td {
+  font-size: 12px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.material-table td {
+  padding-block: 13px;
+}
+
+.material-table .material-symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 22px;
+  block-size: 22px;
+  margin-inline-end: 8px;
+  color: currentColor;
+  opacity: .9;
+  vertical-align: middle;
+}
+
+.material-table .material-symbol > svg {
+  inline-size: 18px;
+  block-size: 18px;
+  flex-shrink: 0;
+}
+
+.availability,
+.stock-state {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.attention-row {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.stock-alert {
+  min-block-size: 32px;
+  padding: 5px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent-ink) 40%, transparent);
+  border-radius: 999px;
+  color: var(--accent-ink);
+  background: var(--accent);
+  font-size: 11px;
+}
+
+.stock-alert svg {
+  inline-size: 15px;
+  block-size: 15px;
+}
+
+.stock-alert:hover {
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent-ink) 20%, transparent);
+}
+
+.stock-alert:active {
+  box-shadow: inset 0 0 0 2px var(--accent-ink);
+}
+
+.stock-table tbody tr,
+.line-table tbody tr {
+  transition: background-color var(--control-duration) linear,
+    color var(--control-duration) linear,
+    box-shadow var(--control-duration) linear;
+}
+
+.stock-table tr:hover {
+  background: inherit;
+}
+
+@media (hover: hover) {
+  .stock-table tbody tr:not(.is-inspected):hover,
+  .line-table tbody tr:not(:has(:checked)):hover {
+    background: var(--control-row-hover);
+  }
+}
+
+.stock-table tbody tr.is-inspected,
+.stock-table tbody tr.is-inspected:hover {
+  color: var(--control-selected-ink);
+  background: var(--control-selected-fill);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.stock-table tr.is-inspected td {
+  border-bottom-color: color-mix(in srgb, var(--control-selected-ink) 25%, transparent);
+}
+
+.stock-table tr.is-inspected :is(.stock-code, .stock-state) {
+  color: color-mix(in srgb, var(--control-selected-ink) 82%, transparent);
+}
+
+.stock-table tr.is-inspected .stock-row-button {
+  border-color: color-mix(in srgb, var(--control-selected-ink) 55%, transparent);
+  color: var(--control-selected-ink);
+  background: transparent;
+}
+
+.stock-name {
+  min-block-size: 42px;
+  border-radius: 1px;
+}
+
+.stock-name:hover {
+  text-decoration: none;
+}
+
+.stock-name:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.stock-table td .stock-code {
+  font-size: 10px;
+}
+
+.stock-row-button {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 50%;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  background: transparent;
+}
+
+.stock-row-button:hover {
+  color: var(--ink);
+  background: var(--control-row-checked);
+  border-color: currentColor;
+}
+
+.stock-table tr.is-inspected .stock-row-button:hover {
+  background: color-mix(in srgb, var(--control-selected-ink) 12%, transparent);
+}
+
+.stock-row-button:active {
+  box-shadow: inset 0 0 0 2px currentColor;
+  transform: translateY(1px);
+}
+
+.line-table tbody tr:has(:checked) {
+  color: var(--ink);
+  background: var(--control-row-checked);
+  box-shadow: inset 3px 0 0 var(--ink);
+}
+
+.line-table tbody tr:has(:checked) .line-input {
+  background: var(--input);
+  border-color: var(--control-entry-line);
+}
+
+.line-table .product-code {
+  margin-block-start: 3px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.line-table .line-amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.items-toolbar {
+  font-size: 12px;
+}
+
+.items-toolbar > div {
+  gap: 7px;
+}
+
+.packing-checks {
+  padding-block: 8px;
+}
+
+.packing-checks > .check-host {
+  margin-inline: -8px;
+  padding-inline: 8px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background-color var(--control-duration) linear;
+}
+
+.packing-checks > .check-host:has(input:checked) {
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+}
+
+@media (hover: hover) {
+  .packing-checks > .check-host:hover,
+  .preference-grid > .check-host:hover {
+    background: var(--control-row-hover);
+  }
+}
+
+.preference-grid > .check-host {
+  padding-inline: 8px;
+  margin-inline: -8px;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background-color var(--control-duration) linear;
+}
+
+.check-progress {
+  min-inline-size: 52px;
+  padding: 4px 8px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font: 18px/1.2 var(--display);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.checklist-note,
+.panel-bottomline,
+.inventory-footer .micro {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Technical-plane dialogs. No decorative terminal text is introduced. */
+.dialog {
+  padding: 24px;
+  border: 1px solid var(--control-plane-rule);
+  border-radius: 1px;
+  color: var(--ink);
+  background: var(--control-plane);
+  background-image: none;
+  box-shadow: 0 16px 50px #10151826;
+}
+
+.dialog::backdrop {
+  background: #1117198a;
+  backdrop-filter: blur(5px) saturate(.6);
+}
+
+.dialog-header {
+  margin: -24px -24px 24px;
+  padding: 21px 24px 19px;
+  border-bottom: 1px solid var(--control-plane-rule);
+  background: linear-gradient(180deg,
+    var(--control-plane-header),
+    color-mix(in srgb, var(--control-plane-header) 36%, transparent));
+  align-items: center;
+}
+
+.dialog-header .micro {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.dialog-header h2 {
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.5px;
+}
+
+.close-button {
+  flex-shrink: 0;
+  inline-size: 34px;
+  block-size: 34px;
+  border: 1px solid var(--control-paper-edge);
+  color: var(--control-paper-ink);
+  background: var(--control-paper);
+  font-size: 26px;
+}
+
+.close-button:hover {
+  color: var(--control-paper-ink);
+  background: #ffffff;
+  border-color: currentColor;
+}
+
+.close-button:active {
+  box-shadow: inset 0 0 0 2px var(--control-paper-ink);
+}
+
+.dialog .field {
+  margin-block: 20px;
+}
+
+.dialog .field :is(input, select) {
+  min-block-size: 44px;
+  font-size: 14px;
+}
+
+.dialog-description,
+.dialog-help,
+.preview-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.stock-detail-meta {
+  gap: 0;
+  margin-block-end: 24px;
+  font-size: 12px;
+}
+
+.stock-detail-meta > div {
+  padding-block: 11px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.stock-detail-meta dd {
+  color: var(--ink);
+}
+
+.preview-lines th {
+  font-size: 10px;
+  letter-spacing: .7px;
+}
+
+.preview-lines td,
+.preview-meta,
+.preview-meta p {
+  font-size: 12px;
+}
+
+.preview-lines td span,
+.preview-fine,
+.preview-disclaimer {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.preview-disclaimer {
+  margin-block-start: 16px;
+}
+
+@media (max-width: 720px) {
+  .material-panel .section-head,
+  .checklist-panel .section-head {
+    gap: 10px;
+  }
+
+  .material-panel .section-head > div,
+  .checklist-panel .section-head > div {
+    gap: 8px;
+  }
+
+  .material-panel .section-head .text-button {
+    padding-inline: 3px;
+    white-space: nowrap;
+  }
+
+  .field input,
+  .field select,
+  .field textarea,
+  .dialog .field :is(input, select),
+  .inventory-search input {
+    font-size: 16px;
+  }
+
+  .dialog {
+    padding: 20px;
+  }
+
+  .dialog-header {
+    margin: -20px -20px 20px;
+    padding: 18px 20px;
+  }
+
+  .dialog-header h2 {
+    font-size: 23px;
+  }
+
+  .items-toolbar > div {
+    flex-wrap: wrap;
+  }
+}
+
+@media (pointer: coarse) {
+  .text-button,
+  .stock-alert,
+  .stock-name,
+  .close-button,
+  .stock-row-button {
+    min-block-size: 44px;
+  }
+
+  .stock-row-button,
+  .close-button {
+    inline-size: 44px;
+    block-size: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):not(:disabled):active,
+  .stock-row-button:active {
+    transform: none;
+  }
+}
+
+html[data-motion="reduced"] :is(.primary-button, .secondary-button, .instrument-action):not(:disabled):active,
+html[data-motion="reduced"] .stock-row-button:active {
+  transform: none;
+}
+
+@media (forced-colors: active) {
+  html[data-skin] :is(.primary-button, .secondary-button, .instrument-action),
+  .text-button,
+  .stock-alert,
+  .stock-row-button,
+  .close-button,
+  .field :is(input, select, textarea),
+  .line-input,
+  .inventory-search {
+    color: ButtonText;
+    background: ButtonFace;
+    border-color: ButtonText;
+    box-shadow: none;
+  }
+
+  html[data-skin] :is(.primary-button, .secondary-button, .instrument-action):disabled,
+  .text-button:disabled {
+    color: GrayText;
+    border-color: GrayText;
+  }
+
+  .stock-table tbody tr.is-inspected,
+  .stock-table tbody tr.is-inspected:hover {
+    color: HighlightText;
+    background: Highlight;
+    outline: 1px solid Highlight;
+  }
+
+  .stock-table tr.is-inspected :is(.stock-code, .stock-state, .stock-row-button) {
+    color: HighlightText;
+    border-color: HighlightText;
+  }
+
+  .line-table tbody tr:has(:checked) {
+    outline: 1px solid Highlight;
+    outline-offset: -1px;
+  }
+}

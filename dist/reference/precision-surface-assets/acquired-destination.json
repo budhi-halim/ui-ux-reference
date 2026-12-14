@@ -1,0 +1,71 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/acquired-destination.png",
+  "spriteObject": 785751078432004370,
+  "spriteName": "icon_toitembag",
+  "cab": "CAB-8926ba6dd66e4d638c6bf3e5a16426d7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d16c9a2c60eac00e202b819f.ab",
+      "bundleSha256": "c0f968f22bc098389ae632a32a571ec6efd014470d947318892a6e4237672990",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03_animation1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03_animattion2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img06.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_recommend.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_rewards.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_settlement.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_fluid_filling.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_liquid_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_liquid_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_mail_obtain.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_obtain_task01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_process_obtain.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_recycle_rewards.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_spaceship_musicplayer.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_toitembag.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_tovaluabledepot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_weapon_upgrade.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/popup_second_obtain01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.0267510414123535,
+    "y": 3.051316738128662,
+    "width": 58.93033981323242,
+    "height": 54.921932220458984
+  },
+  "textureRectOffset": {
+    "x": 1.0267510414123535,
+    "y": 2.051316738128662
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7838726316671031570
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "6b351b842f43ac1b69593274b28b6491c8258175afb79dcd3b542ce1f909c3ff"
+}

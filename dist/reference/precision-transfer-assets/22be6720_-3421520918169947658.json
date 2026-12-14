@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/22be6720_-3421520918169947658.png",
+  "spriteObject": -3421520918169947658,
+  "spriteName": "icon_settlement_15_p2",
+  "cab": "CAB-22be67206705c81db948f85ccd53f17d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ecb0b58560eb43de341f4970.ab",
+      "bundleSha256": "7b2c65bd9b58afecda807b4f2577d6624aaaf03346b16c406824bdaa211af382",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/usableitem/usableitemchestpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.0,
+    "height": 34.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.94868469238281,
+    "height": 32.94868469238281
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5822481163658956298
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    34,
+    34
+  ],
+  "pngSha256": "39209fc99cce1d098cd59447fe12bcbc04ac7d26f635d32bd3449859a3f61ee1"
+}

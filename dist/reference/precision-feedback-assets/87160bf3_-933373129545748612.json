@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/87160bf3_-933373129545748612.png",
+  "spriteObject": -933373129545748612,
+  "spriteName": "icon_btn_lv3_close",
+  "cab": "CAB-87160bf31c7dfb3685032a1a6e983b75",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/831087f724eef53368ca272a.ab",
+      "bundleSha256": "1611fade1d290ed1a375167cc0a144bc5d68d3d08e70db3a0b426812bce51bb7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btniconlv3/icon_btn_lv3_close.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.0267510414123535,
+    "y": 7.0267510414123535,
+    "width": 38.946495056152344,
+    "height": 38.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 6.0267510414123535,
+    "y": 6.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5230278487990202236
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    54,
+    54
+  ],
+  "pngSha256": "bc689159f8db1b63e9c26f1a50c3d33ce74b23d6b2022c40f1bb9a5970c470fb"
+}

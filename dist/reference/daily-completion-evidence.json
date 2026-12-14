@@ -1,0 +1,31 @@
+{
+  "source": {
+    "file": "daily-progress-assets/completed.png",
+    "name": "icon_adventure_correct_halo",
+    "sha256": "9f1585646e49962cb1d6e3202529bd8ebdb3771928568f8919c61917fd8624ba"
+  },
+  "output": {
+    "file": "vector-assets/primitives/daily-completion.svg",
+    "sha256": "a620e4e9df8b1168051c4efc11a0238c02811e18dfd3db89f1a249916fc8ddc7"
+  },
+  "method": "Constrained circular annulus with two straight cuts; straight 45-degree mitered check. No bitmap embedding or traced pixel steps.",
+  "parameters": {
+    "centerX": 51.97349931042009,
+    "centerY": 52.006561951594584,
+    "outerRadius": 29.986937881008874,
+    "innerRadius": 23.349536379092388,
+    "startAngleDegrees": -47.352452999874934,
+    "endCutXPlusY": 126.67087707068916,
+    "checkX": 50.68303448098286,
+    "checkY": 63.43125036443683,
+    "checkLeftArm": 15.050366366695426,
+    "checkRightArm": 29.465278398402685,
+    "checkWeight": 7.57762256585254
+  },
+  "validation": {
+    "glyphCoverageRmse": 0.039906,
+    "glyphSilhouetteIoU": 0.985392,
+    "comparison": "Original premultiplied blue channel versus librsvg SVG alpha at104x104. Blue isolates white glyph from yellow halo."
+  },
+  "scope": "Shared ERP purchase approval and production milestones. Native daily-task specimen retains its original yellow-halo sprite. Gray disc and theme remain the documented ERP adaptation."
+}

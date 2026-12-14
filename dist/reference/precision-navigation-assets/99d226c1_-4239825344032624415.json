@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/99d226c1_-4239825344032624415.png",
+  "spriteObject": -4239825344032624415,
+  "spriteName": "bg_dungeon_boss_3",
+  "cab": "CAB-99d226c1117d751af7fdf956316213c2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/862fdbf135b05eac427be592.ab",
+      "bundleSha256": "f827c1f2bdffb43a4c748e197ee6ec47e4bfb421052fedc61cefbde0f7a76067",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonboss/bg_dungeon_boss_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 424.0,
+    "height": 212.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 422.92388916015625,
+    "height": 211.9238739013672
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5376370378017976545
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    424,
+    212
+  ],
+  "pngSha256": "873d53752542431016e7aca5315b73bd29d9de529451744a148484bbcccc52e9"
+}

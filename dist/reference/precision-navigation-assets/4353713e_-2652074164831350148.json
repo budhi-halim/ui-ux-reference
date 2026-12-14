@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/4353713e_-2652074164831350148.png",
+  "spriteObject": -2652074164831350148,
+  "spriteName": "login_btn_repair",
+  "cab": "CAB-4353713e0c1af7df69cc7b7a7bda7f5d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/85f74579f470a0514e211c44.ab",
+      "bundleSha256": "42591c7d7a01f742a3df073a98bdf4d65271dd6b3b4b7e0d603bfe8574476e4c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_repair.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 3.01467227935791,
+    "width": 37.897125244140625,
+    "height": 34.90920639038086
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 2.01467227935791
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 904953956975350396
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "2ed74fc9c226e63cabb699d048fd62d3d2ef084e8c1938fde0bf2aaa65ecb8d5"
+}

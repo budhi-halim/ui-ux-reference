@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/3b995643_-2580202748409136823.png",
+  "spriteObject": -2580202748409136823,
+  "spriteName": "deco_commontext",
+  "cab": "CAB-3b99564384dc5e66c113be85f0412503",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3eaf198d440b401fbd6d00dd.ab",
+      "bundleSha256": "c3a9e82b2810ff7caef0d86a34aab28c08fa856048dbb6caf46f56c386e0536c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/deco_commontext.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 41.0,
+    "height": 6.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 41.0,
+    "height": 6.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2884472694580328777
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    41,
+    6
+  ],
+  "pngSha256": "338c4a26210721e5d964537e4e85cf3b4610691ec43a81853bfd36f9b00b179b"
+}

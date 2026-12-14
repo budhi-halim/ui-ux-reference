@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n4130397292466878074.png",
+  "spriteObject": -4130397292466878074,
+  "spriteName": "deco_common_mask",
+  "cab": "CAB-dfaa4412925f0a18ab02ba18ef8e637b",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bb0a142fcf864317c53993b5.ab",
+      "bundleSha256": "23843a7784a67be7447058101e06bd2d876c03362193be10062d7098def8731c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_common_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 49.0,
+    "height": 300.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 10.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 49.0,
+    "height": 300.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5078832702076799366
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    49,
+    300
+  ],
+  "pngSha256": "6c5da2d35c59b6e412ffc13753254d534c76411b3f922db2eb61b601d98c2a7e"
+}

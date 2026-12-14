@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/bc015512_4537135317268103528.png",
+  "spriteObject": 4537135317268103528,
+  "spriteName": "icon_suffix_check",
+  "cab": "CAB-bc01551222442768e895a5489299597a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/806615240573f12c56110e7c.ab",
+      "bundleSha256": "41ff498b598f3fe4039fcd7bf5f5714c6c16ea2e50d1138a3129602c0a818e36",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_check.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 4.0267510414123535,
+    "width": 43.946495056152344,
+    "height": 43.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 3.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2757698065402298728
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "6626592f93655a2d3c5244fd9eaed0c17085bdd8650ee15c190d0eecc09c151f"
+}

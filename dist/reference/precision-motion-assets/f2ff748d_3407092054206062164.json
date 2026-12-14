@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/f2ff748d_3407092054206062164.png",
+  "spriteObject": 3407092054206062164,
+  "spriteName": "btn_detail02",
+  "cab": "CAB-f2ff748d32a7488f938c4c8ff6c0a7ed",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/74efecd407aa061e00acecd4.ab",
+      "bundleSha256": "baa50e20a107d3d9e792dd68bf6622b26c11772dd4a028bc2561ec06f284226a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_detail02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 69.0,
+    "height": 69.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 69.0,
+    "height": 69.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5836807985768685996
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    69,
+    69
+  ],
+  "pngSha256": "3a374df0fd4f73b656f3732f4af157874af7965296e9713cfb3187c21d20064a"
+}

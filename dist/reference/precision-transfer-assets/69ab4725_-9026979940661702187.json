@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/69ab4725_-9026979940661702187.png",
+  "spriteObject": -9026979940661702187,
+  "spriteName": "common_scroll_bar_bg_p20",
+  "cab": "CAB-69ab47257a6f3a6377d365eca9828005",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/08a80ffd21fccd6ce9b47099.ab",
+      "bundleSha256": "3ed27e3884c685acf6062506834969dc0ae6e8ebf2fc59a8621e58637ca33e17",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_scroll_bar_bg_p20.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 3.0,
+    "z": 0.0,
+    "w": 4.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1037461051597803989
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    4,
+    8
+  ],
+  "pngSha256": "e9fce4d02286d3726d16bab0916087749ad047ffb273b9d5bde2c13819284846"
+}

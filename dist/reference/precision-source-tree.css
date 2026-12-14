@@ -1,0 +1,14 @@
+.pt-filter-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.pt-source-root,.pt-source-root *{box-sizing:border-box}
+.pt-source-root{font-family:var(--ef-font-body,'Endfield Sans',sans-serif);font-weight:400;font-variant-numeric:normal;line-height:1.1666666666666667;isolation:isolate}
+.pt-source-node{position:absolute;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:0;color:inherit;background:none;pointer-events:none}
+.pt-source-node,.pt-source-image,.pt-source-text{transition-property:none!important}
+.pt-source-node[hidden],.pt-source-text[hidden],.pt-source-image[hidden]{display:none!important}
+.pt-source-image{position:absolute;display:block;inset:0;width:100%;height:100%;background-position:center;background-repeat:no-repeat;pointer-events:none}
+.pt-source-text{position:absolute;display:flex;flex-direction:column;inset:0;width:100%;height:100%;margin:0;min-width:0;border:0;background:none;pointer-events:none;font-family:inherit;font-variant-numeric:normal;font-weight:400;text-transform:none}
+.pt-source-rich{display:block;width:100%;font:inherit;line-height:inherit;letter-spacing:inherit;white-space:inherit}
+.pt-source-layout{display:flex}
+.pt-source-layout>.pt-source-image{position:absolute;inset:0}
+.pt-source-button{pointer-events:auto;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.pt-source-button[aria-disabled=true]{cursor:default}
+.pt-source-button:focus,.pt-source-button:focus-visible{outline:none;box-shadow:none}

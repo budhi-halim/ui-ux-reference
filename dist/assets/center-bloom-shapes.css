@@ -1,0 +1,253 @@
+/* Center Bloom shape studies: subjective alternatives to #206, not a claim
+   that one silhouette is more usable. The native checkbox and motion remain
+   the same; only the frame/fill geometry varies. Both component families use
+   permanent focus slots around their unchanged animated geometry.
+
+   Geometry is drawn on a 120px internal stage and scaled uniformly. At .2,
+   an integer 8px CSS border becomes the original nominal 1.6px stroke in a
+   24px visual, avoiding fractional native-border quantization. A .6 scale
+   produces the 72px study preview from exactly the same geometry. */
+
+.cbshape {
+  --_cbshape-focus-width: var(--cbshape-focus-width, 2px);
+  --_cbshape-focus-gap: var(--cbshape-focus-gap, 3px);
+  --_cbshape-focus-space: calc(var(--_cbshape-focus-width) + var(--_cbshape-focus-gap));
+  --_cbshape-live-display: block;
+  --_cbshape-static-display: none;
+  --_cbshape-frame-radius: 25%;
+  --_cbshape-fill-radius: 25%;
+  --_cbshape-corner: round;
+  --_cbshape-turn-transition: transform 360ms cubic-bezier(.2, .7, .18, 1);
+  --_cbshape-bloom-transition: transform 280ms cubic-bezier(.2, .7, .18, 1) 40ms;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: max(0px, calc(var(--cbshape-gap, 10px) - var(--_cbshape-focus-space)));
+  min-inline-size: var(--cbshape-hit-size, 44px);
+  min-block-size: var(--cbshape-hit-size, 44px);
+  max-inline-size: 100%;
+  box-sizing: border-box;
+  padding: var(--cbshape-padding, 6px 4px);
+  color: var(--cbshape-text, inherit);
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* One real input preserves keyboard, form, label, required and disabled
+   behavior. Decorative endpoint layers never duplicate input semantics. */
+.cbshape__input {
+  position: absolute;
+  inset-inline-start: 4px;
+  inset-block-start: 50%;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The ring extends beyond the visual, inside this permanent focus slot.
+   Keep this slot in the layout in every state. Inner visual geometry and
+   animation remain independent; no focus-dependent size or border change. */
+.cbshape__focus {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  box-sizing: content-box;
+  inline-size: calc(120px * var(--cbshape-scale, .2));
+  block-size: calc(120px * var(--cbshape-scale, .2));
+  padding: var(--_cbshape-focus-space);
+  pointer-events: none;
+}
+
+/* The focus outline shares the frame's proportional corner geometry. Keep
+   it outside the visual's animation clip, so round/circle/squircle/cushion
+   outlines remain complete without changing or clipping the rotating art. */
+.cbshape__focus::after {
+  content: '';
+  position: absolute;
+  inset: var(--_cbshape-focus-space);
+  border-radius: var(--_cbshape-frame-radius);
+  corner-shape: var(--_cbshape-corner);
+  pointer-events: none;
+}
+
+.cbshape__visual {
+  position: relative;
+  display: block;
+  flex: 0 0 calc(120px * var(--cbshape-scale, .2));
+  inline-size: calc(120px * var(--cbshape-scale, .2));
+  block-size: calc(120px * var(--cbshape-scale, .2));
+  color: var(--cbshape-ink, currentColor);
+  isolation: isolate;
+  pointer-events: none;
+  /* All these curved silhouettes fit inside the stage even at 45 degrees.
+     Clip the oversized layout box, not any visible part of their rotation. */
+  overflow: hidden;
+}
+
+.cbshape__stage {
+  position: absolute;
+  inset: 0 auto auto 0;
+  display: block;
+  inline-size: 120px;
+  block-size: 120px;
+  transform: scale(var(--cbshape-scale, .2));
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+
+.cbshape__live,
+.cbshape__endpoint {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.cbshape__frame {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  display: block;
+  width: 88px;
+  height: 88px;
+  box-sizing: border-box;
+  border: 8px solid currentColor;
+  border-radius: var(--_cbshape-frame-radius);
+  corner-shape: var(--_cbshape-corner);
+  background: none;
+  transform-origin: 50% 50%;
+  /* Two opposing gaps preserve a visible quarter-turn even for the circle.
+     The centered 22px gap matches the original square-cap geometry. */
+  -webkit-mask-image: linear-gradient(90deg, #000 0 calc(50% - 11px), transparent calc(50% - 11px) calc(50% + 11px), #000 calc(50% + 11px) 100%);
+  mask-image: linear-gradient(90deg, #000 0 calc(50% - 11px), transparent calc(50% - 11px) calc(50% + 11px), #000 calc(50% + 11px) 100%);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.cbshape__fill {
+  position: absolute;
+  left: 35px;
+  top: 35px;
+  display: block;
+  width: 50px;
+  height: 50px;
+  border: 0;
+  border-radius: var(--_cbshape-fill-radius);
+  corner-shape: var(--_cbshape-corner);
+  background: currentColor;
+  transform-origin: 50% 50%;
+}
+
+.cbshape__live { display: var(--_cbshape-live-display); }
+.cbshape__live .cbshape__frame {
+  transform: rotate(0deg);
+  transition: var(--_cbshape-turn-transition);
+}
+.cbshape__live .cbshape__fill {
+  transform: scale(0);
+  transition: var(--_cbshape-bloom-transition);
+}
+.cbshape__input:checked ~ .cbshape__focus .cbshape__visual .cbshape__live .cbshape__frame {
+  transform: rotate(90deg);
+}
+.cbshape__input:checked ~ .cbshape__focus .cbshape__visual .cbshape__live .cbshape__fill {
+  transform: scale(1);
+}
+
+/* Reduced motion crossfades complete geometry, keeping the shape, rotated
+   gaps and filled center recognizable without required rotation or growth. */
+.cbshape__endpoint {
+  display: var(--_cbshape-static-display);
+  opacity: 0;
+  transition: opacity 150ms linear;
+}
+.cbshape__endpoint--off .cbshape__frame { transform: rotate(0deg); }
+.cbshape__endpoint--on .cbshape__frame { transform: rotate(90deg); }
+.cbshape__input:not(:checked) ~ .cbshape__focus .cbshape__visual .cbshape__endpoint--off,
+.cbshape__input:checked ~ .cbshape__focus .cbshape__visual .cbshape__endpoint--on {
+  opacity: 1;
+}
+
+.cbshape[data-shape="soft-square"] {
+  --_cbshape-frame-radius: 11.363636%;
+  --_cbshape-fill-radius: 11.363636%;
+}
+.cbshape[data-shape="circle"] {
+  --_cbshape-frame-radius: 50%;
+  --_cbshape-fill-radius: 50%;
+}
+
+/* Unsupported corner-shape browsers keep the default rounded-box fallback.
+   Do not put 50% outside these guards: that would silently become a circle. */
+@supports (corner-shape: squircle) {
+  .cbshape[data-shape="squircle"] {
+    --_cbshape-frame-radius: 50%;
+    --_cbshape-fill-radius: 50%;
+    --_cbshape-corner: squircle;
+  }
+}
+@supports (corner-shape: superellipse(1.5)) {
+  .cbshape[data-shape="cushion"] {
+    --_cbshape-frame-radius: 50%;
+    --_cbshape-fill-radius: 50%;
+    --_cbshape-corner: superellipse(1.5);
+  }
+}
+
+.cbshape__label {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.cbshape__input:focus-visible ~ .cbshape__focus::after {
+  outline: var(--_cbshape-focus-width) solid var(--cbshape-focus, var(--cbshape-ink, currentColor));
+  outline-offset: var(--_cbshape-focus-gap);
+}
+.cbshape:has(> .cbshape__input:disabled) { cursor: not-allowed; }
+.cbshape__input:disabled ~ .cbshape__focus .cbshape__visual,
+.cbshape__input:disabled ~ .cbshape__label {
+  color: var(--cbshape-disabled-ink, GrayText);
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cbshape {
+    --_cbshape-live-display: none;
+    --_cbshape-static-display: block;
+    --_cbshape-turn-transition: none;
+    --_cbshape-bloom-transition: none;
+  }
+}
+
+/* Same preview API as #206. Default/system follows the OS. Full is an
+   explicit comparison override, not a production default over user intent. */
+[data-cb206-motion="full"] .cbshape {
+  --_cbshape-live-display: block;
+  --_cbshape-static-display: none;
+  --_cbshape-turn-transition: transform 360ms cubic-bezier(.2, .7, .18, 1);
+  --_cbshape-bloom-transition: transform 280ms cubic-bezier(.2, .7, .18, 1) 40ms;
+}
+[data-cb206-motion="reduced"] .cbshape {
+  --_cbshape-live-display: none;
+  --_cbshape-static-display: block;
+  --_cbshape-turn-transition: none;
+  --_cbshape-bloom-transition: none;
+}
+
+@media (forced-colors: active) {
+  .cbshape__visual {
+    color: CanvasText;
+    forced-color-adjust: none;
+  }
+  .cbshape__input:disabled ~ .cbshape__focus .cbshape__visual,
+  .cbshape__input:disabled ~ .cbshape__label { color: GrayText; }
+  .cbshape__input:focus-visible ~ .cbshape__focus::after { outline-color: Highlight; }
+  .cbshape__label { forced-color-adjust: auto; }
+}

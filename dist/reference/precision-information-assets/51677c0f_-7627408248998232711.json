@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/51677c0f_-7627408248998232711.png",
+  "spriteObject": -7627408248998232711,
+  "spriteName": "btn_pin_bg_unselect",
+  "cab": "CAB-51677c0fd0ac8df94b8a2ab6ccf4768d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/eed4c8af1ad920fd97641115.ab",
+      "bundleSha256": "3dbbf54d2843ec048ebcfbcadbb257f0c8d6875767445eabb31a61ddb4363b20",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_pin_bg_unselect.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 55.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 12.0,
+    "y": 18.0,
+    "z": 12.0,
+    "w": 12.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.92387771606445,
+    "height": 63.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3486209458896863879
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    55,
+    64
+  ],
+  "pngSha256": "3a8665c711840d28b8e0d280bd2530360ea0a2755bd2e8903cf95da7d07e529d"
+}

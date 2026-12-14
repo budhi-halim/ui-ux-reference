@@ -1,0 +1,56 @@
+/* The two candidates share one native input and a permanent visual slot.
+   CommonFilter geometry is unchanged within that slot. Center Bloom reproduces
+   approved #206; the mixed bar is a documented ERP extension of its 10px center. */
+.adapted-stage .a-checkbox-comparable{--checkbox-native-display:none;--checkbox-bloom-display:block;--checkbox-owner-focus:0px;--checkbox-bloom-focus:2px;--cb206-size:calc(24px * var(--adapted-scale,1));--cb206-focus-space:5px;--cb206-live-display:block;--cb206-static-display:none}
+html[data-checkbox-style="endfield"] .adapted-stage .a-checkbox-comparable{--checkbox-native-display:block;--checkbox-bloom-display:none;--checkbox-owner-focus:1px;--checkbox-bloom-focus:0px}
+html .adapted-stage .a-checkbox-comparable[data-checkbox-preview="endfield"]{--checkbox-native-display:block;--checkbox-bloom-display:none;--checkbox-owner-focus:1px;--checkbox-bloom-focus:0px}
+html .adapted-stage .a-checkbox-comparable[data-checkbox-preview="center-bloom"]{--checkbox-native-display:none;--checkbox-bloom-display:block;--checkbox-owner-focus:0px;--checkbox-bloom-focus:2px}
+.adapted-stage .a-checkbox-art-slot{position:relative;display:block;flex:none;width:max(calc(29 * var(--choice-unit)),calc(var(--cb206-size) + 2 * var(--cb206-focus-space)));height:max(calc(29 * var(--choice-unit)),calc(var(--cb206-size) + 2 * var(--cb206-focus-space)));pointer-events:none}
+.adapted-stage .a-checkbox-art-slot .a-source-check-art{position:absolute;display:var(--checkbox-native-display);left:50%;top:50%;transform:translate(-50%,-50%)}
+.adapted-stage .a-checkbox-comparable input:checked:not(:indeterminate)~.a-checkbox-art-slot .pf-check-circle{opacity:1}
+.adapted-stage .a-checkbox-comparable input:indeterminate~.a-checkbox-art-slot .a-source-mixed{opacity:1}
+.adapted-stage .a-center-bloom-art{position:absolute;display:var(--checkbox-bloom-display);left:50%;top:50%;transform:translate(-50%,-50%);width:var(--cb206-size);height:var(--cb206-size);pointer-events:none}
+.adapted-stage .a-center-bloom-art .cb206__visual{position:relative;display:block;width:100%;height:100%;color:var(--a-ink);border-radius:0;isolation:isolate}
+.adapted-stage .a-center-bloom-art .cb206__svg{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;overflow:visible;fill:none;stroke:none;pointer-events:none}
+.adapted-stage .a-center-bloom-art :is(.cb206__border,.cb206__static-border,.cb206__mixed,.cb206__static-mixed){fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:square;stroke-linejoin:miter}
+.adapted-stage .a-center-bloom-art :is(.cb206__fill,.cb206__static-fill){fill:currentColor;stroke:none}
+.adapted-stage .a-center-bloom-art .cb206__animated{display:var(--cb206-live-display)}
+.adapted-stage .a-center-bloom-art :is(.cb206__border,.cb206__fill){transform-box:view-box;transform-origin:12px 12px}
+.adapted-stage .a-center-bloom-art .cb206__border{transform:rotate(0deg);transition:transform 360ms cubic-bezier(.2,.7,.18,1)}
+.adapted-stage .a-center-bloom-art .cb206__fill{transform:scale(0);transition:transform 280ms cubic-bezier(.2,.7,.18,1) 40ms}
+.adapted-stage .a-center-bloom-art .cb206__mixed{opacity:0;transition:opacity 150ms linear}
+.adapted-stage .a-checkbox-comparable input:is(:checked,:indeterminate)~.a-checkbox-art-slot .cb206__border{transform:rotate(90deg)}
+.adapted-stage .a-checkbox-comparable input:checked:not(:indeterminate)~.a-checkbox-art-slot .cb206__fill{transform:scale(1)}
+.adapted-stage .a-checkbox-comparable input:indeterminate~.a-checkbox-art-slot .cb206__mixed{opacity:1}
+.adapted-stage .a-center-bloom-art .cb206__endpoint{display:var(--cb206-static-display);opacity:0;transition:opacity 150ms linear}
+.adapted-stage .a-checkbox-comparable input:not(:checked):not(:indeterminate)~.a-checkbox-art-slot .cb206__endpoint--off,
+.adapted-stage .a-checkbox-comparable input:checked:not(:indeterminate)~.a-checkbox-art-slot .cb206__endpoint--on,
+.adapted-stage .a-checkbox-comparable input:indeterminate~.a-checkbox-art-slot .cb206__endpoint--mixed{opacity:1}
+.adapted-stage .a-checkbox-comparable:has(input:focus-visible){outline:var(--checkbox-owner-focus) solid var(--a-ink);outline-offset:3px;box-shadow:none}
+.adapted-stage .a-checkbox-comparable input:focus-visible~.a-checkbox-art-slot .cb206__visual{outline:var(--checkbox-bloom-focus) solid var(--a-ink);outline-offset:3px}
+html[data-focus="always"] .adapted-stage .a-checkbox-comparable:focus-within{outline:var(--checkbox-owner-focus) solid var(--a-ink);outline-offset:3px;box-shadow:none}
+html[data-focus="always"] .adapted-stage .a-checkbox-comparable input:focus~.a-checkbox-art-slot .cb206__visual{outline:var(--checkbox-bloom-focus) solid var(--a-ink);outline-offset:3px}
+html[data-focus="off"] .adapted-stage .a-checkbox-comparable:focus-within,
+html[data-focus="off"] .adapted-stage .a-checkbox-comparable input:focus~.a-checkbox-art-slot .cb206__visual{outline:0;box-shadow:none}
+.adapted-stage .a-checkbox-comparable:has(input:disabled){color:var(--a-muted);cursor:not-allowed}
+.adapted-stage .a-checkbox-comparable input:disabled~.a-checkbox-art-slot .cb206__visual{color:var(--a-muted)}
+.a-checkbox-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--a-space);align-items:stretch}
+.a-checkbox-panel{min-width:0;display:flex;flex-direction:column;gap:var(--a-space)}
+.a-checkbox-panel header p{margin:8px 0 0}
+.a-checkbox-panel h4{font:inherit;margin:0 0 12px;font-size:.85em}
+.a-checkbox-example-options{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.a-checkbox-panel .a-source-check{width:100%;min-height:var(--a-control)}
+.a-checkbox-example-list{border-top:1px solid var(--a-line);padding-top:var(--a-space);margin-top:auto}
+.a-checkbox-select-all{display:flex;align-items:center;gap:12px;padding-bottom:8px;border-bottom:1px solid var(--a-line)}
+.a-checkbox-count{font-size:.75em;white-space:nowrap;color:var(--a-muted);font-variant-numeric:tabular-nums}
+.a-checkbox-record{display:flex;align-items:center;gap:12px;min-width:0;padding:8px 0;border-bottom:1px solid var(--a-line)}
+.a-checkbox-record small{font-size:.7em;color:var(--a-muted);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.adapted-stage .a-checkbox-comparable{--cb206-live-display:none;--cb206-static-display:block}}
+html[data-motion="full"] .adapted-stage .a-checkbox-comparable{--cb206-live-display:block;--cb206-static-display:none}
+html[data-motion="reduced"] .adapted-stage .a-checkbox-comparable{--cb206-live-display:none;--cb206-static-display:block}
+html[data-motion="reduced"] .adapted-stage .a-checkbox-comparable .a-center-bloom-art .cb206__endpoint{transition:opacity 150ms linear!important}
+@media(max-width:880px){.a-checkbox-compare-grid{grid-template-columns:1fr}}
+@media(forced-colors:active){.adapted-stage .a-center-bloom-art .cb206__visual{color:CanvasText;forced-color-adjust:none}.adapted-stage .a-checkbox-comparable input:disabled~.a-checkbox-art-slot .cb206__visual{color:GrayText}.adapted-stage .a-checkbox-comparable input:focus-visible~.a-checkbox-art-slot .cb206__visual{outline-color:Highlight}}
+
+/* Record/tag selection uses the source checkmark even when forms use Bloom. */
+html .adapted-stage .a-checkbox-comparable[data-checkbox-role="selection"],html .adapted-stage [data-checkbox-role="selection"] .a-checkbox-comparable{--checkbox-native-display:block;--checkbox-bloom-display:none;--checkbox-owner-focus:1px;--checkbox-bloom-focus:0px}

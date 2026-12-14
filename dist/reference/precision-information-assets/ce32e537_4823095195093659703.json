@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ce32e537_4823095195093659703.png",
+  "spriteObject": 4823095195093659703,
+  "spriteName": "deco_wiki_formation_arrow",
+  "cab": "CAB-ce32e537d50a8a237489ef96f597b074",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bf0af971e4f160cc0227e729.ab",
+      "bundleSha256": "15ee9472d042448cac133548296f3bbda5847a70f9363abb776ada778519176f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/deco_wiki_formation_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 72.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 65.92388153076172,
+    "height": 71.97325134277344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8779729113851850807
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    72
+  ],
+  "pngSha256": "13f70a5c26f91d03200c7acc333443b6e49619fda3d932934618030545118ad5"
+}

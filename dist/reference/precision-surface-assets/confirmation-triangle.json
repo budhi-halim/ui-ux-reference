@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-triangle.png",
+  "spriteObject": 7247466075437093588,
+  "spriteName": "common_profit_loss_triangle_narrow",
+  "cab": "CAB-0f0674b9e462e9d6d2dc176cff03f507",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/038fe012e8c65e89cfd12093.ab",
+      "bundleSha256": "85e82e2cc6fd48831df357ef557682e2ce3032fc9f3f3d9219ac905a69668d75",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_profit_loss_triangle_narrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4439520084921724204
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    20
+  ],
+  "pngSha256": "6ff5939b7afd846a51e1352c00ceb08c9184d81f60b45fb27a206996474bbccf"
+}

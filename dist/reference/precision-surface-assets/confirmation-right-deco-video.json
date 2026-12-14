@@ -1,0 +1,27 @@
+{
+  "basis": "video-estimated",
+  "recordingFrame": "evidence/frames/05-confirmation.webp",
+  "sampleRectVideo": [
+    1613,
+    525,
+    2304,
+    610
+  ],
+  "authoredRect": [
+    920,
+    88
+  ],
+  "sourcePath": "CommonPopUpPanel/Main/Content/BG/RightDeco/Deco (3)",
+  "checkedMissing": [
+    "16,457 supplied bundles indexed by internal asset path",
+    "Part 1 and Part 2 manifests",
+    "collection_plan.json"
+  ],
+  "missingAsset": "Assets/Beyond/Arts/UI/Sprites/CommonPopUp/common_pop_up_line.png",
+  "method": "Recorded neutral pattern with local paper color removed to alpha; right-side area outside the supplied video remains transparent, not invented. Uniform source rect placement preserved.",
+  "paperSample": [
+    255.0,
+    255.0,
+    255.0
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/6359498d_-1206715869011087969.png",
+  "spriteObject": -1206715869011087969,
+  "spriteName": "bg_common_cyclebtn_shadow_p2",
+  "cab": "CAB-6359498ded269fb614dad69e82ed8974",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c910aaf70228cfc229d30d98.ab",
+      "bundleSha256": "ff3cfd9ef25d823940343e6058e5f89e5f7b2abd0f9dcff8bb38876c8a28b8ca",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_cyclebtn_shadow_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 129.0,
+    "height": 129.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 2.076120376586914,
+    "width": 128.9238739013672,
+    "height": 127.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 1.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4297169943914451553
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    129,
+    129
+  ],
+  "pngSha256": "ff5e6a3c0a8fddf6733360e812979f9a5ea3d19543e63014ceee8286fd791ce1"
+}

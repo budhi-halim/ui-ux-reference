@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/e7e5be1e_-3280061257334474073.png",
+  "spriteObject": -3280061257334474073,
+  "spriteName": "bg_countdown_fill",
+  "cab": "CAB-e7e5be1e29bf0432b195481b17937edc",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d9fdf1dcac3399f44a94c0ba.ab",
+      "bundleSha256": "ac835cae7246100ebc8248bb938ea3c255ea24904c580f3fdc9c721c6a842f2e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/00temporary/bg_countdown_fill.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 382.0,
+    "height": 58.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0267510414123535,
+    "y": 1.0267510414123535,
+    "width": 379.94647216796875,
+    "height": 55.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 0.026751041412353516,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2027520915781797209
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    382,
+    58
+  ],
+  "pngSha256": "b3c9b4c2a2b31163bd521b352e3ae313aede860c5104a97934f42532469d1067"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/914a1f13_4497308483369628018.png",
+  "spriteObject": 4497308483369628018,
+  "spriteName": "deco_battle_pass_lv",
+  "cab": "CAB-914a1f1365cda27e91b447c9161c1e1d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7aa7932d658ae2a04862066a.ab",
+      "bundleSha256": "8fbf5048dbb35b1f0e81ec6272eb71cbcd919816d58f760a78c0c3489777b472",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/deco_battle_pass_lv.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7167853950392725874
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    16
+  ],
+  "pngSha256": "f5bd72996e1bc5c5253ec16bb6beb7f2f2ed9b3d60499e86bf0b68767089f00c"
+}

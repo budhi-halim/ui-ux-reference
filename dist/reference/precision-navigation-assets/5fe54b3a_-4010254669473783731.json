@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/5fe54b3a_-4010254669473783731.png",
+  "spriteObject": -4010254669473783731,
+  "spriteName": "btn_common_settlement_icon",
+  "cab": "CAB-5fe54b3aac93c12867f6c0b2c5232e13",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8c840cec1e2f86d79cb8398f.ab",
+      "bundleSha256": "45a1f6a4162a4cf9bead844c53a0f2ef7253989cb81620dbafd49a7a48fa5fb2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_settlement_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0267510414123535,
+    "y": 3.0267510414123535,
+    "width": 53.946495056152344,
+    "height": 53.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 2.0267510414123535,
+    "y": 2.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -128714243093176243
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "25538d045a3c6e96a60fbbbaad439bcbe631bf20f883a964c34ff42918f41bca"
+}

@@ -1,0 +1,309 @@
+/* Source-informed directional and secondary-navigation controls.
+   Endfield official-v4 Pagination (fd32f07c82d83f76.css): hatched capsule,
+   pale circular faces, two bevel rings, strong chevrons, 200ms accent hover.
+   Button (a8a281f6cf474553.css): contour surface, leading bar morphs to an
+   arrow over 200ms; surface lightens and corners ease from 2px to 6px.
+   Geometry/texture below are authored here. Peach replaces the source yellow.
+   ERP adaptations: 44px targets, keyboard parity, deliberate focus clearance,
+   native disabled buttons, and a no-travel reduced-motion state change. */
+
+:root {
+  --ef-directional-face: #fafafa;
+  --ef-directional-ink: #383b3b;
+  --ef-directional-track: color-mix(in srgb, var(--ink) 12%, var(--surface));
+  --ef-directional-ring: #d6d8d6;
+  --ef-directional-highlight: #ffffff;
+  --ef-directional-accent: var(--peach, #FDCFBB);
+}
+
+html[data-theme="dark"] {
+  --ef-directional-track: color-mix(in srgb, var(--surface) 70%, #15191a);
+}
+
+/* Both the outside clearance and the inter-button gap belong to the track.
+   An outline can paint freely without consuming the label's alignment space. */
+.ef-directional-track,
+.ops-week-nav > .ef-directional-track {
+  position: relative;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: var(--focus-separation, 12px);
+  inline-size: max-content;
+  min-inline-size: 0;
+  padding: var(--focus-clearance, 6px);
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+  border-radius: 999px;
+  background-color: var(--ef-directional-track);
+  background-image: repeating-linear-gradient(-45deg, transparent 0 2px, color-mix(in srgb, var(--ink) 7%, transparent) 2px 3px, transparent 3px 5px);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--surface) 80%, white);
+  isolation: isolate;
+}
+
+.ef-directional-track .ef-directional-button {
+  position: relative;
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--ef-directional-ink);
+  background: var(--ef-directional-face);
+  box-shadow: 0 1px 4px #02020228;
+  opacity: 1;
+  transform: none;
+  isolation: isolate;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.ef-directional-track .ef-directional-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: repeating-linear-gradient(128deg, transparent 0 3px, #72787114 3px 3.5px, transparent 3.5px 6px), linear-gradient(135deg, #ffffff70, transparent 45%, #797f7912);
+  opacity: .4;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.ef-directional-track .ef-directional-button::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border: 1px solid var(--ef-directional-highlight);
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--ef-directional-ring);
+  opacity: 1;
+  pointer-events: none;
+}
+
+.ef-directional-track .ef-directional-button > svg {
+  position: relative;
+  inline-size: 22px;
+  block-size: 22px;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.8;
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+  pointer-events: none;
+}
+
+.ef-directional-track .ef-directional-button:not(:disabled):focus-visible {
+  color: var(--ef-directional-ink);
+  background-color: var(--ef-directional-accent);
+}
+
+.ef-directional-track .ef-directional-button:not(:disabled):focus-visible::before { opacity: 1; }
+.ef-directional-track .ef-directional-button:not(:disabled):focus-visible::after { opacity: 1; }
+
+@media (hover: hover) {
+  .ef-directional-track .ef-directional-button:not(:disabled):hover {
+    color: var(--ef-directional-ink);
+    background-color: var(--ef-directional-accent);
+  }
+  .ef-directional-track .ef-directional-button:not(:disabled):hover::before { opacity: 1; }
+  .ef-directional-track .ef-directional-button:not(:disabled):hover::after { opacity: 1; }
+}
+
+.ef-directional-track .ef-directional-button:not(:disabled):active {
+  color: var(--ef-directional-ink);
+  background-color: color-mix(in srgb, var(--ef-directional-accent) 88%, #c59b87);
+  transform: none;
+}
+
+.ef-directional-track .ef-directional-button:disabled {
+  color: #a0a4a2;
+  background-color: #e8eae7;
+  box-shadow: 0 1px 2px #02020215;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.ef-directional-track .ef-directional-button:disabled::before { opacity: .12; }
+
+/* The date is one stable label followed by a compact next/previous control.
+   Its width does not vary with the selected week. */
+.ops-week-nav {
+  gap: 18px;
+}
+
+.ops-week-nav > .ef-week-context {
+  display: grid;
+  flex: 0 1 auto;
+  gap: 6px;
+  min-inline-size: 174px;
+  text-align: left;
+}
+
+.ops-week-nav > .ef-week-context strong {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ef-pager-controls,
+.suite-pagination > .ef-pager-controls,
+.an-pagination > .ef-pager-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.ef-pager-controls > :is(#sales-page-number, #cm-po-page, #cm-inv-page) {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Navigation-detail links use the website's separate button grammar.
+   The marker has a permanently reserved lane. No dimension changes on hover. */
+html[data-skin] .ef-intel-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  inline-size: max-content;
+  min-inline-size: 148px;
+  min-block-size: 44px;
+  padding: 11px 20px 11px 37px;
+  border: 1px solid #454848;
+  border-radius: 2px;
+  color: #eeeeec;
+  background: #383838;
+  box-shadow: 0 1px 4px #00000026;
+  font: 500 13px/1.4 var(--body);
+  text-decoration: none;
+  white-space: nowrap;
+  isolation: isolate;
+  transform: none;
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease, border-radius 200ms ease;
+}
+
+html[data-skin] .ef-intel-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: var(--ef-contour);
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: 210px auto;
+  opacity: .33;
+  pointer-events: none;
+}
+
+html[data-skin] .ef-intel-button::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 8px;
+  top: 50%;
+  inline-size: 12px;
+  block-size: 22px;
+  border: 0;
+  border-radius: 0;
+  background: var(--ef-directional-accent);
+  clip-path: polygon(0 0, 25% 0, 25% 100%, 0 100%);
+  transform: translateY(-50%);
+  opacity: 1;
+  pointer-events: none;
+  transition: clip-path 200ms ease, transform 200ms ease;
+}
+
+html[data-skin] .ef-intel-button:not(:disabled):focus-visible {
+  color: #ffffff;
+  background-color: #484848;
+  border-color: #616464;
+  border-radius: 6px;
+}
+
+html[data-skin] .ef-intel-button:not(:disabled):focus-visible::after {
+  clip-path: polygon(0 20%, 100% 50%, 0 80%, 0 80%);
+  transform: translate(7px, -50%);
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  html[data-skin] .ef-intel-button:not(:disabled):hover {
+    color: #ffffff;
+    background-color: #484848;
+    border-color: #616464;
+    border-radius: 6px;
+  }
+  html[data-skin] .ef-intel-button:not(:disabled):hover::after {
+    clip-path: polygon(0 20%, 100% 50%, 0 80%, 0 80%);
+    transform: translate(7px, -50%);
+    opacity: 1;
+  }
+}
+
+html[data-skin] .ef-intel-button:not(:disabled):active {
+  background-color: #282828;
+  transform: none;
+}
+
+html[data-skin] .ef-intel-button:disabled {
+  color: #b4b6b4;
+  background-color: #474a48;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+html[data-skin] .ef-intel-button:disabled::after { background-color: #8b8e8c; }
+html[data-skin] .ef-intel-button > [hidden] { display: none; }
+
+/* Keep pointer and context together at mobile widths without stretching the
+   circular pair into a full-width pill. The reset action can take its own row. */
+@media (max-width: 620px) {
+  .ops-week-nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--focus-separation, 12px);
+    padding-inline: 16px;
+  }
+  .ops-week-nav > .ef-week-context { min-inline-size: 0; }
+  .ops-week-nav > .ef-week-context strong { font-size: 14px; }
+  .ops-week-nav > .ef-week-context .micro { font-size: 11px; }
+  .ops-week-nav > .ops-text-button { grid-column: 1 / -1; justify-self: start; margin-left: 0; }
+  html[data-skin] .ef-intel-button { min-inline-size: 132px; padding-inline-end: 15px; font-size: 12px; }
+}
+
+html[data-motion="reduced"] .ef-directional-button,
+html[data-motion="reduced"] .ef-directional-button::before,
+html[data-motion="reduced"] .ef-intel-button { transition-duration: 100ms; }
+html[data-motion="reduced"] .ef-intel-button::after { transition: none; transform: translateY(-50%); }
+html[data-motion="reduced"] .ef-intel-button:not(:disabled):is(:hover, :focus-visible)::after { transform: translateY(-50%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ef-directional-track .ef-directional-button,
+  .ef-directional-track .ef-directional-button::before,
+  html[data-skin] .ef-intel-button { transition-duration: 100ms; }
+  html[data-skin] .ef-intel-button::after { transition: none; transform: translateY(-50%); }
+  html[data-skin] .ef-intel-button:not(:disabled):is(:hover, :focus-visible)::after { transform: translateY(-50%); }
+}
+
+@media (forced-colors: active) {
+  .ef-directional-track,
+  .ef-directional-track .ef-directional-button,
+  html[data-skin] .ef-intel-button {
+    background: ButtonFace;
+    color: ButtonText;
+    border: 1px solid ButtonText;
+    box-shadow: none;
+  }
+  .ef-directional-track .ef-directional-button:disabled { color: GrayText; border-color: GrayText; }
+  .ef-directional-track .ef-directional-button::before,
+  .ef-directional-track .ef-directional-button::after,
+  html[data-skin] .ef-intel-button::before { display: none; }
+  html[data-skin] .ef-intel-button::after { background: ButtonText; }
+}

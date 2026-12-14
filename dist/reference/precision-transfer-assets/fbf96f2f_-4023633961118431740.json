@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/fbf96f2f_-4023633961118431740.png",
+  "spriteObject": -4023633961118431740,
+  "spriteName": "deco_obliqueline_img",
+  "cab": "CAB-fbf96f2ff3a19adaede517f511782a7d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/475532256a72fbf2da92961e.ab",
+      "bundleSha256": "82bc1471cabbee1be97943226aa41929216ea04df4fa779060cd18dae2372e86",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/files/deco_obliqueline_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 72.0,
+    "height": 88.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 72.0,
+    "height": 88.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8576754558133959164
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    72,
+    88
+  ],
+  "pngSha256": "3e7ff4f6bb51481a1f4d1c5ebd08b104479ee9eb140556cee25607f77aa66450"
+}

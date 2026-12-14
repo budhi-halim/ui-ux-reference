@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/09a0d269_3333531394258187836.png",
+  "spriteObject": 3333531394258187836,
+  "spriteName": "deco_prepare_manufactured03",
+  "cab": "CAB-09a0d2696a430a4af01cc064e3dcd893",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2030f4d9798fdc46e89eb4d6.ab",
+      "bundleSha256": "b664094402b3490e195a8958b5a3e9eebe88c30bbbf27000bff6cafbff3c1090",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/equip/equiptechpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5428959723852871228
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    8
+  ],
+  "pngSha256": "b1d1a5affc4e11fad820232ab7d3614d9b195321a23ce5ef9929fac6b4b5bd5f"
+}

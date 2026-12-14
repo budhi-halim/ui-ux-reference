@@ -1,0 +1,61 @@
+/* Explicit ERP/browser adaptations. Native analog links identify the reference,
+   not evidence that Endfield contains these business controls. */
+const family=(id,title,group,analog,description,states)=>({id,title,group,analog,description,states,basis:'ERP adaptation',module:'adapted-components.js',entry:`mountAdaptedSpecimen(host, '${id}', { preferences, onStatus })`});
+export const ADAPTED_FAMILIES = [
+ family('price','Price & currency entry','Data entry','quantity','Unbounded monetary entry with a separate currency marker. No quantity stepper. Exact decimal arithmetic preserves large amounts.',['Empty','Editing','Formatted','Invalid','IDR / USD']),
+ family('quantity','Decimal quantity & unit','Data entry','quantity','Measured amounts and business units; whole pack counts reuse the source stepper with no artificial upper limit.',['kg / g / pack','Fractional','Minimum','Unbounded packs','Invalid']),
+ family('percentage','Discount & percentage','Data entry','quantity','Enter an exact discount directly. Decimal precision remains intact throughout the payable calculation.',['Typed','Decimal','Zero','Maximum','Invalid']),
+ family('allocation','Stock allocation slider','Data entry','slider','A bounded whole-pack allocation uses the purchase slider. Reserved and remaining stock update together before commitment.',['Dragged','Keyboard','Zero','All available','Restore']),
+ family('exchange','Currency conversion','Data entry','exchange','A quoted rate and original currency remain visible beside the converted amount. The fixture rate is explicitly illustrative.',['IDR → USD','USD → IDR','Invalid rate','Exact rounding']),
+ family('text','Text, notes & constraints','Data entry','reader','Document labels, multiline notes, required state, length guidance and local validation.',['Empty','Filled','Character count','Validation']),
+ family('dates','Date & date range','Data entry','timeline','A calendar with distinct inspected month, committed selection and start/end dates.',['Month navigation','Single date','Range','Clear']),
+ family('duration','Shift & duration','Data entry','progress','Start/end time with explicit overnight behavior and derived duration.',['Same day','Overnight','Invalid','Committed']),
+ family('checkboxes','Checkbox comparison','Selection','filter','Compare the original Endfield checkbox and sharp Center Bloom using the same selections, mixed state, disabled state and workflow.',['Endfield','Center Bloom','Checked','Mixed','Disabled','Same selection']),
+ family('record','Searchable record picker','Selection','search','Customer or supplier search with grouped choices, clear selection and a keyboard-operable result list.',['Search','No results','Selected','Cleared']),
+ family('multiselect','Multiple records & tags','Selection','filter','Independent selections and removable tags with a draft/commit boundary.',['Draft','Apply','Cancel','Remove']),
+ family('filters','Filter draft & commit','Selection','filter','Status and amount criteria are edited in a draft, then committed together.',['Open','Changed','Apply','Cancel','Clear']),
+ family('sort','Sort criteria & direction','Selection','sort','Criterion selection is independent of ascending/descending direction.',['Name','Amount','Date','Ascending','Descending']),
+ family('search','Grouped global search','Selection','search','Search across fixture customers, materials and documents, then inspect a result and return without losing the query.',['Search','Grouped results','Inspect','Return','Empty']),
+ family('table','Data table & bulk selection','Records','grid','Readable records, sortable headings, visible selection counts and explicit bulk actions.',['Sort','Select page','Select row','Bulk review','Empty']),
+ family('pagination','Pagination & page size','Records','tabs','Page size and page index are separate; changing size preserves the first visible record when possible.',['First','Previous','Next','Last','Size change']),
+ family('lineitems','Editable purchase lines','Records','purchase','Add/remove document lines with exact line and document totals. Prices remain text inputs.',['Add','Remove','Edit','Validation','Recalculate']),
+ family('document','Document state & revision','Records','document','Draft, reviewed and approved states preserve a revision history and require review again after edits.',['Draft','Review','Approve','Revise','History']),
+ family('form','Form validation & recovery','Workflow','confirmation','Inline errors and a linked summary lead to the relevant field; validation never enters a notification tray.',['Invalid','Focused error','Corrected','Saved']),
+ family('confirmation','Confirmation & undo','Workflow','confirmation','A task-specific confirmation makes the action and affected record clear, with a reversible fixture change.',['Open','Cancel','Confirm','Undo']),
+ family('notifications','Temporary & retained feedback','Workflow','toast','Validation and routine success stay temporary. Action-required business events are retained, read and resolved separately.',['Inline','Toast','Action required','Read','Resolved']),
+ family('approval','Purchase approval milestones','Workflow','daily-progress','Inspect any workflow stage without changing the current business state; advance only through a separate action.',['Current','Inspected','Future','Advance','Complete','Horizontal / vertical']),
+ family('transfer','Warehouse transfer','Workflow','inventory','Move bounded stock between fixture warehouses through an explicit quantity and confirmation. Selection remains separate from commitment.',['Source','Destination','Quantity','Preview','Commit']),
+ family('production','Multi-day production','Workflow','workbench','A production batch has persistent stage states, an inspected day and completed output independent of its planning target.',['Planned','Active','Completed','Inspect day','Output']),
+ family('bom','BOM & required materials','Workflow','material','Batch size scales quantities and compares requirements with available stock before a draft can be prepared.',['Scale','Shortage','Available','Prepare']),
+ family('attachments','Attachments & file states','Workflow','reader','Local file selection exposes name, size, removal and validation. This fixture does not upload files.',['Choose','Selected','Remove','Duplicate']),
+ family('progress','Loading, progress & cancel','System','loading','Determinate progress exposes a true completion value and supports cancellation; reduced motion retains state changes.',['Idle','Running','Canceled','Completed']),
+ family('permissions','Role & permission matrix','System','selection','Read, write and approve are separate permissions; changing roles updates controls and preserves an explanation.',['Viewer','Editor','Approver','Denied action']),
+ family('recovery','Empty, error & offline','System','recovery','Explicit empty/error/offline states offer the relevant recovery action and preserve entered fixture work.',['Empty','Error','Offline','Retry','Restored']),
+ family('display','Appearance & HDR specimen','Foundations','material-foundation','A shared display specimen lets every independent preview setting be compared on controls, text, gradients and highlights.',['Light / dark','Normal / reduced','HDR / SDR','P3 / sRGB','HTML / CSS'])
+];
+export const adaptedById=id=>ADAPTED_FAMILIES.find(f=>f.id===id);
+
+const sourceBasis={
+ checkboxes:'Original CommonFilter TagCell checkbox and approved sharp Center Bloom #206. Ordinary form/bulk choices default to Center Bloom; record/tag selection rows retain the Endfield checkmark. Comparison controls preserve the same selection state.',
+ price:'Recovered Wuling bill frame and CommonToggle currency selector. Exact monetary entry and Rp/$ glyphs are ERP adaptations.',
+ quantity:'Recovered active Gear NumberSelector for whole packs. Decimal material entry, business units and an unbounded BigInt domain are ERP adaptations.',
+ percentage:'Shared source typography and CommonBtn. Exact typed percentage entry and the relationship to a document total are ERP adaptations. No slider rounds or changes the entered precision.',
+ allocation:'Recovered ShopDetail slider and its backing. Its whole-number domain is available stock; the business preview conserves the total quantity.',
+ text:'Previously approved ERP customer-reference maxlength 60 and internal-note maxlength 500, from demo/index.html. Counters expose the actual field limits; monetary precision has no equivalent artificial limit.',
+ exchange:'Exact decimal currency arithmetic with an explicit quoted rate and rounding policy. This business operation has no recovered native equivalent.',
+ dates:'Previously approved website-derived ERP directional pair. The calendar and date-range semantics are browser adaptations; all calendar labels are English.',
+ record:'Shared contextual selector: an Endfield capsule for standalone records, or the approved rectangular divider menu beside sharp form fields. Search is an independent ERP policy with Automatic/Always/Never modes and a configurable threshold over total selectable options. The native reference retains its original source owner.',
+ filters:'Previously approved ERP dropdown and source CommonBtn actions. Status/decimal-amount criteria and their draft/commit boundary are business adaptations.',
+ sort:'Recovered EquipTechPanel Gear SortNode, including its separate criterion and direction controls. Supplier, amount and date options are ERP substitutions.',
+ search:'Recovered ItemTips source-row double-chevron and coordinated hover contrast. Cross-record grouping and detail navigation are ERP adaptations.',
+ form:'Recovered unbounded Gear NumberSelector and CommonToast feedback. Required fields, linked error recovery and material creation are business adaptations.',
+ confirmation:'Recovered CommonPopUp band, background, action layers and separate source entry/exit tracks. Record wording, undo and responsive reading layout are ERP adaptations.',
+ notifications:'Recovered CommonToast visuals, queue and animation tracks. Retention is a separate ERP policy: validation and routine saves are temporary; actionable events can be retained.',
+ approval:'Recovered AdventureDailyPanel daily-task milestone geometry, Normal/LightUp/Rewarded states, independent inspection ring and authored ripple curves. Horizontal layout, business stages and explicit advancement are ERP adaptations.',
+ production:'Recovered AdventureDailyPanel milestones and Gear NumberSelector. Production stage names, horizontal layout and target-independent completed output are ERP adaptations.',
+ transfer:'Recovered Gear NumberSelector and CommonPopUp confirmation. Available stock supplies a real quantity bound; commitment conserves total stock.',
+ attachments:'Recovered CommonBtn action invokes the browser file picker. File metadata, duplicate detection and removal are ERP/browser adaptations.',
+ progress:'General open-ring spinner uses source-scale loading rhythm without the Arknights-specific Originium symbol. Progress counts actual serialized records, with cancellation and a downloadable CSV. The Native Endfield tab retains the original loading artwork.',
+ display:'Shared source controls and browser HDR/SDR rendering. Light/dark roles, wide-gamut mapping and display-capability handling are browser adaptations.'
+};
+for(const entry of ADAPTED_FAMILIES)entry.sourceBasis=sourceBasis[entry.id]||'Recovered CommonBtn and the shared Endfield typography/selection primitives are reused where present. Record structure, responsive layout and business rules are explicit ERP adaptations.';

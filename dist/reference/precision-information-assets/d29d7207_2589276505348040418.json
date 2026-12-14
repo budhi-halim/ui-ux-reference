@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/d29d7207_2589276505348040418.png",
+  "spriteObject": 2589276505348040418,
+  "spriteName": "bg_tips_stretch",
+  "cab": "CAB-d29d7207612154d453cd8ea30f5879a6",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f21cb287a6b4cf82d984ab49.ab",
+      "bundleSha256": "b620e63ac790d12b2468370ab1a0109d1fe2b264f49f24f7725f45120a003ca5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/itemtipspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 156.0
+  },
+  "border": {
+    "x": 61.0,
+    "y": 63.0,
+    "z": 90.0,
+    "w": 88.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 155.99806213378906,
+    "height": 156.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 288078755605767906
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    156,
+    156
+  ],
+  "pngSha256": "1834012434213c0c339a955db25739132db088f892852aa6d1ee02999028403d"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/1d3300f3_-9047661159100050311.png",
+  "spriteObject": -9047661159100050311,
+  "spriteName": "icon_playstation_b",
+  "cab": "CAB-1d3300f3d281507e369c39ce1af808bb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/ebd55cea68b43052a9667d43.ab",
+      "bundleSha256": "094ef49f7a11403e2f96c2b792e1db8311e43cb070e05f2b8bbe1a5742e00c3d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_b.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.076120376586914,
+    "y": 4.076120376586914,
+    "width": 65.84776306152344,
+    "height": 65.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 3.076120376586914,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1833616121791769479
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "26ce3bae0abfeb5f2740cfee625739c897d0134eba251da91916cd821b157250"
+}

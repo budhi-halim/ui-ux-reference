@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/75823908_-6764157247602453624.png",
+  "spriteObject": -6764157247602453624,
+  "spriteName": "mask_prgsfill_img",
+  "cab": "CAB-75823908b47990b5e1daf669ec0c9517",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6f81a81301cbad8538fd655f.ab",
+      "bundleSha256": "f8b9aad44340dbae3b84ee5f5f6dc584d2103f02ac9a2c955dbcb86891a0de5f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/mask_prgsfill_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 180.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 180.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 502404545137120136
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    180,
+    180
+  ],
+  "pngSha256": "7c506ad547e685d4b3ee031e3ee7fc536cb70a988655ad6cc805ff96bad0c000"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/3ba18885_-8897709006877241288.png",
+  "spriteObject": -8897709006877241288,
+  "spriteName": "bg_wiki_limited_time_event_5",
+  "cab": "CAB-3ba18885939995c7a76b5ab2e1dfbe03",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b1df48922ec838b67f3c1b02.ab",
+      "bundleSha256": "61a8320ff998520f02083ca8fc1d993430e0537d3726f7266dd7790bd1001109",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/bg_wiki_limited_time_event_5.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 20.0,
+    "y": 14.0,
+    "z": 20.0,
+    "w": 14.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 59.94868469238281,
+    "height": 39.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8011855334313897928
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    40
+  ],
+  "pngSha256": "f80f7bcb97f2a40451af614e45d0e209ee323c42cc0f6163875b1826d2b1ee42"
+}

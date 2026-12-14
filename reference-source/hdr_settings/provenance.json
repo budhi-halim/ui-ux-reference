@@ -1,0 +1,152 @@
+[
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/Const/GameSettingConst.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 10184,
+      "length": 520,
+      "vfs_encrypted": true,
+      "iv_seed": -373476322,
+      "expected_data_md5": "62581429fb42823785810be8a2d14560",
+      "asset_paths": [],
+      "selection_reasons": [
+        "supporting Lua module for UI behavior and navigation dependencies"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 30,
+      "destination_relative_path": "files/Data/LuaScripts/Const/GameSettingConst.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 520,
+      "sha256": "e2171abc1884b2b61f8cfe33ef31df7ce9a2f72bfc50eaeb02fb2d367c495517",
+      "raw_md5": "e55d3836cb795685abd829913cfee830",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "32386926fc4699b2ff7b4e35430ad2f6965fddbb62404bc0e5b173ac7cbfae13"
+  },
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/Phase/GameSetting/PhaseGameSetting.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 576726,
+      "length": 2892,
+      "vfs_encrypted": true,
+      "iv_seed": 70897249,
+      "expected_data_md5": "32b4261be458744aa31589d319beb31b",
+      "asset_paths": [],
+      "selection_reasons": [
+        "supporting Lua module for UI behavior and navigation dependencies"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 357,
+      "destination_relative_path": "files/Data/LuaScripts/Phase/GameSetting/PhaseGameSetting.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 2892,
+      "sha256": "dddc42c883489266e7b7265b8032f9d1e00bc14bc92dd20e0a97bbfc9567d49a",
+      "raw_md5": "d5509553ad8dae27b8c3241002732b3c",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "ed7997062cc4db4b5c9701427270e8f40500f528d4b193c2a7ef898f03b56973"
+  },
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/Common/Utils/GameSettingUtils.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 658334,
+      "length": 3116,
+      "vfs_encrypted": true,
+      "iv_seed": 621522607,
+      "expected_data_md5": "920e19b95f6f1d4aee801e48f32b304e",
+      "asset_paths": [],
+      "selection_reasons": [
+        "supporting Lua module for UI behavior and navigation dependencies"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 384,
+      "destination_relative_path": "files/Data/LuaScripts/Common/Utils/GameSettingUtils.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 3116,
+      "sha256": "a7b9f0ae9f61f8ab5149b2d4496a95c37be97a85a1d6a11e66f1611d92555a2d",
+      "raw_md5": "6232a0959f2d60c897ec3edd6d2a1465",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "403c939d0216232bf7a78f5c571fb50dc2b2f6317c09e9b5f01373717b87b2d4"
+  },
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/UI/Widgets/GameSettingLoadBar.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 1041190,
+      "length": 4040,
+      "vfs_encrypted": true,
+      "iv_seed": -1662872607,
+      "expected_data_md5": "7d0641321c56f1aff318db54fe9e6c5a",
+      "asset_paths": [],
+      "selection_reasons": [
+        "UI behavior script"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 492,
+      "destination_relative_path": "files/Data/LuaScripts/UI/Widgets/GameSettingLoadBar.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 4040,
+      "sha256": "b03fb544f07c65cdfbcf6c4b2913e504029f7b1496597d5831e4122a7017e71c",
+      "raw_md5": "e10a8d0234d6f3abcbb4b25414a48213",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "9125e1afa2e7e97fe740f30092165659fcb64555ffc9e139f111b3504f8c5388"
+  },
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/UI/Widgets/GameSettingItemCell.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 2016606,
+      "length": 6236,
+      "vfs_encrypted": true,
+      "iv_seed": -1605091373,
+      "expected_data_md5": "7b8b65a9fefcc17cdaa16a33e89de2ca",
+      "asset_paths": [],
+      "selection_reasons": [
+        "UI behavior script"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 685,
+      "destination_relative_path": "files/Data/LuaScripts/UI/Widgets/GameSettingItemCell.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 6236,
+      "sha256": "be7d1016d165d8a19fb7edc6484b1213466f0b4505ea4861cc4daa5ca2521903",
+      "raw_md5": "6fff28a89ff5682916933468eed07f34",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "f71fd7af5c87a753d8dd39402be5312382b22d1a5de9fc3013a26cfe352653d2"
+  },
+  {
+    "source": {
+      "virtual_path": "Data/LuaScripts/UI/Panels/GameSetting/GameSettingCtrl.lua",
+      "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+      "offset": 23102070,
+      "length": 145580,
+      "vfs_encrypted": true,
+      "iv_seed": -1443795717,
+      "expected_data_md5": "7e3a6ec44d188b73785a888de3b8f0c2",
+      "asset_paths": [],
+      "selection_reasons": [
+        "UI behavior script"
+      ],
+      "group_hash": "19E3AE45",
+      "target_id": 1554,
+      "destination_relative_path": "files/Data/LuaScripts/UI/Panels/GameSetting/GameSettingCtrl.lua.vfsraw",
+      "status": "copied",
+      "copied_bytes": 145580,
+      "sha256": "6943c0f450b9bb7e791d3ef2e05821b0806e86f4054a72f426b0df02e3ca1157",
+      "raw_md5": "2259e2dcba32e008137ab86b3d5871a1",
+      "reason": "",
+      "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+    },
+    "decodedSha256": "2b574257a4ef53eb45106f49fecbaf5ff5efda2e33e2850cffe44adf136cf3d4"
+  }
+]

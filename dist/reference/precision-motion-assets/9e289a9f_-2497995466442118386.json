@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/9e289a9f_-2497995466442118386.png",
+  "spriteObject": -2497995466442118386,
+  "spriteName": "deco_bg05",
+  "cab": "CAB-9e289a9fbbbc3790bc6460d25ca5f98a",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/47fc160343ccd9cc01543354.ab",
+      "bundleSha256": "6696ed49f19a1c57b463fdb6abdbd70b74fa77620e54b53707256482c8c8af49",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/manufacture/manualcraftpopupspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 104.0
+  },
+  "border": {
+    "x": 24.0,
+    "y": 32.0,
+    "z": 28.0,
+    "w": 20.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.48689910769462585,
+    "y": 0.5032157301902771
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 103.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1422230997347560206
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    104,
+    104
+  ],
+  "pngSha256": "49f4f31f068d21abfc20cbbd2f9430db301378880a5d2ca517261aee855ce82d"
+}

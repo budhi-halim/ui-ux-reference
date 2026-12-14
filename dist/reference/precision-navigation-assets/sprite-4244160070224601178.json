@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-4244160070224601178.png",
+  "spriteObject": 4244160070224601178,
+  "spriteName": "icon_plusmark",
+  "cab": "CAB-34e14c345c1e7a7b12f6687b78fc6e27",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+      "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7404673858823430054
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "2312bb6d6707423726256d55705337d87f7f011a98e8802d9feef1320aa5c3d3"
+}

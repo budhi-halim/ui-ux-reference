@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/77e37c0d_3976820547755600345.png",
+  "spriteObject": 3976820547755600345,
+  "spriteName": "slider_line_02",
+  "cab": "CAB-77e37c0dbabb951911f86dbf2e1cc27e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b7edae8b6164943177aa6365.ab",
+      "bundleSha256": "172daf25267524df739eaecff898a8c713fb80616e3e6a9b1881847aab079dad",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/slider_line_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 6.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 5.0,
+    "z": 0.0,
+    "w": 7.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 6.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4940355923673585191
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    6,
+    20
+  ],
+  "pngSha256": "ea04916efc20a93b9dd343ab254cf2b03df821357279739ec80a871dbe3fd3cb"
+}

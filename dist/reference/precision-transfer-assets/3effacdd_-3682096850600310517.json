@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/3effacdd_-3682096850600310517.png",
+  "spriteObject": -3682096850600310517,
+  "spriteName": "deco_gem_twill_01",
+  "cab": "CAB-3effacdd702a81eaa401515c59725a44",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cd63f07c96a8a819843c4699.ab",
+      "bundleSha256": "29cb13d087b27325978c677f21187a6d222dfcc05754ead0486555dbe4b6b875",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/gemenhance/deco_gem_twill_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0,
+    "w": 25.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.92387771606445,
+    "height": 36.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4200570578901027083
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "0ca5493448c81cf86351d1b098a4c42f2973da7b55da3d8972edd1aa168ba788"
+}

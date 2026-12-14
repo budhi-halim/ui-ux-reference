@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/item-rarity-line.png",
+  "spriteObject": "8772888444283884783",
+  "spriteName": "bg_item_quality_bar",
+  "cab": "CAB-62f43540c66c914c27bf89d4a07aa878",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a136c1b866deb3dd93f7c83d.ab",
+      "bundleSha256": "af95c0490cb83519620ba3499a1a8030c50116192e473f992a53401fe6dbb047",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_item_quality_bar.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 6.0
+  },
+  "border": {
+    "x": 74.0,
+    "y": 0.0,
+    "z": 81.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 6.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "4171720451704001775"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    180,
+    6
+  ],
+  "pngSha256": "8cfdb89acc9f3bf150719dc053ba4afb7bfa7c7a1861f07917496bc978ded778",
+  "nineSlices": [
+    {
+      "file": "item-rarity-line-slice-10.png",
+      "nativePixelRect": [
+        0,
+        0,
+        74,
+        6
+      ],
+      "sha256": "3de35ac6986febeb7ed16a1d10dea553f0f4b63643476ac747cc253f498321c6"
+    },
+    {
+      "file": "item-rarity-line-slice-11.png",
+      "nativePixelRect": [
+        74,
+        0,
+        99,
+        6
+      ],
+      "sha256": "dbef9f1ca03c9d513dd2e3945eed0663432d5f484fcc4a94cb98513bf3b3e1ae"
+    },
+    {
+      "file": "item-rarity-line-slice-12.png",
+      "nativePixelRect": [
+        99,
+        0,
+        180,
+        6
+      ],
+      "sha256": "ca3cf86c9882f419053c779c5edbe6767e6054b0faf1c6badd4b01a77dbef456"
+    }
+  ]
+}

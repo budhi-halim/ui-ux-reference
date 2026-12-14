@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Center bloom · Checkbox #206</title>
+  <link rel="stylesheet" href="assets/center-bloom.css">
+  <style>
+/* Demo layout; the shared component stylesheet owns checkbox geometry and focus. */
+:root { --focus-ring-color: #296e62; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 48px 22px;
+  background: #efefea;
+  color: #23352e;
+  font: 15px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; }
+.demo-kicker { margin: 0 0 9px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(30px, 6vw, 46px); font-weight: 650; line-height: 1.15; letter-spacing: -.045em; }
+.demo-intro { margin: 16px 0 26px; max-width: 61ch; }
+.demo-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--focus-separation); margin: 0 0 18px; }
+.demo-toolbar label { font-size: 13px; font-weight: 650; }
+select, button { font: inherit; }
+select { padding: 8px 34px 8px 10px; color: inherit; background: #fafaf7; border: 1px solid #aab2a9; border-radius: 3px; }
+.demo-motion-note { margin: 0 0 20px; font-size: 13px; }
+.demo-panel { padding: 28px; background: #fafaf7; border: 1px solid #bfc5bb; box-shadow: 0 8px 24px #20352a08; }
+fieldset { padding: 0; border: 0; min-inline-size: 0; margin: 0; }
+legend { padding: 0; margin-bottom: 5px; font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+.demo-help { margin: 0 0 15px; color: #526157; font-size: 13px; }
+.demo-options { display: grid; --cb206-ink: #296e62; --cb206-text: #23352e; }
+.demo-options .cb206 { width: 100%; min-height: 50px; border-top: 1px solid #dce0d6; }
+.demo-options .cb206:last-of-type { border-bottom: 1px solid #dce0d6; }
+.demo-footnotes { margin: 16px 0 0; }
+.demo-footnotes p { margin: 5px 0; color: #526157; font-size: 12px; }
+.demo-actions { display: flex; flex-wrap: wrap; gap: var(--focus-separation); margin-top: 23px; }
+button { min-height: 40px; padding: 8px 15px; border: 1px solid #296e62; border-radius: 3px; background: #296e62; color: #fff; cursor: pointer; }
+button[type="reset"] { color: #296e62; background: transparent; }
+button:disabled { cursor: default; opacity: .6; }
+.demo-result { margin-top: 22px; padding-top: 20px; border-top: 1px solid #dce0d6; }
+.demo-result h2 { margin: 0 0 7px; font-size: 13px; font-weight: 650; }
+.demo-result pre { margin: 0; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.demo-spec { margin: 20px 0 0; font-size: 13px; }
+.demo-spec summary { width: fit-content; cursor: pointer; font-weight: 650; }
+.demo-spec p { margin: 8px 0; }
+.demo-spec pre { overflow: auto; padding: 12px; background: #fafaf7; border: 1px solid #bfc5bb; font: 12px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.demo-footer { margin: 22px 0 0; color: #526157; font-size: 12px; }
+@media (max-width: 520px) {
+  body { padding: 28px 16px; }
+  .demo-panel { padding: 22px 18px; }
+}
+  </style>
+<link rel="stylesheet" href="assets/control-focus.css">
+<script src="demo/focus-visibility.js" defer></script>
+</head>
+<body>
+<main id="center-bloom-demo" data-cb206-motion="system">
+  <header>
+    <p class="demo-kicker">Selected direction / Checkbox 206</p>
+    <h1>Center bloom</h1>
+    <p><a href="checkbox-shapes.html" style="color:inherit;text-underline-offset:4px;font-weight:600">Compare shape variations #207–211 ↗</a></p>
+    <p class="demo-intro">An open border makes a quarter turn as the center fills. One ink, one constant stroke, and the familiar behavior of a native checkbox.</p>
+  </header>
+
+  <div class="demo-toolbar">
+    <label for="motion-mode">Motion preview</label>
+    <select id="motion-mode" aria-describedby="motion-note">
+      <option value="system" selected>Follow device setting</option>
+      <option value="full">Full motion</option>
+      <option value="reduced">Reduced motion</option>
+    </select>
+  </div>
+  <p id="motion-note" class="demo-motion-note">The default follows your device. Reduced motion preserves both designs through a short crossfade.</p>
+
+  <section class="demo-panel" aria-label="Interactive checkbox example">
+    <form id="order-preferences">
+      <fieldset>
+        <legend>Order settings</legend>
+        <p class="demo-help">Click a label or focus a checkbox and press Space.</p>
+        <div class="demo-options">
+<label class="cb206" for="cb-tax">
+  <input class="cb206__input" type="checkbox" id="cb-tax" name="prices_include_tax" value="1" checked>
+  <span class="cb206__focus" data-focus-target aria-hidden="true">
+  <span class="cb206__visual">
+    <svg class="cb206__svg cb206__animated" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__fill" x="7" y="7" width="10" height="10"/>
+      <path class="cb206__border" d="M9 4H4V20H9"/>
+      <path class="cb206__border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--off" viewBox="0 0 24 24" focusable="false">
+      <path class="cb206__static-border" d="M9 4H4V20H9"/>
+      <path class="cb206__static-border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--on" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__static-fill" x="7" y="7" width="10" height="10"/>
+      <g transform="rotate(90 12 12)">
+        <path class="cb206__static-border" d="M9 4H4V20H9"/>
+        <path class="cb206__static-border" d="M15 4H20V20H15"/>
+      </g>
+    </svg>
+  </span>
+  </span>
+  <span class="cb206__label">Prices include tax</span>
+</label>
+<label class="cb206" for="cb-discount">
+  <input class="cb206__input" type="checkbox" id="cb-discount" name="show_line_discounts" value="1">
+  <span class="cb206__focus" data-focus-target aria-hidden="true">
+  <span class="cb206__visual">
+    <svg class="cb206__svg cb206__animated" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__fill" x="7" y="7" width="10" height="10"/>
+      <path class="cb206__border" d="M9 4H4V20H9"/>
+      <path class="cb206__border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--off" viewBox="0 0 24 24" focusable="false">
+      <path class="cb206__static-border" d="M9 4H4V20H9"/>
+      <path class="cb206__static-border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--on" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__static-fill" x="7" y="7" width="10" height="10"/>
+      <g transform="rotate(90 12 12)">
+        <path class="cb206__static-border" d="M9 4H4V20H9"/>
+        <path class="cb206__static-border" d="M15 4H20V20H15"/>
+      </g>
+    </svg>
+  </span>
+  </span>
+  <span class="cb206__label">Show line discounts</span>
+</label>
+<label class="cb206" for="cb-reserve">
+  <input class="cb206__input" type="checkbox" id="cb-reserve" name="reserve_stock" value="1" aria-describedby="reserve-help">
+  <span class="cb206__focus" data-focus-target aria-hidden="true">
+  <span class="cb206__visual">
+    <svg class="cb206__svg cb206__animated" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__fill" x="7" y="7" width="10" height="10"/>
+      <path class="cb206__border" d="M9 4H4V20H9"/>
+      <path class="cb206__border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--off" viewBox="0 0 24 24" focusable="false">
+      <path class="cb206__static-border" d="M9 4H4V20H9"/>
+      <path class="cb206__static-border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--on" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__static-fill" x="7" y="7" width="10" height="10"/>
+      <g transform="rotate(90 12 12)">
+        <path class="cb206__static-border" d="M9 4H4V20H9"/>
+        <path class="cb206__static-border" d="M15 4H20V20H15"/>
+      </g>
+    </svg>
+  </span>
+  </span>
+  <span class="cb206__label">Reserve available stock</span>
+</label>
+<label class="cb206" for="cb-finance">
+  <input class="cb206__input" type="checkbox" id="cb-finance" name="finance_approval" value="1" checked disabled aria-describedby="finance-help">
+  <span class="cb206__focus" data-focus-target aria-hidden="true">
+  <span class="cb206__visual">
+    <svg class="cb206__svg cb206__animated" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__fill" x="7" y="7" width="10" height="10"/>
+      <path class="cb206__border" d="M9 4H4V20H9"/>
+      <path class="cb206__border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--off" viewBox="0 0 24 24" focusable="false">
+      <path class="cb206__static-border" d="M9 4H4V20H9"/>
+      <path class="cb206__static-border" d="M15 4H20V20H15"/>
+    </svg>
+    <svg class="cb206__svg cb206__endpoint cb206__endpoint--on" viewBox="0 0 24 24" focusable="false">
+      <rect class="cb206__static-fill" x="7" y="7" width="10" height="10"/>
+      <g transform="rotate(90 12 12)">
+        <path class="cb206__static-border" d="M9 4H4V20H9"/>
+        <path class="cb206__static-border" d="M15 4H20V20H15"/>
+      </g>
+    </svg>
+  </span>
+  </span>
+  <span class="cb206__label">Require finance approval</span>
+</label>
+        </div>
+        <div class="demo-footnotes">
+          <p id="reserve-help">Reserve stock when the order is confirmed.</p>
+          <p id="finance-help">Finance approval is locked by the policy shown in this example.</p>
+        </div>
+      </fieldset>
+      <div class="demo-actions">
+        <button type="submit" disabled>Inspect form values</button>
+        <button type="reset">Reset choices</button>
+      </div>
+    </form>
+    <div class="demo-result">
+      <h2>Native form output</h2>
+      <pre id="form-output" role="status" aria-live="polite" aria-atomic="true">Select a few options, then inspect the form values. Nothing is sent.</pre>
+    </div>
+  </section>
+
+  <details class="demo-spec">
+    <summary>Design specification</summary>
+    <p>24 × 24 px visual. Constant 1.6 px border. A 10 × 10 px center expands uniformly. Selection: 90° clockwise turn over 360 ms; center bloom over 280 ms after 40 ms. Clearing reverses the same construction.</p>
+    <p>Full-motion easing: cubic-bezier(.2,.7,.18,1). Reduced motion: 150 ms linear crossfade between complete static states, with no animated rotation or scaling. Detached focus uses a 2 px ring and 3 px gap inside a permanent 5 px slot around the visual.</p>
+  </details>
+  <details class="demo-spec">
+    <summary>Sweet Times ERP theme adaptation</summary>
+    <p>The confirmed Sweet Times signature token is pinkish peach, #FDCFBB. Keep it in the ERP skin in both light and dark modes. On light surfaces, use dark checkbox ink for contrast; on dark surfaces, the checkbox can use the peach. The component does not require a particular color.</p>
+    <pre>:root { --sweet-times-peach: #FDCFBB; }
+[data-theme="light"] .erp-options {
+  --cb206-ink: #2B2425;
+  --cb206-text: #2B2425;
+  --cb206-focus: #2B2425;
+}
+[data-theme="dark"] .erp-options {
+  --cb206-ink: var(--sweet-times-peach);
+  --cb206-text: #F5EEEB;
+  --cb206-focus: var(--sweet-times-peach);
+}</pre>
+    <p>Use the same HTML and checkbox behavior across all skins. Change theme tokens without rebuilding controls. Keep the 24px geometry, constant stroke, and motion unchanged; check the actual surface contrast after choosing final brand values.</p>
+  </details>
+  <p class="demo-footer">Static integration example using the shared component stylesheet. Native checkbox state and animation require no runtime JavaScript.</p>
+  <noscript><p>The checkboxes, keyboard controls, and Reset button still work without JavaScript. Motion uses your device setting. The preview selector and form inspection require JavaScript.</p></noscript>
+</main>
+
+<script>
+/* DEMO ONLY: the native input and CSS handle every checkbox state. */
+(function () {
+  'use strict';
+  const demo = document.getElementById('center-bloom-demo');
+  const mode = document.getElementById('motion-mode');
+  const form = document.getElementById('order-preferences');
+  const output = document.getElementById('form-output');
+  form.querySelector('button[type="submit"]').disabled = false;
+
+  mode.addEventListener('change', function () {
+    demo.dataset.cb206Motion = mode.value;
+  });
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    output.textContent = JSON.stringify(Object.fromEntries(new FormData(form)), null, 2);
+  });
+
+  form.addEventListener('reset', function () {
+    output.textContent = 'Default choices restored. Inspect the form values to see the result.';
+  });
+})();
+</script>
+</body>
+</html>

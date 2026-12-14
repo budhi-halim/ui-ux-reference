@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-strip.png",
+  "spriteObject": 5162227690380811971,
+  "spriteName": "bg_common_r40_p2",
+  "cab": "CAB-34002add8f8d49d1997b8004171f959d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/580a4f6c6247088fc212fa62.ab",
+      "bundleSha256": "f4734922146c7174709ee0111ea8bafb33f3d28b98c6f6d8779c4060b19397c2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r40_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 108.0,
+    "height": 84.0
+  },
+  "border": {
+    "x": 51.0,
+    "y": 0.0,
+    "z": 51.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 106.92388153076172,
+    "height": 82.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2858532368416857795
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    108,
+    84
+  ],
+  "pngSha256": "7aaec60fbf132bfb26cc1f99267b9d007994da9b145016a5c4ab2991561cf8ea"
+}

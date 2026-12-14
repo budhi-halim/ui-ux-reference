@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/0fa652e8_-9171528902382718132.png",
+  "spriteObject": -9171528902382718132,
+  "spriteName": "icon_common_equip_enhance_level",
+  "cab": "CAB-0fa652e80034946d2d77b4640cdbee23",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c8320a311b18197a65bc4e6b.ab",
+      "bundleSha256": "23bde8fcd367711eb0ec9741eb193d4f94f39e9e0c1dcc14867e84d19a1a774d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_equip_enhance_level.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 6.076120376586914,
+    "width": 47.97324752807617,
+    "height": 38.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 5.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7099379785486634164
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    50
+  ],
+  "pngSha256": "3fefd7a388263d023769b3433fce981c20ba0e8fe7317e1adead5ffeb0d25b3d"
+}

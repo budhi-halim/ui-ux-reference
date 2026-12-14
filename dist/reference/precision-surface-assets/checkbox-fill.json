@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/checkbox-fill.png",
+  "spriteObject": 3634442671623930998,
+  "spriteName": "bg_blur_squaremask",
+  "cab": "CAB-c774f58305cfb853de69b6f6ff2f672a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/47424d7e7ac56b5993802fbf.ab",
+      "bundleSha256": "48934a1e9e4452842a0e1ce8650dff0b37ec266cb96b1523e0d1fd899bdacf60",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_blur_squaremask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8086702305707590774
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "636f9dacce1c22607c2da5b464978643a6ac0a73e724f8eb1be4baf5be779085"
+}

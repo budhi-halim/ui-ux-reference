@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/a0b3dc83_6309273192437242746.png",
+  "spriteObject": 6309273192437242746,
+  "spriteName": "icon_inn_shop_price",
+  "cab": "CAB-a0b3dc83ca3a2fff1f159e7804f2aa35",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/227dddfde298190d10f7dcbe.ab",
+      "bundleSha256": "d7acaa06f9fc1bd1b72c83e3e6aa6fce5e58166bcd9fef4a92d0da1f2633d2dd",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/shop/shopdetailpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.92387771606445,
+    "height": 33.963714599609375
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1939304272428606598
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "f92c16f27826fa7156b78a5fa6a4533cf108905efbbb3a34fa47f6a62196d6ed"
+}

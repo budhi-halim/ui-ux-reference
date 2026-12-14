@@ -1,0 +1,100 @@
+{
+  "source_bundle": "Data/Bundles/Windows/initial/ee6219c2eec85565162cca7c.ab",
+  "path_id": -7590636579670835828,
+  "id2path": {
+    "-430371804": "Assets/Beyond/InitialAssets/UI/Fonts/CN/DefaultFont_CN_3500.asset",
+    "-471683018": "Assets/Beyond/InitialAssets/UI/Fonts/TC/DefaultFont_TC_Static.asset",
+    "-1017318443": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset",
+    "545917987": "Assets/Beyond/InitialAssets/UI/Fonts/KR/DefaultFont_KR_Static.asset",
+    "1976835869": "Assets/Beyond/InitialAssets/UI/Fonts/JP/DefaultFont_JP_Static.asset",
+    "-1098339232": "Assets/Beyond/InitialAssets/UI/Fonts/TH/DefaultFont_TH_Static.asset",
+    "1110194545": "Assets/Beyond/InitialAssets/UI/Fonts/JovannyLemonad_ASCII.asset",
+    "120345677": "Assets/Beyond/InitialAssets/UI/Fonts/NovecentoWideBold_ASCII.asset"
+  },
+  "localized": [
+    {
+      "cnFontId": -430371804,
+      "language": 0,
+      "targetId": -430371804,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/CN/DefaultFont_CN_3500.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 4,
+      "targetId": -471683018,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/TC/DefaultFont_TC_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 1,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 3,
+      "targetId": 545917987,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/KR/DefaultFont_KR_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 2,
+      "targetId": 1976835869,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/JP/DefaultFont_JP_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 9,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 5,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 12,
+      "targetId": -1098339232,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/TH/DefaultFont_TH_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 8,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 7,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 11,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 10,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 6,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    },
+    {
+      "cnFontId": -430371804,
+      "language": 13,
+      "targetId": -1017318443,
+      "targetPath": "Assets/Beyond/InitialAssets/UI/Fonts/EN/DefaultFont_EN_Static.asset"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/2c60dc67_-5695168241851031234.png",
+  "spriteObject": -5695168241851031234,
+  "spriteName": "common_profit_loss_triangle_wide",
+  "cab": "CAB-2c60dc67c30d34a299051f2e8ff8d294",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1d10447a7312d8ef37eeb721.ab",
+      "bundleSha256": "4e76cf2ab2c87215ae44f6805ba4cca3e7b5434c4b725c09f69d6b22b7ec2b61",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_profit_loss_triangle_wide.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7000678985899957954
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    24,
+    20
+  ],
+  "pngSha256": "5d31e54c4ffb1f794dff71e6c4c2b3d9bf316c1f63d8fa6b19db45f105800e52"
+}

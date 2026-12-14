@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n3839859723207150813.png",
+  "spriteObject": -3839859723207150813,
+  "spriteName": "icon_playstation_rightmenubtn",
+  "cab": "CAB-df6cd0439821322580382da2dc43080c",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/d2abee008590071215f80c28.ab",
+      "bundleSha256": "614872e98fe48bd6631dc82c3c48df16b28344ad21bb10a8538a650d11009f34",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightmenubtn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 13.076120376586914,
+    "y": 2.076120376586914,
+    "width": 47.847755432128906,
+    "height": 69.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 12.076120376586914,
+    "y": 1.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5315870206644489437
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "defca61833f19d09031b9d57bb7089a9e8cbb20e14075ed1e9002819199dcf17"
+}

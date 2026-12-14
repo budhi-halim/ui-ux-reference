@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/71937abf_8503221733720081979.png",
+  "spriteObject": 8503221733720081979,
+  "spriteName": "icon_tips_lock",
+  "cab": "CAB-71937abf0ef6233655470ded7cbf2841",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/83d8f0567ae4515abfa35430.ab",
+      "bundleSha256": "cb86a3ca075d502ebe4f2c2f14bb4d773013a4a382de702a33db430e63aa3584",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/icon_tips_lock.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2630133321056303557
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    24
+  ],
+  "pngSha256": "0c5125f006bc8679abc94fbd094f12dab2fd33fe634e75df034540fd52fbc2f8"
+}

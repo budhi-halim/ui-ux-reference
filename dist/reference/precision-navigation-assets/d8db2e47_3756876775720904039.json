@@ -1,0 +1,59 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/d8db2e47_3756876775720904039.png",
+  "spriteObject": 3756876775720904039,
+  "spriteName": "stage_level_01",
+  "cab": "CAB-d8db2e470b349293e106ffab0f2c88fa",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4c1480db8ab4d273faff65b5.ab",
+      "bundleSha256": "f45cda22f758ef855901c2daab3e80d468e18534ffdd2c259843cfd3bc0ec0f7",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_elite.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_equipment.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_skill.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_talent.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0267510414123535,
+    "y": 3.0267510414123535,
+    "width": 26.930341720581055,
+    "height": 24.94649887084961
+  },
+  "textureRectOffset": {
+    "x": 2.0267510414123535,
+    "y": 2.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 810531076131743079
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "6e17041b1297911cc262ba92a72050f69594252056cc7a5568eaea397f541cf6"
+}

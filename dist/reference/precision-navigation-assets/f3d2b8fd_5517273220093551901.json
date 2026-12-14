@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f3d2b8fd_5517273220093551901.png",
+  "spriteObject": 5517273220093551901,
+  "spriteName": "bg_battle_pass_buy_3",
+  "cab": "CAB-f3d2b8fd69d01a144ad97458db23c273",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/077f98bfe89bdbc4ccb60109.ab",
+      "bundleSha256": "8656b4b8caeb0c671e950da7f0ceb51c45ca41a466a22f61d8fa487ae1f7ecb8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/bg_battle_pass_buy_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1080.0,
+    "height": 256.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 1062.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 39.07612228393555,
+    "width": 1051.923828125,
+    "height": 140.84774780273438
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 39.07612228393555
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -544606083237436131
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    1080,
+    256
+  ],
+  "pngSha256": "1d1d218970ab706e4e735b135d5b103be7b4d39d2d9fa17cfbbe1e35e8c09495"
+}

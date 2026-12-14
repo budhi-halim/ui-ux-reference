@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/4a5a5fcb_-1818557537075395017.png",
+  "spriteObject": -1818557537075395017,
+  "spriteName": "bg_white_fullLine07",
+  "cab": "CAB-4a5a5fcb298b9b288b00f38542e3e80c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3afd7205085ff8a75da5295a.ab",
+      "bundleSha256": "e410a76281ab284b5df5f64b5a081f2aebf02f353059c2b9853b8df5b3c7ea42",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_white_fullline07.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 7.0,
+    "y": 6.0,
+    "z": 8.0,
+    "w": 9.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3324938878184782281
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    16
+  ],
+  "pngSha256": "14da9cfa3bd2e600fdbf9fa32f31a54104ed672165170532d4c0331a98ab4cca"
+}

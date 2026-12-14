@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/0c39e405_661076851972919842.png",
+  "spriteObject": 661076851972919842,
+  "spriteName": "deco_important_reward_light",
+  "cab": "CAB-0c39e405e2ee01f4f14c7ef36c6e41ef",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1a665b4748ae3f44b1a82df6.ab",
+      "bundleSha256": "544df594fbbc71ba32613d54e4d0ec60c63cb3aed39f27a301482090e13ee12b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mainhud/deco_important_reward_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 380.0,
+    "height": 103.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 380.0,
+    "height": 103.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -255540228996181470
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    380,
+    103
+  ],
+  "pngSha256": "40776f44fa5e6ea15f63f2d771726fc0bbf83446245a8c32bb9173c0d1c76b5d"
+}

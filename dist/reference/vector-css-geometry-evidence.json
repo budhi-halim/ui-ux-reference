@@ -1,0 +1,325 @@
+{
+  "records": [
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          58.00442939130471,
+          42.510326900324436,
+          96.1526623403985,
+          76.53807773468235,
+          38.37524815969814
+        ],
+        [
+          58.00438507143229,
+          42.508106453527944,
+          90.19151481487408,
+          70.55108709944193,
+          35.4231931168809
+        ],
+        [
+          58.00811447748156,
+          42.50823811620808,
+          86.22496471966066,
+          66.55773426902928,
+          33.40884818327136
+        ]
+      ],
+      "signedCoverage": [
+        1,
+        -1,
+        1
+      ],
+      "premultipliedRgbaRmse": 0.030987,
+      "alphaRmse": 0.030987,
+      "silhouetteIoU": 0.987746,
+      "maxAbsoluteError": 0.305882,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "btn-common-normal-bg",
+      "original": "precision-foundations-assets/btn-common-normal-bg.png",
+      "id": "native-btn-common-normal-bg",
+      "file": "vector-assets/primitives/btn-common-normal-bg.svg",
+      "w": 116,
+      "h": 96,
+      "cab": "CAB-3a3d2cd2ed058d0d98e49bada92fb616",
+      "object": "3973521261885058101",
+      "border": [
+        57.0,
+        0.0,
+        57.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "d1e38abbc50e1ab9ae52a14c01b3039051f7c566c6ff0b659c1148bd091836d6",
+      "sourceName": "btn_common_normal_bg",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/btn_common_normal_bg.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          45.99908751609554,
+          39.508048390218434,
+          88.16054458137664,
+          76.52988752856427,
+          38.33593846256805
+        ],
+        [
+          46.021467421243486,
+          39.49817020560788,
+          80.89410320016356,
+          69.63420085338952,
+          36.72279409541267
+        ],
+        [
+          46.01770407167913,
+          39.491040336567316,
+          79.42442285230004,
+          68.14322250631727,
+          34.52756818557153
+        ]
+      ],
+      "signedCoverage": [
+        1,
+        -1,
+        1
+      ],
+      "premultipliedRgbaRmse": 0.10658,
+      "alphaRmse": 0.058623,
+      "silhouetteIoU": 0.976318,
+      "maxAbsoluteError": 0.727228,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "btn-common-hover-bg",
+      "original": "precision-foundations-assets/btn-common-hover-bg.png"
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          40.00509321056295,
+          35.508148470542295,
+          78.0721841825363,
+          66.51513670938472,
+          33.05343916310254
+        ]
+      ],
+      "signedCoverage": [
+        1
+      ],
+      "premultipliedRgbaRmse": 0.021574,
+      "alphaRmse": 0.021574,
+      "silhouetteIoU": 0.995315,
+      "maxAbsoluteError": 0.266667,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "btn-common-mask",
+      "original": "precision-foundations-assets/btn-common-mask.png",
+      "id": "native-btn-common-mask",
+      "file": "vector-assets/primitives/btn-common-mask.svg",
+      "w": 80,
+      "h": 72,
+      "cab": "CAB-c9375ec5f01cf431ec3a6f67c4e85121",
+      "object": "-5829573748419096031",
+      "border": [
+        39.0,
+        0.0,
+        39.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "040e8ba6f0e5740a40e314228e43e643ab7efb932b218394b215626aa244d6de",
+      "sourceName": "btn_common_mask",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/btn_common_mask.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "method": "measured-concentric-capsules",
+      "parameters": [
+        [
+          50.003443034939515,
+          39.509103289671515,
+          95.98652178457901,
+          76.79304342333062,
+          38.01161120785694
+        ],
+        [
+          50.0056875451553,
+          39.511058659033864,
+          86.0458168598581,
+          66.8197988479767,
+          32.99920010049848
+        ]
+      ],
+      "signedCoverage": [
+        1,
+        -1
+      ],
+      "premultipliedRgbaRmse": 0.03045,
+      "alphaRmse": 0.03045,
+      "silhouetteIoU": 0.964794,
+      "maxAbsoluteError": 0.286275,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "name": "line-common-btn-bg-outline",
+      "original": "precision-foundations-assets/line-common-btn-bg-outline.png",
+      "id": "native-line-common-btn-bg-outline",
+      "file": "vector-assets/primitives/line-common-btn-bg-outline.svg",
+      "w": 100,
+      "h": 80,
+      "cab": "CAB-694670579e9116d621bd923b86bf4c67",
+      "object": "-4134797981448096374",
+      "border": [
+        48.0,
+        0.0,
+        48.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "850bb1b0883e1df3f15f5cd730e9e28bd96e8ae4d0d06643eb8576b18693055e",
+      "sourceName": "line_common_btn_bg_outline",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/circle/line_common_btn_bg_outline.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "name": "deco-btnline",
+      "original": "precision-foundations-assets/deco-btnline.png",
+      "method": "measured-circle-link",
+      "parameters": [
+        5.700845668797469,
+        19.70822229161129,
+        4.419675299342563,
+        2.2768855486108017,
+        2.2736265368324324,
+        1.0105192151362832
+      ],
+      "premultipliedRgbaRmse": 0.036127,
+      "alphaRmse": 0.036127,
+      "silhouetteIoU": 0.953488,
+      "maxAbsoluteError": 0.2,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-deco-btnline",
+      "file": "vector-assets/primitives/deco-btnline.svg",
+      "w": 25,
+      "h": 10,
+      "cab": "CAB-294285c5448345e6c34fa32ed5dfbda8",
+      "object": "-2077120817182422164",
+      "border": [
+        10.0,
+        0.0,
+        12.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "f1c568d6ab51d16c6e66bd2256e42069fa49c533b564958c2d32b002b7a8ebd1",
+      "sourceName": "deco_btnline",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/deco_btnline.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "name": "icon-suffix-confirm",
+      "original": "../assets/native-ui/icon_suffix_confirm.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        23.000779916871192,
+        21.00274224611955,
+        19.986232506072362
+      ],
+      "premultipliedRgbaRmse": 0.029558,
+      "alphaRmse": 0.029558,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.470588,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-confirm",
+      "file": "vector-assets/primitives/icon-suffix-confirm.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-d42f56a20844f5a0753fd8b74ca4ae20",
+      "object": "-857789033820651021",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "d24f0f19049263fde5c65284437fc63259665c8fe17762e6745b8b7bcc86e8f2",
+      "sourceName": "icon_suffix_confirm",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_confirm.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "name": "icon-suffix-interactive",
+      "original": "../assets/native-ui/icon_suffix_interactive.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        22.986456826496212,
+        20.980855756909296,
+        19.997124102057793
+      ],
+      "premultipliedRgbaRmse": 0.051496,
+      "alphaRmse": 0.051496,
+      "silhouetteIoU": 0.988131,
+      "maxAbsoluteError": 0.482353,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-interactive",
+      "file": "vector-assets/primitives/icon-suffix-interactive.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-56a62acdd445b871482fcfe261ac7408",
+      "object": "-133638748864550219",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "ff70dde34710e2753b8cbcba56730bb3a0538ee396a478af19977908df163bbf",
+      "sourceName": "icon_suffix_interactive",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_interactive.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    },
+    {
+      "name": "icon-suffix-cancel",
+      "original": "../assets/native-ui/icon_suffix_cancel.png",
+      "method": "measured-circle-and-source-negative-contour",
+      "parameters": [
+        23.00077991541284,
+        21.002742248242082,
+        19.986232506051874
+      ],
+      "premultipliedRgbaRmse": 0.038569,
+      "alphaRmse": 0.038569,
+      "silhouetteIoU": 1.0,
+      "maxAbsoluteError": 0.478431,
+      "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5",
+      "id": "native-icon-suffix-cancel",
+      "file": "vector-assets/primitives/icon-suffix-cancel.svg",
+      "w": 52,
+      "h": 52,
+      "cab": "CAB-8360a31919c74e1a9179b5c48e70d20d",
+      "object": "-4508002104649960582",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ppu": 100.0,
+      "originalPngSha256": "90152c28f4529cd64acd4054b440ec73680260e1f0fc298a8dc42e224b0a2e25",
+      "sourceName": "icon_suffix_cancel",
+      "runtimeSafe": true,
+      "sourcePath": "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_cancel.png",
+      "measurement": "Least-squares primitive geometry or source-contour fitting to the original Sprite alpha; native padding and sprite dimensions unchanged."
+    }
+  ],
+  "maskOnly": [
+    "btn-common-hover-bg"
+  ],
+  "note": "The common hover PNG contains color as well as alpha. Its CSS owner uses an alpha mask, so this derived white vector replaces that mask only; the source renderer keeps the original colored sprite."
+}

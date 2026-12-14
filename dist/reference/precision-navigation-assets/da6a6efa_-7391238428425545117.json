@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/da6a6efa_-7391238428425545117.png",
+  "spriteObject": -7391238428425545117,
+  "spriteName": "deco_mc_tips_triangle_1",
+  "cab": "CAB-da6a6efa6be99773ecdabd85f6c8569c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cb3fc2746a53151721064721.ab",
+      "bundleSha256": "854839856dcfbf1ef3d5a81f10d3d80091638ccc04a604ba5c8ca7957ef3fbda",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/machinecrafter/deco_mc_tips_triangle_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 69.0,
+    "height": 45.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.95709228515625,
+    "height": 44.98708724975586
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2387602466331269731
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    69,
+    45
+  ],
+  "pngSha256": "1523dc54d148b4c4e1662d6d261bca10707f70376ffb02e01a1f50384f6c31d9"
+}

@@ -1,0 +1,706 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/fd7cf11f_-1555561671260220618.png",
+  "spriteObject": -1555561671260220618,
+  "spriteName": "bg_mission_hud_02",
+  "cab": "CAB-fd7cf11fd6350a3bb85e66a7533851c8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c02de8184098c29247ba3f44.ab",
+      "bundleSha256": "793edc194487ae742b204fead2daf09573f0f112d0569767f8f02470b439cfa9",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/mission/missionhudpanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+      "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3866935e12c2b33261027555.ab",
+      "bundleSha256": "8a9e629cd8c397639a5a688aff92bc2115c808488f786806898b779a298b4566",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/mobilemaskline_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/34b2b8049234594c84a08974.ab",
+      "bundleSha256": "ff77ada5410f801fda4e41762db06f680227508edc07e1826debf1ff6e51789e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/mobilemaskline_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5f7f0d5028794483e60cde95.ab",
+      "bundleSha256": "85fb0fb3af5c40ef63f536957b7de685b8a6e8b33929e1025fcd6f9861c915a4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/bg_mission_hud_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2919af2861ad379c8f8755d2.ab",
+      "bundleSha256": "093b90c38ed7b1970e69c1b8d14b5146fdfe09236e3cc3d476ad8a1c66b8a95d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/icon_mission_complet.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+      "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0b06796de064ab149a9a3a63.ab",
+      "bundleSha256": "f71cee069be0b7ad1f58bfd0f22a560bbfa2c9fdbad2c1795efbe0b97ec8b75e",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_arrowright.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/53ef645388c13eec45f1c0ec.ab",
+      "bundleSha256": "c48648bea625669eca2519db212f653c241655520aa8ba0ec7c7d5590bcc3b18",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r29_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5eff2c2c6c975349aebba950.ab",
+      "bundleSha256": "221be8cb466c957b601900c9adb7200b154e33b4dd7ae88835c9fc0b8c79a044",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_trackingicon_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+      "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/ed57a79ff81f6f4f41f53e8d.ab",
+      "bundleSha256": "476a8eba4da2311804109aba49375b015c625d0b97b0c44faf252487a792f466",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/fonts/defaultfont_3500_shadow.mat"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8f1cae80c9b3e244b48dada4.ab",
+      "bundleSha256": "3f1c547ede5ffa8c4ca779547eb03c8339ea9be2a52d32e0e2aba72d48c1f9c6",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_hg_tmp_sdf.shadervariants",
+        "assets/beyond/shaders/ui/hg_tmp_sdf.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/5147c7e33ef48041bd1c7996.ab",
+      "bundleSha256": "a7c02a66b2425201a70a279e1767e0721a583c8aae8bebad05016abfe73cb3e7",
+      "assetPaths": [
+        "assets/thirdparty/textmesh pro/shaders/tmp_sdf-mobile.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/582e1ead9a2ca2e715129c40.ab",
+      "bundleSha256": "0e100e1792f981ffca9966c4c3fabfc15cf31cdd785aa6d13a2e5fd800eeadf5",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_leftstickbtn.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8565196255b3b9fd15b7f329.ab",
+      "bundleSha256": "0dd5ef866a772f35213dc98feb9e7e786f46f2d4c82b0f1501a0ba1a53af1574",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightstick_vertical.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/86b9ebcbebe83b69cd621e89.ab",
+      "bundleSha256": "37213f7a867d28fe11245f6a24ea951c748237c4c428fa1f8617bf4b7c41c432",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_missionuibtn_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/99ca787c1052fe0ee2c4b69a.ab",
+      "bundleSha256": "a3969f0adbe65bc53056c91ffe68fc2048f318d6e3e6813ba8431f632649d744",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_missionuibtn_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0949bbbd8e6f999e9d721381.ab",
+      "bundleSha256": "b523df2977ae7131423208451f181214d6b34cf6f820f39c552f5184c441bc5b",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_j.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+      "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+      "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2686991c60211ce78b4a7195.ab",
+      "bundleSha256": "300edc98b9419ac36b6cfff14fdaf9314d901424e269f678ed87d39892e862dd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_scroll_bar_handle_p80.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9090a01e3ed52631d9dae82f.ab",
+      "bundleSha256": "070405fee2f235b55eb8e5d8d908ace3fcafca545e31f57401b65b8103f452dd",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_hudmode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_industry_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_map_region_toast_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_map_region_toast_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_map_region_toast_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_map_region_toast_7.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/bg_map_region_toast_8.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_activity.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_airship.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_backpack.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_battlepass.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_character.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_coin_task.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_contingency_contract.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_contingency_contract_point.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_domain.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_dungeon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_dungeon_info.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_employee.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_empty.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_equip.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_explore_min_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_explore_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_factory_description1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_forbidden_min_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_formation.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_formation_position.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_hub.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_hubdata.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_industry_min_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_industry_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_inventory_safezone.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_lock_min_mode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_mail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_main_menu.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_mall.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_manual.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_merge.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_merge_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_merge_bg_reverse.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_merge_dot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_mission.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_racing_effect.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_raffle.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_raffle_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_scan.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_sns.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_techtree.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_valuabledepot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_week_raid.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_week_raid_backpack.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_wiki.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/btn_wiki_guide.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/complet_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/complet_icon01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_bg_6.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_hudmode.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_hudmode_line01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_hudmode_line02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_hudmode_line03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_mainhu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_mainhud_arrow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_mainhud_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_mission_light.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/deco_mission_light2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/follow_ring3_iconmission_trackupdate_icon01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/icon_hud_logo.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/icon_wiki_guide.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_complet_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_complet_bg2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_important_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_list_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_logo01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_hud_logo02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_track_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/mission_trackupdate_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/prompt_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/racing_answer_btn.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/setting_tab_setting.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mainhud/task_bar_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/edd4e5111f935e318ba2a523.ab",
+      "bundleSha256": "f8cf37dcbc39e84c0010b6e417b7139dcdfeccddbacc323609880275f820f824",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r39_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+      "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8a1b3af58f1852d4154b112.ab",
+      "bundleSha256": "0553a66473847ffbebb0a6822fa888e6426762aa30ba94c8a90c9e6469a3f30b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/prologueskip_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7ef18d6afac7f5bd35aff5ae.ab",
+      "bundleSha256": "c7d018dde95d4ccf314d8264f5e41c084770da061bcda7af134997b4045d4aee",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/prologueskip_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/e76e6f9093879ef4edf6bd29.ab",
+      "bundleSha256": "f1234e3701bfd97eefe8853c7f571ded7d9d8afb772b491c64bfd2558c3466b5",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/fonts/defaultfont_3500_shadow_2_ui.mat"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/49d53ecd418e024e5b695669.ab",
+      "bundleSha256": "2dfba599152c010106c05fb55e3e7a2881409d4d3600d772b46b4c4e2fc1f854",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_contertips01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c5f1cf71f9da4be4874c1a21.ab",
+      "bundleSha256": "1a4cc71b9adbbd99a321faa1bb613da5d2dd6273514fd60cb7c755226d25b788",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/common/mission_incomplete_icon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/17981ea69feb6476a878adfd.ab",
+      "bundleSha256": "b73f4a15fcc8bcd19fb3e53475da9a4d33bfcb1e083f423baaa8d80e33f8d295",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e7fb281556d7d4f4cff07e8e.ab",
+      "bundleSha256": "7f307f0c7e8476d2760456210f67afcdea8d63cf78b866f3a0a1cfd529876431",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/bg_mission_hud_square_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/55742de75aaf70d6b04f7887.ab",
+      "bundleSha256": "011ee060292c21f921b0adde53694f85630a48e159ff63170df47bcb799e3716",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_common_btn_filter_normal.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a3f4a4f64f5dd6c9a79f96c.ab",
+      "bundleSha256": "cd7a501ed47ed8514382907825c0339b23248e458b7b5f6e1468e02c677938c5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_sort_down.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5d50fbd776c80c330d5b525d.ab",
+      "bundleSha256": "27f46a0ca91e6f00f682d6341e54566ef8356095846814d5649ad636bb68b560",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_circle_r27_s2_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3fc3752288ea1811b5b63779.ab",
+      "bundleSha256": "cde80f64fc9ce72b4e2f98be646bc5f0c85d7da68b26b663875406159ce8ea1d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_common_btn_filter_black.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/773e5e0c84fb3988947afcf4.ab",
+      "bundleSha256": "a5242228d65f32b182697c6ef3aad01f11e0dc5c6672561674f977209eb1f741",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_common_btn_filter_gray.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/90690cbd38524096ea1e517d.ab",
+      "bundleSha256": "5434321a205fd2338e26e812416bf47df4676daf9f5fa86e5ecc2eeaab061913",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_circle_r27_s3_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8792d982bbc0dafc571816ea.ab",
+      "bundleSha256": "2977503412bcb85e211445128dac563c3faf2fa336c44879ef9936174aa775d7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktrackhud/deco_selected_bg02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8032dd66ca876a76f3c5758f.ab",
+      "bundleSha256": "ad59dc457e79072c86b5a6e1afc6085c7a285f6f140afc961a0866e3863a1726",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/manualcraft/deco_frame_arrow04.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/85bdcb51443a83beb96079d0.ab",
+      "bundleSha256": "e6ec36267f23f7adadd736687c4abf93e1cadbfea65f7f06ecbb72900048190b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_trackbutton_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ae0c3adee5f9752b779e05fd.ab",
+      "bundleSha256": "b460fa28fa7fb96d0f7837e2330ed9400633e23160f6258afa2b99fdf405cbc5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_trackbutton_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/24a135fc49555a59a94f9fc1.ab",
+      "bundleSha256": "b058e209b2870850844930edede7a632e6b8c9b3ebbeeb7e7a558d094caa47f7",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/commontasktrack/tasktrackhud_btnfold_fold.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1d1d8e5771df0fe7066dfc40.ab",
+      "bundleSha256": "8ee2f3e7d8e007a6b99a372a64eb53cefe875ef4615e023cd9da293bb726eff5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/commontasktrack/tasktrackhud_btnfold_unfold.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/84cad391560b90626c3f9cf5.ab",
+      "bundleSha256": "30958ae8fe36702411ace66b6bc80a87c0dbc335e6c1b756cbe0ddc944998e6b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/slider_line.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6d1ab9df68f519ec1a1858dc.ab",
+      "bundleSha256": "4f31ba9f536d30e93a23f767333cd7a4984b0d68b7bb21adafe8dd49168ff46c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_004_default.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58f48a3147b03992072cc8b1.ab",
+      "bundleSha256": "2e26a176c030b6c2f6d7ba523c83547b7bc20467b0365b4620d78950e85e5c13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/da3cc8c18bde2d48a0312e34.ab",
+      "bundleSha256": "a8dac15a3760fb6af9a5248714677f7823737627feb23af9b9c51a95af7199a8",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_open_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/77746e66226fc3138f1f99f3.ab",
+      "bundleSha256": "2640dd4658039277da13d6c1d7bcbb0428c1c2dbd09a19732d4b8103f2499b92",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_open_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+      "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/04ce5b866890f0fbff1c4588.ab",
+      "bundleSha256": "99e82a4e1fa844ed9f0a321d068bb64ef822f58cf82fa8007ea8e324cda43dc2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/mask_maptoast.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f86f0e02d66e043400998aba.ab",
+      "bundleSha256": "e1eb506e4ddf8b36967098829a3883479ba6d13a01e9df13659313659863fb72",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_finish_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3cbeea0e8beb6caefd4d871d.ab",
+      "bundleSha256": "52232eef5f970169fa2bae77bb28ef0a2b1bac3dcc886822eb22d7988776a5e1",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_new_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5e6f5afba4e2e327721cade2.ab",
+      "bundleSha256": "4da18ebf6791e510f5715ef0298deafe7cae74cebc30a8136abc5b32b6bedf19",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_new_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/12c768eb4bd2893c9dfccb08.ab",
+      "bundleSha256": "30b5debdb8791e9c9e18fe468e2562b65af37772f4921d65ea967601c54c24d8",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_new_quest.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f830b6c040c8acc673ecaf5a.ab",
+      "bundleSha256": "ba30d7516c1c54e1dd83d88131afd7dbfc330f9acbb6f94f524a8bc0e1fc92b9",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_new_quest_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d38fbb06e55bd55280b51843.ab",
+      "bundleSha256": "b30192a904ddd4f8be900a7a78f1606022ccb2adad2202be45f8a4e9a81d0a90",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_tracking_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c47344af86f6177b7f1482cc.ab",
+      "bundleSha256": "b7b924f6df63f12afd66a4ab3a455b6a1b7a63de3325ab0adf70c668aad72ccc",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_tracking_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1027840ee46eded49f6f4bb3.ab",
+      "bundleSha256": "04595b40af385dc5fba1076cf9b887c90e0b73e74412554cd7c1513c02ee8d0a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/activity_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/activity_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/all_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/all_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/char_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/char_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/fac_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/fac_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/main_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/main_mission_icon_gray_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/misc_mission_icon_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/mission/typeicon/misc_mission_icon_gray_shadow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dd97f33317cfd15d5f03072d.ab",
+      "bundleSha256": "5f1808397df44f549a25ef449e3abd5c15615e3d456d1fba4067222cb2f46f90",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_arrow_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_blue_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_diffusion_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_green_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_mission_yellow_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_green.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/missionicon/icon_track_arrow_yellow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b13c4ff0467d69aceeec8215.ab",
+      "bundleSha256": "2b8211b267e23bec077877ecc138552aab7d8f872345b7d95e2f86c4e1c5c585",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_circle_r27_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9c6bbad70ebf697a41c00b1b.ab",
+      "bundleSha256": "706da86c65d8c8c009aa6681a7c7a692a5a1656dd5d6c3320fde3fa43c908b6a",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uiplayingcard.shadervariants",
+        "assets/beyond/shaders/ui/uiplayingcard.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c75550bca636b71d18dee092.ab",
+      "bundleSha256": "0ae3f60b1089865f6e580b65562e4366b22129206c387e19ae62207f4d90385e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_objective_cell_rollback.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1949aaef758e5777b164a102.ab",
+      "bundleSha256": "b765bfddc67a4ae1a0b63623733bb246c104a2914086a1e1101c93c32725f440",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/deco_mission_hud_mask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6deea95ce2fea004ca8cb0b8.ab",
+      "bundleSha256": "12bcf4e895ccca2318203a6473d549d76745bb6036460db419d3e1cc9cd9db54",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_trackbutton_press.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7a808f4181bddf4157aa13fe.ab",
+      "bundleSha256": "067c01d931c94e27374742f5def312d4287ae315f4e712e1875f636c1ce95658",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/deco_mission_hud_title.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6f38182dec89f39d647e84b6.ab",
+      "bundleSha256": "4fd2d901938fc4c1e843e7b5494f8d843522eb57e91351b6d2e7838edb66452b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/bg_mission_hud_square_02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/eb1ecafcca4f9c78cf909782.ab",
+      "bundleSha256": "5be70bc0afa6c52eca48b5d7ca1ef4f84c6b1e1221caeec5515de9ee6d394cbf",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_quest_cell_new.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+      "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/62b8c17a117458623a9a5526.ab",
+      "bundleSha256": "93c623a8712d5f6ac1c37d03ea1d619bdaef804b560aaa6fcc5618a598642a18",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/machinecrafter/btn_mc_tips_arrows.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9e7053d3fbe22f86c2263832.ab",
+      "bundleSha256": "5eb70266fbf230789647e5acee9097fccfed8dedbab594588bdb6bd5893c4973",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/bg_mission_hud_long_mobile.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2ce60595aa1218427ab4e495.ab",
+      "bundleSha256": "66dd0053ae07bb2f63231ce569deae5639a1ba39003671b872167516f48158eb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r2_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/c972416c30251fdd7b042d72.ab",
+      "bundleSha256": "d1e56c1fbcc212b6b54fbd6e44fce21645752a71bbe1db7329ebc09979ff1244",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uidefault.shadervariants",
+        "assets/beyond/shaders/ui/uidefault.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2824a03c1d7c280d7831bda4.ab",
+      "bundleSha256": "aa91b27531f2d8076199933ddb446aa385de4fb19a74270a274ceecae687584c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/shadow_common_circle_r27_s6_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a338a72d79fb4eff85b6fa52.ab",
+      "bundleSha256": "fe96a25262c8c96131a880155e3e8b5f2effc3cb9a9be9dc40c411198bc64fd3",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/button/f_white_commom_functionbtn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f1a3e367f40d22d86b43b897.ab",
+      "bundleSha256": "09c8b404bdcea7629380ecffa55c133f788614e921013174f1417258893eb339",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/deco_mission_mask_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/595d9f795488067ce56344ed.ab",
+      "bundleSha256": "0894c1e3665af81ecfb9c477e03eb4840d06d5d894ee7c52d2b4c21360c7cc61",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud/missionhud_objective_cell_complete.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9778dc5e9f76d17a6f06454d.ab",
+      "bundleSha256": "896c28848710547d21b3cec2f1b4864983ab833840b6ddf44381589e7b38efb2",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/mission/missionhud_quest_cell_complete.anim"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 47.0,
+    "y": 0.0,
+    "z": 47.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 56.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4540829722232050486
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    56
+  ],
+  "pngSha256": "1fe5f8e35d41d2bd78a5ebbb07d2430165588ca1f78a6109a1b4b36092e74433"
+}

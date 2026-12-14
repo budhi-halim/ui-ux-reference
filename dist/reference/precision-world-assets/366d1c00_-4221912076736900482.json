@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/366d1c00_-4221912076736900482.png",
+  "spriteObject": -4221912076736900482,
+  "spriteName": "deco_upgrade_arrow",
+  "cab": "CAB-366d1c005b6d690bc60baac0a4e55544",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/55774361862914f2d3d17874.ab",
+      "bundleSha256": "7d8d524075eaceb5c51f3459f4218a845c7b965222e1f2c8737e101402332a72",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/level/deco_upgrade_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 22.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 22.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -9049504455534030210
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    25,
+    22
+  ],
+  "pngSha256": "6eed8ad24460cd8accabade3e5ec1dd9a6d6e25b985052cfa120ddfc8dd37019"
+}

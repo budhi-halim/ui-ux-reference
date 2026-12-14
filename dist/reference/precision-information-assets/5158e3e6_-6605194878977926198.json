@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/5158e3e6_-6605194878977926198.png",
+  "spriteObject": -6605194878977926198,
+  "spriteName": "deco_forward_slash",
+  "cab": "CAB-5158e3e6c31b1144bf011d17a7ce63bc",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7524ef1aa7ca39147bfe75e6.ab",
+      "bundleSha256": "d3a83cf0d0d07992c925406079fbe666652cc1a413a434c6177c8a535da4be26",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_forward_slash.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 160.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": 20.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 160.0,
+    "height": 80.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7775140207690605622
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    160,
+    80
+  ],
+  "pngSha256": "212b6447e90095a6f52f2bf3271954ad0868e0010369d9c8e9fa8d27791781e5"
+}

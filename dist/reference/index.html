@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-palette="native" class="rs-scroller">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#232522">
+  <meta name="description" content="An evidence-led Endfield UI/UX reference: native game controls, state changes, motion, decoded source contracts and the Sweet Times fidelity audit.">
+  <title>Endfield UI / UX · Reference library</title>
+  <link rel="stylesheet" href="../assets/terminal-fonts.css">
+  <link rel="stylesheet" href="../demo/source-controls.css">
+  <link rel="stylesheet" href="native-components.css">
+  <link rel="stylesheet" href="reference.css">
+  <link rel="stylesheet" href="precision-runtime.css">
+  <link rel="stylesheet" href="precision-foundations.css">
+  <link rel="stylesheet" href="precision-filter.css">
+  <link rel="stylesheet" href="precision-controls.css">
+  <link rel="stylesheet" href="precision-surfaces.css">
+  <link rel="stylesheet" href="precision-sort.css">
+  <link rel="stylesheet" href="precision-feedback.css">
+  <link rel="stylesheet" href="precision-navigation.css">
+  <link rel="stylesheet" href="precision-source-tree.css">
+  <link rel="stylesheet" href="precision-information.css">
+  <link rel="stylesheet" href="precision-hover.css">
+  <link rel="stylesheet" href="precision-workflows.css">
+  <link rel="stylesheet" href="precision-transfer.css">
+  <script>document.documentElement.dataset.embedded=new URLSearchParams(location.search).has('embed')?'true':'false';</script>
+  <script src="../demo/source-controls.js" defer></script>
+  <link rel="stylesheet" href="source-toggle.css">
+  <link rel="stylesheet" href="preview-settings.css">
+  <link rel="stylesheet" href="adapted-components.css">
+  <link rel="stylesheet" href="adapted-selects.css">
+  <link rel="stylesheet" href="adapted-numeric-specimens.css">
+  <link rel="stylesheet" href="adapted-source-reuse.css">
+  <link rel="stylesheet" href="source-loading.css">
+  <link rel="stylesheet" href="adapted-checkboxes.css">
+  <link rel="stylesheet" href="icons.css">
+  <script type="module" src="reference.js"></script>
+<link rel="stylesheet" href="./precision-world.css">
+  <link rel="stylesheet" href="reserved-scrollbar.css">
+  <link rel="stylesheet" href="reference-stability.css">
+  <link rel="stylesheet" href="source-shadow.css">
+  <link rel="stylesheet" href="adapted-spinner.css">
+  <link rel="stylesheet" href="loading-studio.css">
+  <link rel="stylesheet" href="daily-progress.css">
+</head>
+<body>
+<a class="skip-link" href="#reference-main">Skip to reference</a>
+<div class="reference-shell">
+  <header class="reference-header">
+    <div class="reference-wordmark"><span class="reference-mark" aria-hidden="true"><i></i><i></i><i></i></span><div><p>GAME INTERFACE / REFERENCE ARCHIVE</p><h1>ENDFIELD <span>UI / UX</span></h1></div></div>
+    <div class="reference-tools" data-dropdown-context="capsule"><label class="palette-control"><span>Native highlight</span><select id="palette"><option value="native">Endfield yellow</option><option value="peach">Sweet Times peach</option></select></label><button type="button" id="motion-pref" aria-pressed="false">Motion: system</button><a class="standalone-erp" href="../#/home">ERP demo</a></div>
+  </header>
+  <div class="reference-intro"><p>Study the component. Inspect every state. Follow the evidence.</p><div class="reference-counts" id="reference-counts" aria-live="polite"><span>Loading catalog…</span></div></div>
+  <nav class="reference-tabs rs-scroll-surface" aria-label="Reference sections"><button type="button" data-panel="specimens" aria-current="page">Native Endfield</button><button type="button" data-panel="adapted">ERP adapted</button><button type="button" data-panel="loading">Loading studio</button><button type="button" data-panel="icons">Icon collection</button><button type="button" data-panel="catalog">Evidence catalog <span id="catalog-count"></span></button><button type="button" data-panel="audit">ERP fidelity audit</button><button type="button" data-panel="implementation">For Codex</button></nav>
+  <div id="preview-settings-parking" hidden></div><div id="preview-settings-host"></div>
+  <main id="reference-main">
+    <section id="panel-specimens" class="reference-panel" aria-labelledby="specimens-heading">
+      <h2 id="specimens-heading" class="sr-only">Interactive specimens</h2>
+      <div class="workbench-layout">
+        <aside class="family-browser rs-scroll-surface"><label class="family-search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="family-query" type="search" placeholder="Find a component…" aria-label="Find a component"></label><div id="family-list" class="family-list rs-scroll-surface"></div></aside>
+        <div class="specimen-workspace">
+          <header class="specimen-heading"><div><p class="micro" id="specimen-category"></p><h2 id="specimen-title"></h2><p id="specimen-summary"></p></div><button type="button" id="specimen-reset" class="plain-action">Reset specimen <span aria-hidden="true">↻</span></button></header>
+          <div class="specimen-toolbar" data-dropdown-context="standalone"><span id="specimen-basis" class="basis-label"></span><label class="precision-inspector-zoom">Inspect scale <select id="precision-zoom" aria-label="Native specimen inspection scale"><option value="1">Fit</option><option value="2">2×</option><option value="3">3×</option><option value="4">4×</option></select></label></div>
+          <div id="native-preview-settings" hidden></div>
+          <div id="specimen-stage" class="specimen-stage"></div>
+          <p id="specimen-status" class="specimen-status" role="status" aria-live="polite"></p>
+          <div class="specimen-contract" id="specimen-contract"></div>
+          <section class="related-evidence" aria-labelledby="related-title"><header><h3 id="related-title">Evidence for this family</h3><button class="text-action" id="show-family-catalog" type="button">Open in catalog <span aria-hidden="true">↗</span></button></header><div id="reference-frame"></div><div id="related-findings"></div></section>
+        </div>
+      </div>
+    </section>
+    <section id="panel-adapted" class="reference-panel" hidden aria-labelledby="adapted-heading">
+      <div class="workbench-layout"><aside class="family-browser rs-scroll-surface"><label class="family-search"><input id="adapted-query" type="search" placeholder="Find an ERP component…" aria-label="Find an adapted component"></label><div id="adapted-list" class="family-list rs-scroll-surface"></div></aside><div class="adapted-workspace"><header class="specimen-heading"><div><p class="micro">ERP / BROWSER ADAPTATION · ISOLATED FIXTURE</p><h2 id="adapted-heading"></h2><p id="adapted-description"></p></div><button type="button" class="plain-action" id="adapted-reset">Reset fixture ↺</button></header><div id="adapted-preview-settings" hidden></div><div class="adapted-stage" id="adapted-stage"></div><p class="specimen-status" id="adapted-status" role="status"></p><div class="adapted-contract" id="adapted-contract"></div></div></div>
+    </section>
+    <section id="panel-loading" class="reference-panel" hidden aria-labelledby="loading-heading"><header class="section-heading"><p class="micro">MOTION / ERP WAIT TYPES</p><h2 id="loading-heading">Loading studio</h2><p>Choose a waiting indicator for saving, searching, syncing, importing, and preparing work. Compare each in a compact control or a full loading scene.</p></header><div class="loading-workspace"><div id="loading-preview-settings" hidden></div><div id="loading-studio"></div></div></section>
+    <section id="panel-icons" class="reference-panel" hidden aria-labelledby="icons-heading"><header class="section-heading"><p class="micro">VECTOR ASSETS / ERP ICONS</p><h2 id="icons-heading">Icon collection</h2><p>A curated set of recognizable ERP symbols. Inspect smooth reconstructed SVGs beside their source artwork, then copy or download the icon you need.</p></header><div id="icon-catalog"></div></section>
+    <section id="panel-catalog" class="reference-panel" hidden aria-labelledby="catalog-title">
+      <header class="section-heading"><p class="micro">TRACEABLE FINDINGS</p><h2 id="catalog-title">The evidence catalog</h2><p>Video observations and decoded source contracts remain separate records. Related records are linked; their total is not a claim of that many unique components.</p></header>
+      <div class="catalog-filters" data-dropdown-context="form"><label><span>Search title, detail, file or ID</span><input id="catalog-query" type="search" placeholder="e.g. held input, CommonToggle, video-017"></label><label><span>Evidence</span><select id="catalog-basis"><option value="all">All evidence</option><option value="observed">Video observation</option><option value="source">Decoded game source</option></select></label><label><span>Category</span><select id="catalog-category"><option value="all">Every category</option></select></label><button type="button" id="catalog-reset" class="plain-action">Clear filters</button></div>
+      <div class="result-count" id="catalog-result-count" role="status"></div><div id="catalog-list" class="catalog-list"></div><nav class="catalog-pagination" aria-label="Catalog pages"><button id="catalog-prev" type="button">Previous</button><span id="catalog-page"></span><button id="catalog-next" type="button">Next</button></nav>
+    </section>
+    <section id="panel-audit" class="reference-panel" hidden aria-labelledby="audit-title">
+      <header class="section-heading"><p class="micro">IMPLEMENTATION COVERAGE</p><h2 id="audit-title">ERP fidelity audit</h2><p>The game is the reference. Peach replaces its yellow highlight in the ERP; business workflows, browser input and responsive layouts are explicit adaptations.</p></header>
+      <div class="audit-summary" id="audit-summary"></div><div class="audit-legend"><span><i data-status="matched"></i>Matched against evidence</span><span><i data-status="corrected"></i>Corrected · see revision scope</span><span><i data-status="adapted"></i>ERP / browser adaptation</span><span><i data-status="missing"></i>Reference-only / not in ERP</span><span><i data-status="unverified"></i>Unverified detail</span></div>
+      <div id="audit-list" class="audit-list"></div>
+    </section>
+    <section id="panel-implementation" class="reference-panel" hidden aria-labelledby="implementation-title">
+      <header class="section-heading"><p class="micro">REUSABLE IMPLEMENTATION REFERENCE</p><h2 id="implementation-title">For Codex</h2><p>Start from the family, state and source evidence. Use the supplied contracts and working specimens; preserve distinctions between native behavior and web adaptations.</p></header>
+      <div class="implementation-layout"><article class="implementation-guide"><h3>Implementation order</h3><ol><li>Find the matching task and component family in <a href="catalog.json" download>catalog.json</a>. Compare the original video frame with its source record.</li><li>Read the behavior and numeric values in <a href="source-contracts.json" download>source-contracts.json</a>. Named clips alone do not establish motion.</li><li>Inspect normal, hover, pressed, selected, unavailable and limit states in the specimen. Preserve fixed geometry and independent state layers.</li><li>Use <a href="precision-index.json" download>precision-index.json</a> to find the current family module and its complete per-property evidence. The dispatcher loads those modules on demand. Follow the exact dependency tree in the kit.</li><li>Apply the peach highlight in the ERP. Keep transaction retention, mobile containment, keyboard access and reduced motion explicit.</li><li>Recheck the result against the original evidence and update the audit. Do not mark a fixture or an inferred parameter as an exact native match.</li></ol><h3>Boundaries of this reference</h3><p>The original game footage uses a 2400 × 1500 reference canvas. These implementations use recovered font faces, sprites, source trees and bound animation channels. TMP/SDF rasterization, some dynamic artwork and game shaders remain limited. Scene-dependent map, team and quick-menu compositions use the original recording with a source-layer inspector. Each family states its exact scope and remaining gaps.</p><p>HDR is a browser rendering extension of the ERP, not a recovered Endfield UI contract. The display experiment exposes independent HDR/SDR, P3/sRGB and HTML/CSS controls. Ordinary UI colors stay in HTML/CSS, and its toolbar omits HDR. Status distinguishes configured output from visible submitted surfaces; physical HDR brightness still requires a capable display.</p><h3>Isolation contract</h3><p>This app never imports SuiteStore, emits ERP events, saves transactions or writes to the ERP notification tray. Fixture state is in memory and resets when the specimen changes. Appearance preferences use their own reference-only storage key. Adapted business fixtures stay in memory and never write to the ERP store.</p></article><aside class="implementation-downloads"><h3>Reference kit</h3><a class="download-primary" id="reference-kit-download" href="#panel=implementation" aria-describedby="reference-kit-status">Download the reference kit <span aria-hidden="true">↓</span></a><p id="reference-kit-status" role="status" aria-live="polite" hidden></p><a href="README.md" download>README · usage and coverage</a><a href="AGENTS.md" download>AGENTS.md · fidelity rules</a><a href="precision-index.json" download>Current family implementations and evidence</a><a href="adapted-guide.md" download>Adapted reference and preview guide</a><a href="adapted-integration-evidence.md" download>Latest integration: source ownership and adaptations</a><a href="adapted-money-guide.md" download>Exact money input and currency behavior</a><a href="checkbox-comparison-guide.md" download>Checkbox comparison and adjacent preview controls</a><a href="adapted-source-reuse-guide.md" download>Source confirmation and current/inspected stages</a><a href="source-loading-guide.md" download>Recovered loading animation and progress behavior</a><a href="dropdown-scroll-guide.md" download>Dropdown source, placement and reserved scrollbar</a><a href="reference-shell-scroll-guide.md" download>Shared reference-page scrollbars</a><a href="scrollbar-ends-guide.md" download>Dropdown visibility and table scrollbar rules</a><a href="dropdown-context-guide.md" download>Dropdown choice by surrounding controls</a><a href="sort-attachment-guide.md" download>Exact sort popup and capsule attachment</a><a href="navigation-intent-guide.md" download>Navigation entry, dismissal and drag behavior</a><a href="daily-progress-guide.md" download>Daily-task progress and shared completion glyph</a><a href="loading-studio-guide.md" download>Loading studio and reusable indicators</a><a href="general-loading-options.md" download>General loaders by wait type</a><a href="erp-icon-guide.md" download>Curated ERP icons and vector reuse</a><a href="erp-icons.json" download>ERP icon manifest</a><a href="revision-11-notes.md" download>Current dropdown policy, table and navigation update</a><a href="revision-10-notes.md" download>Previous dropdown, scrollbar and domain-icon update</a><a href="revision-9-notes.md" download>Previous general waits and curated icons update</a><a href="daily-progress-evidence.json" download>Daily-task milestone source evidence</a><a href="hdr-ui-findings.md" download>HDR implementation and game-source findings</a><a href="revision-notes-2026-12-14.md" download>14 December updates and verification</a><a href="adapted-families.js" download>ERP-adapted family registry</a><a href="adapted-components.js" download>ERP-adapted reusable components</a><a href="preview-settings.js" download>Preference schema and combination resolver</a><a href="catalog.json" download>Machine-readable catalog</a><a href="source-contracts.json" download>Recovered source contracts</a><a href="erp-audit.json" download>ERP comparison data</a><a href="evidence/video-study.md" download>Complete 82-observation study</a><a href="evidence/source-evidence.md" download>Decoded-source evidence notes</a><a href="evidence/source-index.json" download>Original source-file index</a><p>The kit contains the reference app, its dependencies, evidence frames, relevant decoded controllers and documentation. Serve it over HTTP to run it locally.</p><button type="button" class="plain-action" id="copy-codex-prompt">Copy Codex handoff</button><p id="copy-status" role="status"></p></aside></div>
+    </section>
+  </main>
+  <footer class="reference-footer"><span>ENDFIELD / UI & UX STUDY</span><p>Original recording + decoded game resources · 10 December 2026</p><a href="README.md" target="_blank" rel="noopener">Evidence limits</a></footer>
+  <div class="load-error" id="load-error" role="alert" hidden></div>
+</div>
+</body>
+</html>

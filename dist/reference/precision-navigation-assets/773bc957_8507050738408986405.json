@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/773bc957_8507050738408986405.png",
+  "spriteObject": 8507050738408986405,
+  "spriteName": "common_skill_slc4",
+  "cab": "CAB-773bc957f0bb6554d85b88300ec1f6ac",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0b74aed85bdeb6a3f728b1f3.ab",
+      "bundleSha256": "a869cd88ae32cefdf0bc353f3f3e0489a40d2287dff1c75100bf1fae37540d86",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/common_skill_slc4.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 222.0,
+    "height": 222.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 222.0,
+    "height": 222.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1122080296850200357
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    222,
+    222
+  ],
+  "pngSha256": "efd0bdc8ad8f185662446c902b17c1f4d6fcff824674a106b49b569b2d91f96c"
+}

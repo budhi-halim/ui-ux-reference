@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/05341786_-7931928181327462867.png",
+  "spriteObject": -7931928181327462867,
+  "spriteName": "icon_kitchen_label_bg",
+  "cab": "CAB-05341786208f181f4dcb638b31243944",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f8a1206272cc488a4d510cec.ab",
+      "bundleSha256": "607708271f977d83403494d94320c1cb8e063f89f4f07e11fbc1b6a5f791a36a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inn/icon_kitchen_label_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 18.0,
+    "y": 0.0,
+    "z": 18.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 39.97324752807617,
+    "height": 38.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4983511465062759981
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "d13827e10120b9856966021dbd7011bb4510de4293c9db6396989ee426405b81"
+}

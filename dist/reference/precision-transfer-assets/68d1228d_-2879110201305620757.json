@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/68d1228d_-2879110201305620757.png",
+  "spriteObject": -2879110201305620757,
+  "spriteName": "icon_number_reduce",
+  "cab": "CAB-68d1228d24038c8fe9b6717b01eb39ad",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/11c0f2d41ac5f694b2a8395f.ab",
+      "bundleSha256": "50cb573ab0be0d621c0529e7e4a942ed0b3940518e71051ca30833e1d7aaf345",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_number_reduce.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 4.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 4.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -9167439848044978453
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    4
+  ],
+  "pngSha256": "af81d33e62fcb6aab07a436059106650cfded9b9797f991bab9e4cab510d0322"
+}

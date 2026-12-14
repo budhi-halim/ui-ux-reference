@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/bc8d50f8_5072012536905441918.png",
+  "spriteObject": 5072012536905441918,
+  "spriteName": "bg_common_gradient_hl",
+  "cab": "CAB-bc8d50f8efc8ee888cc6a29c75d18121",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58fc055c4ca90bcca9193981.ab",
+      "bundleSha256": "6af213a57938ee87d72d4001fb16563ab4cb46db89ac96377ba05da7b06217ef",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/equip/bg_common_gradient_hl.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5254029702154855038
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    8
+  ],
+  "pngSha256": "ba5432e2f2eda47545f0daca3bbc6f33a61e7976fa7e381060a4261d249205cf"
+}

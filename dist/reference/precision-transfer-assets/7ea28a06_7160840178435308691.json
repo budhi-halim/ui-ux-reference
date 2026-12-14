@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/7ea28a06_7160840178435308691.png",
+  "spriteObject": 7160840178435308691,
+  "spriteName": "deco_bg_side02",
+  "cab": "CAB-7ea28a064a93dddf3df833a0fc2882c3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d957776b145715fc4ee2e86c.ab",
+      "bundleSha256": "2e557dd185da860b13e8ba3ca7cdec12e557ad674ff4cdd0831b5cd29dc370ad",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeon/deco_bg_side02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 7.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 7.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2002539698480661357
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    46,
+    7
+  ],
+  "pngSha256": "a11f44a9cb1e2a916b33bdd5aeda2d3a37896dd03c1a5dd9f87a0a5bc2960033"
+}

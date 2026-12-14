@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/59fe7d4e_1084808175892984478.png",
+  "spriteObject": 1084808175892984478,
+  "spriteName": "deco_investigate_toast_1",
+  "cab": "CAB-59fe7d4ee29c41784f16bd9af2a8d944",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/24a636111f997bb9a21552e1.ab",
+      "bundleSha256": "94118cb6b17f9fed7939060d3c1b2280b559c7e95d20b298e6c295d4a9cc18fd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/prts/deco_investigate_toast_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 80.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1477652271445078686
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    82,
+    80
+  ],
+  "pngSha256": "1dc9c98eaf9fe2b34bed1d3bce98bf3ffafb85c20ab84eb772dca978743c6bc7"
+}

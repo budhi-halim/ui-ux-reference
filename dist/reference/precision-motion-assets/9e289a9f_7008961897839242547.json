@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/9e289a9f_7008961897839242547.png",
+  "spriteObject": 7008961897839242547,
+  "spriteName": "deco_bg08",
+  "cab": "CAB-9e289a9fbbbc3790bc6460d25ca5f98a",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/47fc160343ccd9cc01543354.ab",
+      "bundleSha256": "6696ed49f19a1c57b463fdb6abdbd70b74fa77620e54b53707256482c8c8af49",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/manufacture/manualcraftpopupspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 1.0,
+    "y": 0.0,
+    "z": 33.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1670246629274178253
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    64
+  ],
+  "pngSha256": "abbc063e195c64f9aafab55c77991aa48903c6abe0555c021a1ff39cdac8b421"
+}

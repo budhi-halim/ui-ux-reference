@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/d29d7207_-5244382616679722206.png",
+  "spriteObject": -5244382616679722206,
+  "spriteName": "icon_tips_wiki2",
+  "cab": "CAB-d29d7207612154d453cd8ea30f5879a6",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f21cb287a6b4cf82d984ab49.ab",
+      "bundleSha256": "b620e63ac790d12b2468370ab1a0109d1fe2b264f49f24f7725f45120a003ca5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/itemtipspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0477044582366943,
+    "y": 1.0761204957962036,
+    "width": 79.9522933959961,
+    "height": 73.89713287353516
+  },
+  "textureRectOffset": {
+    "x": 0.047704458236694336,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2126964260859587806
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    80
+  ],
+  "pngSha256": "4b4219d415251e337650a74bf2865536eba8c1f99bf629049973843f612369b0"
+}

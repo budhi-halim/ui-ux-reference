@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/35dfc102_-6147230096191682554.png",
+  "spriteObject": -6147230096191682554,
+  "spriteName": "deco_workshop_maskbg",
+  "cab": "CAB-35dfc10276ebe5e5ed888ea57f7ce8df",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e96533fc338d14d0a55845d0.ab",
+      "bundleSha256": "a44d375784443963a4b37ce76749d3213bcac21c16e195bdbe16d0094b504ce6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/workshop/deco_workshop_maskbg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 302.0,
+    "height": 69.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 302.0,
+    "height": 69.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2895126185388177402
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    302,
+    69
+  ],
+  "pngSha256": "32153bfe66c69a1aa4c0b73c08ed81462b377a756d657ba352f5561d57fe07c2"
+}

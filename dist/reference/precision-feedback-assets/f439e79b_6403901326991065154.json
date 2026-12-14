@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/f439e79b_6403901326991065154.png",
+  "spriteObject": 6403901326991065154,
+  "spriteName": "deco_challenge_right",
+  "cab": "CAB-f439e79b656ae46e6ae51cc12f932c85",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a503ed17dd0e9d7fb3bef13d.ab",
+      "bundleSha256": "88c5fc0a88ed8c4db95a034c9c1b7bb5d327d15ec022d67e7f15ba13354ceb88",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/deco_challenge_right.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 97.0,
+    "height": 194.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 97.0,
+    "height": 194.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8531219413364932674
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    97,
+    194
+  ],
+  "pngSha256": "39efdeb44b4a717308b8d2f042a94e62e4ccd03f5d4dedc99c26d102143d445e"
+}

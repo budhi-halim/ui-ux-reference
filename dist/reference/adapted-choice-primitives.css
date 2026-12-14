@@ -1,0 +1,34 @@
+/* Source CommonFilter TagCell:504×70,26-unit font,27.25/11.5 label origin,
+   29-unit ring at right31.5/top20.5,26.5 check inset1.25,2-unit inner backing.
+   ERP-only adapters: theme roles, density/text scaling, fluid width and wrapping. */
+.adapted-stage :is(.a-source-option,.a-source-check){--choice-unit:calc(.5px * var(--adapted-scale,1));--choice-normal-ink:var(--a-ink);--choice-selected-ink:var(--a-panel);font-family:'Endfield Sans',sans-serif;font-size:calc(26 * var(--choice-unit));font-weight:400;letter-spacing:0;line-height:calc(26 * 49 / 42 * var(--choice-unit));}
+.adapted-stage .a-source-option{position:relative;display:flex;align-items:center;width:calc(504 * var(--choice-unit));max-width:100%;min-width:0;min-height:calc(70 * var(--choice-unit));padding:calc(11.5 * var(--choice-unit)) calc(76.75 * var(--choice-unit)) calc(8.5 * var(--choice-unit)) calc(27.25 * var(--choice-unit));border:0;border-radius:0;background:transparent;color:var(--choice-normal-ink);text-align:left;isolation:isolate;flex-shrink:1;}
+.adapted-stage .a-source-option .pf-option-frame{position:absolute;inset:0;filter:none;background:var(--a-muted);-webkit-mask-box-image:var(--source-choice-sprite) 11 fill / calc(11 * var(--choice-unit));mask-border-source:var(--source-choice-sprite);mask-border-slice:11 fill;mask-border-width:calc(11 * var(--choice-unit));pointer-events:none;z-index:-1;}
+.adapted-stage .a-source-option .pf-selected{position:absolute;inset:calc(2 * var(--choice-unit));width:auto;height:auto;transform-origin:0 50%;transform:scaleX(0);background:var(--a-ink);opacity:.8039215803146362;pointer-events:none;z-index:-1;}
+.adapted-stage .a-source-option .pf-hover{position:absolute;inset:calc(2 * var(--choice-unit));background:color-mix(in srgb,var(--a-ink) 14.901961386203766%,transparent);opacity:0;transition:opacity 100.00000149011612ms linear;pointer-events:none;z-index:-1;}
+.adapted-stage .a-source-option:hover:not(:disabled) .pf-hover{opacity:1}.adapted-stage .a-source-option:active:not(:disabled) .pf-hover{opacity:.20000000298023224}
+.adapted-stage .a-source-option .pf-option-name{position:relative;display:flex;align-items:center;left:auto;top:auto;width:100%;height:auto;min-height:calc(50 * var(--choice-unit));padding:0;overflow:visible;white-space:normal;overflow-wrap:anywhere;line-height:inherit;font:inherit;color:var(--choice-normal-ink);pointer-events:none;}
+.adapted-stage .a-source-option .pf-state-circle{position:absolute;right:calc(31.5 * var(--choice-unit));top:calc(50% - 14.5 * var(--choice-unit));width:calc(29 * var(--choice-unit));height:calc(29 * var(--choice-unit));pointer-events:none;}
+.adapted-stage :is(.a-source-option,.a-source-check) :is(.pf-empty-circle,.pf-check-circle,.a-source-mixed){position:absolute;display:block;margin:0;padding:0;border:0;border-radius:0;filter:none;mask-image:var(--source-choice-sprite);-webkit-mask-image:var(--source-choice-sprite);mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-position:center;mask-repeat:no-repeat;pointer-events:none;}
+.adapted-stage :is(.a-source-option,.a-source-check) .pf-empty-circle{inset:0;width:calc(29 * var(--choice-unit));height:calc(29 * var(--choice-unit));background:var(--a-muted);}
+.adapted-stage :is(.a-source-option,.a-source-check) .pf-check-circle{left:calc(1.25 * var(--choice-unit));top:calc(1.25 * var(--choice-unit));width:calc(26.5 * var(--choice-unit));height:calc(26.5 * var(--choice-unit));background:var(--choice-selected-ink);opacity:0;}
+.adapted-stage .a-source-option[aria-checked="true"] .pf-selected{transform:scaleX(1)}.adapted-stage .a-source-option[aria-checked="true"] .pf-option-name{color:var(--choice-selected-ink)}.adapted-stage .a-source-option[aria-checked="true"] .pf-check-circle{opacity:1}
+.adapted-stage .a-source-check{position:relative;display:inline-flex;align-items:center;justify-content:flex-start;gap:calc(27.25 * var(--choice-unit));min-height:var(--a-control);min-width:var(--a-control);max-width:100%;padding:0;border:0;cursor:pointer;isolation:isolate;--choice-selected-ink:currentColor;}
+.adapted-stage .a-source-check-compact{justify-content:center;vertical-align:middle;}
+.adapted-stage .a-source-check input[type="checkbox"]{position:absolute;z-index:1;inset:0;margin:0;padding:0;min-height:0;width:100%;height:100%;max-width:none;opacity:0;border:0;background:none;cursor:pointer;}
+.adapted-stage .a-source-check-art{position:relative;display:block;flex:none;width:calc(29 * var(--choice-unit));height:calc(29 * var(--choice-unit));}
+.adapted-stage .a-source-check-label{min-width:0;overflow-wrap:anywhere;}
+.adapted-stage .a-source-check .a-source-mixed{left:calc(1.25 * var(--choice-unit));top:calc(1.25 * var(--choice-unit));width:calc(26.5 * var(--choice-unit));height:calc(26.5 * var(--choice-unit));mask-size:contain;-webkit-mask-size:contain;background:currentColor;opacity:0;}
+.adapted-stage .a-source-check input:checked:not(:indeterminate)~.a-source-check-art .pf-check-circle{opacity:1}.adapted-stage .a-source-check input:indeterminate~.a-source-check-art .a-source-mixed{opacity:1}
+.adapted-stage .a-source-check:has(input:disabled){cursor:default}.adapted-stage .a-source-check input:disabled{cursor:default}
+.adapted-stage :is(.a-source-option,.a-source-check):is(:focus,:focus-visible,:focus-within){outline:none;box-shadow:none}
+.adapted-stage .a-source-option:focus-visible,.adapted-stage .a-source-check:has(input:focus-visible){outline:1px solid var(--a-ink);outline-offset:3px}
+html[data-focus="always"] .adapted-stage :is(.a-source-option:focus,.a-source-check:focus-within){outline:1px solid var(--a-ink);outline-offset:3px;box-shadow:none}
+html[data-focus="off"] .adapted-stage :is(.a-source-option:focus,.a-source-check:focus-within){outline:none;box-shadow:none}
+@media(forced-colors:active){.adapted-stage .a-source-option{border:1px solid ButtonText}.adapted-stage :is(.a-source-option,.a-source-check) :is(.pf-empty-circle,.pf-check-circle,.a-source-mixed){forced-color-adjust:none;background:ButtonText}.adapted-stage .a-source-option[aria-checked="true"]{background:Highlight;color:HighlightText}.adapted-stage .a-source-option[aria-checked="true"] :is(.pf-option-name,.pf-check-circle){color:HighlightText;background-color:transparent}.adapted-stage .a-source-option[aria-checked="true"] .pf-check-circle{background:HighlightText}}
+
+/* The same native-unit scale as the shared action capsules; checkbox hit areas
+   remain the independent browser density target, outside the native mark. */
+html[data-density="compact"] .adapted-stage :is(.a-source-option,.a-source-check){--choice-unit:calc(.375px * var(--adapted-scale,1))}
+html[data-density="touch"] .adapted-stage :is(.a-source-option,.a-source-check){--choice-unit:calc(.5625px * var(--adapted-scale,1))}
+.adapted-stage .a-source-check .pf-empty-circle{background:currentColor}

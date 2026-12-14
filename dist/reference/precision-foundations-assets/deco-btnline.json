@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/deco-btnline.png",
+  "spriteObject": "-2077120817182422164",
+  "spriteName": "deco_btnline",
+  "cab": "CAB-294285c5448345e6c34fa32ed5dfbda8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5042215f93a49a02bd9b4c4a.ab",
+      "bundleSha256": "a6d4c68e03470a8b7e24db4ea477fc2ac1fe25fb0d3fe1cbf0b86dae8e0015f8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btnline.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 10.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 12.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 10.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "7868766465794755436"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    25,
+    10
+  ],
+  "pngSha256": "f1c568d6ab51d16c6e66bd2256e42069fa49c533b564958c2d32b002b7a8ebd1",
+  "slices": [
+    {
+      "role": "left",
+      "file": "deco-btnline-left.png",
+      "originalPixelRect": [
+        0,
+        0,
+        10,
+        10
+      ]
+    },
+    {
+      "role": "center",
+      "file": "deco-btnline-center.png",
+      "originalPixelRect": [
+        10,
+        0,
+        13,
+        10
+      ]
+    },
+    {
+      "role": "right",
+      "file": "deco-btnline-right.png",
+      "originalPixelRect": [
+        13,
+        0,
+        25,
+        10
+      ]
+    }
+  ]
+}

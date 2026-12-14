@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/df07e69d_9087369897415525903.png",
+  "spriteObject": 9087369897415525903,
+  "spriteName": "icon_charformationmark2",
+  "cab": "CAB-df07e69db5f6bdd49a56bce58544fa6e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/af9ca827f3b7feea2e8f24a3.ab",
+      "bundleSha256": "bd3b956f4dfb9903f8bc2845610d2ed642291a6b32c81b3d5accbcd6ad4d0e54",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/icon_charformationmark2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4613175114277045775
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    70,
+    64
+  ],
+  "pngSha256": "62e4cb90a8e01b38af19856c4638dd85e1aeb36980c73c1b6e7be353d1339686"
+}

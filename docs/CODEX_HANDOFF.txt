@@ -1,0 +1,405 @@
+SWEET TIMES ERP — CODEX IMPLEMENTATION HANDOFF
+Cumulative design requirements and acceptance criteria
+Prepared 15 December 2026
+
+Reference edition: Revision 12, including the final no-scrollbar/no-gutter correction.
+GitHub Pages demo: https://budhi-halim.github.io/ui-ux-reference/
+Standalone reference: https://budhi-halim.github.io/ui-ux-reference/dist/reference/
+Current implementation and evidence are on master; consult docs/publication-manifest.json for the formal export snapshot.
+
+Reference repository: https://github.com/budhi-halim/ui-ux-reference
+Reference branch: master
+ChatGPT demo: https://sweet-times-endfield-erp.halimbudhiarto.chatgpt.site
+Supplied game recording: https://www.youtube.com/watch?v=VrDJQ5SauQs
+Source paths below use the repository's authoring layout, especially dist/reference/.
+
+YOUR MISSION
+
+Continue the Sweet Times ERP UI work using the approved demo and its source as an implementation reference. Apply this brief to the ERP work currently assigned; preserve existing business behavior, data, permissions, routes and backend contracts. Inspect the actual ERP project before changing it. The reference repository is not a replacement production ERP or a new application specification.
+
+The visual and interaction reference is Arknights: Endfield. The goal is extremely close reproduction where the interaction fits an ERP, down to typography, geometry, states and motion. This is not permission to make a loosely inspired design or to substitute your preferred generic web controls. When a native pattern is appropriate, reuse it faithfully. Where the ERP needs a different interaction, retain the same design vocabulary and explain the necessary adaptation.
+
+Sweet Times is a food/tempeh business. Production, ingredients and plants, packaging, purchasing, sales, inventory, warehouses, finance, records, documents and related operations are meaningful domain contexts. Do not reduce the interface or icon set to generic website navigation. Equally, do not turn business operations into game lore, combat or reward ceremonies merely because the game has those assets.
+
+CRITICAL NAMING RULE
+
+Do not name a production ERP design option, theme, appearance mode, checkbox option or other user-facing style choice “Endfield,” “Endfield UI,” “Endfield mode,” or similar. Endfield is the reference, not the ERP design's name. Use an existing approved Sweet Times name or a clear, neutral description of the actual choice. Descriptive component names such as capsule or rectangular can explain form, but do not invent and impose an unapproved product theme name.
+
+The reference library may explicitly say Native Endfield, show the native yellow, cite original game files, and retain technical source identifiers. Source provenance must remain honest. Do not blindly rename files, manifests or internal identifiers and break evidence links just to hide the reference. The naming prohibition concerns the production product's design identity and user-facing options.
+
+1. PRECEDENCE: READ THE CURRENT DECISIONS, NOT EVERY OLD EXPERIMENT AS A REQUIREMENT
+
+Use the latest explicit user decisions in this brief, then the current approved implementation and evidence. Historical notes explain previous mistakes; they are not permission to restore superseded designs.
+
+The decisions that most often get lost are:
+
+- Replace the game's yellow emphasis with Sweet Times peach/pink in the ERP. Preserve other semantic colors and the design itself where applicable. Native reference specimens may keep yellow for comparison.
+- Use both dropdown families by context: the sharp rectangular ERP dropdown beside sharp form fields; the capsule dropdown for standalone controls and groups of capsules/sliders.
+- Use sharp Center Bloom for ordinary form checkboxes and bulk selection. Use the native CommonFilter checkmark treatment for selectable record/tag rows. These have separate use cases, not random visual variety.
+- Rounded Cushion belongs to the separate alternative interface. It is not the Center Bloom design and must not replace it in this interface.
+- Discount is typed numeric entry. The recovered shop slider is demonstrated through bounded stock allocation, where a slider is useful.
+- Price entry permits real decimal amounts for both IDR and USD. Do not restore “whole rupiah in this demo,” two-decimal-place-only entry, or another artificial precision cap.
+- Search visibility and its option-count threshold are configured in code or markup. They are not user-facing preview settings.
+- A fitting single-section dropdown hides its scrollbar and reserves no gutter: option rows and their highlight extend to the right edge. Separate selected/options sections keep flush idle rails. Tables keep a flush idle rail. Overflowing content keeps padded moving thumbs.
+- Remove decorative “N options” inventory footers from both single-select dropdown appearances. Meaningful selected-count information and Clear/Done actions in multi-selects have a separate purpose and may remain.
+- The current loading studio contains general indicators. Letter trails, Sweet Times lettering studies and mascot loading studies were removed. Do not resurrect them from older notes.
+- Ordinary interface controls do not need an HDR/SDR toggle that makes no meaningful visual change. Keep HDR testing in its actual display experiment.
+- The latest user rejected the previous dropdown shadow as too blurred. Use the final corrected renderer and its evidence; do not cite revision 11's source-alpha work as proof that the rejected appearance was acceptable.
+
+2. EVIDENCE RULE: EVERY PROPERTY NEEDS THE RIGHT OWNER
+
+For every element, ask what establishes its font, size, weight, color, opacity, padding, margin, gap, anchor, pivot, border thickness, corner shape, radius, texture, mask, shadow, layering, hover response, press response, selection state, disabled state, animation, easing and timing.
+
+Follow this order for each property:
+
+1) Read the correct owning game source, including the active prefab, caller overrides, platform state, Animator/controller bindings and runtime behavior. A similarly named prefab is not enough. A default inspector value is not necessarily the active value.
+2) If the required property is absent, measure the supplied video. Record the timestamp, relevant crop, scale, state, method and uncertainty.
+3) Only after both have been checked and cannot establish it, choose the most logical ERP/browser adaptation. Reuse approved ERP tokens and comparable source parts where possible. Label the choice as an adaptation, not a native constant.
+
+Do not invent plausible numbers and describe them as source-derived. Do not copy a value from a controller/gamepad variant into the MobileAndPC variant. Do not find a sprite with the correct name and stop before checking its final rect, transform, alpha padding, tint, mask, nine-slice and active parent.
+
+The correct rendering is the complete pipeline. Source data can be genuine while the browser result is wrong because of scale, overdraw, duplicate shadows, the wrong enabled image, blur on the solid fill, CSS inheritance or a missing mask. The latest shadow feedback is a concrete example. Compare the rendered image; do not argue that a visibly wrong result must be right because one input came from the source.
+
+Keep these categories distinct: authored source values, source runtime overrides, recording measurements, fixture data, browser adaptations and unsupported/missing information. Preserve original source bytes and hashes. Keep signed 64-bit source object IDs as strings rather than lossy JavaScript Numbers.
+
+Some materials, shader channels, character-specific cameras, localization tables and runtime artwork are unavailable. State the specific gap. Do not replace missing art with an invented illustration and label it native. Do not claim that a source record, a successful build or passing tests establishes complete pixel identity.
+
+The user's estimate of 150–200 features was a reminder of the game's breadth, not a quota. The current family/evidence counts are an index, not a fidelity score. Correct existing records instead of inflating the count with duplicates. Inspect families beyond the first fourteen; the user should not have to find every obvious omission for you.
+
+3. READ THESE FILES BEFORE IMPLEMENTING A FAMILY
+
+Start with:
+
+- dist/reference/AGENTS.md and README.md.
+- The latest revision notes and evidence/revision-verification.json.
+- families.js and precision-index.json for current family ownership.
+- The selected precision-*-evidence.json and the actual linked implementation.
+- source-contracts.json, catalog.json and erp-audit.json.
+- evidence/source-index.json for original source identities and paths.
+- evidence/frame-index.json, evidence/frames/, evidence/video-study.md and evidence/source-evidence.md when recording evidence is needed.
+- adapted-families.js, adapted-components.js and the relevant adapted modules for ERP behavior.
+
+Read the current family evidence before an earlier prose study. Older interpretations were corrected repeatedly. Hosted large JSON addresses may be transport records for verified compressed source; use the supplied reader/download, the repository's reference-source/ originals, or the portable kit rather than mistaking a transport wrapper for the complete source.
+
+Useful guides and shared owners include:
+
+- source-toggle.js/.css; checkbox-comparison-guide.md; adapted-checkboxes and adapted-choice-primitives.
+- dropdown-context-guide.md; dropdown-context.js; dropdown-search-policy.js; adapted-selects.js/.css.
+- sort-attachment-guide.md; precision-sort.js/.css; sort-menu-geometry.js; the current shared menu background renderer.
+- capsule-shadow-guide.md; sort-capsule-surface.css; precision-sort-assets/capsule-surface-evidence.json.
+- scrollbar-ends-guide.md; reserved-scrollbar.js/.css; reference-shell-scroll-guide.md.
+- navigation-intent-guide.md; dist/demo/navigation-pointer-boundary.js and terminal-navigation.js.
+- adapted-money-guide.md; adapted-money.js; adapted-numeric-specimens.js; adapted-source-controls.js.
+- adapted-feedback.js and the notification queue/retention owners.
+- daily-progress-guide.md and daily-progress.js.
+- erp-icon-guide.md, erp-icons.json, vector assets and their evidence.
+- loading-studio-guide.md, general-loading-options.md, loading-indicators.js/.css and loading-motion.js.
+- hdr-ui-findings.md, preview-settings.js and dist/demo/hdr-renderer.js where display output is actually relevant.
+
+The supplied video at about 11:23 is the ShopDetail slider reference. About 11:45 is a critical Gear sort-popup attachment reference. Do not substitute another shop popup just because it also contains a slider or selector. Use the correct recording time, source owner and clip offsets.
+
+4. PRESERVE THE DESIGN AT THE SMALLEST SCALE
+
+Use the recovered fonts in their mapped roles. The reference includes HarmonyOS Sans SC Medium, Bender Bold and Novecento Wide Bold. Do not substitute a convenient font and compensate with guessed sizing. Unity TMP/SDF boldness is not automatically CSS font-weight:600. Retain the documented browser approximation and its limits where exact rendering differs.
+
+Measure spacing and border weight, not just component structure. A familiar arrangement with slightly wrong padding, heavy text, border width, corner geometry or motion still looks unlike the reference. Preserve normal, hovered, pressed, selected, disabled, locked, invalid, current, inspected and limit states where applicable.
+
+The peach/pink substitution applies to the highlight role. It does not authorize indiscriminately recoloring red errors, improvement colors, item classifications, illustrations or all source artwork. Light/dark adaptation must preserve semantic contrast and the approved visual hierarchy.
+
+Keep capsule geometry coherent. The inner circular endpoint and the surrounding capsule must have a consistent gap around their shared curved end. The reported plus-button mismatch was a geometric problem, not merely icon placement. Inspect minus as well, then other controls sharing the same construction: steppers, shop sliders, Confirm/Purchase/Cancel buttons, sort controls and capsule toggles.
+
+Preserve source-specific geometry rather than imposing one generic pill radius on every family. Where an inner and outer circle should be concentric, align their actual centers and derive the offset consistently. Keep transparent sprite padding, nine-slice corners and transformed bounds in the calculation. Do not independently stretch height while keeping old corner slices.
+
+Vertically stacked comparable actions or feedback elements in one column should share a width sufficient for the longest content. Horizontally arranged controls may have different widths. Make that behavior part of the shared layout owner, not a collection of ad hoc widths on individual examples.
+
+The demo/library interface itself must use the approved design: navigation, search, scrollbars, preview controls, buttons, file controls, selection paint and overlays. It cannot be a polished specimen inside an inconsistent generic web shell.
+
+5. SHARED COMPONENTS ARE REQUIRED
+
+A correction to a component type must propagate to every caller. The top preview toggles and the lower Stage/Inline toggle previously used different geometry; that is specifically unacceptable. Reuse the canonical markup, state controller, tokens and stylesheet rather than copying similar CSS into each section.
+
+Separate the source artwork plane from the accessible hit area and responsive host. A larger touch target must not stretch the capsule art. Scope styles so an unrelated global SVG or button rule cannot enlarge a small icon into a giant triangle or change a source font/radius.
+
+Retain existing input elements, values, focus and form ownership when changing appearance. A preview preference must not remount a form and discard edits. A live trigger moved into a popup layer must return correctly; the original select remains the value/form/context owner.
+
+Each mounted component owns its listeners, timers, animation frames, observers and overlays. Return a cleanup/dispose function or use a caller-owned AbortController. Dispose when changing sections, closing the owning view or replacing its document. Do not accumulate duplicate events or hidden animation loops.
+
+Business fixtures in the reference are isolated and in memory. They must not import the ERP store, mutate actual stock/orders, dispatch production mutations, or write to the real notification tray. In the ERP, wire the reusable control to the actual existing business owner. Do not copy demo fixture logic as production transaction logic.
+
+6. MOTION: COPY THE RIGHT TRACKS, THEN ADAPT REDUCED MOTION
+
+The user rejected the odd diagonal entrance when opening pages such as Continue production. Do not apply a generic whole-page diagonal slide, spring, scale, stagger or fade to everything. Inspect the native entry sequence, axes, origin and separate tracks.
+
+Keep background reveals separate from readable content. Preserve authored key times, delays, weighted Bézier tangents, stepped values, masks, alpha and transform channels. Text must not squash because a parent reveal is implemented as an indiscriminate scale. Report unsupported shader/material channels instead of silently calling them reproduced.
+
+Inspect hover, press, release, selection, opening, closing, interruption, rapid re-entry and return states. A control must not remain stuck pressed after pointer capture is lost or its owner changes. Source hold acceleration belongs to its actual shared controller; the earlier claim of a separate 180 ms shop unit-repeat was disproved and must not return.
+
+Reduced motion must preserve the meaning and final visible state. It must not make notices vanish instantly, leave a loading indicator blank, break measurement, or keep hidden transforms that corrupt layout. The library must allow explicit normal/reduced comparison while production may follow system preference according to its settings policy.
+
+7. NAVIGATION INTENT AND LAYOUT STABILITY
+
+The outer desktop panel expands on deliberate hover and retracts when the pointer leaves. It has a small retract-only buffer so the scrollbar is comfortable to acquire. The buffer does not expand the trigger area and must not extend across the entire workspace. The Endfield reference iframe previously prevented retraction; that case must remain fixed.
+
+Implement the current intent rules:
+
+- Fresh trigger entry with no mouse button or keyboard key held may expand.
+- If entry occurs during any held button/key, block expansion for that whole visit.
+- Releasing inside the trigger does not authorize expansion. The pointer must leave and make a fresh clean entry.
+- Selecting text in a search input and finishing the drag over the trigger preserves text selection and input focus and keeps navigation closed.
+- An explicit click/release that is not a drag, or a keypress outside the actual expanded panel, dismisses it even inside the buffer.
+- A scrollbar-origin drag released within the buffer retains the panel until the pointer genuinely leaves the protected area.
+- A drag originating in a search field cannot acquire scrollbar ownership merely by crossing the panel.
+- Intentional keyboard focus into navigation and explicit open/close controls remain usable.
+
+Observe relevant events across the host and same-origin reference frame with correct coordinate conversion. Preserve native event defaults. Handle cancellation, lost releases, real application blur and visibility changes without leaving a permanent held-key state. Moving focus into an iframe is not necessarily leaving the application. Reuse the approved buffer and drag tolerance; do not invent new delays or a huge hover zone.
+
+The collapsed panel remains icon-only; the S/T brand area is not a surprise navigation action. Preserve the existing expansion choreography and fixed workspace footprint. Expanding/retracting navigation must not reflow the whole ERP.
+
+The reference family sidebar must not jump when a specimen changes. Retain its nodes, scroll position and focus where appropriate. Reserve layout space for table/multi-section rails, headers, async content and controls. The fitting single-section dropdown is the explicit exception: it has no reserved rail. No “jumpscare” shifts in navigation, forms, tables or toolbar geometry are acceptable.
+
+8. CHECKBOXES: TWO STYLES WITH TWO JOBS
+
+Use the approved sharp Center Bloom for ordinary settings/form checkboxes and bulk/table selection. Preserve its source vector and animation. Center Bloom is not the rounded Cushion alternative. Do not soften the corners or substitute a generic checkbox.
+
+Use the native CommonFilter TagCell checkmark treatment for selectable record/tag rows and similar selection lists. Full native option cards retain their complete selection treatment; do not strip them down to unrelated standalone Bloom marks.
+
+Checked, unchecked, mixed, disabled, locked and selected states must have correct semantics. Mixed Select all reflects the actual eligible set; disabled records are handled deliberately. Keep real native checkbox state and labels, with decorative layers separate from interaction.
+
+The reference can compare both styles using the same underlying selected records so state does not reset when switching. Show that comparison only in sections containing relevant checkboxes. In production, apply the use-case rule rather than exposing an “Endfield versus Bloom” style switch everywhere.
+
+9. BINARY CAPSULE SWITCHES
+
+A binary capsule switch is one interactive element and one tab stop. Clicking anywhere in the complete element reverses its state, including the currently selected half. Do not implement each label as a separate independent button. Keyboard activation must not fire twice; direction keys can select a state without moving focus.
+
+The selected capsule must never cover or intersect the opposite label. Use the shared measured label-fit solution and source corner slices. Long labels such as Normal/Reduced need proper horizontal geometry; do not stretch vertical art or shrink text arbitrarily.
+
+Light/Dark, Normal/Reduced, Shadows On/Off, Stage/Inline and the local Rp/$ pair reuse the same component where appropriate. Changes in scale, theme or touch hit area must preserve its anatomy. A genuine multi-option selection menu is a different interaction and need not pretend to be a binary switch.
+
+10. DROPDOWNS AND SORTING
+
+Choose appearance by surroundings:
+
+- Sharp input fields, monetary/text/date fields and ordinary forms: the approved rectangular ERP selector with inset arrow and divider rows.
+- Standalone selector, or a group of capsules/sliders: the connected native capsule treatment.
+
+Do not choose arbitrarily per screen. The library may offer a contextual comparison override; production follows the semantic placement rule. Preserve the approved dropdown-arrow position, including its right inset and vertical alignment. Do not let hover background shorthand erase it or return the native browser arrow at the edge.
+
+The sort criterion and ascending/descending direction are independent actions within the recovered SortNode construction. Supplier name and direction must align. Reuse the Gear/native sort owner for suitable ERP sorting instead of an unrelated field plus a generic action pill. Changing criterion must not accidentally reverse direction.
+
+The popup connects precisely to the capsule. It neither draws a full square beyond the curved end nor stops short and leaves a gap. The enabled List/BG and the disabled List Image have different roles. Preserve the correct active background behind the live capsule, clipping/overlap and separate source Up/Down geometry. Do not “fix” the connection by trimming off an entire capsule-height region.
+
+Opening direction is position-aware for business dropdowns. Support above and below; automatic placement uses available space. A menu being near the bottom of the recorded game screen does not mean every ERP menu must open upward. Keep menus visible through a suitable popup/top layer rather than clipping them inside a card, table or overflow container. Constrain height to the viewport and let the appropriate region scroll.
+
+Search is independent of visual style. Support code/markup configuration for auto, always and never. Automatic uses an inclusive threshold over the full selectable option set; the current configurable default is eight. Per-control configuration can override it. Filtering results does not change that full count or make search disappear. Preserve selections when policy changes; if hidden search had focus, clear hidden filtering and move focus appropriately. Opening a phone menu should not summon the keyboard solely to choose one of a few options.
+
+Remove the decorative option-inventory footer (“3 options,” etc.) from both single-select dropdown appearances through the shared owner. The native source and supplied screenshot show the options and selection state without that added footer. Remove extra space introduced solely by that footer while preserving authored menu padding. Useful selected-count information and Clear/Done controls in a multi-select remain legitimate ERP adaptations. Do not add a total-options inventory to that footer. Empty-result feedback and accessible announcements are also different from decorative inventory counts.
+
+Measure intrinsic menu needs from the complete options, actual fonts, selected marker/check reserves, search field and required actions. The selected caption “5” must not define a width that breaks “10” or “20” into separate digits. The collapsed capsule and popup still share a coherent width. Measure the actual platform scrollbar gutter; a CSS token is not proof of rendered width.
+
+Keep keyboard navigation, typing/search behavior, Escape/outside dismissal, focus return, long labels, form resets and touch selection functional. Avoid the earlier mobile tap-close/reopen bug. Changing a live dropdown's appearance must not lose its original form value or submit the form.
+
+11. SCROLLBARS, TABLES AND SELECTION PAINT
+
+Current scrollbar policy:
+
+- Table with no vertical travel: a flush full-height line in its reserved rail.
+- Dropdown with one visible option section and no travel: no scrollbar and no reserved gutter. Rows and their highlight extend fully to the right edge.
+- Dropdown with separate visible selected-options and available-options sections: a rail in each section, flush when that section fits.
+- Any section with actual travel: the approved moving thumb with its existing vertical padding.
+
+Count the visible scrolling sections. A hidden selected tray does not count. A visible empty selected tray does count. A compact sheet combined into one scroll owner follows the single-section rule. Each actual scrolling region measures its own overflow.
+
+Keep the outer dropdown width stable using measurement of the full option set. For a single-section menu that fits, remove the gutter entirely and allow row content/highlights to use that space; when overflow returns, restore the moving thumb and its vertical padding. Do not reserve a transparent or empty strip in the fitting state. Tables and multi-section menus retain their reserved rails. Preserve native scrolling, dragging, wheel/touch and keyboard behavior. Do not add a fake document scroller just to paint a line. Source-rendered game ScrollRects remain separate from browser-owned rails.
+
+The previous Chromium bug is a regression to prevent: a higher-specificity non-auto scrollbar-color rule made the browser ignore custom scrollbar geometry and use a wider platform gutter. This broke short numeric options and changed width between idle and overflow. Preserve the corrected shared styling and actual-gutter measurement rather than adding a table-only width patch.
+
+Use the approved scrollbar treatment on the reference document, sidebars, inspection panes, dropdowns and applicable table surfaces. Do not leave a standard browser scrollbar on the right of the Endfield section. Do not reintroduce the retired Inset/Flush comparison UI; that decision is made.
+
+Tables need stable row/header alignment, readable columns, useful bulk selection and local horizontal scrolling on narrow screens. Reserve vertical rail space before overflow begins. Changing page size, selection, filters or content should not move the sidebar or unexpectedly change the table's usable width. Preserve selected records across pages according to the business model.
+
+Use the approved text-selection highlight across parent and reference documents, including light/dark themes. Number selection must stay within the visible input/control instead of painting above or below it. Investigate real font metrics, line-height, loaded/fallback fonts, DPR, zoom and OS scaling; the user saw different behavior on office and home displays despite equal emulated viewport size. Do not crop valid glyphs or the caret to hide the problem.
+
+12. QUANTITIES, MONEY AND OTHER NUMBERS
+
+Connected whole-count controls use the correct source NumberSelector. Plus/minus must be mathematically centered, not centered by a font baseline. Keep source endpoint order, including Min/Max, which was previously reversed. Preserve limits, disabled states, typed input, hold acceleration and interrupted-hold cleanup.
+
+For a real whole-pack quantity without an actual upper limit, use the unbounded whole-count stepper. Reorder point in whole packs is such a case. A target displayed beside completed output is not automatically a hard maximum. Only real stock/business constraints supply a bound.
+
+Measured quantities use direct decimal entry and the proper unit selector. Do not reuse the integer stepper for fractional material measurements. Unit conversion must preserve the underlying quantity and use the correct unit/currency context and styling.
+
+Prices use direct entry without a stepper because their range is large. Show grouping while the user types. Both a typed dot and a typed comma mean the decimal separator; generated grouping characters must not be confused with those keystrokes. Preserve caret, selection, insertion, deletion, undo/redo, paste, copy/cut, unfinished drafts and composition input through formatting.
+
+Use the existing exact-decimal controller and canonical decimal strings/BigInt coefficient-and-scale model. Do not convert financial values to binary floating point merely to format or calculate. Keep trailing fractional precision when it is part of the entered draft. Explicit rounding is a business policy, especially for division and conversion; do not silently choose one.
+
+Both Rp/IDR and $/USD must be easy to inspect in the first price example. Fractions are permitted for both. Do not impose whole rupiah, two USD decimals, a maximum digit count or an arbitrary magnitude limit just because this is a demo. A real backend constraint is a separate contract; enforce only what the caller actually requires and explain errors instead of truncating or rounding silently.
+
+Changing currency metadata is not currency conversion. Preserve independent drafts/committed values where the example maintains separate currencies. Locale/appearance changes must preserve amounts, unrelated field edits and workflow state. Empty required input stays empty/invalid rather than becoming zero. A rejected edit must not cause an old valid amount to be silently saved as if the edit succeeded.
+
+Discount/percentage uses exact typed numeric input, with the appropriate actual business range. Do not restore the discount slider. Use the recovered ShopDetail slider for bounded allocation against available whole-pack stock, coupling quantity, available stock and displayed results correctly.
+
+Useful text constraints belong in the demo. A real character limit that safeguards a database while barely affecting normal use is different from an artificial constraint that prevents legitimate price decimals or quantities. Retain character counters, maxlength/validation and recovery behavior. Existing examples use a 60-character customer reference and 500-character internal note; production should take actual limits from its schema, not assume every field uses those numbers.
+
+13. FORMS, SEARCH, CALENDARS AND FILES
+
+All examples must be usable as a direct production reference. Do not excuse missing business capabilities with “fixture only” limitations that prevent legitimate input. Isolation of demo data is necessary; arbitrary functionality restrictions are not.
+
+Searchable record pickers and global search must remain compact, readable and aligned. Constrain icons and SVGs to their intended slots; no giant arrows/triangles, displaced text, empty oversized rows or overflowing results. Preserve grouping, contextual labels, selection, keyboard interaction and sensible empty/error states.
+
+Keep the search field, available options and selected tags as their correct owners. Selected chips use consistent removal controls and do not unpredictably change dropdown width. Do not replace the approved ERP divider menu with a generic unstyled menu beside sharp form fields.
+
+Calendars use English month and weekday names consistently. Indonesian money formatting does not imply an Indonesian month name in an otherwise English calendar. Use the existing source navigation-button family suitable for previous/next; do not invent a slightly taller-than-wide rounded oval with semicircular sides. A full ERP date picker is an adaptation, so preserve the reference's typography, geometry and states rather than claiming a native game calendar exists.
+
+Maintain date-range draft/apply/clear behavior and real duration/overnight-shift semantics. Do not place labels, percentage suffixes, currency marks or unit controls outside their intended field boundaries. Inspect layout under long content and smaller widths, not just the default short label.
+
+Attachment/file selection is styled through the shared design. Do not leave a native unstyled Choose file button in an otherwise reconstructed interface. Preserve actual file-input accessibility, selected-file metadata, uploading, completion, failure, cancellation and removal states as supported by the task.
+
+Validation stays close to its field, preserves entered data, identifies the real problem and supports recovery. Use the appropriate shared feedback treatment, not an isolated generic red sentence because the current section is “not the notifications section.” Whole-pack validation fields use the proper whole-count control. Focus/dismissal behavior must remain consistent with the surrounding component.
+
+14. FOCUS AND ACCESSIBILITY WITHOUT VISUAL DAMAGE
+
+Connected quantity inputs must not receive a detached rectangular browser outline cutting across their integrated capsule. Their plus/minus endpoints must not acquire separate distracting rings. Preserve the approved focus treatment while retaining native DOM inputs, keyboard operation, ARIA, labels and focus return.
+
+This is not permission to remove every focus indicator in the application. Ordinary independent controls use the approved focus method, with any clearance permanently reserved so focus does not change dimensions. Shared components must distinguish pointer interaction, keyboard access and connected-control artwork deliberately.
+
+Keep real button, input, checkbox, select/listbox and dialog semantics. Visible decorative layers must not become duplicate interactive elements or extra tab stops. Preserve meaningful disabled/mixed states and accessible names when captions truncate.
+
+Dialogs retain focus containment, Escape behavior and sensible return focus. Outside-click dismissal uses actual press/drag intent, so selecting text or dragging from inside does not accidentally confirm/dismiss something. Connected-controls exceptions must remain scoped to those controls.
+
+15. NOTIFICATIONS, CONFIRMATION AND UNDO
+
+The ERP has a notification tray, but not every popup, toast or warning belongs there.
+
+- Invalid field input and immediate validation feedback remain local/temporary.
+- Routine save, copy or filter feedback is temporary unless a specific durable receipt policy requires otherwise.
+- Actionable business work, such as approval required, can be retained according to the actual notification policy.
+- Read, resolved, dismissed and undone are different states; do not conflate them.
+
+Choose the native feedback family appropriate to the task. Ordinary toast, common warning, system strip, record discovery, acquisition feedback, mission/status tracking, dialogue and large result ceremonies have different purposes, lifetimes and geometry. Do not use a dramatic game completion banner for every business save.
+
+The notification testing section and ordinary ERP forms must share the same underlying components and retention logic. The library's notification fixtures remain independent of the ERP tray. Queue/stack behavior, interruption, hover/read pauses and dismissal must be consistent and cleaned up when the owner leaves.
+
+Temporary and retained feedback examples in the same vertical column use equal widths when appropriate. Longer text can establish the required column width. Fix the shared layout so every caller benefits.
+
+Confirmation follows the correct source dialog/confirmation owner, button placement, typography, entrance and cancellation behavior. Do not invent a generic modal because the business wording differs. Keep titles and subtitles in the approved “Title — Subtitle” format and preserve outside-click/keyboard behavior.
+
+Undo must correspond to a real reversible action and current record state. Changing a document invalidates a stale review. Do not animate successful completion before the underlying operation succeeds. Use the appropriate temporary/retained channel for the result, and avoid duplicate tray entries for the same event.
+
+16. PROGRESS, INSPECTION, INVENTORY AND PRODUCTION
+
+Current and inspected state are independent. Clicking a milestone/level to inspect it must not advance the real workflow or overwrite current progress. Provide the missing inspection interaction; a static illustration is not a working reference.
+
+Purchase approval and production progression should reuse the recovered daily-task milestone vocabulary and relevant native progression sources. The daily-task bar is vertical and runs bottom-to-top in its native composition; a horizontal ERP adaptation is valid if its state semantics and visual construction remain coherent. Investigate other applicable native progress owners rather than defaulting to a generic web stepper.
+
+Do not invent a 45-degree square/diamond marker where the source does not establish one. Preserve achieved/current/locked/inspectable states, connecting lines, selected/inspected emphasis, ripple behavior and completion glyphs. The business owner alone authorizes advancing, completing or reversing a stage.
+
+Ability progression and reward/result examples require correct source hierarchy, rotations, clipping, anchors and dynamic content sizing. Do not flatten a source scene into a misleading pile of elements or let content escape the specimen. Preserve the reported fixes for misplaced reward cards, progression content and current-versus-inspected interaction. Where a complete camera/runtime is unavailable, state the limitation.
+
+Inventory transfer must preserve the dragged item's size. Do not enlarge the drag ghost. Reproduce the animated “place in depot” overlay and the depot border ripple through the correct source tracks, including interruption and cleanup. Verify valid/invalid drop, cancellation, return-to-origin and touch/pointer behavior. Actual ERP transfer confirmation must conserve stock and obey the relevant warehouse/business rules.
+
+Multi-day production, BOM/required materials, document revision and stock availability use real domain semantics. A stage label, animation or fixture result cannot manufacture backend completion. Adapt the display to the business task while keeping the recovered primitives and shared feedback.
+
+17. ICONS AND SMOOTH VECTOR RECONSTRUCTION
+
+Use the curated finished ERP icon manifest and its semantic names. The reviewed collection contains 174 icons at this handoff: 166 native sprite reconstructions, one native runtime direction state, two currency adaptations and five ERP direction counterparts. Consult the current manifest if that inventory later changes; the count is not a reason to invent or remove assets.
+
+The ERP-useful collection includes production, packages/crates, item categories, stock, ingredients/plants, food, equipment, utilities, logistics, finance and everyday controls. The earlier filter was too aggressive. Exclude symbols whose meaning is specifically the game's universe, combat, a unique challenge/character emblem or Originium without a clear ERP purpose. “Not too Endfield” does not mean “only generic web icons.”
+
+Simple geometry must be reconstructed as smooth intended geometry. A checkmark should have clean segments/joins, not traced raster steps. A magnifying glass should use the correct circular lens and clean handle corners, not an organic imitation of antialiasing. Plus, minus, circles, arrows, brackets and rings must remain crisp at enlarged inspection sizes.
+
+Do not encode blur or pixelation as hundreds of tiny path corners and call the result vector fidelity. Preserve intentional details, holes, alpha padding, untrimmed bounds, alignment and tint ownership. A reconstructed SVG is not an original recovered authoring SVG; maintain the original raster/source comparison and provenance.
+
+The Rp and dollar bill icons adapt the source bill frame. Reuse their finished SVG paths, not a font glyph for the dollar symbol. The dollar vertical stem must be centered horizontally, and its visual weight must balance the Rp mark. The approval/production checkmark also uses the corrected shared geometry; do not recreate a broken local variant.
+
+Audit meaningful pairs: ascending/descending, left/right, up/down, lock/unlock, add/subtract and relevant production/logistics counterparts. The native SortNode ascending icon is a vertical reflection of its descending sprite, including the bars. The native selector pair is distinct from the action-suffix pair; the latter's ERP counterpart is labeled as such in the reference. Avoid reflecting an already reflected asset a second time.
+
+Reuse a finished SVG across callers. Prioritize icons used in the ERP/demo. Do not flood the gallery with unused, unfinished or unsuitable assets, and do not remove useful domain icons simply because a generic website would not need them.
+
+18. LOADING AND WAIT TYPES
+
+The current library provides twenty general indicators organized by wait type. That set is sufficient for now; reuse it before inventing more. The user preferred these over the branded letters/mascot experiments. Do not restore letter outlines, handwriting-like ST traces or mascot studies without a new request.
+
+Use a general spinner/activity indicator aligned with the geometric design. Do not use the game's exclusive Originium symbol for ordinary ERP loading, and do not return to the unexplained spinning square used previously. The native reference may retain its original game loader strictly as evidence.
+
+Match the indicator to the wait: brief actions, saving, searching/validation, synchronization, upload/download, import/merge, preparation, computation/batch work, connection/retry or queued/long work. Keep one shared artwork and motion owner; the gallery, modal and inline action should not each implement a different version.
+
+An indeterminate loop means activity, not 50% completion or success. If the actual task supplies progress, display its real progress. Long waits need meaningful task/status text and cancellation when supported. Completion, error and cancellation come from the task, not the end of an animation cycle.
+
+Normal/reduced motion, pause, hidden-page suspension, offscreen suspension, active-tab state and disposal must work together. Reduced motion shows a recognizable steady state and status text. Only the active main preview should announce status; decorative gallery cards must not create repeated live announcements.
+
+19. LIGHT/DARK, SHADOWS AND HDR
+
+Provide both light and dark appearances and normal/reduced motion through the shared system. Core comparison switches sit immediately beside or above the actual demo container so the user can see the effect while clicking. Do not hide those essential comparisons inside a large settings panel that removes the specimen from view.
+
+Show only relevant comparison controls. A checkbox-style choice has no purpose on a section without checkboxes. Dropdown styling/placement appears where it affects a menu. HDR belongs beside actual HDR-rendered artwork. Keep additional applicable preferences available without turning every specimen into an irrelevant control panel.
+
+Shadows can be enabled or disabled independently in both light and dark themes. Do not give light mode no shadow and dark mode a shadow by default as if those were equivalent settings. Do not replace a black source shadow with a white halo, add duplicate drop shadows, or make dark-mode shadows harsh. Preserve the final sharply defined menu/capsule edges requested in the latest screenshot comparison.
+
+Compare shadows against source and video at an appropriate scale and background. A dark background can change perceived softness, but that observation is not a reason to dismiss a visibly blurred edge. Distinguish the solid fill silhouette from the external shadow. Revision 12 corrects the old trigger's fitted Gaussian shadow and partially transparent edge with source-constrained opaque surface geometry and authored shadow samples. The panel itself retains the native low-alpha shadow tail; it is not replaced by an arbitrary hard border. Read capsule-shadow-guide.md and the shared surface evidence before changing this composition. Keep the same solid geometry with shadows enabled or disabled in both themes.
+
+HDR is a rendering capability, not a label for stronger CSS saturation. The browser implementation, where genuinely useful, uses native WebGPU with rgba16float, Display P3 when supported, and extended tone mapping. Detect (dynamic-range: high) and (color-gamut: p3) independently. Respect what the browser exposes from the OS configuration. Listen for capability changes and reconfigure without reloading, including monitor transitions.
+
+Maintain proper SDR tone mapping and gamut mapping rather than clipping highlights or out-of-gamut colors. Ordinary CSS colors can use OKLCH. Preserve fully functional HTML/CSS when WebGPU or HDR output is unavailable. Do not convert the whole ERP into WebGPU or invent neon/bloom decoration in the name of fidelity.
+
+The user could not see a difference between ordinary UI HDR/SDR modes. The current approach keeps ordinary UI colors in HTML/CSS and omits ineffective HDR controls there. The dedicated display experiment remains the place to inspect actual output. Do not claim Endfield uses a separate HDR UI palette unless source evidence establishes that claim.
+
+Distinguish requested mode, supported capability, accepted canvas configuration and an actual visible submitted HDR surface. “HDR configured” is not a physical luminance measurement. An SDR preview cannot verify the Legion's brightness or real monitor migration. State those limits honestly while keeping runtime detection and fallback functional.
+
+20. RESPONSIVENESS AND STATE PRESERVATION
+
+Check both desktop and phone layouts. Recent review widths include 393 px and 320 px; the user also reviews on a Redmi Note 11, a Legion HDR display and an office monitor. Equal CSS viewport dimensions do not guarantee equal font rendering, DPR or OS scaling.
+
+The native inspector can scale the recovered canvas uniformly or provide zoom for a dense source scene. Production ERP controls must remain readable and usable on a phone. Do not warp individual circles, capsules or typography to squeeze a desktop composition into a narrow width.
+
+Menus and dialogs must stay reachable within the visible viewport. Local overflow is acceptable for a data table or explicit inspection canvas; accidental document-wide horizontal overflow is not. Avoid nested surprise scrollbars. A mobile preview toolbar must not cover the very component being inspected.
+
+Appearance, motion, locale, checkbox comparison and dropdown appearance changes preserve input drafts, selected records, filter state, current/inspected progress and focus as appropriate. Changing a theme should repaint, not reconstruct the whole workflow. Preserve touch behavior without sticky desktop-hover assumptions.
+
+21. COVERAGE AND IMPLEMENTATION WORKFLOW
+
+Review the entire affected component family and all callers, not only the example the user happened to name. The repeated feedback was about shared design defects. Fixing one screenshot while leaving the same bug in another section fails the goal.
+
+The ERP reference covers data entry; form/text constraints; dates and shifts; record pickers/tags; filters and sort; global search; tables and pagination; line items and document state; validation/recovery; confirmation/undo; temporary/retained feedback; approvals; warehouse transfer; production; BOM/material requirements; attachments; progress/cancel; permissions; empty/error/offline states; and display behavior. Preserve their useful business distinctions.
+
+The wider native library includes quantity/shop controls, filter/sort, information overlays, reward/result families, inventory, progression, authority/pass/task/achievement displays, HUD channels, dialogue, search/investigation and scene-dependent examples. Use its family-specific evidence. Quick menu, map and team scenes with missing runtime/camera data must not be advertised as complete interactive reproductions.
+
+Before changing a family, identify its canonical owner, current callers, relevant user decisions and property evidence. Make the smallest coherent change in shared code that satisfies the task. Preserve previously approved snapshots and original evidence rather than rewriting history to hide a difference.
+
+Then verify the actual rendered states against the supplied source/video and the latest approved demo. Inspect typography, geometry and motion; a DOM tree or a structurally similar screenshot is insufficient. Include relevant normal/hover/press/selected/disabled states, typed/held input, interruption, cancellation, repeated open/close, focus return and cleanup.
+
+Use meaningful tests for state machines, exact arithmetic, queue retention, sorting/filtering, geometry decisions, source-curve evaluation and lifecycle behavior. Do not mistake tests that repeat hardcoded implementation constants for evidence of visual fidelity. Run the repository's current checks and maintain source/hash/dependency validation when packaging.
+
+Update the audit honestly: corrected, matched within a stated scope, deliberately adapted, missing or unverified. A feature existing in the reference library does not prove it is integrated into the actual ERP. Do not claim complete fidelity, all-device performance or physical HDR output from the available checks.
+
+22. FINAL ACCEPTANCE CHECKS FOR CONTINUING ERP WORK
+
+Before reporting completion, confirm the following in the actual affected application:
+
+- Production design names do not use Endfield. Reference/source attribution remains clear.
+- The source hierarchy and active owner were read; no new native constants were invented.
+- Peach/pink replaces the intended highlight role without unnecessary redesign.
+- One canonical component owns each repeated type; fixes propagate across sections.
+- Capsule gaps, corners, icon centers, fonts, borders and state backgrounds match their source/approved owner.
+- Entry motion does not introduce the rejected diagonal slide or distort readable content.
+- Whole binary switches toggle from anywhere and their capsule never covers the opposite label.
+- Checkbox and dropdown variants follow the agreed use cases; irrelevant comparison controls are hidden.
+- Dropdown search is code-configured, position-aware menus are not clipped, short numbers stay unbroken, and decorative option-inventory counts are absent from both single-select appearances.
+- Single-section fitting dropdowns have no rail or reserved gutter and their rows/highlights reach the right edge; multi-section fitting menus and fitting tables use flush lines; overflow restores padded moving thumbs while the measured outer menu width stays stable.
+- Text-selection drags into the nav trigger do not open it; explicit outside interaction dismisses; scrollbar drags retain the buffer.
+- Sidebars, forms and tables do not jump when content, selection or preference state changes.
+- Prices accept real decimals in both currencies with live grouping and exact values; whole-pack and measured-quantity controls are appropriate; discount is typed.
+- Real character limits and helpful counters remain; arbitrary demo-only business restrictions do not.
+- Search results, calendar navigation, file controls and validation use the same complete design system.
+- Local warnings stay out of the notification tray; durable actions follow the explicit retention policy.
+- Inspection does not advance real progress; stock transfers preserve size and stock semantics; native hint/ripple behavior is present where applicable.
+- Icons are smooth and semantically useful; required direction pairs exist; dollar/checkmark geometry is the shared corrected version.
+- General loaders reflect real wait states and reduced motion; removed branded studies and franchise-exclusive ERP spinners stay removed.
+- Light/dark, normal/reduced, shadow on/off and relevant output combinations work without discarding edits.
+- Desktop/phone rendering, keyboard/touch behavior, focus, overflow and cleanup were checked with a narrowly stated verification scope.
+
+DELIVERY AND REPOSITORY USE
+
+The reference repository's master branch is the user-selected GitHub Pages source. Keep its current deployment arrangement and relative asset paths working under the repository subpath. Do not replace master with an unrelated branch/deployment convention without a task-driven reason. Preserve actual repository contents and evidence rather than uploading only a screenshot or a minified visual shell.
+
+The reference kit/source is intended for direct inspection and reuse by Codex. Keep implementations, semantic icon names, source identities, corrected notes, current verification and original evidence discoverable. If source or video cannot answer a detail, document the gap and the resulting adaptation; do not hide uncertainty behind a confident claim.
+
+Report what changed, why it matches the intended owner, which interactions were tested and what remains unverified. The expected outcome is a coherent Sweet Times ERP whose details consistently follow the approved reference and necessary business adaptations, without requiring the user to rediscover the same mistakes section by section.

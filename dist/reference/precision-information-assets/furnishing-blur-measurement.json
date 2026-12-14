@@ -1,0 +1,163 @@
+{
+  "kind": "video-measured fallback",
+  "sourceMaterial": "M_fx_common_blur_01",
+  "sourceMaterialObject": "6640637205790230473",
+  "sourceImageObject": "3375380367541725871",
+  "sourceNativeRect": "FacDecoratePanel/Main/Right/BuildingCommon/BGNode/BlurBlurScene",
+  "frames": {
+    "beforePart": 4,
+    "beforeLocalSeconds": 0.4,
+    "afterPart": 4,
+    "afterLocalSeconds": 1.5,
+    "partOffsetSeconds": 632.902767,
+    "nativeScale": 0.96
+  },
+  "alignment": {
+    "method": "Identical camera. Three independent sharp world patches outside panel verify no alignment transform is required.",
+    "patches": [
+      {
+        "box": [
+          100,
+          50,
+          1900,
+          250
+        ],
+        "mae8bit": 1.122763888888889,
+        "rmse8bit": 2.2885643648042437
+      },
+      {
+        "box": [
+          10,
+          350,
+          240,
+          650
+        ],
+        "mae8bit": 1.1861787439613527,
+        "rmse8bit": 2.2384335015949888
+      },
+      {
+        "box": [
+          2060,
+          700,
+          2290,
+          1100
+        ],
+        "mae8bit": 1.0817427536231885,
+        "rmse8bit": 1.5701645349028448
+      }
+    ]
+  },
+  "fit": {
+    "method": "Common Gaussian sigma plus per-patch/channel affine intensity to account for source background tint/gradient.",
+    "patches": [
+      [
+        650,
+        705,
+        780,
+        775
+      ],
+      [
+        1375,
+        605,
+        1600,
+        745
+      ],
+      [
+        1400,
+        850,
+        1500,
+        910
+      ]
+    ],
+    "sigmaVideoPx": 22.0,
+    "sigmaNativePx": 22.916666666666668,
+    "rmse8bit": 2.3241705136216027,
+    "coefficientsRGB": [
+      [
+        [
+          0.5413365061082245,
+          8.17918110489267
+        ],
+        [
+          0.5313868960550205,
+          8.289031820957616
+        ],
+        [
+          0.49507049354618543,
+          10.104824525872301
+        ]
+      ],
+      [
+        [
+          0.4572945878390617,
+          15.580731307796421
+        ],
+        [
+          0.4551957500771531,
+          16.163120558442813
+        ],
+        [
+          0.4735634027958993,
+          13.964425051082703
+        ]
+      ],
+      [
+        [
+          0.33460962080048084,
+          15.121299882390389
+        ],
+        [
+          0.4063461526186178,
+          8.857186354385943
+        ],
+        [
+          0.3287562781495772,
+          14.797474558494923
+        ]
+      ]
+    ],
+    "candidates": [
+      {
+        "rmse": 2.3241705136216027,
+        "sigma": 22.0
+      },
+      {
+        "rmse": 2.3247726095317,
+        "sigma": 23.0
+      },
+      {
+        "rmse": 2.342242063811104,
+        "sigma": 21.0
+      },
+      {
+        "rmse": 2.3437354962812544,
+        "sigma": 24.0
+      },
+      {
+        "rmse": 2.3784407560300314,
+        "sigma": 20.0
+      },
+      {
+        "rmse": 2.379804998628999,
+        "sigma": 25.0
+      },
+      {
+        "rmse": 2.4309263142710487,
+        "sigma": 26.0
+      },
+      {
+        "rmse": 2.431599573379878,
+        "sigma": 19.0
+      },
+      {
+        "rmse": 2.4945242254890387,
+        "sigma": 27.0
+      },
+      {
+        "rmse": 2.500258051119993,
+        "sigma": 18.0
+      }
+    ]
+  },
+  "confidence": "Medium-low: source shader is not a CSS Gaussian; faint foreground decoration remains. Radius is a per-surface measured approximation, not an authored source value."
+}

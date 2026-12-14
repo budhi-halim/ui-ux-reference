@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/01793622_-7050716071723274682.png",
+  "spriteObject": -7050716071723274682,
+  "spriteName": "deco_activity_reward_arrow_1",
+  "cab": "CAB-0179362260cee3819b11ea4ac2603d90",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/460751b7a2c255b49f7d3709.ab",
+      "bundleSha256": "21aaced95f139deb1d901309ffc6da3b5026371267f77e309ab31b9234eb2799",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/activity/activitymissionreward/deco_activity_reward_arrow_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.076120376586914,
+    "y": 3.063897132873535,
+    "width": 56.847755432128906,
+    "height": 58.87220764160156
+  },
+  "textureRectOffset": {
+    "x": 1.076120376586914,
+    "y": 2.063897132873535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3331818888626892358
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "167c2798e6a5dd4b7b689527e78e0ca7dc7e6048aa4fbe0ec824ad804ee31515"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/7364ced0_-9190467320104066353.png",
+  "spriteObject": -9190467320104066353,
+  "spriteName": "login_cross_deco01",
+  "cab": "CAB-7364ced0f20403238200e6401433ddf6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/67ea0226a9460a7998b2fa6f.ab",
+      "bundleSha256": "17b71dc75375038bbb1468bcc7bae870d6712c3964c6ab6d312ce5e3568d7f70",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_cross_deco01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 25.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 25.0,
+    "height": 25.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7145355278766138063
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    25,
+    25
+  ],
+  "pngSha256": "47374d4ad4b63ff313cd76535e4c52c95f09573996acdb38510be8861521e55e"
+}

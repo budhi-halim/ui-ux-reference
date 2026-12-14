@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/51bc5224_-6993373047838270970.png",
+  "spriteObject": -6993373047838270970,
+  "spriteName": "icon_elitemarker_01",
+  "cab": "CAB-51bc5224a548cc042a9ddd4c519ae471",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fa3bc0459dfed49643aba79b.ab",
+      "bundleSha256": "20024caf3707b97c5bb80302613f0f4594b7b401a36901d192b8194c14fc109b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 256.0,
+    "height": 256.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 256.0,
+    "height": 256.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1915265923243435514
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    256,
+    256
+  ],
+  "pngSha256": "ae1355475e4cbec75d8a5162f8790399578023735820f32342d2f6052c1b1478"
+}

@@ -1,0 +1,80 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/f99acc34_5698955726895594233.png",
+  "spriteObject": 5698955726895594233,
+  "spriteName": "challenge_icon",
+  "cab": "CAB-f99acc346b0a53394135398a7ad18206",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/748e028d786aca22427a15fe.ab",
+      "bundleSha256": "5be8e680626436c2a8cd8ec45b10c7df2ba40a53431600a4730fe9775b35214f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/chartrain_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/contingency_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_archery_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_contract_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_small.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/empty_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/hunter_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/instances_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/micro_straighten_picture_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/settlementdefense_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/simulation_training_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/wulingparkour_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 208.0,
+    "height": 208.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 208.0,
+    "height": 208.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2197803874133722375
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    208,
+    208
+  ],
+  "pngSha256": "b17234e01d2a3ff376acb019c911ad32f9a46cd035f54f574dbfd99a0ef8956a"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/hover-rarity-line.png",
+  "spriteObject": -1960524648256915596,
+  "spriteName": "bg_minitips_02_p2",
+  "cab": "CAB-a4bfe7dc2bacfb882caf022a734076f4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c1652c520e2bbeac24f88a56.ab",
+      "bundleSha256": "9a899514f5b223fa8b8b4916a29fd860073dbb0ba7c7bb7444ce242a322f19ec",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_minitips_02_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 10.0
+  },
+  "border": {
+    "x": 13.0,
+    "y": 0.0,
+    "z": 19.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 10.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8236505042340956300
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    10
+  ],
+  "pngSha256": "5fa44c4933952e8db840a6f66389b608e7d2eb591676a3a0af728d29f3eef27a"
+}

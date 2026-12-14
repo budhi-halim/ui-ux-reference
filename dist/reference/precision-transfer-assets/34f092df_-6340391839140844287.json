@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/34f092df_-6340391839140844287.png",
+  "spriteObject": -6340391839140844287,
+  "spriteName": "prgs_split_fill",
+  "cab": "CAB-34f092dfa637088f9a0b9bd643719ab4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9f23edf1dd47326d90b5ef5c.ab",
+      "bundleSha256": "90d258c78a38345b9f2ed99b0f08a70f4e7e9d7efb705db3ac3521075f63804c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/prgs_split_fill.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 24.0,
+    "y": 0.0,
+    "z": 26.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 50.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1254538121262306047
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    50
+  ],
+  "pngSha256": "0a9ee70b6250c3aa5793bea0845267f54462fd72597aac52d34e62d4d6e80afd"
+}

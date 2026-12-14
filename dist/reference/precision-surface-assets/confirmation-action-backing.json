@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-action-backing.png",
+  "spriteObject": -8066870184965925075,
+  "spriteName": "bg_tips_common_w_1",
+  "cab": "CAB-ca5c162bf072485143f9d2f2966fc400",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/37993c06b9aa2042e5efee9d.ab",
+      "bundleSha256": "7a8f003e621bde0480db5ebb761778cabc2058adfa0ae5a03e3fbc15083bec1d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_tips_common_w_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 94.0,
+    "height": 94.0
+  },
+  "border": {
+    "x": 46.0,
+    "y": 46.0,
+    "z": 46.0,
+    "w": 46.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 94.0,
+    "height": 94.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4242772988347193133
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    94,
+    94
+  ],
+  "pngSha256": "d9ad43dee4d212512686aa1b0bec8d2c0512e1c7b5d5dc34382357a23fcf5033"
+}

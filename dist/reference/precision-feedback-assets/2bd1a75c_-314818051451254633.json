@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/2bd1a75c_-314818051451254633.png",
+  "spriteObject": -314818051451254633,
+  "spriteName": "bg_musicplayer_arrow_2",
+  "cab": "CAB-2bd1a75cadade42290a456652f7662cd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/86933118062b562651d359c8.ab",
+      "bundleSha256": "aa9739e25afba1b0e2d4d8a711ad1ac2b2fc94a4af27b982ff2c0d4dc990aeed",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/musicplayer/bg_musicplayer_arrow_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 132.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 132.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5078869752511133545
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    132
+  ],
+  "pngSha256": "6b2a64cfab58b2cfd365005395ad23ea5ad3b38ae1ca34decd5c3293bc17402a"
+}

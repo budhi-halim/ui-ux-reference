@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/348b7dce_2993210288837606454.png",
+  "spriteObject": 2993210288837606454,
+  "spriteName": "building_capacity_icon",
+  "cab": "CAB-348b7dce4d508dcbe5458cf0a5b89142",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/942567c976a646935c41ba07.ab",
+      "bundleSha256": "522e1293f5e47b753de41838a56192bc5f4d428b29f8674c9dafc35b532a3d20",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/00temporary/building_capacity_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -366524865978123210
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "84be3a7caf9300d14e3b57a5d37f276a36fbdf34240da0e65b40f13548b1156c"
+}

@@ -1,0 +1,77 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/c45ed129_-2843364881275046200.png",
+  "spriteObject": -2843364881275046200,
+  "spriteName": "icon_profession_0",
+  "cab": "CAB-c45ed1295faf562b3f4d30a001cd2946",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/729c9d9b728c75edf140dfad.ab",
+      "bundleSha256": "42986eabf6fa7b53fc9f8ecfd02d486c6f7a10cea86ab1e525e643d43a865e5b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_0_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_1_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_2_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_3_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_4_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_5.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_5_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_6.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_6_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_7.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_7_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_8.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/icon_profession_8_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_caster.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_defender.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_guard.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_medic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_sample.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_sample_s.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_sniper.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charprofessionicon/profession_vanguard.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 254.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 254.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8410826326189033784
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    254,
+    254
+  ],
+  "pngSha256": "ab5da06742f5b87e66467da11a5838a48ae440a5fcc46b275ec87d9b55e739ca"
+}

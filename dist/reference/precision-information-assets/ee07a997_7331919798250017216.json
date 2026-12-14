@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ee07a997_7331919798250017216.png",
+  "spriteObject": 7331919798250017216,
+  "spriteName": "bg_item_craft_pin_bg",
+  "cab": "CAB-ee07a9974fbea678c6671b6d7d43f286",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a69c6d00861fb5a72815860a.ab",
+      "bundleSha256": "d9bc957d213e37dbbf3d37fe3cad2b49a596a06b8537e501d2ac2786345bab63",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_item_craft_pin_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7426650940232855104
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "22b6319e314dbf483791e921b3a432d3c8c0376079202458d552ce5cb598b76a"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/52498ff3_-1749867367518012163.png",
+  "spriteObject": -1749867367518012163,
+  "spriteName": "btn_common_delete_medium",
+  "cab": "CAB-52498ff36bd04c57ce57f2268734ee37",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b3cf6187ff327c0c3c75f3e6.ab",
+      "bundleSha256": "902e22b517ec30e534835a63cda985ca487d31934a640df3564d7ab5042eb9d8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_common_delete_medium.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 203.0,
+    "height": 70.0
+  },
+  "border": {
+    "x": 94.0,
+    "y": 0.0,
+    "z": 96.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 203.0,
+    "height": 70.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7918713080944558851
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    203,
+    70
+  ],
+  "pngSha256": "b3d34ea1b096aae653fae997689c9b19ed9bc27325496bc640c8d3a3b9f70b8a"
+}

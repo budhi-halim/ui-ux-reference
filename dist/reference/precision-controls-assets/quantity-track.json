@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/quantity-track.png",
+  "spriteObject": -9171129798509991554,
+  "spriteName": "btn_number_bg",
+  "cab": "CAB-31bbed4b2736e48ebb62f9b1544addf1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cc8e22c726f28b2a4c1e967e.ab",
+      "bundleSha256": "371c7e8a9bc9676fff2eae3f0324242dc46679e5e1260fb452a18d2910dbb774",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/workshop/btn_number_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 312.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 30.0,
+    "y": 0.0,
+    "z": 34.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 312.0,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6588141113793374590
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    312,
+    68
+  ],
+  "pngSha256": "a967c01e6cc5c8c7a39bfffe8ea135a7e86ea60cff3665bf281ecf1544c1dd2e"
+}

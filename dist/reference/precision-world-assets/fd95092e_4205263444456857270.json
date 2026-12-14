@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/fd95092e_4205263444456857270.png",
+  "spriteObject": 4205263444456857270,
+  "spriteName": "bg_roundmask_white",
+  "cab": "CAB-fd95092e14895c52de6e6311b8abe438",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/18a5567913f2c010681bb89c.ab",
+      "bundleSha256": "c9f56b15808d8ea70e85d7808d9ce8ddcf2a765bccd8a6690a128a64df046cd3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/level/quickmenu/bg_roundmask_white.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 552.0,
+    "height": 552.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 35.02675247192383,
+    "width": 517.9238891601562,
+    "height": 516.9732666015625
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 35.02675247192383
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6803403510479150774
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    552,
+    552
+  ],
+  "pngSha256": "f6f0fd2a77cb9571dd68b82bb88139c697036f89cf583acdbb25f4cd9c806b21"
+}

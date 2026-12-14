@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/25682979_6456399049851523203.png",
+  "spriteObject": 6456399049851523203,
+  "spriteName": "btn_common_exclamation_point_02",
+  "cab": "CAB-2568297945019c813142807a863e9674",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/224c5c843b9acf18ed280a88.ab",
+      "bundleSha256": "5b1d57640218d261a6909a9d273b3dc830fd09abb6474749ec53d7083e91d445",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/btn_common_exclamation_point_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 35.97324752807617,
+    "height": 35.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3082597051457589379
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "36bfef56735cfa0848635ea24c388760aca4afbf999f6eee5720bc2054f87479"
+}

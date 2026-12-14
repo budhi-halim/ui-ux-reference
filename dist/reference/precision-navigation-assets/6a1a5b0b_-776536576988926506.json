@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/6a1a5b0b_-776536576988926506.png",
+  "spriteObject": -776536576988926506,
+  "spriteName": "line_common_r26_s3_p2",
+  "cab": "CAB-6a1a5b0b7441223dbe15a09091603d91",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/958a673310a9b410ff75dc04.ab",
+      "bundleSha256": "ed602469b23450078a7d5277e96c256454b1cd00f79494657ff34e566ecc3db1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r26_s3_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 56.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 23.0,
+    "y": 0.0,
+    "z": 23.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 55.92387771606445,
+    "height": 54.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -9068308448022614570
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    56,
+    56
+  ],
+  "pngSha256": "0a187bd8f1bfca77cc6b783551107a4aa7a46fab441480f7d4d162686d81d5fd"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/62e6653a_281591325828186123.png",
+  "spriteObject": 281591325828186123,
+  "spriteName": "deco_coalminingmachine02",
+  "cab": "CAB-62e6653a2cedb9949f931950b99f605c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/53ef576c29cbfc1289313741.ab",
+      "bundleSha256": "8e67cdac1bd5a8a7ef2aa4a94fc7d52ce41a4e9d02e911c90af6e14b4aa9d99d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/deco_coalminingmachine02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 323.0,
+    "height": 323.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 323.0,
+    "height": 323.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 9072063502052753419
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    323,
+    323
+  ],
+  "pngSha256": "79d59e87ca203195115bead32771b93909fcfbb2b3ce51833940ab567938f5f9"
+}

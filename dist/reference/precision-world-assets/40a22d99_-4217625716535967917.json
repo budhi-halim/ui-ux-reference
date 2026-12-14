@@ -1,0 +1,79 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/40a22d99_-4217625716535967917.png",
+  "spriteObject": -4217625716535967917,
+  "spriteName": "icon_bomb",
+  "cab": "CAB-40a22d995c556d070ec08b4b69a12b86",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/62c4208d28141dcd4a801a58.ab",
+      "bundleSha256": "71238b60c28e54f0d3cb14c703944499f141a43b275918920b0d4fe8584ae0d2",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/deco_cell_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/deco_cell_selected_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/deco_cell_temp_active.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/deco_cell_temp_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_arrow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_battle_boss.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_battle_boss_agtrinit_hdg034.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_bomb.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_building_like.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_cornerstone_enhance.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_cornerstone_general.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_fix.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_fluid_filling.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_fluid_interact.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_fluid_spray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_gas_filling_hint.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_generalability_progress_high.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_generalability_progress_low.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_generalability_progress_medium.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_mibing_drone.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_scan.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_shu_rang.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_skill_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_snap_shot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_team_ejection.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_temp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_watersource.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/generalability/icon_zfydef_thunder.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 63.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7918233638797426861
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "30a20d3d81c2b37025026ac2b4fba09ac943a3985693bed9b421e689e0976009"
+}

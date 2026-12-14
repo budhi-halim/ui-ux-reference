@@ -1,0 +1,279 @@
+{
+  "source_commit": "9c451e30b9d377fc22d344e6eb34c7c72e7edbc8",
+  "snapshot": "dist/approved",
+  "integration_only": "HTML comparison script edition changes revised to approved; style scope remains exactly as released. Comparison renderer now separates edition from implementation style scope.",
+  "files": [
+    {
+      "path": "picker.css",
+      "sha256": "e9699f24aa5e5370506795cc3e5a913ca6b1ad02cec8be4528981b8317eadca4"
+    },
+    {
+      "path": "index.html",
+      "sha256": "8a161dbc58ddf3542107cda711588534e23b1173335af437e5d6b6c272d76ae7"
+    },
+    {
+      "path": "checkbox-shapes.js",
+      "sha256": "e5503007d3a3ccc0dda7bad63b63a2716d4aac3fc760a3dd253ba2eaefe56aed"
+    },
+    {
+      "path": "picker-refinement.css",
+      "sha256": "e25f7add4f270748397d2870fcb3dadbaf8f1a4116cbe1e155423cb08b88bd84"
+    },
+    {
+      "path": "picker.js",
+      "sha256": "36c1de1124c8bb6a3152f894dee16452ddcf4a9945c231b4f67ed6ecf3e36da9"
+    },
+    {
+      "path": "checkbox-shapes.html",
+      "sha256": "8a2b689dd1444a457d3224aff71b0ae603b9b6a93e65b48435c5f64d978bbd5c"
+    },
+    {
+      "path": "checkbox.html",
+      "sha256": "cf79b5f4ee0b15838dd47253e9cab71531170c0be7169adae704e3b68186a3b6"
+    },
+    {
+      "path": "checkbox-shapes.css",
+      "sha256": "86cac641494c7533ad4b66f59fdee29c6638b7f4512a32f66a917ddbaa89163d"
+    },
+    {
+      "path": "demo/experience-layout.css",
+      "sha256": "d4b3a4b8bfce934f4ac915be5331ebd856ab043ab38cb28559a4ddd6a6c2d505"
+    },
+    {
+      "path": "demo/terminal-shell.css",
+      "sha256": "c9541681f02a9322139535c5b88962d1bc95c89e20774b838d8e2ab310fbfee6"
+    },
+    {
+      "path": "demo/endfield-refinement.css",
+      "sha256": "9a8aadf33f0e393ddd45290fbe581cc25e09beca6c42e634491229a10289505c"
+    },
+    {
+      "path": "demo/skins.js",
+      "sha256": "d6be05d4b6608d7ae2c6935db23d2eeeb2e63ecddec3d24cd6a380c0e4ed9dbb"
+    },
+    {
+      "path": "demo/experience-pages.html",
+      "sha256": "f4491bf6f7561b6a0f1ae493dbbff198447b89c64962f77948e57ea0b42e5763"
+    },
+    {
+      "path": "demo/suite-shell.css",
+      "sha256": "fab8220d421207bf41c9da718a8650a43f1f700b38ff7649b713c3b678648727"
+    },
+    {
+      "path": "demo/operations.js",
+      "sha256": "69c9db20c316e9817609ea0cd3241fcd2c5bfb3e1935679f31f71888b9dde9ce"
+    },
+    {
+      "path": "demo/movements.html",
+      "sha256": "06570eec8b57e367ff5497f9a315b1128b3e4e623a897e2d249fc926052b98de"
+    },
+    {
+      "path": "demo/operations.html",
+      "sha256": "ea775bf9c69b99e133f28de6913e558186dbceedbf3933da0c7015130ac93b19"
+    },
+    {
+      "path": "demo/experience-motion.css",
+      "sha256": "13ca92e4118d47548d8c3c122cfeca990cb8c3c5933cb5f212855a8d08d55174"
+    },
+    {
+      "path": "demo/index.html",
+      "sha256": "eb14dd68a71a0ec611afb2092724e134a157c7a4dfa4a1cf2f09672df774b9c4"
+    },
+    {
+      "path": "demo/commerce.css",
+      "sha256": "651ef8f829c7ff14f242f9682f445359714778ef97cb563610e52c57bb207d36"
+    },
+    {
+      "path": "demo/experience-motion.js",
+      "sha256": "81877271e2594112b4d229db80048277f80e81d7267b324abfc21ba89e685b46"
+    },
+    {
+      "path": "demo/sales.html",
+      "sha256": "6e8d6485ac0ecd2a8edda4aa7b9e32096a1db33c2e3ae6b219ac69cc189a4e07"
+    },
+    {
+      "path": "demo/commerce.js",
+      "sha256": "b3e3b8613925b34894aee21e3622e80c70c61b483d2d8d80a0d4a9e55d152bf2"
+    },
+    {
+      "path": "demo/movements.css",
+      "sha256": "ef09eba019e0c1a0ad28adf497b1d98acf4395954cdd07dd6aded0abe6bd9ef1"
+    },
+    {
+      "path": "demo/movements.js",
+      "sha256": "4351b5eb286d5fdf625ad9b79138f2e455bb8d824a28e2e2c09b7f89336a4730"
+    },
+    {
+      "path": "demo/commerce.html",
+      "sha256": "cbe42fbbdd89ec1771d748305ba07793c5959af31852c1561585e02d3ad5c2d4"
+    },
+    {
+      "path": "demo/select-controls.css",
+      "sha256": "39e78ee18ed7a210d459cadab6d1d67c697e0e485bcdca3623091fa23edf3f0e"
+    },
+    {
+      "path": "demo/scrollbars.css",
+      "sha256": "982cf529908c4923cff1919e15a3c9222a93fe841f2d326426aa8124c853ddc8"
+    },
+    {
+      "path": "demo/suite-shell.js",
+      "sha256": "7790899906d7dd7d2eb8ec00ada28eab07a833cf63b8f107399bcd8e28519e80"
+    },
+    {
+      "path": "demo/terminal-navigation.css",
+      "sha256": "095a244398837a0cd763ec4a6b15bcabe255f98631a16598b92b514049f26179"
+    },
+    {
+      "path": "demo/analytics.css",
+      "sha256": "e366218ff94c054d22a1f35c41d419c45979df32c6dd89bd4fc68273a3f75da0"
+    },
+    {
+      "path": "demo/controls-refinement.css",
+      "sha256": "4e8cecd49ec27666c77a54565e872de63b0283c4859f635f82ef157a8903e766"
+    },
+    {
+      "path": "demo/modal-dismiss.js",
+      "sha256": "5f602cddceab6f7ce9fdfd42ee02d23d520429501fc111dbd4de17f38331bcff"
+    },
+    {
+      "path": "demo/app.js",
+      "sha256": "8eed2499401d4be41ed2319d23e818d6b6c0a40efc96489b87046511b77852b9"
+    },
+    {
+      "path": "demo/focus-visibility.js",
+      "sha256": "55628782d76c000dbdb24738c7efa6b5517edbe206d257b8246518ae8fc636a5"
+    },
+    {
+      "path": "demo/analytics.html",
+      "sha256": "b7380dd81b24aac5997b907780b6fe4460a6c9f12ce390033c1f5e73974bfcae"
+    },
+    {
+      "path": "demo/suite-store.js",
+      "sha256": "3e27e27f2a58b12778dcf937d24fa3ccaaf03566443413e0d98db8314e9b9b0e"
+    },
+    {
+      "path": "demo/terminal-navigation.js",
+      "sha256": "d5cc17f3331ae864583a8dcf20b232d4a52f7d27f922de3710eca3ee929ee9c0"
+    },
+    {
+      "path": "demo/suite-ui.js",
+      "sha256": "9f195a03aafa56ab3ed2adedaa503c2abc6b22706767d8a69648659abef6e705"
+    },
+    {
+      "path": "demo/operations.css",
+      "sha256": "ef1caee13feeb162641d69aff95d76b9ae75431d81f8a03b054e513162cbd319"
+    },
+    {
+      "path": "demo/workflow.js",
+      "sha256": "d9dadc80e500bcc58ce63bb101aff6c20894f0a1be6e9eea84d365005fdbf726"
+    },
+    {
+      "path": "demo/motion-refinement.js",
+      "sha256": "a6ec78a599ffb51824b1dc01aeb65671a7c0e74c3b307c8d20dfea005406560f"
+    },
+    {
+      "path": "demo/terminal-theme.css",
+      "sha256": "3f41024b8170e992da49584305c7c6a0d78fccb6e794e0bc424094e0e5b26041"
+    },
+    {
+      "path": "demo/analytics.js",
+      "sha256": "52bdb1edf8ded0ddb00c7a1c4e23a11d43c56986abc2d0fd467b5c688e7c090c"
+    },
+    {
+      "path": "demo/sales.js",
+      "sha256": "faf1914913055cbb1080c4e9813ddc0f5116faf765c7e303f0b4396c41561969"
+    },
+    {
+      "path": "demo/navigation.js",
+      "sha256": "324e2211f15d3323509def2186eae8801fb3c8cb161c7bcaef09e4252bdb74c1"
+    },
+    {
+      "path": "demo/motion-refinement.css",
+      "sha256": "cccd3ece0e03e272f7ef03984dd8c615f6f7642805fdd792a19bb30370827794"
+    },
+    {
+      "path": "demo/base.css",
+      "sha256": "a5b217cd6efc254141c774008bef6cf8fa975d8084ea4c2836d0055312d64ebd"
+    },
+    {
+      "path": "assets/center-bloom-shapes.js",
+      "sha256": "9262411caac748050b69f1bc988a4e8d890008837e07f32d08dd3429003f705b"
+    },
+    {
+      "path": "assets/skin-field.css",
+      "sha256": "7b38af2ecc0d7054e15a16d81599fbfbc3968497df613744bac17f481a177965"
+    },
+    {
+      "path": "assets/center-bloom-markup.js",
+      "sha256": "d3148331e2abb92a17498c18e1e8e20ec30032ad1f953519c007a17cd6876f92"
+    },
+    {
+      "path": "assets/skin-signal.css",
+      "sha256": "bb295d27ec553a183e94378b40ea06f750f08c35e099398510c294aca9473e4d"
+    },
+    {
+      "path": "assets/center-bloom.css",
+      "sha256": "0dc77be90b927e5628256bc95604bd0bb31ad154760df3de4af5e4cd1635a27a"
+    },
+    {
+      "path": "assets/center-bloom-shapes.css",
+      "sha256": "de8b9096eec363283293afc8927c6aff34ad1b87c11486de2deff5b0bc299c94"
+    },
+    {
+      "path": "assets/interface-font.css",
+      "sha256": "f493b49878511ce44c849e7c323fdecac3859fc897da8785850c169babe5bc91"
+    },
+    {
+      "path": "assets/skin-ledger.css",
+      "sha256": "427afd94487497c513a932d6c25461f9dcb348f1999ff79a94daa5a06162d45c"
+    },
+    {
+      "path": "assets/production-schematic.svg",
+      "sha256": "f632468de1caee294725319bf04d5d294dbd6d0ed9cacc78c24b2f7a3a917a88"
+    },
+    {
+      "path": "assets/terminal-fonts.css",
+      "sha256": "529a3f7fe84a6179fbc56cffb036ac6b012a376f028a0121029c3c4a2b5ae2fd"
+    },
+    {
+      "path": "assets/control-focus.css",
+      "sha256": "b2ceba1cf836eab5e369668984a0b0e1a2a41043e185293b34d167572df0d57a"
+    },
+    {
+      "path": "assets/fonts/NimbusSansNarrow-Bold.otf",
+      "sha256": "6d7cec07f5a9035e208532dab35a51312aef4a7f26eb524dd614c9fcd97c3264"
+    },
+    {
+      "path": "assets/fonts/LICENSE-HarmonyOS-Sans.txt",
+      "sha256": "327e0147d4a3ca2d89e81abce45b210576b0f9fe2b29d900f64b58039f12a102"
+    },
+    {
+      "path": "assets/fonts/LICENSE-Archivo.txt",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+    },
+    {
+      "path": "assets/fonts/Archivo-Variable.ttf",
+      "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    {
+      "path": "assets/fonts/Manrope-Variable.ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "assets/fonts/LICENSE-URW.txt",
+      "sha256": "1315a62758a603a3e6e87a79b8389563789c59c1740b9db8bc2b20e2e2145458"
+    },
+    {
+      "path": "assets/fonts/LICENSE-Manrope.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "assets/fonts/NimbusSansNarrow-Regular.otf",
+      "sha256": "0111cf7c05377c4f1685d37bfa8b3edd2033278122f69e0a9803a8514e352b99"
+    },
+    {
+      "path": "assets/fonts/HarmonyOS_Sans.ttf",
+      "sha256": "72d5adb60242fae60686ca94c27e10b89cb7ed2008531390d3f22ac61ad64593"
+    }
+  ]
+}

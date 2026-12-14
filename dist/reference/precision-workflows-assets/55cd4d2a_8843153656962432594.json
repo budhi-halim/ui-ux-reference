@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/55cd4d2a_8843153656962432594.png",
+  "spriteObject": 8843153656962432594,
+  "spriteName": "btn_search_bg_r5_shadow",
+  "cab": "CAB-55cd4d2a64d49ed8b1506436d576e15d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4da9bf14b200c39c07b8b00c.ab",
+      "bundleSha256": "c7e43ad3145e3e3e3791e7a005167ae4abd22f3fab8cff7d6b1879d71eae7d39",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/wiki/wikisearchpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.0,
+    "height": 42.0
+  },
+  "border": {
+    "x": 16.0,
+    "y": 24.0,
+    "z": 16.0,
+    "w": 8.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 41.92387771606445,
+    "height": 41.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1878516715192335954
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    42,
+    42
+  ],
+  "pngSha256": "0c7acc2bd847ae4f84872c262b66f61bc84c75875d824ce31953ced29ea36318"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/5bfc92e7_-1974141209295735491.png",
+  "spriteObject": -1974141209295735491,
+  "spriteName": "bg_shop_bp03_6",
+  "cab": "CAB-5bfc92e78d50ac9621038cc690c85298",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cf966d4a001e2e8c3cb01ad4.ab",
+      "bundleSha256": "80230193f038c738d8b210ca820c6b67f635ed27847b5d2e1c25ef113d027030",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopbattlepass/bg_shop_bp03_6.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 142.0,
+    "height": 460.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 142.0,
+    "height": 460.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3004637632270415165
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    142,
+    460
+  ],
+  "pngSha256": "814fbdc0f9366322a8d5809fb13ec1e0b9e22673bbfbcc3f9a8b29a0c34fb80c"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/9321314c_-6632353109558331552.png",
+  "spriteObject": -6632353109558331552,
+  "spriteName": "deco_tipsletter",
+  "cab": "CAB-9321314c6d603c3411f463ceef2e0616",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e51efbb4a17e9963c8949041.ab",
+      "bundleSha256": "cf2629d698915ce9e7bf394d6d3247ffd6709081ccf77185b238169300728dae",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_tipsletter.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 210.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0129125118255615,
+    "width": 210.0,
+    "height": 51.98708724975586
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.012912511825561523
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1190324815180953440
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    210,
+    52
+  ],
+  "pngSha256": "f09a33ce546f375a1e393b8d8aeff779cc131f730e0aa929f083d98d64e57b59"
+}

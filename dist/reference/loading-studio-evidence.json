@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "title": "General ERP waiting indicators",
+  "date": "2026-12-14",
+  "revision": 9,
+  "classification": "Creative browser adaptation; shared native-derived controls retain separate source contracts.",
+  "variants": {
+    "general": 20,
+    "letterBased": 0
+  },
+  "registry": "loading-indicators.js:LOADING_VARIANTS/LOADING_WAIT_TYPES",
+  "progressSemantics": "Indeterminate activity only. No fake completion percentage, job count, success state or connection result.",
+  "motionContract": {
+    "owner": "loading-motion.js",
+    "states": [
+      "running",
+      "paused",
+      "reduced",
+      "hidden"
+    ],
+    "suspends": [
+      "document hidden",
+      "outside viewport",
+      "owner inactive",
+      "filter hidden",
+      "explicit pause"
+    ],
+    "reduced": "Steady artwork and task text; no cycling animation."
+  },
+  "themeContract": "Shared ink, muted, paper and accent roles; CSS/SVG, not HDR canvas output.",
+  "sharedControls": {
+    "toggle": "source-toggle.js",
+    "select": "adapted-selects.js",
+    "artwork": "loading-indicators.js",
+    "lifecycle": "loading-motion.js"
+  },
+  "retired": {
+    "scope": "All letter-based variants and prior mascot/culture/packing studies removed from current demo and kit; source history retained.",
+    "legacyRoutes": "Resolve to Open circuit."
+  },
+  "implementationSha256": {
+    "loading-studio.js": "94c53e72e6f7cb51eb3d719046e35b3dd44bd3df592c193704a2e6fb895dc0c1",
+    "loading-studio.css": "a7c606f833ae4099e11de40a6fee10ae2c1dd45abcda781d0a2e8300d92347c7",
+    "loading-indicators.js": "c1c109f9e4318ba0248b8db1983d7f2c1361a78ce72d6abd71e8f9b8a2e119ff",
+    "loading-indicators.css": "de647bf70b6a32cc6f888107008491ee058f96b989e4eb09eae290c4a7169e59",
+    "loading-motion.js": "5a6bac39e551f4930dce9a1461134affc5c84c8b2a0e8429483746dec7cdbde8",
+    "source-toggle.js": "9eac072280dffe58221712490058c24a2a8a0781c62bd05a0b2846be241a151e",
+    "source-toggle.css": "ac3c1e142225a65751359967a261cb8d3be2647636fd16644e0bfa72f2a136f3",
+    "adapted-selects.js": "f2d3aef6e2a9349730984f1de1325def4e86cb2e98f659549adcf4a82152bd5f",
+    "adapted-selects.css": "92996feca4dd0db2766879a25b2bd732a65bd94ea14202cb0de692804b438b57"
+  },
+  "verification": {
+    "record": "evidence/revision-verification.json:latestUpdate"
+  }
+}

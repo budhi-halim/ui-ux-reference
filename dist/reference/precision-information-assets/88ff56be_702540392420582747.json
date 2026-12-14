@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/88ff56be_702540392420582747.png",
+  "spriteObject": 702540392420582747,
+  "spriteName": "deco_settlement_defense_terminal_light_4",
+  "cab": "CAB-88ff56beb08068d97404e91add35b51d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/47b881decb8f253a5a23ce96.ab",
+      "bundleSha256": "c0b4749dd98d74759a1c57c07ca89c6d069884717ef29a34ed1829704116bdcd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/deco_settlement_defense_terminal_light_4.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 160.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 47.0,
+    "y": 0.0,
+    "z": 46.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 159.9238739013672,
+    "height": 80.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6757537220259699365
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    160,
+    80
+  ],
+  "pngSha256": "1b51518f3a2dad301cd7f50b0f653e7a6707dd7f60286f6dd105595853c9d5b3"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/6fb918fa_6124539632342790965.png",
+  "spriteObject": 6124539632342790965,
+  "spriteName": "icon_cross_01",
+  "cab": "CAB-6fb918fa5be64f5d1e04530eb7d848ba",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9eebb7484de7af96070d1b8e.ab",
+      "bundleSha256": "27f8722d1bf79e02d9ec4af576527e05d720eaf946392ec19e4f4bb47cc949f6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_cross_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 26.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 26.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2089436801285092149
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    26,
+    26
+  ],
+  "pngSha256": "fafcf3477ccaba4a554d1acc17165b454be081712e66314381cbeb7ff2c72b3a"
+}

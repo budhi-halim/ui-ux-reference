@@ -1,0 +1,463 @@
+[
+  {
+    "name": "Pressed",
+    "id": "1615856008011360322",
+    "duration": 0.03333333507180214,
+    "frames": [
+      {
+        "time": 0.01666666753590107,
+        "keys": [
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_IsActive",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 2086281974,
+              "script": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "typeID": 1,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "dense": [],
+    "constants": [
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.250980406999588
+      },
+      {
+        "path": "AnimationNode/Light/Line",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2732592140,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.5
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Highlighted",
+    "id": "1846865205131192386",
+    "duration": 0.0833333358168602,
+    "frames": [
+      {
+        "time": 0.0,
+        "keys": [
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.0,
+            "coefficients": [
+              -867.3883056640625,
+              108.42353820800781,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_IsActive",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 2086281974,
+              "script": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "typeID": 1,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "AnimationNode/Light/Line",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 2732592140,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.0,
+            "coefficients": [
+              -3456.0,
+              432.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "time": 0.0833333358168602,
+        "keys": [
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.250980406999588,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.250980406999588
+            ]
+          },
+          {
+            "path": "AnimationNode/Light/Line",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 2732592140,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "dense": [],
+    "constants": [
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Disabled",
+    "id": "1965683000333281346",
+    "duration": 0.03333333507180214,
+    "frames": [
+      {
+        "time": 0.01666666753590107,
+        "keys": [
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_IsActive",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 2086281974,
+              "script": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "typeID": 1,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "dense": [],
+    "constants": [],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Normal",
+    "id": "4550765169240811586",
+    "duration": 0.03333333507180214,
+    "frames": [
+      {
+        "time": 0.01666666753590107,
+        "keys": [
+          {
+            "path": "AnimationNode/Light",
+            "attr": "m_IsActive",
+            "sourceBinding": {
+              "path": 1373493255,
+              "attribute": 2086281974,
+              "script": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              },
+              "typeID": 1,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "dense": [],
+    "constants": [
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "AnimationNode/Light",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 1373493255,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.0
+      },
+      {
+        "path": "AnimationNode/Light/Line",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2732592140,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.0
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Selected",
+    "id": "9000150340688783426",
+    "duration": 1.0,
+    "frames": [],
+    "dense": [],
+    "constants": [],
+    "explicitFloatCurves": []
+  }
+]

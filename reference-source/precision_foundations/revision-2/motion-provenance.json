@@ -1,0 +1,22 @@
+[
+  {
+    "name": "itembagcontent_drophint_in",
+    "cab": "CAB-26c50566ce0f81eb5a8f30112ed2e62e",
+    "object": "6140469361910144426",
+    "assetPaths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/factory/itembagcontent_drophint_in.anim"
+    ],
+    "bundleSha256": "15b153951e19a1a265b30b0ae794195dfad721c7d0427313b1d26734c4477c5f",
+    "raw": "precision_foundations/revision-2/itembagcontent_drophint_in.json"
+  },
+  {
+    "name": "depotcontent_deco_loop",
+    "cab": "CAB-a3fef4798e1f167273e6a0e41d0e6c44",
+    "object": "-8214389350528191715",
+    "assetPaths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/factory/depotcontent_deco_loop.anim"
+    ],
+    "bundleSha256": "c6db33bc091fab3ead90010725ad2a69f7b1fa371e87fc6c34366b9e73f533fe",
+    "raw": "precision_foundations/revision-2/depotcontent_deco_loop.json"
+  }
+]

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-10-source-ownership-pass",
+  "startingPublishedCommit": "c84c828dec4d2bdb0e5712078c7c445647b277a3",
+  "sourcePolicy": [
+    "Correct owning prefab plus active runtime, caller and platform overrides",
+    "Measured supplied recording when the source value is absent",
+    "Explicit adaptation only after source and recording checks"
+  ],
+  "automated": {
+    "command": "npm test",
+    "testEntries": 33,
+    "passed": 33,
+    "failed": 0,
+    "hdrColorMathAssertions": 8,
+    "scope": [
+      "notification queues and durable retention",
+      "quantity hold, clamping and invalid input",
+      "weighted and stepped source animation curves",
+      "strict evidence JSON",
+      "source-byte hashes",
+      "reference isolation and entry document consistency"
+    ],
+    "physicalHDROutputVerified": false
+  },
+  "browser": {
+    "method": "CUA interaction and read-only DOM geometry inspection",
+    "phoneViewportCSSPixels": 393,
+    "checks": [
+      "ERP quantity typing, Tab, Enter, Escape, focus return and unchanged saved output on cancel",
+      "Centered source plus/minus with no connected field or endpoint focus ring",
+      "ShopDetail slider bounds, linked total and fixed-stock selector hiding",
+      "Filter recorded count states, commit, cancel, reopen and horizontal inspection pan",
+      "Source tooltip dwell, canceled dwell, alpha exit, exact edge clamping, owner invalidation and keyboard replay",
+      "Search explicit submission, Clear retaining results, tutorial media and empty results",
+      "Investigation analysis, report close-to-archive and archived reopen",
+      "Workbench seven-material selection, native result and return with selection preserved",
+      "Skill result variants, HUD channels, acquisition queue and dialogue cleanup",
+      "Fit and 2x phone inspection for slider, filter and inventory without outer horizontal overflow",
+      "Explicit complete-kit download verified all five parts and emitted a single ZIP download",
+      "Largest hosted source decompressed to18,897,573 original bytes, verified SHA-256, kept its preview bounded to128KiB and emitted its original-filename download"
+    ],
+    "scope": "Only the listed interactions and geometries; no universal pixel-equality claim."
+  },
+  "evidence": {
+    "families": 49,
+    "stableCatalogRecords": 177,
+    "indexedRecordingFrames": 25,
+    "originalSourceFiles": 544,
+    "originalSourceBytes": 146483422,
+    "sourceIntegrity": "Original indexed bytes and SHA-256 hashes verified; unchanged historical evidence retained with correction notices.",
+    "hostedEncoding": "gzip",
+    "hostedSourceBytes": 12841052,
+    "portableEncoding": "unchanged original files"
+  },
+  "remainingLimits": [
+    "Browser rasterization differs from Unity TMP/SDF.",
+    "Some original shader/material channels, runtime art and localization tables remain unavailable and are listed per family.",
+    "Quick menu, map and team show original recorded compositions with source inspection rather than a full interactive 3D game runtime.",
+    "Some database destinations and authority drag inertia remain unavailable.",
+    "Physical HDR luminance and movement between real HDR/SDR monitors are unverified."
+  ],
+  "latestUpdate": {
+    "revision": "2026-12-15-crisp-capsules-final-dropdowns",
+    "startingPublishedCommit": "e2d81e850d15e1a2eea7c97cc371206383423247",
+    "automated": {
+      "command": "node --test tests/*.test.mjs",
+      "passed": 179,
+      "failed": 0,
+      "skipped": 0,
+      "capsuleRebuild": "python scripts/vectors/reconstruct-sort-capsule-surface.py --check; source-constrained opaque contours, original shadow samples and generated artifacts verified.",
+      "menuShadowRebuild": "python scripts/vectors/reconstruct-sort-menu-shadow.py --check; original menu shadow samples verified.",
+      "sourceScope": "Original source bytes and identifiers remain unchanged; only derived implementation evidence hashes are refreshed."
+    },
+    "components": {
+      "curatedERPIcons": 174,
+      "generalLoaders": 20,
+      "singleSelectFooter": "absent, with no layout or intrinsic-width contribution",
+      "multiSelectFooter": "selected count plus Clear/Done; no option-inventory total",
+      "singleSectionIdleScrollbar": "none and no reserved gutter",
+      "multipleSectionIdleScrollbar": "flush reserved line per visible fitting section",
+      "tableIdleScrollbar": "flush reserved line",
+      "overflowScrollbar": "approved padded moving thumb",
+      "capsuleShadow": "separate authored shadow coverage; no fitted Gaussian in active dropdown renderers",
+      "productionNaming": "Endfield identifies the reference, never a production ERP design option"
+    },
+    "browser": {
+      "method": "Chromium CUA interactions, screenshots and read-only DOM geometry. Temporary responsive harness removed before publication.",
+      "responsiveViewportWidths": [
+        1351,
+        1200,
+        393,
+        320
+      ],
+      "checks": [
+        "Generic native capsule dropdown reviewed in light/dark appearances and with shadows on/off. The source-derived capsule shadow and smooth vector fill are active, with no added CSS box-shadow or blur. Shadow Off hides capsule and menu shadow layers while preserving their fills.",
+        "Native-style By context dropdown has no option-count footer; hidden footer measures0px. Adapted Gear sort uses separate left/right authored-shadow PNGs with the source vector faces and original tint/geometry.",
+        "At393px and320px frame widths, page-size5/10/20 options stay on one line with equal46.09375px row heights; single-section fitting gutter measures0px. The native row ends only0.6875px inside its list edge, matching its existing scaled1-unit source inset.",
+        "Selecting20 rows updates the table page-size value and page count without broken numeric option text.",
+        "At320px, the native searchable record list has987px content in177px height and a12px gutter. Filtering to culture yields116px fitting content with a0px gutter. Popup width remains194.40625px, search remains visible and the footer remains0px.",
+        "The rectangular ERP Unit dropdown measures0px gutter for its two fitting options. Existing8px option inset is preserved; no former12px phantom rail remains.",
+        "Main ERP Purchasing supplier multi-select retains12px rails in both visible fitting selected and available-option regions. Selecting Prima Kemasan updates the footer from0 selected to1 selected; Clear/Done remain operable, and no option-inventory count appears. Done closes and returns focus to the original trigger."
+      ]
+    },
+    "limits": [
+      "Browser antialiasing and Unity TMP/SDF rendering may differ; source-size comparison is not whole-game pixel identity.",
+      "The menu panel retains its original low-opacity exterior shadow tail; it is more apparent on light backgrounds. The revision corrects the remaining capsule contour and inferred-shadow defect rather than inventing a new panel blur parameter.",
+      "Responsive frame checks are not physical Android-device performance measurements.",
+      "No new physical HDR luminance or monitor-transition validation.",
+      "The listed checks cover the affected shared dropdown mechanisms; no universal screen/state fidelity claim is made."
+    ]
+  },
+  "previousUpdates": [
+    {
+      "revision": "2026-12-14-capsule-and-outline-trails",
+      "startingPublishedCommit": "e4537cb493bf8f8ff795515a26797138ced7a7da",
+      "automated": {
+        "command": "npm test",
+        "passed": 116,
+        "failed": 0,
+        "fontRebuild": "scripts/extract-loading-font-outlines.py --check; exact byte comparison passed"
+      },
+      "browser": {
+        "method": "Chromium CUA with DOM geometry and rendered screenshots",
+        "responsiveViewportWidths": [
+          393,
+          320
+        ],
+        "touchGeometry": "Production 44px minimum applied in a local iframe harness; source track remains35.2px at0.8 source scale. Not a physical phone.",
+        "checks": [
+          "Shared toolbar, preview and currency/ERP control ownership",
+          "Source art independent of minimum touch area",
+          "Closed actual font contours visible in full-word and initials examples",
+          "Continuous typed dash interpolation and bounded SVG stage",
+          "Light/dark preserves SVG identity and paused animation phase",
+          "Reduced motion reveals full contours with no running traces",
+          "Changed font updates main/card/phone previews; preset restoration",
+          "Shared popup selection and no page horizontal overflow",
+          "Successful configuration clipboard copy and SVG download",
+          "General stage/inline rendering and reduced motion"
+        ]
+      },
+      "limits": [
+        "Physical Android device performance not measured",
+        "No new physical HDR or monitor-transition validation",
+        "Architecture audit is not a whole-game pixel-equivalence assertion"
+      ]
+    },
+    {
+      "revision": "2026-12-14-general-waits-and-erp-icons",
+      "startingPublishedCommit": "2b6862d1c71185c4da93f8a9207ebe502178fb97",
+      "automated": {
+        "command": "node --test --test-reporter=dot tests/*.test.mjs",
+        "passed": 120,
+        "failed": 0,
+        "iconRebuild": "python scripts/vectors/curate-erp-icons.py --check; exact regeneration, original hashes and SVG resource validation passed"
+      },
+      "components": {
+        "generalLoaders": 20,
+        "newGeneralLoaders": 10,
+        "curatedERPIcons": 48,
+        "nativeReconstructions": 46,
+        "currencyAdaptations": 2,
+        "existingNativeBindingsUpdated": 11
+      },
+      "browser": {
+        "method": "Chromium CUA, rendered screenshots, live controls and read-only DOM geometry",
+        "responsiveViewportWidths": [
+          393,
+          320
+        ],
+        "touchGeometry": "44px toggle hit area applied in a local iframe harness; source capsule art stays independent of hit height. This is responsive containment testing, not a physical phone.",
+        "checks": [
+          "All 20 general loaders available; letter controls and branded gallery absent",
+          "Wait-type filter, matching options, selected task label and route update",
+          "Shared Stage/Inline and appearance/motion controls",
+          "Reduced motion static state and disabled Pause/Replay controls",
+          "Inline Write head contour legibility and continuous Sync loop dash interpolation",
+          "Copied loader usage snippet and equal-width mobile action buttons",
+          "48-icon collection, two pages, clock semantic search and Finance category",
+          "Source/vector comparison at 160px and 640px with local scrolling",
+          "SVG clipboard copy and actual SVG download",
+          "Back to collection retains filters and restores icon focus",
+          "ERP currency adaptation has distinct provenance and light initial backdrop",
+          "No outer horizontal overflow at 393px or 320px; 640px icon remains inside its inspection pane"
+        ]
+      },
+      "limits": [
+        "Physical Android device performance not measured",
+        "No new physical HDR or monitor-transition validation",
+        "Source/vector comparisons support this selected icon set, not whole-game pixel equivalence",
+        "General loader artwork is an authored ERP adaptation; it is not a native game spinner reconstruction"
+      ]
+    },
+    {
+      "revision": "2026-12-14-contextual-dropdowns-domain-icons",
+      "startingPublishedCommit": "c055d225cddbde7d1684551c13ec4746c5490c80",
+      "automated": {
+        "command": "node --test tests/*.test.mjs",
+        "passed": 160,
+        "failed": 0,
+        "skipped": 0,
+        "iconRebuild": "python scripts/vectors/curate-erp-icons.py --check; 165 reproducible SVGs, original source hashes and safe SVG resources verified.",
+        "sourceScope": "Original source identities/bytes preserved. Derived implementation hashes are refreshed for packaging."
+      },
+      "components": {
+        "generalLoaders": 20,
+        "curatedERPIcons": 165,
+        "newERPIcons": 117,
+        "nativeReconstructions": 163,
+        "currencyAdaptations": 2,
+        "alreadyEnabledNativeBindings": 15,
+        "searchModes": [
+          "auto",
+          "always",
+          "never"
+        ],
+        "defaultSearchThreshold": 8,
+        "scrollbarEnds": [
+          "inset",
+          "flush"
+        ],
+        "defaultDropdownStyle": "context"
+      },
+      "browser": {
+        "method": "Chromium CUA: rendered screenshots, actual controls, clipboard output and read-only DOM geometry. Temporary responsive harness removed before publication.",
+        "responsiveViewportWidths": [
+          1363,
+          393,
+          320
+        ],
+        "checks": [
+          "Native and adapted sort popup connection reviewed against recovered active List/BG and original video at 11:45; disabled List Image no longer paints an extra square.",
+          "Separate sort criterion and ASC/DESC actions; compact adapted capsule remains 44px high at 393/320 widths, readable selected option layer, contained long caption and wrapping option labels.",
+          "Reference root and embedded document use shared custom rails; ERP outer navigation retracts after pointer moves right into the reference frame.",
+          "Two-option Unit menu: Automatic 8 hides search; threshold 2 shows it; filtering to 1 result retains the count 2 and the search field; threshold 3 hides search and clears the query while keeping the menu open.",
+          "Always shows search on a two-option list; Never hides it. First-letter keyboard selection plus Enter chooses g and returns focus. Selection survives policy changes.",
+          "Standalone Business record resolves to native capsule; ten-option list searches automatically. Filtering to Kedelai retains full count 10. Switching to ERP comparison preserves the selected supplier.",
+          "Inset/Flush comparison leaves open source-sort and adapted menus visible. Two-option menu width remains 276px; no-travel line changes vertical inset only.",
+          "Five-row table has 414px visible/content height and 920px client width in both endpoint modes. Selecting 20 rows produces 1449px content with the same 414px viewport and 920px content width.",
+          "Shared quantity host contains its source scene at 393px and 320px widths with no document horizontal overflow. Plus increments 12→13→14. Stock slider at 320px increments 80→81 and remaining stock 160→159.",
+          "Mobile preview toolbar scrolls with the page rather than obscuring input controls. Quick selector sizing and wrapped search-mode styling were corrected after rendered review.",
+          "USD price icon uses the shared SVG path and balanced stroke; approval completion glyph, independent inspection and explicit advancement reviewed.",
+          "Gallery reports 165 icons across 7 pages; package search returns 6 domain-relevant entries. New Package SVG/source comparison inspected at 640px; image panes scroll locally and root width stays 381px at 393 and 308px at 320.",
+          "Copy SVG returns the standalone 69×69 Package SVG with its reusable icon group. Source artwork remains separately displayed."
+        ]
+      },
+      "limits": [
+        "Responsive viewport checks are not physical Android-device performance measurements.",
+        "No new physical HDR brightness or monitor-transition validation.",
+        "Measured vectors are reconstructions, not recovered original authoring SVGs. Browser and Unity material/font antialiasing can differ.",
+        "Source-native ScrollRects remain separate from browser-owned reserved rails. Engines exposing only standard scrollbar properties control their moving-thumb endpoint geometry.",
+        "The native game sort is source-only; searchable business menus, threshold policy, ERP context choices and responsive controls are labeled adaptations.",
+        "This verification covers the listed mechanisms and interactions, not every screen or state of the game."
+      ]
+    },
+    {
+      "revision": "2026-12-14-dropdown-policy-navigation-intent",
+      "startingPublishedCommit": "409a0f642a455bbf6f67037844f8c3738e6de0af",
+      "automated": {
+        "command": "node --test tests/*.test.mjs",
+        "passed": 179,
+        "failed": 0,
+        "skipped": 0,
+        "iconRebuild": "python scripts/vectors/curate-erp-icons.py --check; 174 reproducible SVGs, original hashes and SVG resources verified.",
+        "shadowRebuild": "python scripts/vectors/reconstruct-sort-menu-shadow.py --check; exact original unoccluded shadow alpha samples verified.",
+        "sourceScope": "Original game-source identities and bytes preserved. Derived implementation hashes refreshed for the reference kit."
+      },
+      "components": {
+        "curatedERPIcons": 174,
+        "newERPIcons": 9,
+        "nativeSpriteReconstructions": 166,
+        "nativeRuntimeStates": 1,
+        "currencyAdaptations": 2,
+        "erpDirectionCounterparts": 5,
+        "counterpartRelationships": 18,
+        "previous165IconBytesUnchanged": true,
+        "searchModes": [
+          "auto",
+          "always",
+          "never"
+        ],
+        "defaultSearchThreshold": 8,
+        "searchConfiguration": "Installation defaults, per-select markup and configure(); no appearance-preview overrides.",
+        "scrollbarPolicy": {
+          "tableIdle": "flush line",
+          "singleVisibleMenuSectionIdle": "hidden ink in transparent reserved gutter",
+          "multipleVisibleMenuSectionsIdle": "flush line per fitting section",
+          "overflow": "approved padded moving thumb"
+        },
+        "defaultDropdownStyle": "context"
+      },
+      "browser": {
+        "method": "Chromium CUA: actual input, pointer drags, native scrollbar drag, rendered screenshots and read-only DOM geometry. Temporary responsive and configuration fixtures removed before publication.",
+        "responsiveViewportWidths": [
+          1363,
+          1200,
+          393,
+          320
+        ],
+        "checks": [
+          "Native and ERP-adapted reference search: selecting quantity by drag ending over the compact navigation trigger leaves navigation collapsed, preserves selection0..8 and keeps input focus. Typing after release does not promote that blocked visit; a clean leave/re-entry opens.",
+          "Expanded navigation remains open while hovering in its12px release buffer. Explicit click or keyboard input outside actual panel bounds collapses it, including inside that buffer, without canceling the intended input.",
+          "At1200x650, native sidebar scrollbar drag moved scrollTop0 to162; release in the buffer retained the panel. Moving farther right into the reference frame collapsed it.",
+          "Page-size5/10/20 options all render on one line with equal46.09375px row heights and no search field under default auto8 policy. Confirmed at1200,393 and320 widths. The shared selector reserves both source caption and option-check geometry.",
+          "Fixed idle-hidden scrollbar-color precedence after a rendered check exposed a15px platform gutter replacing the12px custom rail. The corrected page-size menu uses12px; actual gutter measurement also feeds intrinsic sizing on other platforms.",
+          "Table selecting5 to20 rows keeps a414px viewport and757px content width at1200; content height changes414 to1449. Idle is flush; moving state restores2px track-end margin and3px thumb-end inset. Horizontal overflow stays local on phone widths.",
+          "At393 and320 viewport widths, reference document client/scroll widths match381/381 and308/308; page-size popup stays contained and values remain unbroken.",
+          "Code-configured Always shows search for three numeric options. Auto threshold3 shows it and retains it after filtering to one option. Never omits search and clears hidden filtering. No search-mode, threshold or endpoint comparison controls remain in preview settings.",
+          "Both native and ERP multi-section fixtures retain flush idle rails in separate selected-options and available-options regions. Single-section native and ERP fitting menus use hidden idle ink.",
+          "A15-option native menu uses a12px gutter,215px content width and padded moving state. Filtering to Warehouse15 keeps the same gutter/content width while hiding idle ink; automatic search remains present.",
+          "Main ERP Purchasing supplier multi-select shows two flush idle lines even with an empty selected tray displaying All suppliers. Its single-section Sort by menu hides the idle rail.",
+          "Adapted sort popup reviewed below and above the live capsule. Original shadow PNG and smooth SVG fill are the active shared layers; shadow-off removes only the shadow layer. Light and dark presentations checked; source softness retained.",
+          "Original native SortNode direction action switches descending to ascending independently from criterion. Gallery search sort returns distinct native selector and suffix ascending/descending pairs. Enlarged native ascending SVG/source comparison shows smooth geometry and matching orientation."
+        ]
+      },
+      "limits": [
+        "Responsive viewport checks are not physical Android-device performance measurements.",
+        "No new physical HDR luminance or monitor-transition validation.",
+        "Measured SVGs are reconstructions; browser and Unity font/material antialiasing can differ.",
+        "Source-native ScrollRects remain separate from browser reserved rails. Engines exposing only standard scrollbar properties control moving-thumb endpoint geometry.",
+        "Generic business dropdown search, section-count policy, keyboard/iframe navigation intent and responsive sizing are explicit ERP/browser adaptations.",
+        "This verification covers the listed mechanisms and interactions, not every game screen or state."
+      ]
+    }
+  ]
+}

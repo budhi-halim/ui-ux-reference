@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/d66bf2d1_5230751839782666597.png",
+  "spriteObject": 5230751839782666597,
+  "spriteName": "deco_potential_bg",
+  "cab": "CAB-d66bf2d1e71e266542ff258fed7e8d3f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/779ab1557090aa3a25411f83.ab",
+      "bundleSha256": "67bee89459142c08681dfd113f37f3d5b7c1ec2811efd3331f0e6fac73e23c7f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_potential_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 285.0,
+    "height": 273.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 285.0,
+    "height": 273.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6713704388072996507
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    285,
+    273
+  ],
+  "pngSha256": "eb1350b2c9e2a8891c082dbb1d94914ac17408c699136b11d97ae275645f71d6"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/83641ec8_159112072492910121.png",
+  "spriteObject": 159112072492910121,
+  "spriteName": "deco_adventure_halo_arrow",
+  "cab": "CAB-83641ec861226c5df6a079b5fc252eb6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4d196fbcdf12b026691fe1ec.ab",
+      "bundleSha256": "5596180806ed4585820505de64a21be8b33962925e5f44a667d47324b20edbd7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/deco_adventure_halo_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 29.0,
+    "height": 29.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 29.0,
+    "height": 29.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2594488112794597847
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    29,
+    29
+  ],
+  "pngSha256": "f32de9a650714ac8fa3896fa877237a994caba09873816e9aa7956f8bd55463c"
+}

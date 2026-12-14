@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/8533c094_2444265073359569955.png",
+  "spriteObject": 2444265073359569955,
+  "spriteName": "deco_readio_mask",
+  "cab": "CAB-8533c094b28d33442c28f34d9d65e3a7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9c6e982605d0008758262d82.ab",
+      "bundleSha256": "7c6166b1ce3e5b6e109f2260f0fd008ec37963cfa3dfcd0d40012631cb90e567",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/deco_readio_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 191.0,
+    "height": 208.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 191.0,
+    "height": 208.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8559442201712933853
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    191,
+    208
+  ],
+  "pngSha256": "8fdfd82bba1617e11090579c649f11f3c87aa2a456fdad02c4e2a3d1fd4cd46d"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/171f9480_5248539968487846182.png",
+  "spriteObject": 5248539968487846182,
+  "spriteName": "deco_spaceship_title_bg",
+  "cab": "CAB-171f9480da68e4ee410af2bb6ee1becc",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b81afb4dfbcede00988ee798.ab",
+      "bundleSha256": "6db767983b0e69f9b6f02fdcd83dd1c7ea8eace8ddd79b9fdd0de6b4767e4967",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/deco_spaceship_title_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 14.0,
+    "y": 17.0,
+    "z": 18.0,
+    "w": 15.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 43.92387771606445,
+    "height": 35.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5871553818290065114
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    36
+  ],
+  "pngSha256": "5a12a47a545cddc5794119ec39f08b96964062f6b544310fbfafec1f931fafc6"
+}

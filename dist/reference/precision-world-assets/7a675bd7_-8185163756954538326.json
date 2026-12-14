@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/7a675bd7_-8185163756954538326.png",
+  "spriteObject": -8185163756954538326,
+  "spriteName": "icon_info_equipment_blueprints",
+  "cab": "CAB-7a675bd72a2cf6047dc35ceed6cf72e0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92e1f6a786d83414c075416d.ab",
+      "bundleSha256": "370aece660aa1c250a29bdd55805bf9c7e4a929b103f4f619d681f9fe431e292",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/icon_info_equipment_blueprints.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.076120376586914,
+    "y": 7.076120376586914,
+    "width": 31.84775733947754,
+    "height": 25.847759246826172
+  },
+  "textureRectOffset": {
+    "x": 3.076120376586914,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8594389048883040598
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "6332c0ed758078c1693eed9ed88366ba1d7ea4799d2e81f5703d3ed6faee889d"
+}

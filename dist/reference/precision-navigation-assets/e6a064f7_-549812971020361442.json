@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e6a064f7_-549812971020361442.png",
+  "spriteObject": -549812971020361442,
+  "spriteName": "bg_settlement_slider",
+  "cab": "CAB-e6a064f786a148701239bdc3594bf2ad",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1795ee02c1cdded4c73c9c74.ab",
+      "bundleSha256": "edd51c524c71f7212806b02fca940dd155bd793a2b4051dc32ea335e70dfbab0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/bg_settlement_slider.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 424.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 10.0,
+    "y": 0.0,
+    "z": 14.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 424.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2291268724941316382
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    424,
+    8
+  ],
+  "pngSha256": "649691c3ca960e5066cc40a4e253ea72cd7c0cdf4fa61d346be35c7f80d8e844"
+}

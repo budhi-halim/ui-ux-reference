@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/09a0d269_3973665563346651067.png",
+  "spriteObject": 3973665563346651067,
+  "spriteName": "icon_equip_enhance_spareparts",
+  "cab": "CAB-09a0d2696a430a4af01cc064e3dcd893",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2030f4d9798fdc46e89eb4d6.ab",
+      "bundleSha256": "b664094402b3490e195a8958b5a3e9eebe88c30bbbf27000bff6cafbff3c1090",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/equip/equiptechpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 9.076120376586914,
+    "y": 10.076120376586914,
+    "width": 44.847755432128906,
+    "height": 44.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 8.076120376586914,
+    "y": 9.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8012683595991889989
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "f3c94a6fa912a64e84a77c2e627771156cfef0af2de91dbd1c376a032baf3bc6"
+}

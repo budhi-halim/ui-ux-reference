@@ -1,0 +1,55 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/c2a33622_-7074396602293762068.png",
+  "spriteObject": -7074396602293762068,
+  "spriteName": "icon_adventure_reward_ring_purple",
+  "cab": "CAB-c2a336224aaf4d8d022fcc1a150d5e9c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/25e47bfd9aae16bc02ed3d99.ab",
+      "bundleSha256": "b1c7a6a3e5f4e78026e2a444f213274515f5519fe53f11d260d3567ce9ccd52e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventurereward/icon_adventure_reward_ring_blue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventurereward/icon_adventure_reward_ring_gray.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventurereward/icon_adventure_reward_ring_purple.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventurereward/icon_adventure_reward_ring_yellow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6691184891267987476
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    68
+  ],
+  "pngSha256": "1c4610b44d83877ca9ffa46576803905b10245f766a79572e8397c28b7f332d1"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/0d42a4d6_475095956772456772.png",
+  "spriteObject": 475095956772456772,
+  "spriteName": "btn_drop_bg",
+  "cab": "CAB-0d42a4d6ed149fa6829643a59f9fddf4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a9f791c950bc32cb326e0ee5.ab",
+      "bundleSha256": "6466e26d05e7701f4a85ed184496607a2a5cf36638d5d0131ccad77579a50a68",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_drop_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 58.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 28.0,
+    "y": 0.0,
+    "z": 28.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 58.0,
+    "height": 54.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2699153832434955964
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    58,
+    54
+  ],
+  "pngSha256": "ffb321ed4d6f6d15f81e4b991b3dfbf40ecbaadfb01693914b6b4e23edb0cb9c"
+}

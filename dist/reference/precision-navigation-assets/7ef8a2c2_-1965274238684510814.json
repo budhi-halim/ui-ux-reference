@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/7ef8a2c2_-1965274238684510814.png",
+  "spriteObject": -1965274238684510814,
+  "spriteName": "char_join_logo",
+  "cab": "CAB-7ef8a2c22acbcd5c9e488ef7a72c378f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/78ee250afd91ff3422ce811c.ab",
+      "bundleSha256": "4032444749bfdc33c8330c640a1786f05c975fb15223fba4937f4d9acf06ee20",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charjointoast/char_join_logo.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 440.0,
+    "height": 374.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 440.0,
+    "height": 374.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1682958501033491038
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    440,
+    374
+  ],
+  "pngSha256": "aa9ee4e7c58ea752e0fd79d0a5bbfbf849c0c84933c40e910b4a5f8b9858f271"
+}

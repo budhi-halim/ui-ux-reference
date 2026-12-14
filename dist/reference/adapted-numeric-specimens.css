@@ -1,0 +1,20 @@
+/* Layout adapters only. Geometry/motion inside source controls belongs to their
+   recovered component styles. Spacing uses the existing adapted form tokens. */
+.a-numeric-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--a-space);min-width:0}
+.a-numeric-heading h3{margin:0}
+.a-currency-toggle{--native-unit:1px;flex:none;max-width:100%}
+.a-quantity-entry{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:end;gap:var(--a-space)}
+.a-quantity-entry .ef-select{min-inline-size:max(5em,var(--ef-select-required-width,5em))}
+.a-source-percent{max-width:100%;min-width:0}
+.a-numeric-lines .a-table{table-layout:fixed;min-width:44em}
+.a-numeric-lines .a-table th:nth-child(1){width:25%}
+.a-numeric-lines .a-table th:nth-child(2){width:15%}
+.a-numeric-lines .a-table th:nth-child(3){width:25%}
+.a-numeric-lines .a-table th:nth-child(4){width:25%}
+.a-numeric-lines .a-table th:nth-child(5){width:10%}
+.a-numeric-lines .a-table td{white-space:normal;overflow-wrap:anywhere}
+.a-numeric-lines .a-table td input{max-width:none;min-width:0;font-variant-numeric:tabular-nums}
+.a-numeric-lines .a-table td:nth-child(2) input,.a-numeric-lines .a-table td:nth-child(3) input{text-align:right}
+.a-numeric-lines .a-readout{min-width:0}
+.a-exchange-rounding[hidden]{display:none}
+@media(max-width:400px){.a-quantity-entry{grid-template-columns:minmax(0,1fr)}.a-numeric-heading{align-items:flex-start}}

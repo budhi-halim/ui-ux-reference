@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/fcab1b86_6003814772670924498.png",
+  "spriteObject": 6003814772670924498,
+  "spriteName": "tips_lock_btn_bg",
+  "cab": "CAB-fcab1b865ffaec589182de8778bae1ca",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/29a9822933ab84e0504292ec.ab",
+      "bundleSha256": "7338a826da6a45aad1d468d63ec6e4aaf78d5c592553286d88f75ad1989c65d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/tips_lock_btn_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -696879245724547374
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "145d58e90f78b226752e4491df430ffef1e7f463186ef179eef72fa3e0a1c75f"
+}

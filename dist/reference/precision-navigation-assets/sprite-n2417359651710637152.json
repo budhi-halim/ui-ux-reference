@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n2417359651710637152.png",
+  "spriteObject": -2417359651710637152,
+  "spriteName": "cover_quality_frame03",
+  "cab": "CAB-bf96fc0860b04ba715228edba2621ee5",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3fba241afaa292673f41acf7.ab",
+      "bundleSha256": "97b7bb5f8fa38ec653c79ee4088816e0803d6d987c86ba28823b992ff9e78cbd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/cover_quality_frame03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.0,
+    "height": 115.0
+  },
+  "border": {
+    "x": 27.0,
+    "y": 28.0,
+    "z": 30.0,
+    "w": 30.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 10.051316261291504,
+    "y": 11.051316261291504,
+    "width": 105.94868469238281,
+    "height": 93.89736938476562
+  },
+  "textureRectOffset": {
+    "x": 9.051316261291504,
+    "y": 10.051316261291504
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5137157798533469280
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    115,
+    115
+  ],
+  "pngSha256": "4ed674bb37402004b70de324bd6c221a5eeb26ce72a744feec11f03e88d9bab5"
+}

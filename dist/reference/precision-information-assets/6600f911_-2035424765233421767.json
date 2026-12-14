@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/6600f911_-2035424765233421767.png",
+  "spriteObject": -2035424765233421767,
+  "spriteName": "deco_bg_poleinfo",
+  "cab": "CAB-6600f91172bb9cb2aaaa11e3f8b4ed00",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/35cc28f4cf043488495571d9.ab",
+      "bundleSha256": "086a081ddb34ee703036e95c456737e8673e921f6ed084c7d7f27aba7ae26ea5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/deco_bg_poleinfo.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 61.0,
+    "height": 41.0
+  },
+  "border": {
+    "x": 30.0,
+    "y": 0.0,
+    "z": 30.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 61.0,
+    "height": 41.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5328069867201191367
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    61,
+    41
+  ],
+  "pngSha256": "9e80aa57b96e06fae4588b3bfa2f706d324667c9606e1f7ce981dd212e694514"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/ee8465ed_-7682616965393014453.png",
+  "spriteObject": -7682616965393014453,
+  "spriteName": "login_btn_start",
+  "cab": "CAB-ee8465ede91361cbea59628481124d70",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/44f0b31ccc3fbbabe807b7a6.ab",
+      "bundleSha256": "083a0ddc2ab6fe06cb51ed6aed70974b5e9834bf133819998332feff46fb6384",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_start.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 38.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 10.076120376586914,
+    "y": 8.036285400390625,
+    "width": 18.847759246826172,
+    "height": 21.92742919921875
+  },
+  "textureRectOffset": {
+    "x": 9.076120376586914,
+    "y": 7.036285400390625
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2710567732189602123
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    38
+  ],
+  "pngSha256": "390c5bb9dea20cd80f19c2632ba13f4bd59d2f6574d35ed8ba275b1a79cf4478"
+}

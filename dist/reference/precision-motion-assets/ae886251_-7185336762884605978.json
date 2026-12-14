@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/ae886251_-7185336762884605978.png",
+  "spriteObject": -7185336762884605978,
+  "spriteName": "icon_common_doubletri",
+  "cab": "CAB-ae88625117685441bcae338d913d390e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/625a519d2e572ebf715fddfe.ab",
+      "bundleSha256": "a417309dadc92fdf893162181259ac02f260862e440e7a11e0893d1bc5b049bc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_doubletri.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 77.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 77.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1689982371505489946
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    77
+  ],
+  "pngSha256": "0fba8acc30fb49bb7c2bf17cd4af0e52d91e0b0523f5a5ea72287c45a35fb48c"
+}

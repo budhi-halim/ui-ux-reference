@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/346d198f_-6959957339919118435.png",
+  "spriteObject": -6959957339919118435,
+  "spriteName": "btn_common_magnifying_glass",
+  "cab": "CAB-346d198f810f6c28569b393b7aa7de63",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cc60c14b958cdf34e107cf98.ab",
+      "bundleSha256": "99e2062a952c36ae5ec8d7bb03c467e3937c949b66850e44f00aca3b85f87bb8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_common_magnifying_glass.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 29.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 29.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7989331680781701021
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    29
+  ],
+  "pngSha256": "67d33ba259af4bd29ffb88e379195e4fa1189183f80ecf8063517fe0c8d537c9"
+}

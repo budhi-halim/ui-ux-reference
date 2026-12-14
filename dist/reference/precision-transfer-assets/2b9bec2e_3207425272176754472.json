@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/2b9bec2e_3207425272176754472.png",
+  "spriteObject": 3207425272176754472,
+  "spriteName": "bg_newitem01",
+  "cab": "CAB-2b9bec2eabbecc3be41d0ef5022b8738",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dfa9834b49f72b6525261cf3.ab",
+      "bundleSha256": "063a27c6bfb61cec81524974540dcc0b12eb797de6e097c9b699df98eb2f2b5e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_newitem01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 55.0,
+    "height": 55.0
+  },
+  "border": {
+    "x": 15.0,
+    "y": 16.0,
+    "z": 20.0,
+    "w": 19.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 55.0,
+    "height": 55.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3069520438465314600
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    55,
+    55
+  ],
+  "pngSha256": "f36d3b2f70d75aec1629838a5f8cbe954a51e858216e71505e8caa6e3cc93bb8"
+}

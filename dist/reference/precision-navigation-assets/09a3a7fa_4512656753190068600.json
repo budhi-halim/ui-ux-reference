@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/09a3a7fa_4512656753190068600.png",
+  "spriteObject": 4512656753190068600,
+  "spriteName": "deco_empty_medal",
+  "cab": "CAB-09a3a7fa7d4c2bcf257623f6a43078f2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ecf90e0291d680122d766196.ab",
+      "bundleSha256": "3a4ab5ec582defde29c47e5cdf596126a80a6db5961a2ffdaabff89a728b74ae",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/activity/deco_empty_medal.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 144.0,
+    "height": 164.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 142.9238739013672,
+    "height": 164.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2373422773292982648
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    144,
+    164
+  ],
+  "pngSha256": "73790ba379f67a0daba4bd08313931cf6e0ed05b3e0c9b98222fc57669f8aa52"
+}

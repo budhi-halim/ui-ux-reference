@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/1dca2ff7_3476674200295167308.png",
+  "spriteObject": 3476674200295167308,
+  "spriteName": "bg_map_texture_tispbox",
+  "cab": "CAB-1dca2ff7612377586d30802e896335df",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/000af88506b0a78742f3e13c.ab",
+      "bundleSha256": "a2754503553708f7e3ad55b928b04a93e7265006673464757d90514babded14e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/bg_map_texture_tispbox.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 82.0
+  },
+  "border": {
+    "x": 34.0,
+    "y": 34.0,
+    "z": 34.0,
+    "w": 34.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 82.0,
+    "height": 81.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5443402029568502452
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    82,
+    82
+  ],
+  "pngSha256": "219f38abfc9f2d019796be01e459ddbe43b8d37974faa0ea19810fb75ff703b8"
+}

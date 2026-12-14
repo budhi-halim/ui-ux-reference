@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "filename": "endfield-reference-kit.zip",
+  "bytes": 110144559,
+  "sha256": "a86957ef8d56a48d3b11bce3498329b4c6dccf506359000515f62495944835e2",
+  "parts": [
+    {
+      "path": "part-001.bin",
+      "bytes": 1412490,
+      "sha256": "b2d984e286d3d86c31e1d5303684ee20668db10dbcfdb44a20d6f1cb9e674a17"
+    },
+    {
+      "path": "../../assets/fonts/endfield/EndfieldSans-Medium.woff2",
+      "bytes": 4351096,
+      "sha256": "060d6b1e3c76a2298fc856cc2f2e8c455f7b7967e1ac6db3ecc1b4114e52ec25",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-002.bin",
+      "bytes": 16777216,
+      "sha256": "5ce89c05af87c450e408485adaa6e3d6ef21ce93ed65ede6d711cd0f20b05bc0"
+    },
+    {
+      "path": "part-003.bin",
+      "bytes": 9820673,
+      "sha256": "3a2d63217ce0964aa2f8800247fc900169d81ed1807dd06fdc6198a5a466c73f"
+    },
+    {
+      "path": "../precision-information-assets/furnishing-backdrop.webp",
+      "bytes": 1741420,
+      "sha256": "47f78d66d24473292ce95286850e67027b836fc65a1f8bc518a61e05c87bdda1",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-004.bin",
+      "bytes": 33740,
+      "sha256": "9392d0f93537e350fce30125fddf0e4a789cb8f3655f3a0b716dbaf8cb8ccc48"
+    },
+    {
+      "path": "../precision-information-assets/material-backdrop.webp",
+      "bytes": 649596,
+      "sha256": "96162c78b0fe8dd1b7e304834b003020703b0fede660555a8c87554084c01987",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-005.bin",
+      "bytes": 6448480,
+      "sha256": "50c7e7bdd6092c3cf71bfa8717f683b869ac9471c0ce559c0305bbe16395f0b2"
+    },
+    {
+      "path": "../precision-navigation-assets/b35c8037_texture_-2515151397643565516.png",
+      "bytes": 740358,
+      "sha256": "08906d95798524efa2e6341f5a769bb1f38af3ee672ce284c6917aaf1ef36a7f",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-006.bin",
+      "bytes": 755113,
+      "sha256": "b782eae7e38968a0028eb4a5c63ea5e15fe1038a4888965055e09eaba982bb56"
+    },
+    {
+      "path": "../precision-navigation-assets/inventory-world.webp",
+      "bytes": 1425226,
+      "sha256": "5214bd0f1bd5de649aaa6d38ac54df53ef0c41438afbb32b2ce85f9f4a7cba0e",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-007.bin",
+      "bytes": 9742844,
+      "sha256": "a96a4c6540d0817024af9affc7fad1741fa9a655d901179d8969ad645e35dcac"
+    },
+    {
+      "path": "../precision-world-assets/map-recorded.mp4",
+      "bytes": 11354411,
+      "sha256": "ca60e9d9146345e71cc9ae8e029278aa75bd979b9677c1f8f9a6bdab98b32400",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-008.bin",
+      "bytes": 369013,
+      "sha256": "abef9272babc5f498b4e21877f599cfd1073789c22455c3d8d658eb099020f5d"
+    },
+    {
+      "path": "../precision-world-assets/radial-recorded.mp4",
+      "bytes": 4512995,
+      "sha256": "8903bfef6349dd45a6940fcbf76a774b37f91022814203e742d9bfd696f9955d",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-009.bin",
+      "bytes": 294803,
+      "sha256": "554e4342983c5b104883d65fb4759267fad8d3261f027d3a732106db1d8f215a"
+    },
+    {
+      "path": "../precision-world-assets/team-recorded.mp4",
+      "bytes": 6407912,
+      "sha256": "0e8d497942adb8b2cfacce75cdc4dde187f49e57222d3dfda29d872795d2372f",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-010.bin",
+      "bytes": 86,
+      "sha256": "5041346de8f393634dea76b7ad8c788835481ebe71d02fddfc23b54e9c085020"
+    },
+    {
+      "path": "../precision-world-assets/team-recorded.webp",
+      "bytes": 535464,
+      "sha256": "63da9c77ae8102a10b58c1cbe83c699e1000f57815c0a28ae0ad4ea9394d7e4f",
+      "sharedPublicAsset": true
+    },
+    {
+      "path": "part-011.bin",
+      "bytes": 16777216,
+      "sha256": "d7383e29b64bd29e42c75e1ec28bb003e05ef819dc39e927e8c42165c5b794b6"
+    },
+    {
+      "path": "part-012.bin",
+      "bytes": 15994407,
+      "sha256": "fefb326835e3b8460912231dd24b1d5b8df828887cb166e6ba32918207f1010e"
+    }
+  ]
+}

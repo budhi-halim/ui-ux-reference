@@ -1,0 +1,9 @@
+/* Licensed geometric sans for this ERP adaptation; not an assertion of the game font. */
+@font-face {
+  font-family: STInterface;
+  src: url('fonts/Manrope-Variable.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+:root { --body: STInterface, Arial, Helvetica, sans-serif; }

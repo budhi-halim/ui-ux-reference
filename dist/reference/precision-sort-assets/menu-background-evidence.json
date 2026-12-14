@@ -1,0 +1,83 @@
+{
+  "source": "precision-sort-assets/bg_common_shadow_r10_p2.png",
+  "sourceSha256": "0a7f060900e7e0713f011d51d150535e9b4257cb04420b7db07f2b504135be55",
+  "parameters": {
+    "x": 26.003779488784666,
+    "y": 26.00162978859723,
+    "width": 45.998758241381175,
+    "height": 45.01656772797005,
+    "radius": 9.981688400557672,
+    "shadowSigma": 10.540995173689888,
+    "shadowOpacity": 0.3370351484953886,
+    "shadowOffsetX": -0.06569720778398623,
+    "shadowOffsetY": -0.00982596832911391
+  },
+  "method": "Measured rounded rectangle and independent soft source shadow; no bitmap contour vertices. Source RGBA and original98x98 canvas remain primary evidence.",
+  "quality": {
+    "premultipliedRgbaRmse": 0.003303,
+    "alphaRmse": 0.003924,
+    "silhouetteIoU": 1.0,
+    "maxAbsoluteError": 0.105882,
+    "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+  },
+  "files": {
+    "menu-background.svg": "8dbc3b6d4851bc3a754a5773e51541d26129c1751e82a243b891d1433a95c652",
+    "menu-background-flat.svg": "c02a1a0f9bef861dd9c9657f161b7d13d9d76b9ed4206452a9b2d7ffcc044505"
+  },
+  "activeRendering": {
+    "revision": 11,
+    "renderer": "sort-menu-background.css",
+    "shadow": "precision-sort-assets/menu-background-shadow.png",
+    "shadowSha256": "13edc5c6575d59c7f655ba6aecc2b01df91ea9f80944ae50a75dcd3a3368e945",
+    "fill": "precision-sort-assets/menu-background-flat.svg",
+    "fillSha256": "c02a1a0f9bef861dd9c9657f161b7d13d9d76b9ed4206452a9b2d7ffcc044505",
+    "method": "Recover white foreground coverage F=C*A and black shadow S=(A-F)/(1-F) from original grayscale RGBA. Preserve every unoccluded source shadow alpha sample exactly; use the existing smooth measured vector fill above it. No CSS blur, SVG Gaussian filter, inferred sigma, extra drop-shadow or new softness value in the active renderer.",
+    "nativeRule": {
+      "owner": "EquipTechPanel/LeftBarProduce/EquipList/Main/BottomBar/SortNode/MobilePCNode/DropDown/List/BG",
+      "imageId": "3993178571833885303",
+      "rectId": "-1814277870024506761",
+      "spriteId": "-2695726130118582272",
+      "spriteCanvas": [
+        98,
+        98
+      ],
+      "slice": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "spritePixelsPerUnit": 100,
+      "imagePixelsPerUnitMultiplier": 1,
+      "imageType": "Sliced",
+      "materialPathId": "0",
+      "tint": [
+        0.8196078538894653,
+        0.8196078538894653,
+        0.8196078538894653,
+        1
+      ],
+      "extraWidth": 50,
+      "above": {
+        "top": -27.500000953674316,
+        "extraHeight": 33.500003814697266
+      },
+      "below": {
+        "top": -8.000108242034912,
+        "extraHeight": 3.000094413757324
+      },
+      "blurParameter": null,
+      "shadowComponent": null
+    },
+    "scale": "Both layers retain the original98x98 canvas and45-unit slice. Native inspection scales that canvas uniformly with its owning component. Generic selectors multiply every slice border and padded BG offset by the actual capsule height/63. There is no viewport-sized blur or full-surface stretching of the rounded corners.",
+    "quality": {
+      "outsideShadowAlphaMaxError": 0,
+      "premultipliedRgbaRmse": 0.002967,
+      "alphaRmse": 0.00264,
+      "maxAbsoluteError": 0.104237,
+      "comparison": "Existing vector fill rasterized by librsvg at98x98 and composited over extracted native shadow samples; residual differences belong to the smoothed fill edge, not an adjusted shadow falloff."
+    },
+    "limits": "Native softness is intentionally retained. This extraction does not claim that the source shadow should look dramatically sharper. PNG is used only for the authored soft shadow samples; the scalable solid contour remains SVG.",
+    "historicalGaussian": "menu-background.svg and its parameters/quality above are retained as revision10 reconstruction evidence. They are no longer used by the native/adapted menu renderers."
+  }
+}

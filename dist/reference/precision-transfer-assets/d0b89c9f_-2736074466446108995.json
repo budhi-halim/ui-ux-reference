@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/d0b89c9f_-2736074466446108995.png",
+  "spriteObject": -2736074466446108995,
+  "spriteName": "deco_lattice_title",
+  "cab": "CAB-d0b89c9f8801a0001c60956f87612776",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/82aa6f64b6482c50167f0880.ab",
+      "bundleSha256": "48d6b3e98579ba6b23205654e7d0cdc2d9d54c4abab75c2a8a08ddcb28b26318",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_lattice_title.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 280.0,
+    "height": 129.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 280.0,
+    "height": 129.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2342029825032427197
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    280,
+    129
+  ],
+  "pngSha256": "8bfe9fca11be67f8d128bf20eddd94de5e5bd2728a071ce7a4ea5f7e41527306"
+}

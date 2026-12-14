@@ -1,0 +1,1812 @@
+{
+  "assets": [
+    {
+      "file": "precision-navigation-assets/sprite-4452841970240365514.png",
+      "spriteObject": "4452841970240365514",
+      "spriteName": "bg_selectitem_5",
+      "cab": "CAB-a9ad1f9338ea0b5be8c3ebf503525e4a",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/a42376d80ddfabbd7a6505de.ab",
+          "bundleSha256": "240ed511a9bfb06f7a78af52a21457f83b311a23e1d47c57f1706e298566a67e",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/factory/common/bg_selectitem_5.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 202.0,
+        "height": 184.0
+      },
+      "border": {
+        "x": 70.0,
+        "y": 70.0,
+        "z": 70.0,
+        "w": 70.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 202.0,
+        "height": 184.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 6575194238762263498
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        202,
+        184
+      ],
+      "pngSha256": "96c2b2505b7978b803efe745ad3320ca43e81489509b9d270ca0f08c381820d2"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-2046422588100975339.png",
+      "spriteObject": "2046422588100975339",
+      "spriteName": "bg_selectitem_5_2",
+      "cab": "CAB-0d75135234e49ff1b3b17d4fbfa650da",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/158659e6714fb52786e08a01.ab",
+          "bundleSha256": "aeda4e6bc6d328d3d61268f207a006a9ed8b6a6d4174ce1d276ae9d64a69de4c",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/factory/common/bg_selectitem_5_2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 130.0,
+        "height": 144.0
+      },
+      "border": {
+        "x": 30.0,
+        "y": 70.0,
+        "z": 30.0,
+        "w": 30.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 130.0,
+        "height": 144.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -948481665075832085
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        130,
+        144
+      ],
+      "pngSha256": "adafd8948e5aa99e11cc9578aa6918dcf36a781d931ccde406a436f6d6df7fad"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n6119262369403376903.png",
+      "spriteObject": "-6119262369403376903",
+      "spriteName": "bg_selectitem_5_3",
+      "cab": "CAB-8fde7df382fe5b5df466b49ba9e6734d",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/9907058bd4b16ae756a1ecec.ab",
+          "bundleSha256": "f3bc012b654f3bcba4c345b299bc7c8818e149d055bbb9e0ce0281c93bc2ca58",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/factory/common/bg_selectitem_5_3.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 152.0,
+        "height": 155.0
+      },
+      "border": {
+        "x": 30.0,
+        "y": 70.0,
+        "z": 30.0,
+        "w": 30.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 152.0,
+        "height": 155.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 6333249423969676025
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        152,
+        155
+      ],
+      "pngSha256": "6cee09d0f2637b0ee5a31e1f2af476fed28029781441cf433867cc3e68c7e7be"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n4976199417702061535.png",
+      "spriteObject": "-4976199417702061535",
+      "spriteName": "bg_collection_item",
+      "cab": "CAB-18b095294e8c2cbc38223244e7112ab8",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/1896518d30b914f9feb5bee1.ab",
+          "bundleSha256": "2cbee27ff249323c7a4e1e9f49dbf238bd74a0cd1839f7104bcca69293c38b33",
+          "assetPaths": [
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/battlebuild_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/bg_collection_build.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/bg_collection_build_empty.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/bg_collection_item.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/bloc_map_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/branch_mission_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/btn_map.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/btn_mapfilter.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/btn_ship.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/building_capacity_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/building_capacity_icon02.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/chest_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/commontracker_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/commontracker_arrow_01.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/commontracker_dot.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_collectfill.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_finish_iconbg02.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_1.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_10.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_3.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_5.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_6.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_7.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_8.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_9.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_bg.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_power_pole_line.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_power_pole_line_blue.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_power_pole_line_red.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_power_pole_tri.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_top_bg.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_travel_pole_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_ud_line_bg.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_ud_line_glow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_ud_line_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_map_ud_moving_line.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_scene_bg_light.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_ship.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_targetlevel.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_textlist.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_toast_title_bg.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_track_texture_circle.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/default_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/destructible_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/dungeon_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/dungeon_unactive_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/exit_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/fac_mission_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/fac_region_unlocker_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/fac_region_unlocker_unactive_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/gathering_plant_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/gathering_plant_mushroom_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/gathering_plant_normal_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/general_track_other_level.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/hq_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/hq_unactive_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/hub_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/hub_unactive_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icicon_map_terminal_small.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_blackbox_track.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_blackbox_track_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_jump_to_tp_mark.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_mission_track_high.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_mission_track_low.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_mission_track_mid.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_regionalmap.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_target_track.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_target_track_tip.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/icon_track_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/location_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/location_icon_big.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/main_mission_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map01_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv001_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv002_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv003_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv004_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv005_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv006_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv007_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv008_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv009_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv010_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map02_lv011_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map03_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map05_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map07_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_bg.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_bg_dot.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_frame.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_frame_deco.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_lv001_factory_region_1.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_lv001_factory_region_2.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_lv001_factory_region_3.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_fac.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_main.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_main_01.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_main_02.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_main_03.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_quest.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_mission_icon_side.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_outside_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/map_select.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/medic_station_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/mine_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/miner_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/mission_track_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/mission_track_map_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/mission_track_map_icon_small_small.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/mountain_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/pole_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/pole_icon_2.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/pole_unative_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/power_gate_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/power_terminal_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/powerstation_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/powerstation_unactive_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/region_02_map01_bloom.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/region_map_mask.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/settlement_core_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/storager_box_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/sweet_pie_dot.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/sweet_pie_ring.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/terminal_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_dungeon_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_gathering_plant_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_hq_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_hub_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_medic_station_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_mine_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_miner_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_pole_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_storager_box_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/title_travel_pole_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/top_travel_pole_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/track_arrow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/track_mission_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/travel_pole_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/word_mission_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/map/world_map_icon.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 406.0,
+        "height": 58.0
+      },
+      "border": {
+        "x": 201.0,
+        "y": 0.0,
+        "z": 201.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 406.0,
+        "height": 58.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 4721663897726609953
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        406,
+        58
+      ],
+      "pngSha256": "953f12dfc50a77100255398c06526f1374f190a932e93e7914683034e87180df"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-7266210014551200033.png",
+      "spriteObject": "7266210014551200033",
+      "spriteName": "icon_key_leftshift",
+      "cab": "CAB-5513e7f1805a1abb120781b4c18f20a8",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+          "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 108.0,
+        "height": 48.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 3.076120376586914,
+        "y": 1.0,
+        "width": 101.84776306152344,
+        "height": 48.0
+      },
+      "textureRectOffset": {
+        "x": 2.076120376586914,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -4850951739904110303
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        108,
+        48
+      ],
+      "pngSha256": "e10da7c513515c967a4ddf9a256f3132a18d7eff0b2bec5edecb56a8dbbb48aa"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4244160070224601178.png",
+      "spriteObject": "4244160070224601178",
+      "spriteName": "icon_plusmark",
+      "cab": "CAB-34e14c345c1e7a7b12f6687b78fc6e27",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+          "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 36.0,
+        "height": 36.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 36.0,
+        "height": 36.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -7404673858823430054
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        36,
+        36
+      ],
+      "pngSha256": "2312bb6d6707423726256d55705337d87f7f011a98e8802d9feef1320aa5c3d3"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-1102254131349831205.png",
+      "spriteObject": "1102254131349831205",
+      "spriteName": "icon_playstation_x",
+      "cab": "CAB-eaf1e3a8604c1309a652f4d95f6c1f21",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/50634f9f662a891d1083698a.ab",
+          "bundleSha256": "bee434455272a3d2676e56f04dfc1f9b09967f05657c6e66599fbdc2409d53ab",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_x.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 4.076120376586914,
+        "y": 4.076120376586914,
+        "width": 65.84776306152344,
+        "height": 65.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 3.076120376586914,
+        "y": 3.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -3230648845656113627
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "3663ffdce5b1651d0d0921ab0f65b46730fa1326de9e3d2169bcab2c5dbea861"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n5947046374092429622.png",
+      "spriteObject": "-5947046374092429622",
+      "spriteName": "icon_common_playstation_base_press",
+      "cab": "CAB-a925a86e9e23745662c53f784f51cc5c",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+          "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0761204957962036,
+        "y": 1.0761204957962036,
+        "width": 71.84776306152344,
+        "height": 71.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 0.07612049579620361,
+        "y": 0.07612049579620361
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8905426961830828342
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "569f41a577786a607485faa1539eda647a65c08851c7003d326bc28bacd4ca26"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5045912268068773400.png",
+      "spriteObject": "5045912268068773400",
+      "spriteName": "icon_playstation_a_press",
+      "cab": "CAB-7547a828867bcac5726f0b6306a4baf2",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+          "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 52.0,
+        "height": 52.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 5.0267510414123535,
+        "y": 4.0267510414123535,
+        "width": 41.946495056152344,
+        "height": 41.946495056152344
+      },
+      "textureRectOffset": {
+        "x": 4.0267510414123535,
+        "y": 3.0267510414123535
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8226919680499229160
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        52,
+        52
+      ],
+      "pngSha256": "5683e4b8e89db42386352af7a2c0cd869d0621bb0dd3a5324dcc902b62b408b8"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-6950258065236772508.png",
+      "spriteObject": "6950258065236772508",
+      "spriteName": "icon_common_playstation_progress_press",
+      "cab": "CAB-f08fd2bae72aa76c62ba311c6d6eb8b0",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+          "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 7.0267510414123535,
+        "y": 7.076120376586914,
+        "width": 59.89712905883789,
+        "height": 67.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 6.0267510414123535,
+        "y": 6.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 5552947456220153500
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "ade771fdbecafe0a2c4b78505ae29411fa013cdf7476c93bd254a170cf1c921a"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4638324044124518951.png",
+      "spriteObject": "4638324044124518951",
+      "spriteName": "icon_common_playstation_triangle_press",
+      "cab": "CAB-96bd7a998f102fba846f03f62fb94265",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+          "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 4608616046885796391
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        30,
+        30
+      ],
+      "pngSha256": "211f78a261725372759c4302d6e01789abd5e645dc7b8661df1f46ba8a3488a0"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-127770897963786474.png",
+      "spriteObject": "127770897963786474",
+      "spriteName": "icon_playstation_y",
+      "cab": "CAB-0f2cae54954df058ff834d441d3c3183",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+          "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 4.076120376586914,
+        "y": 4.076120376586914,
+        "width": 65.84776306152344,
+        "height": 65.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 3.076120376586914,
+        "y": 3.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -1709882016143925014
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "43373ac0436c115ea5a14940609dbb5dc1d3bba14fd3a180477bcdaab7f9a987"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-1506130900193342468.png",
+      "spriteObject": "1506130900193342468",
+      "spriteName": "slash_keyhint",
+      "cab": "CAB-4ba12d041f6085232fbddf3bd5bce07d",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+          "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 28.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 16.0,
+        "height": 28.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -2230980909590154236
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        16,
+        28
+      ],
+      "pngSha256": "0e899eaf506af748084cc7e84cf3fd50b43033a7539a6d1849434a055c383654"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-7287468485423603876.png",
+      "spriteObject": "7287468485423603876",
+      "spriteName": "deco_floattriangle",
+      "cab": "CAB-6ba14d7f0aba95e6732e38180918aa7f",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/5eb89e734709ecba0be6e212.ab",
+          "bundleSha256": "bae272da7c4d79dc264846c25593dfae76185205aa68768c39926cbc3abdbe76",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/charinfo/level/deco_floattriangle.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 168.0,
+        "height": 146.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 168.0,
+        "height": 146.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -7228034166086491996
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        168,
+        146
+      ],
+      "pngSha256": "a15b30fc496a57846a446507732ecd1e214aa8ddb7072c9caee322b225797428"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-3684142045676563168.png",
+      "spriteObject": "3684142045676563168",
+      "spriteName": "bg_roundbtnlv3",
+      "cab": "CAB-cb38a6531d4a4aad4715065fe644e4ea",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/4dc917fa4c32c2ba6d4cc6c1.ab",
+          "bundleSha256": "5ad1d774ed79c33641bf0c417646e497441031f133b89af15a30f9b113824c44",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/button/bg_roundbtnlv3.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 68.0,
+        "height": 68.0
+      },
+      "border": {
+        "x": 34.0,
+        "y": 0.0,
+        "z": 34.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 66.97325134277344,
+        "height": 66.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -614874030490588448
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        68,
+        68
+      ],
+      "pngSha256": "0879177503708ac81065f9416a168403d501e855891298a1420e33d94b4b0681"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-7648812396021225786.png",
+      "spriteObject": "7648812396021225786",
+      "spriteName": "icon_playstation_leftstickbtn",
+      "cab": "CAB-805bcc1db97374176b94c7153b6fd1f8",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/582e1ead9a2ca2e715129c40.ab",
+          "bundleSha256": "0e100e1792f981ffca9966c4c3fabfc15cf31cdd785aa6d13a2e5fd800eeadf5",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_leftstickbtn.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0761204957962036,
+        "y": 1.0761204957962036,
+        "width": 71.84776306152344,
+        "height": 71.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 0.07612049579620361,
+        "y": 0.07612049579620361
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -2026148939943241414
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "4155bb794cfa9d8d5fc91854e1dd82bb2cbbfedeede7c6e6d0c455148f2b6d98"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-6347264010952988147.png",
+      "spriteObject": "6347264010952988147",
+      "spriteName": "icon_common_move_to_dept",
+      "cab": "CAB-f499369f4e9ea550fa0bd2cd7fcb5f78",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/785610a93d492e259d5652ff.ab",
+          "bundleSha256": "44c6f067d4860244d13a02417faa1fa7b479a8ea97fb13db51eee9a0b89aa105",
+          "assetPaths": [
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/count_icon_01.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/count_icon_02.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/count_icon_03.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/count_icon_04.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_friend_add_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_friend_add_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_friend_list_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_friend_list_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_personal_info_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/friend_tab_personal_info_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_activity_contract_shop_0.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_affix.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_common_move_all.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_common_move_half.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_common_move_to_bag.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_common_move_to_dept.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_common_move_to_machine.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_domain_1.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_domain_2.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_equip.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_exp.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_factory.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_inventory_bag.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_inventory_depot.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_adventure.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_all.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_battle.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_card_exp.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_doodad.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_affix_body.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_affix_head.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_affix_ring.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_body.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_head.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_equip_ring.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_factory.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_industrial_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_nurturance.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_nurturance_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_ore.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_ore_and_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_parts.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_plant.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_plant_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_portable_device.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_suit.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_sundries.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_tools_building.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_tools_building_func.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_usable.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_usable_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_usable_product_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_useful_items.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_valuable_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/icon_item_type_world_product.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/shop_activity_cardgame_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/shop_activity_limited_formula_1_1_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/shop_activity_limited_formula_1_2_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_commercial_item_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_commercial_item_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_drug_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_equip_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_equip_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_exp_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_exp_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_gem_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_gem_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_inn_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_innmaterial_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_plant_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_quest_item_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_quest_item_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_sundries_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_weapon_icon.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_weapon_icon_shadow.png",
+            "assets/beyond/dynamicassets/gameplay/ui/sprites/inventory/valuable_depot_wuling_icon.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 60.0,
+        "height": 60.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 5.076120376586914,
+        "y": 9.076120376586914,
+        "width": 55.92388153076172,
+        "height": 47.77452850341797
+      },
+      "textureRectOffset": {
+        "x": 4.076120376586914,
+        "y": 8.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 491213438365750771
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        60,
+        60
+      ],
+      "pngSha256": "e79054a11c70ca02975e857806a18cc59521ca52fb36cb687b8df70b7a9b3003"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-6015772124187149240.png",
+      "spriteObject": "6015772124187149240",
+      "spriteName": "bg_common_shadow_r27_p2",
+      "cab": "CAB-f010213a1de7640d85ae26eafd2a8a8b",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/e0a24e6a21b696cfb1845f7c.ab",
+          "bundleSha256": "fdeee1b37df4ccf290b8a8a47209f86739ed9dd64b72220882ee0ea85ab579a8",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r27_p2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 124.0,
+        "height": 102.0
+      },
+      "border": {
+        "x": 52.0,
+        "y": 0.0,
+        "z": 52.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 122.92388153076172,
+        "height": 101.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 6955944495124595640
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        124,
+        102
+      ],
+      "pngSha256": "f9b2e9e510d6a657d91fbe866575330e7b38afcb86340208fd790760c31a24ed"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n6302774157804668827.png",
+      "spriteObject": "-6302774157804668827",
+      "spriteName": "line_common_circle_r27_s2_p2",
+      "cab": "CAB-76a992627bd36bfa531cf1034dad1aa2",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/5d50fbd776c80c330d5b525d.ab",
+          "bundleSha256": "27f46a0ca91e6f00f682d6341e54566ef8356095846814d5649ad636bb68b560",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/circle/line_common_circle_r27_s2_p2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 60.0,
+        "height": 56.0
+      },
+      "border": {
+        "x": 28.0,
+        "y": 0.0,
+        "z": 30.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 58.92387771606445,
+        "height": 55.92387771606445
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 6231996803251533925
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        60,
+        56
+      ],
+      "pngSha256": "1a0c13b2c41be57c3a5dfd09ac6f510fde6ba8aedfc1902a75c7a031b2d45ea8"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-2820302372979584873.png",
+      "spriteObject": "2820302372979584873",
+      "spriteName": "icon_valuable_depot_make_big",
+      "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+          "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+          "assetPaths": [
+            "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 166.0,
+        "height": 166.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 166.0,
+        "height": 166.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 7924072211394637673
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        166,
+        166
+      ],
+      "pngSha256": "640e7404e2939fc3236da92cc62f6e5fdb2ad0b834275988d7ca59f12eb3e520"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4954849926759956206.png",
+      "spriteObject": "4954849926759956206",
+      "spriteName": "bg_btn_valuable_depot_equip",
+      "cab": "CAB-8436c93cc564a73c84dd9eb5e57d6886",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/972fe5aa9e567044dca20b58.ab",
+          "bundleSha256": "245249fd1cb8e27178d8d77b7b84259dc4fee0bb68c58499ac3ae321eebd04c0",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/valuabledepot/bg_btn_valuable_depot_equip.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 320.0,
+        "height": 54.0
+      },
+      "border": {
+        "x": 122.0,
+        "y": 0.0,
+        "z": 82.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 320.0,
+        "height": 54.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 1583169736470937326
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        320,
+        54
+      ],
+      "pngSha256": "a177cdbc6fafb629b28e5a974e56c9cefa480f6d30c0dac254cb7ebed1fd1860"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5015179184543199856.png",
+      "spriteObject": "5015179184543199856",
+      "spriteName": "btn_006_3_3",
+      "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+          "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+          "assetPaths": [
+            "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 106.0,
+        "height": 106.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 2.076120376586914,
+        "width": 104.92388153076172,
+        "height": 104.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 1.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8462323889313975696
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        106,
+        106
+      ],
+      "pngSha256": "6d842a7791ad905578835273d52f18726bcf5bba571f685a6de759fd72581349"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n6068332178533166944.png",
+      "spriteObject": "-6068332178533166944",
+      "spriteName": "deco_frame_arrow01",
+      "cab": "CAB-b4cee88704a1959d2643a0e9969e4ead",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/6eff59b3da05858555443e87.ab",
+          "bundleSha256": "6ee76ae624b40a4bc9f9ea00c2dc5b44b156b346198f82464da76dbd17c53569",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/deco_frame_arrow01.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 51.0,
+        "height": 101.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 51.0,
+        "height": 101.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -7133151025491455840
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        51,
+        101
+      ],
+      "pngSha256": "e87ba0133ece79e61e2ad0467b4d9718d33c50e99870b9eea2ec1a01ad9f0ce2"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-2570614410527511574.png",
+      "spriteObject": "2570614410527511574",
+      "spriteName": "deco_num03",
+      "cab": "CAB-822df67814798fe1c709761c984f8885",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/b2fa5891d374bfd3a8a71714.ab",
+          "bundleSha256": "a050773c3ed2ce10f50a1ca5839efd784f8d439b203c35557c173325d18b6590",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/charinfo/mainnew/deco_num03.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 46.0,
+        "height": 7.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 46.0,
+        "height": 7.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 8460218221211161622
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        46,
+        7
+      ],
+      "pngSha256": "4b02e9f87aba00800cf4c5d5e909989399aefc7898a12a1d7ed0f4f6f10f4e16"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-2231299054180456960.png",
+      "spriteObject": "2231299054180456960",
+      "spriteName": "bg_common_shadow_r23_p2",
+      "cab": "CAB-cc488eb371618b05513ad0826a8a6443",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/0b83e9c0415039ad8140e008.ab",
+          "bundleSha256": "3cd084956f534116f56ffe4041a062b7e75bfcaf5cd5289daace0d883e7824a2",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r23_p2.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 72.0,
+        "height": 66.0
+      },
+      "border": {
+        "x": 32.0,
+        "y": 0.0,
+        "z": 36.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 71.97325134277344,
+        "height": 65.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -5904613581830989312
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        72,
+        66
+      ],
+      "pngSha256": "19863b2e683d79ca4611c66047b8dbd2c82d0918afbae68e96ba0b36165757b5"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-4706006448579385071.png",
+      "spriteObject": "4706006448579385071",
+      "spriteName": "icon_common_switch",
+      "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+          "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+          "assetPaths": [
+            "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 42.0,
+        "height": 42.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 4.076120376586914,
+        "width": 40.92387771606445,
+        "height": 34.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 3.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -3056738823153674513
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        42,
+        42
+      ],
+      "pngSha256": "ea35db167f5229adeef4155e74e7f2eb9c3ec72a938df10dd14680b9250f96f6"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n1790662370954739026.png",
+      "spriteObject": "-1790662370954739026",
+      "spriteName": "bg_common_r23",
+      "cab": "CAB-e06e44b38f3c9ba7c7e7302e0b5e942c",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/c6dbc5d4f12b28d00244997f.ab",
+          "bundleSha256": "51661c742855316f67e17c3b002ed7048436b4561151f7ef4772c7e61f14534e",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/common/square/bg_common_r23.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 56.0,
+        "height": 46.0
+      },
+      "border": {
+        "x": 26.0,
+        "y": 0.0,
+        "z": 28.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 55.97324752807617,
+        "height": 46.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -1021631372344589650
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        56,
+        46
+      ],
+      "pngSha256": "3866ae458a74e7925e44d761c94f31cea870d78d43b42beb1f8358999b963af0"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-5490231293834126369.png",
+      "spriteObject": "5490231293834126369",
+      "spriteName": "icon_depotbtn",
+      "cab": "CAB-7fe8ef5a5477b40bfb95fc2d2c8511f9",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/main/4b73686f470d4b4982f3eb85.ab",
+          "bundleSha256": "8ec595b4b0e05cfc320554d25dec299c4a844bc13cae646db5acef0914c16680",
+          "assetPaths": [
+            "assets/beyond/arts/ui/sprites/inventory/icon_depotbtn.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 30.0,
+        "height": 30.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -8608600991383526367
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        30,
+        30
+      ],
+      "pngSha256": "03a06d60809f8eb2ca0715f4fee0ae897e8f600802c192da63bd5de34d5ca221"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n3839859723207150813.png",
+      "spriteObject": "-3839859723207150813",
+      "spriteName": "icon_playstation_rightmenubtn",
+      "cab": "CAB-df6cd0439821322580382da2dc43080c",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/d2abee008590071215f80c28.ab",
+          "bundleSha256": "614872e98fe48bd6631dc82c3c48df16b28344ad21bb10a8538a650d11009f34",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightmenubtn.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 74.0,
+        "height": 74.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 13.076120376586914,
+        "y": 2.076120376586914,
+        "width": 47.847755432128906,
+        "height": 69.84776306152344
+      },
+      "textureRectOffset": {
+        "x": 12.076120376586914,
+        "y": 1.076120376586914
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -5315870206644489437
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        74,
+        74
+      ],
+      "pngSha256": "defca61833f19d09031b9d57bb7089a9e8cbb20e14075ed1e9002819199dcf17"
+    },
+    {
+      "file": "precision-navigation-assets/sprite-n3066171273416700241.png",
+      "spriteObject": "-3066171273416700241",
+      "spriteName": "icon_playstation_rightmenubtn_press",
+      "cab": "CAB-79c34564c0fda224751d5547aad26eea",
+      "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+      "sources": [
+        {
+          "virtualBundle": "Data/Bundles/Windows/initial/b4347b50b106c9311e53bed7.ab",
+          "bundleSha256": "dce159ae65d53232b8d88e50eea74d88d5b3ea1183d53e12c03e0899231d1769",
+          "assetPaths": [
+            "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightmenubtn_press.png"
+          ]
+        }
+      ],
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 44.0,
+        "height": 66.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pixelsPerUnit": 100.0,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 44.0,
+        "height": 66.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": -5522085405978685777
+      },
+      "settingsRaw": 64,
+      "imageDimensions": [
+        44,
+        66
+      ],
+      "pngSha256": "76156fabce5f8058d3699c1b78d8ff70b65988fc023bd73670ccdb23285c6293"
+    }
+  ],
+  "errors": []
+}

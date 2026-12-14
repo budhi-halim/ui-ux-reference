@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/485d2104_4212368807644743354.png",
+  "spriteObject": 4212368807644743354,
+  "spriteName": "mission_incomplete_icon",
+  "cab": "CAB-485d21043989500d43af2b6e2ebd80f8",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c5f1cf71f9da4be4874c1a21.ab",
+      "bundleSha256": "1a4cc71b9adbbd99a321faa1bb613da5d2dd6273514fd60cb7c755226d25b788",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/common/mission_incomplete_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 51.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 22.0,
+    "y": 23.0,
+    "z": 25.0,
+    "w": 22.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 15.076120376586914,
+    "y": 15.076120376586914,
+    "width": 20.84775733947754,
+    "height": 20.84775733947754
+  },
+  "textureRectOffset": {
+    "x": 14.076120376586914,
+    "y": 14.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5976360792904907078
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    51,
+    50
+  ],
+  "pngSha256": "c6212d0964a24a3cad466c36ba52b63db9e260caa5bbc2d67263efdc40b77434"
+}

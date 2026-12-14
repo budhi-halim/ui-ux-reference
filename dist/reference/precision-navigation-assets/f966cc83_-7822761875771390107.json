@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f966cc83_-7822761875771390107.png",
+  "spriteObject": -7822761875771390107,
+  "spriteName": "btn_rightdrop_bg01",
+  "cab": "CAB-f966cc83ce7d46d5862cdc0cb2dde1c7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ca6d073edf7138b45524c0bf.ab",
+      "bundleSha256": "9889d2e30dee31c15fcd680cadde37f80ad334d5e8c8d22184511d0457d7527c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/btn_rightdrop_bg01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 28.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 54.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2188223137360676709
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    54
+  ],
+  "pngSha256": "a531cdd95a55418c2e81f71a95864c17edf91c827bf7165d7e909db841c189c3"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/d616a83c_-9034737422613901978.png",
+  "spriteObject": -9034737422613901978,
+  "spriteName": "deco_dungeon_survival_triangle2",
+  "cab": "CAB-d616a83c599b1c88a0ff450139904d9b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3a25965b8ee64e01267659a0.ab",
+      "bundleSha256": "449c714683e929033896ca5dd024a7eba933ecc729ca2a43ab01171927c2d2aa",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonsurvival/deco_dungeon_survival_triangle2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8639156768613495450
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    20
+  ],
+  "pngSha256": "5a491bd7bf4d39fedb40e569b04ff5edd064ca29413ab1bed55075344b7f8111"
+}

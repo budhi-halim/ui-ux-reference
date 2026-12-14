@@ -1,0 +1,28 @@
+{
+  "status": "Video-derived browser stroke estimate; not serialized TMP shader radius",
+  "sourceFrame": "equip-produce.png",
+  "videoTime": 724.2,
+  "nativeFontSize": 48,
+  "captureScale": 0.96,
+  "font": "actual embedded HarmonyOS Sans SC Medium",
+  "region": [
+    2015,
+    1194,
+    2073,
+    1254
+  ],
+  "fit": {
+    "xTranslation": -4.604740210566219,
+    "yTranslation": 2.59439004064266,
+    "outwardDilationVideoPixels": 0.8735750683324621,
+    "cssTextStrokeWidthNative": 1.819948059025963,
+    "gammaNuisance": 1.4446129962080652,
+    "RMSE": 0.04731836091849027,
+    "unexpandedRMSE": 0.099038838464698
+  },
+  "limitations": [
+    "Single numeral1 on recorded compressed video",
+    "Gamma, filtering and subpixel offset are nuisance variables",
+    "CSS stroke is an approximation of TMP SDF dilation, not an invented font-weight change"
+  ]
+}

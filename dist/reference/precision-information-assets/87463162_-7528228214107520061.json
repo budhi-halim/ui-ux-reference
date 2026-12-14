@@ -1,0 +1,103 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/87463162_-7528228214107520061.png",
+  "spriteObject": -7528228214107520061,
+  "spriteName": "icon_farm_machine",
+  "cab": "CAB-87463162aa9f4f44e90decc8a3caab4f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/43b18224effa74d0a4c15477.ab",
+      "bundleSha256": "dfcf37cdd93e6d43781ba7b777a897c3493d549ae9e638bbf52e55ab2dd900a8",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_airship_mineral.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_airship_plant.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_assemble_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_assemble_machine_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_assemble_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_assemble_new_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_assemble_new_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_basic_new_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_basic_new_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_battle_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_battle_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_custom.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_custom_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_electric_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_electric_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_cuirass.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_cuirass_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_experience.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_experience_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_fungus.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_head.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_head_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_ring.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_ring_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_equipment_slc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_factory_nml.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_factory_slc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_farm_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_farm_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_function_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_function_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_logistic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_logistic_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_rankup_material.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_rankup_material_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_soil.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_source_new_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_source_new_machine_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_storage.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_storage_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_all.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_all_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_all_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_equip.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_equipment.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_exp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_gem.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_gemrect.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_machine.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_reagent.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/workshopcrafttypeicon/icon_type_weapon_exp.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 19.05131721496582,
+    "y": 9.076120376586914,
+    "width": 61.94868469238281,
+    "height": 71.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 18.05131721496582,
+    "y": 8.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7380209534666687427
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    80
+  ],
+  "pngSha256": "918b4aedc8cb29dba509706a2a56cc4795970f7d00ebc5582f16c23584fababa"
+}

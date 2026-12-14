@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n3589518547445832599.png",
+  "spriteObject": -3589518547445832599,
+  "spriteName": "deco_commonbg_txt",
+  "cab": "CAB-302ee83f6d31815d4a86f576e9ec22f4",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b464f54daabb5dc9b983af3c.ab",
+      "bundleSha256": "3e2bfe53d90736091f6de14eb985d32074183444603a832cc094cc9acaaf1e45",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/deco_commonbg_txt.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 387.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 387.0,
+    "height": 74.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6693817533175604329
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    387,
+    74
+  ],
+  "pngSha256": "23094a6c2d942e4932d5146329c85ff530fddb06ddfe6122bd84a15693958a91"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/e41a26a7_8472057655085816619.png",
+  "spriteObject": 8472057655085816619,
+  "spriteName": "btn_destroy",
+  "cab": "CAB-e41a26a77a195350c8c0aaba38208a2e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e5bcc03d78810274041142bb.ab",
+      "bundleSha256": "e7fea1b9d5a4d4d8bf712a63bf5184298c03dabdfba3f7ece19cb0888d8d11d8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/btn_destroy.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 59.0,
+    "height": 65.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 59.0,
+    "height": 65.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4923064920133589803
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    59,
+    65
+  ],
+  "pngSha256": "6690d31b6043783bbefc95fb5b487c890d1b7b0655bb5a55fae789c4b20c84d9"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/0d4249a5_8324944793443166876.png",
+  "spriteObject": 8324944793443166876,
+  "spriteName": "deco_item_dot",
+  "cab": "CAB-0d4249a5cdd3090cde19b282b39d95d6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9543ad6d0e49ecab4031976d.ab",
+      "bundleSha256": "5e0e36cc6b59d67844dfd3c9ca2be0d91dd4f225616fba4c0e3c0e698b80535a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_item_dot.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.0,
+    "height": 4.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 34.0,
+    "height": 4.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1707045272479012196
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    34,
+    4
+  ],
+  "pngSha256": "15bd1366fd3672e289994c9a0e3b13d6e29a1840bc637c08e5f237899672e40b"
+}

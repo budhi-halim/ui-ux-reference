@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/64d4292e_472550468329630012.png",
+  "spriteObject": 472550468329630012,
+  "spriteName": "deco_dungeon_boss_arrow",
+  "cab": "CAB-64d4292edb2807744391c962493b1f63",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ab8c3e43b37e7ef144e8bdbd.ab",
+      "bundleSha256": "e2ca43628422f1f985afef80fd8bc37d97e19a1e4ced4a7771310b4acaf95ac5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/dungeon/dungeonbossentrypanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0267510414123535,
+    "width": 39.92387771606445,
+    "height": 46.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -9104213689675650756
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    48
+  ],
+  "pngSha256": "5677555efe9ad2e8eef7dade523bc406290682caed21bd4a929b4b07654b6988"
+}

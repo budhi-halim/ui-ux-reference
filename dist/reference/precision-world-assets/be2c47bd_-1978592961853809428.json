@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/be2c47bd_-1978592961853809428.png",
+  "spriteObject": -1978592961853809428,
+  "spriteName": "icon_quickmenu_arrow",
+  "cab": "CAB-be2c47bd1605fc9e538fed4ca9891454",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d669a08a0411b362e5fb0c74.ab",
+      "bundleSha256": "9148460843163bf87ae7c8b7260e1e5e67e68383c3861327b77a84f17fdb577e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/level/quickmenu/icon_quickmenu_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1877868987921505516
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    24
+  ],
+  "pngSha256": "d6a4114ac59532831d222d254569e31da99522ff65ed04886ae51d50a08463af"
+}

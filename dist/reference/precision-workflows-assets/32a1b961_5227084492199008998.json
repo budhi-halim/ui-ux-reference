@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/32a1b961_5227084492199008998.png",
+  "spriteObject": 5227084492199008998,
+  "spriteName": "cover_quality_frame01",
+  "cab": "CAB-32a1b961fa2c5b6868dff0633d465e33",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4762c5736a5c8900c74f13de.ab",
+      "bundleSha256": "d341cd4fe2a86c6a17ea5075c734c4aa034a5b24249381e4a90fbfe291796ec4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/cover_quality_frame01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 28.0,
+    "y": 28.0,
+    "z": 28.0,
+    "w": 28.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5295695633067894042
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "24a31d37b00649f611306fb2620213f1982c5fafe8e29c1b50097476bcb140fd"
+}

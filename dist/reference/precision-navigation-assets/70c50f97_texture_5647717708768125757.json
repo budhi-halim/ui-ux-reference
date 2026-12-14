@@ -1,0 +1,11 @@
+{
+  "cab": "CAB-70c50f97fd8008ff13699b41fb621a20",
+  "textureObject": "5647717708768125757",
+  "textureName": "deco_common1_mask",
+  "dimensions": [
+    24,
+    320
+  ],
+  "bundle": "Data/Bundles/Windows/main/a952d074ac42a9d5f951e7cd.ab",
+  "bundleSHA256": "6cc5351665cf8b2b008135118a3b8934b518b1bea131600ca9b3d34f0985f7f1"
+}

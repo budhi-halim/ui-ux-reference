@@ -1,0 +1,15 @@
+/* Inspector scaling is external. Every component node retains source units. */
+.pt-viewport{width:100%;min-width:0}.pt-scene{position:relative;width:2400px;height:1500px;overflow:hidden;isolation:isolate;font-family:var(--ef-font-body);font-weight:400;font-variant-numeric:normal;--ef-unit:1px;--native-unit:1px;background:#121212;color:#eee}
+.pt-tools{margin-top:16px}.pt-native-action{position:absolute;left:0;top:0;max-width:none!important;pointer-events:auto}.pt-recorded-art{position:absolute;display:block;max-width:none;object-fit:fill;pointer-events:none}.pt-overlay{position:absolute;inset:0;width:100%;height:100%;z-index:10;pointer-events:auto}
+.pt-source-node>.pc-quantity{pointer-events:auto}
+.pt-source-node:has(>.pc-quantity){pointer-events:auto}
+.pt-cell-host{position:absolute;--native-unit:1px;--ef-unit:1px}
+.pt-cell-host .nn-native-item{position:absolute;inset:0}
+.pt-choice [data-source-path$="/MultipleISelectBg"]>.pt-recorded-mask{mask-size:100% 100%}
+.pt-exchange{background-image:url('./precision-transfer-assets/menu-context.webp');background-size:100% 100%}
+.pt-overlay.pt-scene{background:transparent}
+.pt-recorded-mask{mask-size:contain;mask-position:center;mask-repeat:no-repeat}
+.pt-recovery [data-source-path*='ItemCellForSelect']{touch-action:pan-x}
+.pt-recovery [data-source-path$='/SelectNode/BtnMinus']{touch-action:none}
+
+.pt-wallet-host{position:absolute;inset:0;pointer-events:none}.pt-recorded-icon{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.pt-inline-copy{display:block;white-space:pre-wrap}.pt-inline-sanity{display:inline-block;width:40.625px;height:35.41666666666667px;vertical-align:-6.25px;background:currentColor;mask:url(precision-transfer-assets/sanity-video-mask.png) center/100% 100% no-repeat}

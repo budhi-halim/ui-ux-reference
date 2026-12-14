@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/96ee93b8_5399275448589642079.png",
+  "spriteObject": 5399275448589642079,
+  "spriteName": "bg_map_btn_bg",
+  "cab": "CAB-96ee93b85eb65f37d31a0f3100f84e7a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ec98a5c3cd2f31deddc6af02.ab",
+      "bundleSha256": "99fc930c00057ec4ded85ed3d21dd0e83d938e2e11fc4673b46685ac78cc78e9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/bg_map_btn_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 7.0,
+    "y": 15.0,
+    "z": 8.0,
+    "w": 7.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3186658046463797599
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    68
+  ],
+  "pngSha256": "80a938d982767241212c34bc08a22290661eda80f4e5e36dce24ad910ceef2af"
+}

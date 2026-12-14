@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/9a27a6e5_-297402959210926323.png",
+  "spriteObject": -297402959210926323,
+  "spriteName": "bg_common_circle_disable",
+  "cab": "CAB-9a27a6e5d6f559279de388a2712209d4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/36dfce025670c9a440eba99f.ab",
+      "bundleSha256": "80737b3432653616a2717960d6f78a87de04fe79f301fe3f36e82c7706b7fb68",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_circle_disable.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 121.0,
+    "height": 121.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 121.0,
+    "height": 121.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6493232316180147981
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    121,
+    121
+  ],
+  "pngSha256": "e3de3797c2a0acfa0815e7b6e0e3b9aa3b244a9a326e9bdfb35afa2f6ff0ffa4"
+}

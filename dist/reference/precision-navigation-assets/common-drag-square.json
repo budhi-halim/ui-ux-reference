@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/common-drag-square.png",
+  "spriteObject": -701166496455015661,
+  "spriteName": "bg_slotitemsquare_light",
+  "cab": "CAB-dea84f2ee9bf9fb40965b7bc9677229a",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4cb5be0d69213713f31bf465.ab",
+      "bundleSha256": "71687cba971e3537ab161f984e1e8e2a2e9929e7fbb89487ac4e804e1ab275e8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_slotitemsquare_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 158.0,
+    "height": 158.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 158.0,
+    "height": 158.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6773567806126605075
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    158,
+    158
+  ],
+  "pngSha256": "408df127dc3e8031163e952f64897eb89754748320115cbf77249ac1067e02ce"
+}

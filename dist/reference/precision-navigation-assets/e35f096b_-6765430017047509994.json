@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e35f096b_-6765430017047509994.png",
+  "spriteObject": -6765430017047509994,
+  "spriteName": "deco_dungeon_label",
+  "cab": "CAB-e35f096bbfc191e44e475065fda2e43c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dfe8f2304f04d20647de056d.ab",
+      "bundleSha256": "f7c9e8f9d90fe9ca793b091e4afa6771b5265e95dbf06067896a63b14ccc0f9e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonentry/deco_dungeon_label.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7943754366911757290
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    28
+  ],
+  "pngSha256": "b150ef4f10872f251a9820c69c9a7384df5a13f06d6877632bd575f389ca4685"
+}

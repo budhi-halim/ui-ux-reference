@@ -1,0 +1,110 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/icon_attribute_big_wisd.png",
+  "spriteObject": 1361338132096151905,
+  "spriteName": "icon_attribute_big_wisd",
+  "cab": "CAB-9b9e01cfde0176ff5ecc5565f5f802eb",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e437c15a44f98bc709e961f6.ab",
+      "bundleSha256": "5d12ac2db34392063cbf48ab4a4930e117ea282bd2c24892e2a24c655377d395",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attr_damage_to_broken_unit_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_agi.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_atk.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_agi.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_str.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_wisd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_cd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_cooldownreduction.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticaldamage_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticaldamageincrease.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticalrate.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_crystdamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_def.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_firedamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_maxhp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_natural_damage_taken_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_pen.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_phy.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_physicaldamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_pulsedamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_skillcooldownscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_str.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_weight.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_wisd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_wisd_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_atk_up.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_cryst_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_fire_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_natural_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_phy_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_pulse_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_combo_skill_cooldown.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_combo_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_comboskill_cooldown_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ether_damage_taken_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_heal_output_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_heal_taken_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_normal_atk_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_normal_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_originium_arts.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_physical_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_poise_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ultimate_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ultimate_sp_gain_scalar.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 180.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 10.076120376586914,
+    "width": 180.0,
+    "height": 170.9238739013672
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 9.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7424788364228824735
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    180,
+    180
+  ],
+  "pngSha256": "d853e50c7c8d4d05c4131a0095ef8c70ec826e4081681bdce5d791c1cd617321"
+}

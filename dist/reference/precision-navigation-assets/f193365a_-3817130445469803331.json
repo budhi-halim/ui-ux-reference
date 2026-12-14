@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/f193365a_-3817130445469803331.png",
+  "spriteObject": -3817130445469803331,
+  "spriteName": "btn_common_hover_bg_short",
+  "cab": "CAB-f193365a37c2497837879299a2f3028c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0fec553351f71bbf36bebaa8.ab",
+      "bundleSha256": "c4235bb05c57a65ef58bb5fb1877a9a2b0ead5dc0ca0d9b620ac0f73b5d95223",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_hover_bg_short.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 33.0,
+    "y": 0.0,
+    "z": 33.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 66.97325134277344,
+    "height": 54.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4561603982484398915
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    56
+  ],
+  "pngSha256": "02fccb857fb575008bbede02703b79ee70616a133990f5ca503f50e08b067770"
+}

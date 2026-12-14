@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/workspace/sites/sweet-times-endfield-erp/dist/assets/fonts/endfield/EndfieldSans-Medium.woff2",
+    "virtualBundle": "Data/Bundles/Windows/initial/46b00c8bfeb17a7843f0d002.ab",
+    "bundleSha256": "008619b2fa597987cf78c856c3ed7adfe9a5631a151f2c6cc77e0dc74c0a8cd6",
+    "fontObject": 4999512757453621462,
+    "fontName": "DefaultFont_CN",
+    "fontSha256": "5013e56bb922bec0cabc9eae31a6e80cd3bd1cc6e0ac1c8ac7458aba91b9c5e0",
+    "fontBytes": 8303204,
+    "webfontSha256": "060d6b1e3c76a2298fc856cc2f2e8c455f7b7967e1ac6db3ecc1b4114e52ec25",
+    "webfontBytes": 4351096,
+    "unitsPerEm": 1000,
+    "weightClass": 500,
+    "glyphCount": 29343,
+    "cmapAndAdvancesVerified": true
+  },
+  {
+    "path": "/workspace/sites/sweet-times-endfield-erp/dist/assets/fonts/endfield/EndfieldBender-Bold.woff2",
+    "virtualBundle": "Data/Bundles/Windows/initial/1b3e74ff60197d40059180d4.ab",
+    "bundleSha256": "e11e22deaaae58d47684d40e0d66b7ae62122298a66de99d3b08fe852cad78bd",
+    "fontObject": 27104295370092529,
+    "fontName": "JovannyLemonad_Bender_Bold",
+    "fontSha256": "36de62cf8b651e3a05d2e93352992fcb684b02ee72109fd7e2a3c134d57af4f2",
+    "fontBytes": 52988,
+    "webfontSha256": "ba6ee0e48b4e68bbd0391e0fd04f5a650aa55f786513db7efd4195aafd520f39",
+    "webfontBytes": 23076,
+    "unitsPerEm": 1000,
+    "weightClass": 700,
+    "glyphCount": 371,
+    "cmapAndAdvancesVerified": true
+  },
+  {
+    "path": "/workspace/sites/sweet-times-endfield-erp/dist/assets/fonts/endfield/EndfieldNovecento-Bold.woff2",
+    "virtualBundle": "Data/Bundles/Windows/initial/c5a3809ad992969b9e95ed9c.ab",
+    "bundleSha256": "dd0eff866010bb9d3037025da60903cbad1887396b531f5b0feb7629bbd1075c",
+    "fontObject": 2548890950450465456,
+    "fontName": "NovecentoWideBold",
+    "fontSha256": "2ce34a99841a653f6a830a33a50df0b156795b9cc1e4f413156477b28a9a9ffa",
+    "fontBytes": 45684,
+    "webfontSha256": "045a38eb1d0d57ce5762debade993d339cc59cdfffb2102d5dec9c0db6c83821",
+    "webfontBytes": 22332,
+    "unitsPerEm": 1000,
+    "weightClass": 700,
+    "glyphCount": 471,
+    "cmapAndAdvancesVerified": true
+  }
+]

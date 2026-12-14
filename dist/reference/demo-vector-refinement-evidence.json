@@ -1,0 +1,395 @@
+{
+  "scope": "Only primitives currently used in demonstration controls or explicitly shown by the user. Remaining catalog held.",
+  "method": "Constrained analytic circles, arcs and straight-edge primitives fitted to original alpha. Anti-alias pixel steps are never input vertices.",
+  "caveat": "Measured reconstructions, not original authoring vectors. Raster fit is a shape metric, not a browser screenshot match.",
+  "records": [
+    {
+      "id": "96aed6eb63393dad9af4",
+      "original": {
+        "file": "precision-sort-assets/icon_common_select_03.png",
+        "format": "png",
+        "sha256": "9811db7c3ea5b637fda860864504242160a5cfffa7619e4879052e6ff98f1512",
+        "pngSha256": "9811db7c3ea5b637fda860864504242160a5cfffa7619e4879052e6ff98f1512",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-selection-check.svg",
+        "sha256": "256abb9615adb165e328dba26647ec63fcf1680114af30ade4960b4fc53ce8ee",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.015986,
+          "alphaRmse": 0.015986,
+          "silhouetteIoU": 1.0,
+          "maxAbsoluteError": 0.301961,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        16.948566316708785,
+        26.046307037435984,
+        9.994919288584775,
+        15.043037783062886,
+        5.0221261284802186
+      ]
+    },
+    {
+      "id": "dec9cfd06dd67c8fa208",
+      "original": {
+        "file": "vector-assets/originals/700e62f2ac31a15bbffa.webp",
+        "format": "webp",
+        "sha256": "171051e978d86198fd232255263ca8c0280fa1c206f6aefb77bc979298f52d8b",
+        "pngSha256": "700e62f2ac31a15bbffa44a9e672af47d0740d96d48a9c35174fe22a1042de86",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-status-correct.svg",
+        "sha256": "79a6954d65254d12e41bcdccc8907ccbaebcee82630072c941efd887bbd32a39",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.091446,
+          "alphaRmse": 0.135146,
+          "silhouetteIoU": 0.946136,
+          "maxAbsoluteError": 0.713433,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        20.095645690258994,
+        20.071651592136664,
+        14.465367056670326,
+        3.753670446581642,
+        -10.380880885553417,
+        309.95311718537823,
+        18.84198243172545,
+        26.208777007891396,
+        7.996902605944617,
+        15.741295704187758,
+        3.7903754372711878
+      ]
+    },
+    {
+      "id": "f5cf32e055b79921b793",
+      "original": {
+        "file": "vector-assets/originals/c1f066f7919de37ccbb6.webp",
+        "format": "webp",
+        "sha256": "2e1a7399d1745b558bb1e3759d3539893d866f86c9e3f324bed4212c0d68e81a",
+        "pngSha256": "c1f066f7919de37ccbb6fd47c5da49d14748e74532023bd3a87c61aa8d42550e",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-search.svg",
+        "sha256": "7c29225b99f33310f791d7b7de7796d7b35187f41f9ca45dc1decbee18c55c2f",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.022885,
+          "alphaRmse": 0.025954,
+          "silhouetteIoU": 0.985975,
+          "maxAbsoluteError": 0.4,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        29.296633831581904,
+        28.7232513999706,
+        14.152999468770314,
+        6.927757923411491,
+        70.77051524917458,
+        401.8921077736943,
+        10.370609266199843,
+        19.837622837981925,
+        8.722121079760834
+      ]
+    },
+    {
+      "id": "4fbd8faee270cbc1ce5f",
+      "original": {
+        "file": "precision-sort-assets/ui_main_menu_arrow.png",
+        "format": "png",
+        "sha256": "25979497d30db43ac33dafee0d544d03d2305619b4c0fa88429b2b307d64051d",
+        "pngSha256": "25979497d30db43ac33dafee0d544d03d2305619b4c0fa88429b2b307d64051d",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-dropdown-arrow.svg",
+        "sha256": "66eb62ce880fb24750e8a46bebd26de6d4c8e8729ff6f240f09843c00155aab9",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.006553,
+          "alphaRmse": 0.006553,
+          "silhouetteIoU": 1.0,
+          "maxAbsoluteError": 0.070588,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        0.08015078269331592,
+        0.39774776463971884,
+        44.23278282663195,
+        22.227532214357364
+      ]
+    },
+    {
+      "id": "d4df452b713604702b97",
+      "original": {
+        "file": "precision-sort-assets/btn_leftdrop_bg.png",
+        "format": "png",
+        "sha256": "3aba2b6aa7c2a1f88fb70fa085fd354af30c495349f722966ddb6c64a92f90a0",
+        "pngSha256": "3aba2b6aa7c2a1f88fb70fa085fd354af30c495349f722966ddb6c64a92f90a0",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-sort-left.svg",
+        "sha256": "cdb8834e1d47062e200a878aa724e37c142a0252fbabd2a560f27309f42eaa24",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.03167,
+          "alphaRmse": 0.026944,
+          "silhouetteIoU": 0.991332,
+          "maxAbsoluteError": 0.407843,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        31.46029858664402,
+        31.945506096812927,
+        26.698834681284122,
+        1.972660684378452,
+        2.2498484594712225,
+        0.6135916851530069
+      ]
+    },
+    {
+      "id": "b2872acf8f240683253a",
+      "original": {
+        "file": "precision-sort-assets/btn_rightdrop_bg.png",
+        "format": "png",
+        "sha256": "6d424ee1cdd5fc2d77b878b9881a2cb3270e78db44b56b9373cb4f02d7e1f666",
+        "pngSha256": "6d424ee1cdd5fc2d77b878b9881a2cb3270e78db44b56b9373cb4f02d7e1f666",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-sort-right.svg",
+        "sha256": "3b6e07c97f0a8e2fe7cd920905459ff1c99d2bcf01cc74970f79f274da7f2e7c",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.030733,
+          "alphaRmse": 0.026007,
+          "silhouetteIoU": 0.990551,
+          "maxAbsoluteError": 0.407843,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        31.46029858664402,
+        31.945506096812927,
+        26.698834681284122,
+        1.972660684378452,
+        2.2498484594712225,
+        0.6135916851530069
+      ]
+    },
+    {
+      "id": "d46c39272ccdc274aa6d",
+      "original": {
+        "file": "precision-information-assets/d42f56a2_-857789033820651021.png",
+        "format": "png",
+        "sha256": "d24f0f19049263fde5c65284437fc63259665c8fe17762e6745b8b7bcc86e8f2",
+        "pngSha256": "d24f0f19049263fde5c65284437fc63259665c8fe17762e6745b8b7bcc86e8f2",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/icon-suffix-confirm-full.svg",
+        "sha256": "32074c93c986a85c873d4dac18c9689f5bd6a8319bb01abeca034e639e43fa15",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.016004,
+          "alphaRmse": 0.016004,
+          "silhouetteIoU": 0.99457,
+          "maxAbsoluteError": 0.345098,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        22.759539808372143,
+        33.219005494129235,
+        8.011818333028542,
+        14.23810761275177,
+        5.0392356973479036
+      ]
+    },
+    {
+      "id": "506e99f232a94e4a0267",
+      "original": {
+        "file": "precision-transfer-assets/8360a319_-4508002104649960582.png",
+        "format": "png",
+        "sha256": "90152c28f4529cd64acd4054b440ec73680260e1f0fc298a8dc42e224b0a2e25",
+        "pngSha256": "90152c28f4529cd64acd4054b440ec73680260e1f0fc298a8dc42e224b0a2e25",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/icon-suffix-cancel-full.svg",
+        "sha256": "64e8613d4605fc9a78e065a14ad1359aca28f22d5a7020f80a5fbab0e3e13e23",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.005898,
+          "alphaRmse": 0.005898,
+          "silhouetteIoU": 0.999063,
+          "maxAbsoluteError": 0.058824,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        25.98834565189575,
+        26.006951311040744,
+        8.005127686242629,
+        4.970583276648874
+      ]
+    },
+    {
+      "id": "acc73107fb1147795391",
+      "original": {
+        "file": "precision-information-assets/cb7a9028_591780921338163219.png",
+        "format": "png",
+        "sha256": "eb60692fed1a5bda9a73a00cd51f7605c8ca111db79f19b19dd78ffae2005751",
+        "pngSha256": "eb60692fed1a5bda9a73a00cd51f7605c8ca111db79f19b19dd78ffae2005751",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/demo-source-chevron.svg",
+        "sha256": "10956c782658d6cb90131bf145a858a843fcc9f23111ddf8cb1e773505948c42",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.056253,
+          "alphaRmse": 0.056253,
+          "silhouetteIoU": 0.952607,
+          "maxAbsoluteError": 0.486275,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        20.491504664244,
+        4.66993481918633,
+        17.1682444314887,
+        15.243189824785068,
+        6.365675734776413
+      ]
+    },
+    {
+      "id": "c946ebe2ecee8c512221",
+      "original": {
+        "file": "precision-filter-assets/icon_suffix_interactive.png",
+        "format": "png",
+        "sha256": "ff70dde34710e2753b8cbcba56730bb3a0538ee396a478af19977908df163bbf",
+        "pngSha256": "ff70dde34710e2753b8cbcba56730bb3a0538ee396a478af19977908df163bbf",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/icon-suffix-interactive-full.svg",
+        "sha256": "3370af3eea30528f7db37daab1ea94743d76c9db5bd165ab75e7902a517edcab",
+        "method": "analytic-circle-and-straight-edge-reconstruction",
+        "quality": {
+          "premultipliedRgbaRmse": 0.024741,
+          "alphaRmse": 0.024741,
+          "silhouetteIoU": 0.99006,
+          "maxAbsoluteError": 0.470588,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Measured source raster dimensions reconstructed as mathematical circles, straight lines and exact angle constraints. No traced raster stair steps. Original source RGBA and bounds retained; not an original authoring SVG."
+      },
+      "parameters": [
+        25.99018190811803,
+        25.98879314854648,
+        10.614945002781784,
+        4.582786489045294,
+        -121.53026942755663,
+        153.01570074614497
+      ]
+    },
+    {
+      "id": "bb7ff22666cb475d0026",
+      "original": {
+        "file": "precision-foundations-assets/btn-common-normal-bg.png",
+        "format": "png",
+        "sha256": "d1e38abbc50e1ab9ae52a14c01b3039051f7c566c6ff0b659c1148bd091836d6",
+        "pngSha256": "d1e38abbc50e1ab9ae52a14c01b3039051f7c566c6ff0b659c1148bd091836d6",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/btn-common-normal-bg.svg",
+        "sha256": "20be3bff6697ec0c819a64d5650a61c70a694423e2faee85c41c60efe4b45dce",
+        "method": "analytic-concentric-capsules",
+        "quality": {
+          "premultipliedRgbaRmse": 0.031004,
+          "alphaRmse": 0.031004,
+          "silhouetteIoU": 0.987744,
+          "maxAbsoluteError": 0.305882,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Source raster bounds/radii reconstructed as concentric semicircles; source node geometry and border-image slices retained."
+      },
+      "parameters": {
+        "leftCenter": 48.185,
+        "rightCenter": 67.826,
+        "centerY": 42.509,
+        "radii": [
+          38.26903886734117,
+          35.275543549720965,
+          33.27886713451464
+        ]
+      }
+    },
+    {
+      "id": "487d5f53cb9da68f8294",
+      "original": {
+        "file": "precision-foundations-assets/line-common-btn-bg-outline.png",
+        "format": "png",
+        "sha256": "850bb1b0883e1df3f15f5cd730e9e28bd96e8ae4d0d06643eb8576b18693055e",
+        "pngSha256": "850bb1b0883e1df3f15f5cd730e9e28bd96e8ae4d0d06643eb8576b18693055e",
+        "verifiedLossless": true
+      },
+      "vector": {
+        "file": "vector-assets/primitives/line-common-btn-bg-outline.svg",
+        "sha256": "1755bc68a3cbc01d0bfd706414455757ad86a2382a006c83806a169ddefba54a",
+        "method": "analytic-concentric-capsules",
+        "quality": {
+          "premultipliedRgbaRmse": 0.056478,
+          "alphaRmse": 0.056478,
+          "silhouetteIoU": 0.941438,
+          "maxAbsoluteError": 0.584314,
+          "comparison": "librsvg rasterization at original sprite dimensions; premultiplied sRGB RGBA; alpha silhouette threshold 0.5"
+        },
+        "runtimeSafe": true,
+        "note": "Source raster bounds/radii reconstructed as concentric semicircles; source node geometry and border-image slices retained."
+      },
+      "parameters": {
+        "leftCenter": 40.399626452657,
+        "rightCenter": 59.6095041274378,
+        "centerY": 39.51008097435269,
+        "radii": [
+          38.39652171166531,
+          33.40989942398835
+        ]
+      }
+    }
+  ]
+}

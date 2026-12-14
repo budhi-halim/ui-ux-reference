@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/af2daca4_-4863730128021688759.png",
+  "spriteObject": -4863730128021688759,
+  "spriteName": "deco_groove01",
+  "cab": "CAB-af2daca4db622e5ed85d2bf3ac517690",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/87157c4b113e829541f71731.ab",
+      "bundleSha256": "5c8324ea11f3d603847e875d526ed31da221b2e39a6bf1d8e8c9ced9c3133b5c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_groove01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 21.0,
+    "height": 21.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 21.0,
+    "height": 21.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4606633208117718601
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    21,
+    21
+  ],
+  "pngSha256": "1340f1986b154cf5a6f6aa7e6cc5838f59f120e6e742e928e18b2f1a2cf92a0c"
+}

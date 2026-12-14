@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-7266210014551200033.png",
+  "spriteObject": 7266210014551200033,
+  "spriteName": "icon_key_leftshift",
+  "cab": "CAB-5513e7f1805a1abb120781b4c18f20a8",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+      "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 108.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 1.0,
+    "width": 101.84776306152344,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4850951739904110303
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    108,
+    48
+  ],
+  "pngSha256": "e10da7c513515c967a4ddf9a256f3132a18d7eff0b2bec5edecb56a8dbbb48aa"
+}

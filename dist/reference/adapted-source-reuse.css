@@ -1,0 +1,51 @@
+@import url('../demo/directional-controls.css');
+/* The approved ERP directional controls retain their 44px circular faces. */
+.adapted-stage .ef-directional-track{--ef-directional-accent:var(--a-accent);--ef-directional-track:color-mix(in srgb,var(--a-ink) 12%,var(--a-panel));--ink:var(--a-ink);--surface:var(--a-panel);--focus-clearance:6px;--focus-separation:12px}
+.adapted-stage .ef-directional-track .ef-directional-button{font:inherit;color:var(--ef-directional-ink);flex-shrink:0;aspect-ratio:1}
+html[data-motion="reduced"] .adapted-stage .ef-directional-button{transition:none}
+/* CommonPopUp artwork keeps the source 2400-unit width fit. Every descendant
+ * offset, size and rendered nine-slice border uses this same art unit. Readable
+ * copy/actions have a separate ERP reading unit, and long copy can grow the
+ * center of the sliced plane. Narrow viewports wrap the two equal-width source
+ * actions instead of distorting their caps. See adapted-source-reuse-guide.md. */
+.a-source-confirmation{--confirmation-art-unit:calc(100vw / 2400);--confirmation-unit:calc(clamp(.45px,.055vw,1px) * var(--adapted-scale,1));--confirmation-action-unit:var(--confirmation-unit);--native-unit:var(--confirmation-action-unit);--native-accent-fill:var(--accent,#fac5ae);--native-accent-hover:oklch(90.61076% .0477694 44.75653);--native-accent-pressed:oklch(64.31049% .0420215 44.75653);color:var(--ink);overflow-x:clip;overflow-y:auto}
+.precision-confirm-overlay.a-source-confirmation[open]{display:block}
+html[data-accent="pink"] .a-source-confirmation{--native-accent-hover:oklch(91% .045 5);--native-accent-pressed:oklch(65% .045 5)}
+.a-source-confirmation .pc-viewport{width:100%;height:auto;min-height:100dvh;overflow:visible}
+.a-source-confirmation .pc-scene{position:relative;display:flex;align-items:center;box-sizing:border-box;width:100%;min-height:100dvh;height:auto;padding-block:calc(120 * var(--confirmation-unit));background:transparent}
+.a-source-confirmation .pc-mask{position:fixed}
+.a-source-confirmation .pc-content{position:relative;left:0;top:auto;translate:none;width:100%;height:auto;min-height:calc(390 * var(--confirmation-unit));color:var(--ink)}
+.a-source-confirmation .pc-background.precision-native-node{left:auto!important;right:calc(-214 * var(--confirmation-art-unit));top:calc(-65.4999923706 * var(--confirmation-art-unit))!important;pointer-events:none}
+.a-source-confirmation .pc-background .precision-accent-deco{background-color:var(--accent)!important;color:var(--accent)!important}
+.a-source-confirmation .pc-copy{height:auto;min-height:calc(390 * var(--confirmation-unit));padding:calc(75 * var(--confirmation-unit)) max(24px,10vw);gap:calc(15 * var(--confirmation-unit))}
+.a-source-confirmation .pc-copy h3{font-size:max(calc(18px * var(--adapted-scale,1)),calc(36 * var(--confirmation-unit)));width:100%;max-width:100%;padding:0;margin:0;overflow-wrap:anywhere;color:var(--ink)}
+.a-source-confirmation .pc-copy p{font-size:max(calc(15px * var(--adapted-scale,1)),calc(26.299999237060547 * var(--confirmation-unit)));width:100%;max-width:100%;overflow-wrap:anywhere;color:var(--muted)}
+.a-source-confirmation .pc-copy p:empty{display:none}
+.a-source-confirmation .pc-actions{position:relative;left:0;bottom:auto;width:100%;height:auto;min-height:calc(120 * var(--confirmation-action-unit));margin-top:calc(-60 * var(--confirmation-action-unit));padding:calc(10 * var(--confirmation-action-unit)) 16px 0;gap:calc(27 * var(--confirmation-action-unit));flex-wrap:wrap;--ef-unit:var(--confirmation-action-unit)}
+.a-source-confirmation .pc-actions .n-action{--native-unit:var(--confirmation-action-unit);width:calc(401 * var(--confirmation-action-unit));height:calc(99 * var(--confirmation-action-unit));min-height:44px;max-width:100%;min-width:0;flex:0 0 auto}
+.a-source-confirmation .pc-action-backing{pointer-events:none}
+.a-source-confirmation .pc-actions .ef-action-content{min-width:0;max-width:100%}
+.a-source-confirmation .pc-actions .ef-action-label{white-space:normal;overflow-wrap:anywhere;line-height:1.16666667;height:auto;min-width:0;max-width:100%;flex:0 1 auto}
+html:not([data-focus="off"]) .a-source-confirmation .n-action:focus-visible .ef-action-outline,
+html[data-focus="always"] .a-source-confirmation .n-action:focus .ef-action-outline{background-color:var(--ink)}
+html[data-theme="dark"] .a-source-confirmation [data-source-path$="/BasicBG"]>.precision-sprite{filter:brightness(.25)}
+html[data-transparency="reduced"] .a-source-confirmation .pc-mask{background:var(--paper)}
+html[data-texture="off"] .a-source-confirmation [data-source-path$="/LeftDeco"],
+html[data-texture="off"] .a-source-confirmation [data-source-path$="/RightDeco"]{visibility:hidden}
+/* The LevelCell artwork retains source 196-unit width, 54-unit typography,
+ * 2.5x inspection and received states. The 50/125 expansion is preserved inside
+ * the art window. Business labels and minimum row hit height are adaptations;
+ * the complete HTML list is not claimed to have native ruler spacing. */
+.a-source-stage-ruler{--level-unit:calc(.5px * var(--adapted-scale,1));display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:0;padding:var(--a-space) 0;background:#383838;color:#fff}
+.a-source-stage-row{position:relative;display:grid;grid-template-columns:calc(196 * var(--level-unit)) minmax(0,1fr);align-items:center;gap:var(--a-space);width:100%;border:0;background:transparent;color:inherit;padding:0 var(--a-space);text-align:left;min-height:var(--a-control)}
+.a-source-stage-row[aria-pressed="true"]{background:color-mix(in srgb,var(--a-accent) 12%,transparent)}
+.a-source-stage-row:focus-visible{outline:1px solid var(--a-accent);outline-offset:-1px;box-shadow:none!important}
+.a-source-stage-copy{display:grid;gap:0;padding:12px 0;min-width:0;font:inherit}
+.a-source-stage-copy small{font-size:.7em;color:#c4c4c4}
+.a-source-stage-row[aria-current="step"] .a-source-stage-copy small{color:var(--a-accent)}
+.a-source-level-window{display:block;position:relative;width:calc(196 * var(--level-unit));height:calc(var(--source-level-height,50) * var(--level-unit));overflow:visible;pointer-events:none}
+.a-source-level-native{display:block;position:absolute;width:196px;transform:scale(calc(var(--level-unit)/1px));transform-origin:0 0}
+.a-source-level-native .pt-source-text{pointer-events:none}
+.a-source-stage-empty{margin:0;padding:0 var(--a-space)}
+@media(max-width:720px){.a-source-confirmation .pc-actions .ef-action-line{display:none}.a-source-confirmation .pc-actions .ef-action-content{padding-left:calc(20 * var(--ef-unit));padding-right:calc(86 * var(--ef-unit));gap:0}}
+@media(forced-colors:active){.a-source-stage-ruler{background:Canvas;color:CanvasText}.a-source-stage-row{border:1px solid ButtonText}.a-source-level-native .pt-source-text{color:CanvasText!important}.a-source-confirmation .pc-background{display:none}.a-source-confirmation .pc-content{background:Canvas;border-block:1px solid CanvasText}}

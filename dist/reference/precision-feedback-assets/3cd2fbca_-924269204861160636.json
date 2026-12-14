@@ -1,0 +1,197 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/3cd2fbca_-924269204861160636.png",
+  "spriteObject": -924269204861160636,
+  "spriteName": "deco_challengefinish_dot",
+  "cab": "CAB-3cd2fbcad3b25d26ff27a2426cf8e986",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c65bff0f55c58c6591fceb57.ab",
+      "bundleSha256": "49ca6d55f2a2d59596d8da0f8523e5e8fad25aa232caf6aa658a0b208a84ffd3",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/commontasktrack/widgets/finishtoast.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4e2cef914fa45d4d158ae004.ab",
+      "bundleSha256": "482b562a8b9f90b12c89f4a9afc52a74f91c6e9c85f62e8bf5bb469cbdd780a6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/deco_challenge_bg03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/e76e6f9093879ef4edf6bd29.ab",
+      "bundleSha256": "f1234e3701bfd97eefe8853c7f571ded7d9d8afb772b491c64bfd2558c3466b5",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/fonts/defaultfont_3500_shadow_2_ui.mat"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8f1cae80c9b3e244b48dada4.ab",
+      "bundleSha256": "3f1c547ede5ffa8c4ca779547eb03c8339ea9be2a52d32e0e2aba72d48c1f9c6",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_hg_tmp_sdf.shadervariants",
+        "assets/beyond/shaders/ui/hg_tmp_sdf.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/5147c7e33ef48041bd1c7996.ab",
+      "bundleSha256": "a7c02a66b2425201a70a279e1767e0721a583c8aae8bebad05016abfe73cb3e7",
+      "assetPaths": [
+        "assets/thirdparty/textmesh pro/shaders/tmp_sdf-mobile.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8f6b52ed63e11b6561495ee.ab",
+      "bundleSha256": "8062bc880e18b16584e53d8525e06c880034087acacd8436dfaa1dfae4b63333",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/challengefinish_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9f4a40987e85840f3693698e.ab",
+      "bundleSha256": "b66ae43b66d48181b950d8c8ec7ef36c24bcf5c2a029f124d0bb166daff34250",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/commontasktrack/toast_taskfinishtoast_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e5d73dea01307cf3010073d.ab",
+      "bundleSha256": "0eb4fbd20bcea9fb9b71e39b7644fa6d14bd8c1648dad4c0fe07995f7550fa00",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/commontasktrack/toast_taskfinishtoast_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c047b14d25a2fdffaf752f6f.ab",
+      "bundleSha256": "12d24ef9a7f546b1d3d2e5c8b1de9bd63db6c714d85bd90d3918820faebee840",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_head_shadow_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/82286f4801f43156cd9614d0.ab",
+      "bundleSha256": "a6e44a6de774ab9478deda38f23461f95a97cd7d7a26d959b46ae2202cce0ba9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/deco_challenge_bg02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9bd1d96851fe875064053613.ab",
+      "bundleSha256": "2459326ba98487fa7b70778413051221fa14788fccb99abb672ab907804ac34b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_wipes2_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/77f72fe2c7246674ec761ce4.ab",
+      "bundleSha256": "13ba7051a6cc850c730ea5fdf64a691f0d67db020b897cc9ee5a465d93b20a06",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/deco_challengefinish_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e9f9d94989dd4665b1336ea.ab",
+      "bundleSha256": "a5295e49bbbf1d609ad018ccdfbc3e7c1aa62529b67746ec54b421365a1f3be5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_contertips.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3ceab74c9350f68096ae86d7.ab",
+      "bundleSha256": "7b05046e8fced9312aee0eba5afd7dc00a69514711341735a0330a70a731c9dc",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/c972416c30251fdd7b042d72.ab",
+      "bundleSha256": "d1e56c1fbcc212b6b54fbd6e44fce21645752a71bbe1db7329ebc09979ff1244",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uidefault.shadervariants",
+        "assets/beyond/shaders/ui/uidefault.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/80ac0932d67b844ab56d041b.ab",
+      "bundleSha256": "7ad2835d2008a9e7232d20d144ecd4c89ea42e0a85ac3db47ff572dc08eb98cd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/deco_challenge_bg01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/748e028d786aca22427a15fe.ab",
+      "bundleSha256": "5be8e680626436c2a8cd8ec45b10c7df2ba40a53431600a4730fe9775b35214f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/chartrain_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/contingency_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_archery_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_contract_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_small.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/empty_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/hunter_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/instances_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/micro_straighten_picture_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/settlementdefense_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/simulation_training_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/wulingparkour_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 39.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5063161349257497788
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "392e4556553fb7e51892c7d3012230c3ffa37de3e961f27a5e0bf4db8966be61"
+}

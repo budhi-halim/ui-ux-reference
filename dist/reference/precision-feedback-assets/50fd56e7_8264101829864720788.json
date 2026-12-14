@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/50fd56e7_8264101829864720788.png",
+  "spriteObject": 8264101829864720788,
+  "spriteName": "bg_roundbtnlv3_yellow",
+  "cab": "CAB-50fd56e794e1b2cdd875e7c008894cbb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d7b647534ec927795f2278de.ab",
+      "bundleSha256": "f74c21ba770cee0182089a5316ecb17aec6464ba7ad2426ee1ae77f260b45dff",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_roundbtnlv3_yellow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 68.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 34.0,
+    "y": 0.0,
+    "z": 34.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 66.92388153076172,
+    "height": 66.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6849362266574616172
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    68,
+    68
+  ],
+  "pngSha256": "0e2ed7add7c84dba64eebfd42de06c7beeaf8e32b87723dae594fc26e22f5b5f"
+}

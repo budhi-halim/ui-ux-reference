@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/33c97f21_-4634436974534404597.png",
+  "spriteObject": -4634436974534404597,
+  "spriteName": "dwr_leftlist_nulldeco",
+  "cab": "CAB-33c97f210b4af5e03c3d11514859b575",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0be622fb9fe29e9702bcfab0.ab",
+      "bundleSha256": "1a148314959ca295ed85c417f7a931c12d80f110ba0d8f1a5f77814c9db19e58",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonweeklyraid/dwr_leftlist_nulldeco.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 132.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 132.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1419381281181739509
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    132,
+    8
+  ],
+  "pngSha256": "141fb8e1ac16d6df749ae1ba41247968ea2328e81aadf76d8a6968c7379c2421"
+}

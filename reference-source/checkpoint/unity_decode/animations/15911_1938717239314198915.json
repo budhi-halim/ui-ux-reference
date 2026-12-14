@@ -1,0 +1,2826 @@
+{
+  "provenance": {
+    "target_id": 15911,
+    "source_virtual": "Data/Bundles/Windows/main/675709cbaf59fb10fb38fe67.ab",
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitem_in_part_0.anim"
+    ],
+    "source_sha256": "5ae302ae2249fd7f43055665da5d7e378951a96bb9af30aeaf383876ebfe5267",
+    "serialized_file": "CAB-f46278cebb571a3283db4d62c441444f",
+    "object_id": 1938717239314198915,
+    "embedded_type_trees": true,
+    "unity_version": "2021.3.34f5",
+    "name": "usableitem_in_part_0",
+    "sample_rate": 60.0,
+    "legacy": true,
+    "wrap_mode": 0,
+    "acl_type": 0,
+    "events": [],
+    "last_authored_key_seconds": 0.0,
+    "first_authored_key_seconds": 0.0,
+    "full_parse_file": "15911_1938717239314198915.json"
+  },
+  "data": {
+    "m_Name": "usableitem_in_part_0",
+    "m_Legacy": true,
+    "m_Compressed": false,
+    "m_TransferCompressed": true,
+    "m_UseHighQualityCurve": true,
+    "m_RotationCurves": [],
+    "m_CompressedRotationCurves": [],
+    "m_EulerCurves": [],
+    "m_PositionCurves": [],
+    "m_ScaleCurves": [
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.1899999976158142,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage/LineImage"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 1.0,
+                "y": 0.0,
+                "z": 1.0
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/DecoNode/MaskNode"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.800000011920929,
+                "y": 0.800000011920929,
+                "z": 0.800000011920929
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/DetailNode/Circle2Image"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.800000011920929,
+                "y": 0.800000011920929,
+                "z": 0.800000011920929
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/DetailNode/CircleImage"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.800000011920929,
+                "y": 0.800000011920929,
+                "z": 0.800000011920929
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.8999999761581421,
+                "y": 0.8999999761581421,
+                "z": 0.8999999761581421
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect/DecoEffect5"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": {
+                "x": 0.6000000238418579,
+                "y": 0.6000000238418579,
+                "z": 0.6000000238418579
+              },
+              "inSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "outSlope": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "weightedMode": 3,
+              "inWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              },
+              "outWeight": {
+                "x": 0.3333333432674408,
+                "y": 0.3333333432674408,
+                "z": 0.3333333432674408
+              }
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Main/ThemeNode/ResNode/DetailNode/ItemIconBig"
+      }
+    ],
+    "m_FloatCurves": [
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/BgPanel",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/Bg",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 1.0
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchorMin.x",
+        "path": "Main/ThemeNode/Bg",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/Bottom/BgNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 1.0
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchorMin.x",
+        "path": "Main/ThemeNode/Bottom/BgNode",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/Bottom/BtnNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 10.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/Bottom/BtnNode",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ChooseChestCountPageRoot",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 222.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseChestCountPageRoot",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ArrowImage/ArrowImage1",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 37.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ArrowImage/ArrowImage1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ArrowImage/ArrowImage2",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -13.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ArrowImage/ArrowImage2",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/Container",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 10.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/Container",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ScrollbarVertical",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -22.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/ScrollbarVertical",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/RandomChestPageRoot",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -100.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ArrowImage",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ArrowImage/ArrowImage1",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 37.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ArrowImage/ArrowImage1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ArrowImage/ArrowImage2",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -13.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ArrowImage/ArrowImage2",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 11.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/Container",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -21.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/RandomChestPageRoot/RandomChestPage/ScrollbarVertical",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/TitleNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 10.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/TitleNode",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -590.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ResNode",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/DecoNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage/ArrowImage",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -322.70001220703125,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage/ArrowImage",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage/DecoImage",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -10.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage/DecoImage",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 49.79999923706055,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -138.60000610351562,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -141.8000030517578,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage3",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 141.5,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImage3",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImageA",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DecoImageA/DecoImageB",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -350.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DotImage1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 356.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/DecoNode/DotImage2",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/DetailNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_FillAmount",
+        "path": "Main/ThemeNode/ResNode/DetailNode/Circle2Image",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.0,
+              "outWeight": 0.0
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/EffectNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.6705882549285889,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.4588235318660736,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect/DecoEffect4",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect/DecoEffect5",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.6705882549285889,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect1",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": -169.49000549316406,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 259.5799865722656,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_SizeDelta.y",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect1",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect1/DecoEffect4",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect1/DecoEffect5",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.6705882549285889,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect2",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 165.3000030517578,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect2",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 259.5799865722656,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_SizeDelta.y",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect2",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect2/DecoEffect6",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/ResNode/EffectNode/DecoEffect2/DecoEffect7",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/DetailNode/HaveNode",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 280.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_SizeDelta.x",
+        "path": "Main/ThemeNode/ResNode/DetailNode/HaveNode",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 188.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.y",
+        "path": "Main/ThemeNode/ResNode/ChestNameText",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ResNode/ChestNameText",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "_propertiesSet1",
+        "path": "Main/ThemeNode/ResNode/DetailNode/ItemIconBig",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": 6677602529694647435
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/ThemeNode/Bg/DecoImage",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ChooseItemPageRoot",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Color.a",
+        "path": "Main/FullScreenBlurUI",
+        "classID": 114,
+        "script": {
+          "m_FileID": 1,
+          "m_PathID": -4167318944366303535
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 0.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 0,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_Alpha",
+        "path": "Main/ThemeNode/ChooseCharPotentialPageRoot",
+        "classID": 225,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "time": 0.0,
+              "value": 262.0,
+              "inSlope": 0.0,
+              "outSlope": 0.0,
+              "weightedMode": 3,
+              "inWeight": 0.3333333432674408,
+              "outWeight": 0.3333333432674408
+            }
+          ],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "attribute": "m_AnchoredPosition.x",
+        "path": "Main/ThemeNode/ChooseCharPotentialPageRoot",
+        "classID": 224,
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_PPtrCurves": [],
+    "m_SampleRate": 60.0,
+    "m_WrapMode": 0,
+    "m_aclType": 0,
+    "m_Bounds": {
+      "m_Center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_Extent": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    "m_MuscleClipSize": 0,
+    "m_MuscleClip": {
+      "m_DeltaPose": {
+        "m_RootX": {
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "q": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "m_LookAtPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LookAtWeight": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 0.0
+        },
+        "m_GoalArray": [
+          {
+            "m_X": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_WeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_HintT": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_HintWeightT": 0.0
+          },
+          {
+            "m_X": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_WeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_HintT": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_HintWeightT": 0.0
+          },
+          {
+            "m_X": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_WeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_HintT": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_HintWeightT": 0.0
+          },
+          {
+            "m_X": {
+              "t": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "q": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+              },
+              "s": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            },
+            "m_WeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_HintT": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_HintWeightT": 0.0
+          }
+        ],
+        "m_LeftHandPose": {
+          "m_GrabX": {
+            "t": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "q": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "s": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "m_DoFArray": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_Override": 0.0,
+          "m_CloseOpen": 0.0,
+          "m_InOut": 0.0,
+          "m_Grab": 0.0
+        },
+        "m_RightHandPose": {
+          "m_GrabX": {
+            "t": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "q": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "s": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "m_DoFArray": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_Override": 0.0,
+          "m_CloseOpen": 0.0,
+          "m_InOut": 0.0,
+          "m_Grab": 0.0
+        },
+        "m_DoFArray": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m_TDoFArray": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        ]
+      },
+      "m_StartX": {
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "q": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "m_StopX": {
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "q": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "m_LeftFootStartX": {
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "q": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "m_RightFootStartX": {
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "q": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "m_AverageSpeed": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_Clip": {
+        "data": {
+          "m_StreamedClip": {
+            "data": [],
+            "curveCount": 0
+          },
+          "m_DenseClip": {
+            "m_FrameCount": 0,
+            "m_CurveCount": 0,
+            "m_SampleRate": 0.0,
+            "m_BeginTime": 0.0,
+            "m_SampleArray": [],
+            "m_ACLType": 0,
+            "m_ACLArray": [],
+            "m_PositionFactor": 0.0,
+            "m_EulerFactor": 0.0,
+            "m_ScaleFactor": 0.0,
+            "m_FloatFactor": 0.0,
+            "m_nPositionCurves": 0,
+            "m_nRotationCurves": 0,
+            "m_nEulerCurves": 0,
+            "m_nScaleCurves": 0
+          },
+          "m_ConstantClip": {
+            "data": []
+          },
+          "m_CompressedCurveCount": 0
+        }
+      },
+      "m_StartTime": 0.0,
+      "m_StopTime": 1.0,
+      "m_OrientationOffsetY": 0.0,
+      "m_Level": 0.0,
+      "m_CycleOffset": 0.0,
+      "m_AverageAngularSpeed": 0.0,
+      "m_IndexArray": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "m_ValueArrayDelta": [],
+      "m_ValueArrayReferencePose": [],
+      "m_Mirror": false,
+      "m_LoopTime": false,
+      "m_LoopBlend": false,
+      "m_LoopBlendOrientation": false,
+      "m_LoopBlendPositionY": false,
+      "m_LoopBlendPositionXZ": false,
+      "m_StartAtOrigin": true,
+      "m_KeepOriginalOrientation": false,
+      "m_KeepOriginalPositionY": true,
+      "m_KeepOriginalPositionXZ": false,
+      "m_HeightFromFeet": false
+    },
+    "m_ClipBindingConstant": {
+      "genericBindings": [],
+      "pptrCurveMapping": []
+    },
+    "m_AclCompressedBuffer": {
+      "Header": {
+        "Version": 4294967295
+      },
+      "TransformBufferData": [],
+      "RootMotionBufferData": [],
+      "FloatBufferData": [],
+      "TransformSubTrackMasks": [],
+      "TransformSubTrackConstantMasks": [],
+      "OutputTrackCount": 0,
+      "RootPosIndex": 65535,
+      "RootRotIndex": 65535,
+      "RootScaleIndex": 65535,
+      "RootTrackCount": 0,
+      "FloatCurveCount": 0,
+      "m_DefaultIndexs": [],
+      "m_ConstantIndexs": [],
+      "m_ConstantValues": []
+    },
+    "m_HasGenericRootTransform": false,
+    "m_HasMotionFloatCurves": false,
+    "m_Events": [],
+    "m_ClipTag": 0,
+    "m_TransitionRotateMode": 0,
+    "m_TransitionRotateDirType": 0,
+    "m_TotalSize": 5292,
+    "m_TransitionRotateCurveIndex": 65535
+  }
+}

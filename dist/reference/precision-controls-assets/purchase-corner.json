@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-corner.png",
+  "spriteObject": 5774003056315367248,
+  "spriteName": "shopdetail_deco_itembg01",
+  "cab": "CAB-a021a65d34e0fa07491502afc903e897",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0effbd8077f6bf0ab2ac19ed.ab",
+      "bundleSha256": "6ec2b0bb3105db75b5a78be87b024d7e7e8a874a2cdc3d7be787c55a534d8986",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_itembg01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 28.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 28.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8158979875770630320
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "93330867b3cb309540c78888404e34a754736982bb1792b3482dd0ad2793ebd8"
+}

@@ -1,0 +1,272 @@
+/* Revised demo — native, themeable option menus.
+ *
+ * Keep the actual select/option elements: validation, FormData, change/input,
+ * reset, disabled options, typeahead, and dynamically rebuilt lists remain
+ * browser-owned. No mirrored value or JavaScript combobox is introduced.
+ *
+ * This is a progressive enhancement. Browsers without base-select retain the
+ * existing closed-field chevron and their native OS popup/hover styling.
+ * Forced-colors users also retain the native picker. Load after select-controls.
+ *
+ * Sources: developer.chrome.com/docs/modern-web-guidance/guides/forms/branded-select-styling
+ *          developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Customizable_select
+ */
+@supports (appearance: base-select) and selector(::picker(select)) {
+  @media (forced-colors: none) {
+    html[data-st-version="revised"] {
+      --ef-option-surface: #eeeeed;
+      --ef-option-ink: #252525;
+      --ef-option-line: #b9b9b6;
+      --ef-option-frame: #8b8b88;
+      --ef-option-hover: #f6dfd3;
+      --ef-option-hover-ink: #252525;
+      --ef-option-selected: #292929;
+      --ef-option-selected-ink: #f7f7f5;
+      --ef-option-check: #fdcfbb;
+      --ef-option-disabled: #737370;
+      --ef-option-keyline: #704b3c;
+      --ef-option-shadow: 0 8px 22px rgb(0 0 0 / 15%);
+      --ef-option-fade: 170ms;
+    }
+
+    html[data-st-version="revised"][data-theme="dark"] {
+      --ef-option-surface: #252525;
+      --ef-option-ink: #ededeb;
+      --ef-option-line: #4d4d4a;
+      --ef-option-frame: #6d6d68;
+      --ef-option-hover: #403b37;
+      --ef-option-hover-ink: #fff4ee;
+      --ef-option-selected: #fdcfbb;
+      --ef-option-selected-ink: #252525;
+      --ef-option-check: #252525;
+      --ef-option-disabled: #a0a09a;
+      --ef-option-keyline: #fdcfbb;
+      --ef-option-shadow: 0 10px 26px rgb(0 0 0 / 35%);
+    }
+
+    /* The picker is above the page's sticky chrome in the top layer. While
+       it owns focus, that chrome must not reduce the root's optimal viewing
+       region: native option focus could otherwise scroll the page to reveal
+       an option which is already visible above the header. This changes no
+       layout or scroll position. Closing the picker restores the page inset. */
+    html[data-st-version="revised"][data-skin]:has(select:open) {
+      scroll-padding-block-start: 0;
+    }
+
+    html[data-st-version="revised"][data-skin] select:not([multiple]):is(:not([size]), [size="0"], [size="1"]) {
+      -webkit-appearance: base-select;
+      appearance: base-select;
+      text-overflow: ellipsis;
+      cursor: pointer;
+
+      /* Keep the existing narrow CSS chevron and its reserved end padding.
+         Only the extra native base-select arrow is suppressed. */
+      &::picker-icon { display: none; }
+
+      &::picker(select) {
+        appearance: base-select;
+        box-sizing: border-box;
+        padding: 5px 9px;
+        margin-block: 8px;
+        border: 1px solid var(--ef-option-frame);
+        border-radius: 2px;
+        background: var(--ef-option-surface);
+        color: var(--ef-option-ink);
+        font: 400 14px/1.45 var(--body);
+        letter-spacing: normal;
+        text-align: start;
+        text-shadow: none;
+        box-shadow: var(--ef-option-shadow);
+
+        /* Below-first placement is predictable for form entry. Flip only if
+           that side cannot fit a usable list; preserve short lists' intrinsic
+           height and reduce the minimum for very short viewports. The browser
+           keeps the implicit anchor and owns viewport fitting and scrolling. */
+        position-area: self-block-end span-self-inline-end;
+        position-try-order: normal;
+        position-try-fallbacks:
+          self-block-start span-self-inline-end,
+          self-block-end span-self-inline-start,
+          self-block-start span-self-inline-start;
+        min-block-size: calc-size(max-content, min(size, 8rem, 30dvh));
+        max-block-size: calc-size(stretch, min(size, 22rem));
+        max-inline-size: calc(100dvw - 24px);
+        overflow: auto;
+        overscroll-behavior: contain;
+        scroll-padding-block: 5px;
+        scrollbar-width: thin;
+        scrollbar-color: var(--ef-scrollbar-thumb, #707070) var(--ef-option-surface);
+
+        opacity: 0;
+        transition-property: opacity, display, overlay;
+        transition-duration: var(--ef-option-fade);
+        transition-timing-function: ease-out;
+        transition-behavior: allow-discrete;
+      }
+
+      /* A picker is a top-layer pseudo-element, so the document's descendant
+         scrollbar rules do not reach it. Opt into the same native 12px rail /
+         6px visible thumb here. Keep the standard thin/color path above for
+         engines without nested scrollbar pseudo-element support. */
+      @supports selector(select::picker(select)::-webkit-scrollbar) {
+        &::picker(select) {
+          /* Non-auto standard properties override WebKit part styling. */
+          scrollbar-width: auto;
+          scrollbar-color: auto;
+        }
+
+        &::picker(select)::-webkit-scrollbar {
+          width: 12px;
+          height: 12px;
+          background: var(--ef-option-surface);
+        }
+
+        &::picker(select)::-webkit-scrollbar-track {
+          border-radius: 0;
+          background: var(--ef-option-surface);
+        }
+
+        &::picker(select)::-webkit-scrollbar-track:vertical { margin-block: 2px; }
+        &::picker(select)::-webkit-scrollbar-track:horizontal { margin-inline: 2px; }
+
+        &::picker(select)::-webkit-scrollbar-thumb {
+          min-width: 32px;
+          min-height: 32px;
+          border: 3px solid transparent;
+          border-radius: 2px;
+          background-color: var(--ef-scrollbar-thumb, #707070);
+          background-clip: padding-box;
+        }
+
+        &::picker(select)::-webkit-scrollbar-thumb:hover {
+          background-color: var(--ef-scrollbar-hover, #444444);
+        }
+
+        &::picker(select)::-webkit-scrollbar-thumb:active {
+          background-color: var(--ef-scrollbar-active, #191919);
+        }
+
+        &::picker(select)::-webkit-scrollbar-thumb:window-inactive {
+          background-color: var(--ef-scrollbar-inactive, #777777);
+        }
+
+        &::picker(select)::-webkit-scrollbar-button {
+          display: none;
+          width: 0;
+          height: 0;
+        }
+
+        &::picker(select)::-webkit-scrollbar-corner {
+          background: var(--ef-option-surface);
+        }
+      }
+
+      &:open::picker(select) { opacity: 1; }
+
+      & option {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        min-block-size: 42px;
+        padding: 10px 11px;
+        border: 0;
+        border-block-end: 1px solid var(--ef-option-line);
+        border-radius: 0;
+        background: transparent;
+        color: var(--ef-option-ink);
+        font: inherit;
+        line-height: 1.45;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        cursor: pointer;
+        outline: none;
+        transition: background-color 110ms ease-out, color 110ms ease-out;
+      }
+
+      & option:last-child { border-block-end-color: transparent; }
+
+      & option:checked {
+        background: var(--ef-option-selected);
+        color: var(--ef-option-selected-ink);
+      }
+
+      & option::checkmark {
+        order: 1;
+        flex: 0 0 auto;
+        margin-inline-start: auto;
+        color: var(--ef-option-check);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      & option:enabled:is(:hover, :focus) {
+        background: var(--ef-option-hover);
+        color: var(--ef-option-hover-ink);
+      }
+
+      & option:checked:enabled:is(:hover, :focus) {
+        background: var(--ef-option-selected);
+        color: var(--ef-option-selected-ink);
+      }
+
+      /* Option focus belongs inside the scroller; the field itself retains
+         its shared 2px detached outline + 3px offset and layout clearance. */
+      & option:focus-visible {
+        box-shadow: inset 0 0 0 1px var(--ef-option-keyline);
+      }
+
+      & option:checked:focus-visible {
+        box-shadow: inset 0 0 0 1px var(--ef-option-check);
+      }
+
+      & option:disabled {
+        color: var(--ef-option-disabled);
+        cursor: not-allowed;
+      }
+
+      & optgroup {
+        padding: 3px 0;
+        color: var(--ef-option-ink);
+      }
+
+      & optgroup + optgroup { border-block-start: 1px solid var(--ef-option-frame); }
+
+      & optgroup > legend {
+        padding: 8px 11px 5px;
+        font-size: 12px;
+        font-weight: 650;
+        letter-spacing: .04em;
+      }
+    }
+
+    @starting-style {
+      html[data-st-version="revised"][data-skin] select:not([multiple]):is(:not([size]), [size="0"], [size="1"]):open::picker(select) {
+        opacity: 0;
+      }
+    }
+
+    /* base-select sizes to the current selection, unlike the legacy native
+       control. Give the compact, otherwise auto-sized controls stable widths.
+       Form/grid selects already have explicit widths in their components. */
+    html[data-st-version="revised"] #an-metric { inline-size: 132px; }
+    html[data-st-version="revised"] #an-group { inline-size: 132px; }
+    html[data-st-version="revised"] #an-rank { inline-size: 140px; }
+    html[data-st-version="revised"] #an-page-size { inline-size: 80px; }
+    html[data-st-version="revised"] .an-scope select { inline-size: 250px; max-inline-size: 100%; }
+    html[data-st-version="revised"] .ops-compact-select { inline-size: 150px; }
+
+    @media (max-width: 760px) {
+      html[data-st-version="revised"][data-skin] select:not([multiple]):is(:not([size]), [size="0"], [size="1"])::picker(select) {
+        font-size: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html[data-st-version="revised"] { --ef-option-fade: 100ms; }
+      html[data-st-version="revised"][data-skin] select option { transition: none; }
+    }
+
+    html[data-st-version="revised"][data-motion="reduced"] { --ef-option-fade: 100ms; }
+    html[data-st-version="revised"][data-motion="reduced"] select option { transition: none; }
+  }
+}

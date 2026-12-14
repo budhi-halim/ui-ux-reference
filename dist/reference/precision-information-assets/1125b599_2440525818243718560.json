@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/1125b599_2440525818243718560.png",
+  "spriteObject": 2440525818243718560,
+  "spriteName": "icon_facbattle_maintain",
+  "cab": "CAB-1125b59968da588169c4763b75216563",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e19e0c2a46b5d8f14befba4d.ab",
+      "bundleSha256": "a87c61b4716e5e7eaf00279dda1f646167f5bf897c7916731a9bc2d8a66ccb13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/facbattle/icon_facbattle_maintain.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 51.92387771606445,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 313075469897964960
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    44
+  ],
+  "pngSha256": "a19e27a7f3dc0f3803940f184b4fd29c18eda31a6c24d6659a5c89467a1c43c7"
+}

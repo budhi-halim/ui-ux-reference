@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/d33e7726_-6404313505943404748.png",
+  "spriteObject": -6404313505943404748,
+  "spriteName": "bg_wiki_equip_btn_select",
+  "cab": "CAB-d33e772699a250b99e78d69a3191a34b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/11e8c5a6e27f3bb382cf589a.ab",
+      "bundleSha256": "a13e1ee29fa90489ae71b0f2aa60fccdbc7bf6d2bfaa3182771cd8394b2d857f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/bg_wiki_equip_btn_select.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 364.0,
+    "height": 100.0
+  },
+  "border": {
+    "x": 13.0,
+    "y": 0.0,
+    "z": 346.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 363.92388916015625,
+    "height": 100.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4187277239448191180
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    364,
+    100
+  ],
+  "pngSha256": "a6968b60be6e7e93d0db2b5e41753829ffec3b75556c0f9a47cb0aa97ba4da0f"
+}

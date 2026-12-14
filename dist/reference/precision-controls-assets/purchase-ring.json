@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-ring.png",
+  "spriteObject": -7415261525414018983,
+  "spriteName": "shopdetail_deco_itembg02",
+  "cab": "CAB-70bfa5ccedc40a0fffaa3f5398c4e9b0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6d14eb055b78ac56b000dbbd.ab",
+      "bundleSha256": "c5bd4e67a2b3ede1b45e2bf9e1f9e777040a5dbefd7f02baf3efa813fe5d3607",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_itembg02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 390.0,
+    "height": 390.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 390.0,
+    "height": 390.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -348632142389673895
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    390,
+    390
+  ],
+  "pngSha256": "a149eb7525603c13b3804edb07daeae605789b33771869b1e6bd6e74fa519d8a"
+}

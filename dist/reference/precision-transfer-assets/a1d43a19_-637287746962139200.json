@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/a1d43a19_-637287746962139200.png",
+  "spriteObject": -637287746962139200,
+  "spriteName": "icon_common_disabble",
+  "cab": "CAB-a1d43a192ec2f2bb92a95a02a14998b3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/126a794a0d6458869034f9b0.ab",
+      "bundleSha256": "8f2b627abb1b3a83129f9d60df1dfb690fa4653bbc98a100ef7921e192d65b87",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/icon_common_disabble.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.0,
+    "height": 47.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.0,
+    "height": 47.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 73305500626311104
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    47,
+    47
+  ],
+  "pngSha256": "9b10e07cfe308a5a32123b92b0622211f3fdffc096a698b810cb3e84c2264ffe"
+}

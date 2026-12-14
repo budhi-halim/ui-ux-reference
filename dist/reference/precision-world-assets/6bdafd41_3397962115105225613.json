@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/6bdafd41_3397962115105225613.png",
+  "spriteObject": 3397962115105225613,
+  "spriteName": "deco_commonwhite",
+  "cab": "CAB-6bdafd41867f6f4f987a7243318ed429",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b5aa0934c62e203a6580148b.ab",
+      "bundleSha256": "4e70264898abfeec273720bf66786ab6d24d967ebac30344f6c6c8aef4380fbb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/deco_commonwhite.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 4.0
+  },
+  "border": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 2.0,
+    "w": 2.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 4.0,
+    "height": 4.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8267879146768303219
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    4,
+    4
+  ],
+  "pngSha256": "f2a91bf75a628b16e93c0ecd9f2f41de2fd885d61fc8103cb5ad7908c13c281a"
+}

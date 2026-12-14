@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/0786a4d6_7876129666274865447.png",
+  "spriteObject": 7876129666274865447,
+  "spriteName": "pup_up_bg_deco03",
+  "cab": "CAB-0786a4d6f377e43d137a5e75106079d4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/41bf56ca89ffd5520d69a9d5.ab",
+      "bundleSha256": "53bb34c4196c0eafd4ecc2df2dd1a22b25a8fe71d81e065b4795483c60958418",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/pup_up_bg_deco03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 153.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 153.0,
+    "height": 49.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8255216633206820569
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    153,
+    50
+  ],
+  "pngSha256": "b00701f2c10eae13c2318297fe241fcdda4fbc220cb21bfb01d648eb943e1cb7"
+}

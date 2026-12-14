@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/8adf4de6_7649537564594751238.png",
+  "spriteObject": 7649537564594751238,
+  "spriteName": "bg_building_maintain_btn",
+  "cab": "CAB-8adf4de60b245f36c0f70a8e0e1bde9b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a8b45fbb785e79a06cbdb88.ab",
+      "bundleSha256": "c2bd9bf3fff23d098342795670e7bdc99d26db7e45dfba888a0325e6f856bdf1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_building_maintain_btn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 36.0,
+    "y": 0.0,
+    "z": 36.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 75.92388153076172,
+    "height": 66.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3286396512194545414
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    68
+  ],
+  "pngSha256": "3246783c876051537b463a12d5717b27baabbaa5b7732d371034a3d176ccd0e9"
+}

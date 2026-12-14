@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/e13bafb0_-6399724201868992823.png",
+  "spriteObject": -6399724201868992823,
+  "spriteName": "bg_shadow_func",
+  "cab": "CAB-e13bafb0207958e815f5a0a9f94e3749",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/add9f0d9cd600b4fb77c7d9a.ab",
+      "bundleSha256": "73a6392bbe079882e9553c061fba2873e3ad31e0838c4184483ef3a63c29d6d4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_shadow_func.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 37.0,
+    "height": 391.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 37.0,
+    "height": 391.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7437327103940370743
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    37,
+    391
+  ],
+  "pngSha256": "96648c192e2a8ca5e1a0d23decef2a3a719f3a01517331780e23ba96a77202e1"
+}

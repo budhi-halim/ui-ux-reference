@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/6d7c2faf_-3634931037534927647.png",
+  "spriteObject": -3634931037534927647,
+  "spriteName": "icon_common_equip_enhance_level_2",
+  "cab": "CAB-6d7c2fafce34544f58eb20ade9724094",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e6de073fc6662e3559d76ca6.ab",
+      "bundleSha256": "b7f0c96a56e375f781cdf502bad58a2f44adeb7f9f68192ec843595f8b52e246",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_equip_enhance_level_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0267510414123535,
+    "y": 9.076120376586914,
+    "width": 43.952823638916016,
+    "height": 41.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 2.0267510414123535,
+    "y": 8.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7026756674037136159
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    50
+  ],
+  "pngSha256": "083660e6c6f386283f266567cb97059453412879fa56cff3197e4ca39314fdef"
+}

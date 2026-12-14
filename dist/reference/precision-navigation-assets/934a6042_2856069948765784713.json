@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/934a6042_2856069948765784713.png",
+  "spriteObject": 2856069948765784713,
+  "spriteName": "icon_unlock_02",
+  "cab": "CAB-934a60422a5a0fbf7720eae26613ff42",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e59e58751e6ec9f755fc66d8.ab",
+      "bundleSha256": "f67449737e59c79b4ce7ecca3bf16e11d71bf0c6bbdc22ae9c9f74157340bfd0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_unlock_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 33.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 33.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1026042266492056951
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    26,
+    33
+  ],
+  "pngSha256": "64a3237a46ac4fe6d1d79884b50fecee9eaf66bf7728fcb0674f3593f3232e25"
+}

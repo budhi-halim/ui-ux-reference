@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/36d76ac5_-4507488774211403749.png",
+  "spriteObject": -4507488774211403749,
+  "spriteName": "mask_maptoast",
+  "cab": "CAB-36d76ac5cacae67efe7fc4742afe7e88",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/04ce5b866890f0fbff1c4588.ab",
+      "bundleSha256": "99e82a4e1fa844ed9f0a321d068bb64ef822f58cf82fa8007ea8e324cda43dc2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/mask_maptoast.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 348.0,
+    "height": 168.0
+  },
+  "border": {
+    "x": 169.0,
+    "y": 81.0,
+    "z": 169.0,
+    "w": 81.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 348.0,
+    "height": 168.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8566167473165860891
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    348,
+    168
+  ],
+  "pngSha256": "153c577275a4525d5da73ea32b144ca743515fe8118b4970f96412a2a3d8044b"
+}

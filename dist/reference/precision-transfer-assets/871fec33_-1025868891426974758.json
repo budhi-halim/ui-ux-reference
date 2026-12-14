@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/871fec33_-1025868891426974758.png",
+  "spriteObject": -1025868891426974758,
+  "spriteName": "btn_common_tips_mini_circle",
+  "cab": "CAB-871fec3346bcf9aae383864b4fdbcd74",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/56fc2dc8ad2b3325525a211a.ab",
+      "bundleSha256": "2235f67e5b764a41c78c88fbb77f7952512952a8e789d755c820c0fc186c3b8a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_tips_mini_circle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 75.0,
+    "height": 75.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 4.076120376586914,
+    "width": 66.84776306152344,
+    "height": 66.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8518527099891674150
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    75,
+    75
+  ],
+  "pngSha256": "e02c2475eb1d71a111ee818a947c305341d6a25272555933064bf87e45294cbb"
+}

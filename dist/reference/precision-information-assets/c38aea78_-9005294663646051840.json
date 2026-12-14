@@ -1,0 +1,92 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/c38aea78_-9005294663646051840.png",
+  "spriteObject": -9005294663646051840,
+  "spriteName": "blackbox_icon_domain_2",
+  "cab": "CAB-c38aea787a03626d72449047c77dc2c3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/373813aef43c9726a8baaf88.ab",
+      "bundleSha256": "0f457f818f8a6f3aba828f5f0a338243951faa6d943650a6a3006963426346d9",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/adventure_task_domain_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/adventure_task_domain_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/blackbox_icon_domain_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/blackbox_icon_domain_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_brushingmonsters.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_challengethis.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_currency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_leaderchallenge.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_material.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_blackbox.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_blackbox_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_book.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_book_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_box.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_box_double.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_brushingmonsters.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_currency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_experience.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_leader.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_weapon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_daily.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_daily_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_basic_resource.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_boss_rush.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_char_resource.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_mini_boss.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_monster_spawn.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_special_resource.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dungeon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dungeon_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_racingdungeon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_racingdungeon_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_training.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_training_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_folder.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 90.0,
+    "height": 90.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 10.076120376586914,
+    "width": 87.92388153076172,
+    "height": 70.7745361328125
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 9.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6626703610925678080
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    90,
+    90
+  ],
+  "pngSha256": "79e620b5b84e11280343c50e88524411d32d86a38bfecb282604b6e9bf5c6970"
+}

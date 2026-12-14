@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/d760c4a3_2029302432208736598.png",
+  "spriteObject": 2029302432208736598,
+  "spriteName": "line_common_circle_162_s3_p2",
+  "cab": "CAB-d760c4a37b8cc04af08de2ea048de587",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8f3c8dc525bee598f91cbd56.ab",
+      "bundleSha256": "2b0f4bfc118530242ce416d2fe05b551cb879ebbccccdd5fae45be7d07bf9467",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_circle_162_s3_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 167.0,
+    "height": 167.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 167.0,
+    "height": 167.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1133092463518044502
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    167,
+    167
+  ],
+  "pngSha256": "2e9c12a7ecb6e3cae108632960cb596e88b1d56690c93173a7678783bf52ee70"
+}

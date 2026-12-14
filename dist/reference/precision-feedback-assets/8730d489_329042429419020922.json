@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/8730d489_329042429419020922.png",
+  "spriteObject": 329042429419020922,
+  "spriteName": "btn_bg_reset_mask",
+  "cab": "CAB-8730d489e312c3a0c3c1982cdda2c4be",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4ad10b26b22d604eeda4fac1.ab",
+      "bundleSha256": "5a0bde8ee10b477440e204ce20ea862646b4ca969cc6c0a2a7566b93634226b1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeon/btn_bg_reset_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 257.0,
+    "height": 53.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 257.0,
+    "height": 53.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -505886588948749702
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    257,
+    53
+  ],
+  "pngSha256": "0539f793a7b0651dd99da36bf3ed438102fe1a6402214669b0987cfebfdc3966"
+}

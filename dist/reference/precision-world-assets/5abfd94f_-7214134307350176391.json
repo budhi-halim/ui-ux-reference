@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/5abfd94f_-7214134307350176391.png",
+  "spriteObject": -7214134307350176391,
+  "spriteName": "deco_map_mark_detail_triangle2",
+  "cab": "CAB-5abfd94f2ba7cc956397be1fea0ca340",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/403ce76efd243c96a1a4bcba.ab",
+      "bundleSha256": "8817c3f1dd2442ec30c3464a231f37e1816e9e22058f997794ec831ca88aa4cf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/deco_map_mark_detail_triangle2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 18.0,
+    "height": 19.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 18.0,
+    "height": 19.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5512364593470628487
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    18,
+    19
+  ],
+  "pngSha256": "645ac73d6134ca75012e70d5b9a3abef887c8b285e2d39ea74a734ba0fa25033"
+}

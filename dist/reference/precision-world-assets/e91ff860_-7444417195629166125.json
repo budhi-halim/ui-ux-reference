@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/e91ff860_-7444417195629166125.png",
+  "spriteObject": -7444417195629166125,
+  "spriteName": "deco_Charinfodop3",
+  "cab": "CAB-e91ff8607aae5bdd45cc33aa22b8f7a4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0bf4b668423329236e8fd711.ab",
+      "bundleSha256": "6bc4deb6b706ab4827458d2ee6f69e0fb19af64646dba1d795faa95e1fc10688",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/deco_charinfodop3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 21.0,
+    "y": 21.0,
+    "z": 23.0,
+    "w": 23.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6204613557313551917
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "cea90bcda3e36df45304b32fa25bf6a96bea4ece11d60eb47d6a7b33aa338755"
+}

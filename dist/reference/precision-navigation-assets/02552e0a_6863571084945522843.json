@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/02552e0a_6863571084945522843.png",
+  "spriteObject": 6863571084945522843,
+  "spriteName": "icon_adventure_reward_light",
+  "cab": "CAB-02552e0a3dc78ba0e28bdf5f4e96ead3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/920eab780d2edce14de842d0.ab",
+      "bundleSha256": "4a0f91bbdaeda9a26d490591fd6df34e4712745d8e6b4ec885dec43f90a10790",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/adventure/icon_adventure_reward_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 104.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 114.92388153076172,
+    "height": 104.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3382874732257411227
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    116,
+    104
+  ],
+  "pngSha256": "0617f24cdbebc557239cfefed3dddb00158108f4121c20baf21addfa978303b8"
+}

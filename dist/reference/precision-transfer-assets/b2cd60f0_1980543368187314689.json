@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/b2cd60f0_1980543368187314689.png",
+  "spriteObject": 1980543368187314689,
+  "spriteName": "deco_friendship_title",
+  "cab": "CAB-b2cd60f067a98c6bf8561c735166dad7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/23856071613ceb6d055fe9e5.ab",
+      "bundleSha256": "771a8142fa59161d04b7b7bf039ad6bc9acb8008f12e81d0b64a7bd257e73fa6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/ship/friendship/deco_friendship_title.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 34.0
+  },
+  "border": {
+    "x": 53.0,
+    "y": 6.0,
+    "z": 48.0,
+    "w": 14.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.92388153076172,
+    "height": 33.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7341819709098982911
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    116,
+    34
+  ],
+  "pngSha256": "77f44448d8d2427ce7d9f8dea4e15f2c8ce3a0c8f6376e3eacc1c28ec9d4213c"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/52bdfebc_-7500307805705237954.png",
+  "spriteObject": -7500307805705237954,
+  "spriteName": "deco_transfer_unactivate",
+  "cab": "CAB-52bdfebc1bc30e838424d29635ae0c5f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3a761d6f0188a73b3f30262d.ab",
+      "bundleSha256": "47a582825915cc1e30e075c594d8060aec921c56c5ba919fb866e0b81617e6ec",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/domainitemtransfer/deco_transfer_unactivate.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.0267510414123535,
+    "y": 4.0267510414123535,
+    "width": 32.946495056152344,
+    "height": 32.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 2.0267510414123535,
+    "y": 3.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8312274862203898430
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "81eb497e9bb894cc46719e3c5da416f0924f4b949b7c4c7f4c808da6a3e3cf6c"
+}

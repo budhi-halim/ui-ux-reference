@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e315813e_4542139461302769245.png",
+  "spriteObject": 4542139461302769245,
+  "spriteName": "btn_common_bg_shadow_02",
+  "cab": "CAB-e315813e0aee0b10fc67cc36dd431f9d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1c1de642f14aef0a68b48e02.ab",
+      "bundleSha256": "a7c5042631bfb89ecdd5d4080ac8b57c50cd06dff27d0c8a2b14f03f87c5040b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_bg_shadow_02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 103.0,
+    "height": 104.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 16.076120376586914,
+    "y": 5.076120376586914,
+    "width": 87.92388153076172,
+    "height": 99.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 15.076120376586914,
+    "y": 4.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -290100009751652771
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    103,
+    104
+  ],
+  "pngSha256": "02cc813d0c556320da0b1a52b49e6f9444d79e9e32ada349e3b0f7a05dbb08e0"
+}

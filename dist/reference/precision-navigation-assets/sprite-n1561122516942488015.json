@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n1561122516942488015.png",
+  "spriteObject": -1561122516942488015,
+  "spriteName": "bg_backpack_new_03",
+  "cab": "CAB-44853182ddddff0fe525ff5e3fb23d1c",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/36c6763de1117a2bb9f6ee0f.ab",
+      "bundleSha256": "883419a33eaa9a47f3c0ebb03ce249270fbdb274f19ea7196b6e1bd28903fafe",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/bg_backpack_new_03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 22.0,
+    "y": 23.0,
+    "z": 24.0,
+    "w": 24.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6982487485419913679
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "f029e4f0f5fea5500dc85c8e1146ee78431d25adf8f60f537e7363e7c17d9bf2"
+}

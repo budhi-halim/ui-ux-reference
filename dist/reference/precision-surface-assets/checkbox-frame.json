@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/checkbox-frame.png",
+  "spriteObject": -5060227481870065861,
+  "spriteName": "line_common_r3_s3",
+  "cab": "CAB-727dbc07b4abaa3536e4aefd413afaa7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/35764e2064935488e3f53f8e.ab",
+      "bundleSha256": "2eadc9418af35979d64a62462217a4ac9b0dd30d98a0daf777049c62bc86cbf6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r3_s3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 8.0,
+    "y": 8.0,
+    "z": 8.0,
+    "w": 8.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4246473196778299195
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    20
+  ],
+  "pngSha256": "68720176b4ca6e62d6af7cfec54464b6f94b95884cce9d16f75b74dba3076863"
+}

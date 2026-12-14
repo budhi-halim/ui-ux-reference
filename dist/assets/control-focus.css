@@ -1,0 +1,47 @@
+/* Shared focus geometry. Layout owners reserve --focus-clearance permanently;
+   labels and visible field borders keep their common content alignment.
+   Component styles own their padding/gaps; focus never changes those values. */
+:root {
+  --focus-ring-width: 2px;
+  --focus-ring-gap: 3px;
+  --focus-ring-outset: calc(var(--focus-ring-width) + var(--focus-ring-gap));
+  --focus-clearance: calc(var(--focus-ring-outset) + 1px);
+  --focus-separation: calc(var(--focus-clearance) * 2);
+}
+
+/* Programmatic heading targets and the hidden native checkbox/radio inputs
+   are not painted as ordinary controls. Checkboxes own their reserved slots. */
+/* The control component is the single source for border-radius/corner-shape.
+   Native outline follows that geometry: square fields stay square; rounded
+   actions, circles and cushion checkboxes retain their own shapes. */
+:where(a[href], button, summary, [role="button"], [role="tab"], [tabindex="0"]):focus-visible,
+:where(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), select, textarea):focus,
+.inventory-search:focus-within,
+.an-plot:has(.an-trend-hit:focus-visible) {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color, var(--focus, currentColor));
+  outline-offset: var(--focus-ring-gap);
+}
+
+:where(a[href], button, input, select, textarea, summary, [tabindex="0"]) {
+  scroll-margin: var(--focus-clearance);
+}
+
+/* These compound widgets display one outside frame, with their internal
+   caret / chart cursor showing which part is active. */
+.inventory-search input:focus,
+.an-trend-svg .an-trend-hit:focus-visible { outline: none; }
+.an-trend-svg .an-trend-hit:focus-visible { stroke: none; }
+
+/* Surface-specific contrast, independent of the shared thickness and gap. */
+.rail { --focus-ring-color: var(--nav-ink, currentColor); }
+.hub-focus { --focus-ring-color: var(--focus); }
+.stock-table tr.is-inspected { --focus-ring-color: var(--control-selected-ink); }
+.tm-receipt { --focus-ring-color: var(--tm-accent, #fdcfbb); }
+.tm-result { --focus-ring-color: #fdcfbb; }
+.tm-result-body { --focus-ring-color: #8b4933; }
+
+@media (forced-colors: active) {
+  :where(a[href], button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex="0"], .inventory-search, .an-plot) {
+    --focus-ring-color: Highlight;
+  }
+}

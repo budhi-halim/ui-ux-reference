@@ -1,0 +1,119 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/895a628d_8096602647627141559.png",
+  "spriteObject": 8096602647627141559,
+  "spriteName": "bg_common_05_20_05_05_p2",
+  "cab": "CAB-895a628db58af8c4cb1a2e5cbe7b8914",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3ce507790f7592a6d1f8a76e.ab",
+      "bundleSha256": "67ff7b15d4a3316f8b1550db163b165a56a93035e9baff18fe8620b4f9ebbac1",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonhovertippanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cf518fdd7b6afa593241c0ed.ab",
+      "bundleSha256": "509bf3d5c6328c986f104ff1b93d8c9d32e3064f3465db9c9b189723b340c3e2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_05_20_05_05_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/694489eec33b2bf181e7ea4a.ab",
+      "bundleSha256": "a5025b2a37a89d37dd9e53033b0141e61383f925b3d883373eb7cf45035f82d5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_circle12_s3_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/449e44854eae577788bb4b41.ab",
+      "bundleSha256": "12042cffd512ffeb4fe3efef9d76153f36ab86086c3778c6df41f16d24de96b3",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/99917e075552565504ac7982.ab",
+      "bundleSha256": "1f069322051485caa19675472c9e99c0913ae018cc84536905fd44e7a91b23ca",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uifrostedglassmask.shadervariants",
+        "assets/beyond/shaders/ui/uifrostedglassmask.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c36639687f88623331a1014e.ab",
+      "bundleSha256": "9bf609a7a634a05f865d7c15b0c2fbedbbb49aafba854f9aa14a91a3664b5797",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_blur_mask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1281cd0502bf18d02233e01c.ab",
+      "bundleSha256": "d9aa98f5ece82cc7f7bc83a25a28d57f2c9c2dc0b8398eef3f0e9e233187f864",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_hover_tip_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c1652c520e2bbeac24f88a56.ab",
+      "bundleSha256": "9a899514f5b223fa8b8b4916a29fd860073dbb0ba7c7bb7444ce242a322f19ec",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_minitips_02_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58f48a3147b03992072cc8b1.ab",
+      "bundleSha256": "2e26a176c030b6c2f6d7ba523c83547b7bc20467b0365b4620d78950e85e5c13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5c9ea556a7b5c1fb3877ba6e.ab",
+      "bundleSha256": "f9ca0483bd61cd05ac6395557c18e73598c1e2cda78d05aebd8f7a84a0aadafe",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_hover_tip_in.anim"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 12.0,
+    "y": 14.0,
+    "z": 29.0,
+    "w": 27.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.97324752807617,
+    "height": 47.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5963417111334916535
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "ce0f91e34b537e6a4fc2b615d35f8bc8a57d408d16c12f39d2c6e568bc359874"
+}

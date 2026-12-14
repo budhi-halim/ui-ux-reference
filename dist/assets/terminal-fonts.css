@@ -1,0 +1,27 @@
+/* Terminal revision: HarmonyOS Sans is the documented in-game primary family
+   in Game Font Library's Endfield study. This is the unmodified official
+   OpenHarmony variable font. Archivo is an OFL approximation for Novecento
+   Sans Wide; it is not presented as an exact match. */
+@font-face {
+  font-family: 'HarmonyOS Sans';
+  src: url('fonts/HarmonyOS_Sans.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 40 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: STTerminalDisplay;
+  src: url('fonts/Archivo-Variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+/* Primary text now uses the supplied game's actual embedded Medium outlines.
+   Font-face data lives with the source-derived component foundation. */
+:root {
+  --body: 'Endfield Sans', Arial, sans-serif;
+  --display: 'Endfield Novecento', 'Endfield Sans', sans-serif;
+}
+body { font-family: var(--body); font-synthesis: none; }
+button, input, select, textarea { font-family: var(--body); font-synthesis:none; }

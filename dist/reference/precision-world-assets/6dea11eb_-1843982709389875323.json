@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/6dea11eb_-1843982709389875323.png",
+  "spriteObject": -1843982709389875323,
+  "spriteName": "line_grade_full",
+  "cab": "CAB-6dea11eb941f3750c54ffb15bcad33c4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/948ee94afe4550f1bdabb9fc.ab",
+      "bundleSha256": "59ea01498ac6938d2ceba86bc06a9bae17d382433efd5467239c4d5df377a3fb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/line_grade_full.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 25.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 14.0,
+    "height": 25.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7742078041425815429
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    14,
+    25
+  ],
+  "pngSha256": "5fae21384d5a4a540de42fe8537ec375c738f8992bdb2520c8b6980ab4a1286c"
+}

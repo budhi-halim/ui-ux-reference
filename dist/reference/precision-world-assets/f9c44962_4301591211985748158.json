@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/f9c44962_4301591211985748158.png",
+  "spriteObject": 4301591211985748158,
+  "spriteName": "deco_map_transportation_line",
+  "cab": "CAB-f9c44962a05392fbb3e3958bbbcc1c60",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f4cb014605f4f6f71bbd1663.ab",
+      "bundleSha256": "8fc20375acabe5a68085d7d4080ee6aed79b834a87de9ab645abf816c300a10a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/deco_map_transportation_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 12.0,
+    "y": 0.0,
+    "z": 12.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3457624616709504834
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    20
+  ],
+  "pngSha256": "78c5e8fe3dc81672fb26e3583ef1ccc5b8f7d66a26fa8152b3cf42fd062389b5"
+}

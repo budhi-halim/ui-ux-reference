@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/c9dbc4cd_-7356476940578218691.png",
+  "spriteObject": -7356476940578218691,
+  "spriteName": "etchlist_rightlist_gettimebg",
+  "cab": "CAB-c9dbc4cdc2f39fcf5aabc75efbd6ae07",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ad01c33d652f071de57b0253.ab",
+      "bundleSha256": "068a7b7dd0bf14688fcfaa9d83c43637cf86e5dee7f4d6e2387973abb52a8c6d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_gettimebg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 264.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 75.0,
+    "y": 0.0,
+    "z": 186.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 263.9402770996094,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4176364918234455357
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    264,
+    68
+  ],
+  "pngSha256": "690afb45a38a5bfbc6f1ffd706080388a6f4a91beda7a5e073938d259bb21447"
+}

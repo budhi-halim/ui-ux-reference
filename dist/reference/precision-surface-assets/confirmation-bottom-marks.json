@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-bottom-marks.png",
+  "spriteObject": -7253624238720892035,
+  "spriteName": "pup_up_bg_deco08",
+  "cab": "CAB-8d81381dd441fbca1d8edff219725a93",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6345359312577d9d30fef3e6.ab",
+      "bundleSha256": "61a214d775b5caccead5d52a7e05c06380b3cc2e492c9d53b299263d87e72b65",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/pup_up_bg_deco08.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 364.0,
+    "height": 13.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 364.0,
+    "height": 13.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8997436038344131453
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    364,
+    13
+  ],
+  "pngSha256": "f3602c61212403da4465fd3d6eeefec458e01ae2c85fdac9dec3d2e6b4f21d71"
+}

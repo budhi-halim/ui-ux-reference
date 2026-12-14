@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/6ea4ebeb_-1508810544388176411.png",
+  "spriteObject": -1508810544388176411,
+  "spriteName": "bg_square_fullrect",
+  "cab": "CAB-6ea4ebeb9fa064fc4ddaaf708188aacd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/75e4086e417e3938dd29ec35.ab",
+      "bundleSha256": "7bb56e5710f9c2d7985e9847ff8885865e732786c8ad55a0b2735415a15e63aa",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/bg_square_fullrect.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3750186352349677029
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    16
+  ],
+  "pngSha256": "8cce60052e08828a3bafc5a74665510101e25ccfd1544950762385a0c94ce9dc"
+}

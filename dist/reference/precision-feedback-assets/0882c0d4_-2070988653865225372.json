@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/0882c0d4_-2070988653865225372.png",
+  "spriteObject": -2070988653865225372,
+  "spriteName": "decal_glow_img_01",
+  "cab": "CAB-0882c0d45f0b7a9baff0086efd8e2b74",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8f17c3981cf8be00d3854c7f.ab",
+      "bundleSha256": "b9dddddfd2cd30219e70cdd3cef1311a955da12223d33f200caea08369314c94",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/level/decal_glow_img_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 216.0,
+    "height": 176.0
+  },
+  "border": {
+    "x": 98.0,
+    "y": 0.0,
+    "z": 101.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 216.0,
+    "height": 176.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1241024296737616740
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    216,
+    176
+  ],
+  "pngSha256": "43a9f92a27063b5f3973beb0d713900c166a5bfdbaad92f8b6920a1b9e4f8f45"
+}

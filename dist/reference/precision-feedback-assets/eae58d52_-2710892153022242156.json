@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/eae58d52_-2710892153022242156.png",
+  "spriteObject": -2710892153022242156,
+  "spriteName": "deco_blurlogo",
+  "cab": "CAB-eae58d527787123f69ac86675210f373",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f77ab80dd3d7eb9f7d0c793d.ab",
+      "bundleSha256": "9c32b48533ef6128ffee9eeb7b4545225838da4911a29789731c3279dbb8308c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/level/quickmenu/deco_blurlogo.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 338.0,
+    "height": 295.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 338.0,
+    "height": 295.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6812073768662785388
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    338,
+    295
+  ],
+  "pngSha256": "090eef351b04479ecedb148e554921f08667d9ffb5ab8b46581206a30d085176"
+}

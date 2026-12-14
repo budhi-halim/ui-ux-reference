@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/3a1ed55e_6568342397367917243.png",
+  "spriteObject": 6568342397367917243,
+  "spriteName": "deco_factravelpole_text02",
+  "cab": "CAB-3a1ed55ed2289bc2f910205e65e09b8e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/eaeda6aed8eb4555fc00001b.ab",
+      "bundleSha256": "7447f3b470a3a25a1e75222c8c63c3f98ad331c14a4dd1bcd842b44d9e9dcf27",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/travelpole/deco_factravelpole_text02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 200.0,
+    "height": 54.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 199.98709106445312,
+    "height": 54.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1234136060153062725
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    200,
+    54
+  ],
+  "pngSha256": "4e37d3dc5fd8f380e758c5c7edf526ae374dc2ba868ffd03d970b906e248118b"
+}

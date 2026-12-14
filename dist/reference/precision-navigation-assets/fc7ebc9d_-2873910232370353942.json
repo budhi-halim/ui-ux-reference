@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/fc7ebc9d_-2873910232370353942.png",
+  "spriteObject": -2873910232370353942,
+  "spriteName": "reddot_listshadown",
+  "cab": "CAB-fc7ebc9def177f46912913888c37346f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7f385374338dde290a2f4296.ab",
+      "bundleSha256": "ad441bc1b1fbf92a03c5effd4a7c71a4d7e649476f9793134a5d11ebbbf1a950",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/reddot_listshadown.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 108.0,
+    "height": 76.0
+  },
+  "border": {
+    "x": 49.0,
+    "y": 0.0,
+    "z": 49.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 107.92388153076172,
+    "height": 74.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3056779998391724266
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    108,
+    76
+  ],
+  "pngSha256": "93557e9f0d1a68b300524fdc50deda1dbd801de9d39b1f175a5854e15b583ca4"
+}

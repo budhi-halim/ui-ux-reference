@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/22be6720_1630897167560436794.png",
+  "spriteObject": 1630897167560436794,
+  "spriteName": "deco_gacha_joint_empty",
+  "cab": "CAB-22be67206705c81db948f85ccd53f17d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ecb0b58560eb43de341f4970.ab",
+      "bundleSha256": "7b2c65bd9b58afecda807b4f2577d6624aaaf03346b16c406824bdaa211af382",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/usableitem/usableitemchestpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.97324752807617,
+    "height": 42.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6611713985554322374
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "0bfa0d1bc9d9cedc88481f58f088e06023ab9aa8562b5f1ea7d58ab6060b304e"
+}

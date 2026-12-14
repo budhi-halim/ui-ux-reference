@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/cae94f3b_-1378641397451594894.png",
+  "spriteObject": -1378641397451594894,
+  "spriteName": "btn_common_bg_reset",
+  "cab": "CAB-cae94f3b229e6151bab29f59d8b90aff",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5eda263c7c8e6dd96078446b.ab",
+      "bundleSha256": "4c4546e3d90d1eff157cef83aaf7bfabc21aa31c06a52a88ea9ba7fd1dbabb4e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_bg_reset.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 96.0,
+    "height": 96.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 95.97325134277344,
+    "height": 95.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7446212701358449522
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    96,
+    96
+  ],
+  "pngSha256": "ebd2aa34e80e00f6aff89ebcf217aeb8f9bb5b55b77ff2820512c99baaf3147b"
+}

@@ -1,0 +1,61 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/0e3212d4_-8851385955840165580.png",
+  "spriteObject": -8851385955840165580,
+  "spriteName": "map01_lv001_1",
+  "cab": "CAB-0e3212d4cc76929c3c64b6f0e5494bab",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2b1cc368a108f049fdaebee7.ab",
+      "bundleSha256": "8f5280397ad503049131b29e48050c7376d3906ac6caac952da6e9e26f334807",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map01_lv001_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map01_lv001_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map01_lv001_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv001_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv002_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv002_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv002_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv011_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv011_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/facmainregion/map02_lv011_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 169.0,
+    "height": 169.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 169.0,
+    "height": 169.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2023864613209245388
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    169,
+    169
+  ],
+  "pngSha256": "8ca0cf5eabedffcf13dae065579aae65ddd313ddd199b89020daeb8470b56b93"
+}

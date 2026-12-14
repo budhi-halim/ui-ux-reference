@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/08480938_-4016174816580627730.png",
+  "spriteObject": -4016174816580627730,
+  "spriteName": "deco_diffusion_ring",
+  "cab": "CAB-084809382e83ff7a850875f6d2914f89",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7ea9938bcf21b8fb8027d068.ab",
+      "bundleSha256": "ca4c74df94a9bc3d0cc22deb86a9763659c7f36415c6d24d225c4a3735b80efe",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/map/deco_diffusion_ring.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 479.0,
+    "height": 958.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 479.0,
+    "height": 958.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8121468989463106286
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    479,
+    958
+  ],
+  "pngSha256": "15b64d8f67d715c096e6b5f382f3f19b023955947de0511ca4c3728c23c29fb2"
+}

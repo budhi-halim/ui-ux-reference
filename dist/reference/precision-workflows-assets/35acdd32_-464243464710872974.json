@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/35acdd32_-464243464710872974.png",
+  "spriteObject": -464243464710872974,
+  "spriteName": "deco_prts_11",
+  "cab": "CAB-35acdd32b84e154c36cfef8ef65fcdf8",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6580dbbd5292c618d567802e.ab",
+      "bundleSha256": "560a9ccc114fd41fb38559b64256450c90074b4da579ab5a4947c93d5b80bd96",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/prts/prtsinvestigategallerypanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 200.0,
+    "height": 198.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.076120376586914,
+    "y": 1.0761204957962036,
+    "width": 198.9238739013672,
+    "height": 196.77452087402344
+  },
+  "textureRectOffset": {
+    "x": 1.076120376586914,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2423309513629081714
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    200,
+    198
+  ],
+  "pngSha256": "4e0cefaadc78d275ecb681beaa3f6f1e48828396ea975b00e3d133f322687ab5"
+}

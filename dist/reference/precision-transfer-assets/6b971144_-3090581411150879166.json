@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/6b971144_-3090581411150879166.png",
+  "spriteObject": -3090581411150879166,
+  "spriteName": "icon_rewardspopupfordungeon_get",
+  "cab": "CAB-6b97114489532a27cd5a1df7412209c2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/278b1dade46c2db42f3e8234.ab",
+      "bundleSha256": "e05f89083ce1329a688ed97019f7d43a9718ec3495007ae06a1cf856ac032fe7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/rewardspopupfordungeonnew/icon_rewardspopupfordungeon_get.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 77.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0,
+    "width": 62.847755432128906,
+    "height": 74.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4812424569168668226
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    77
+  ],
+  "pngSha256": "0d231aba6b3b737766f7363c3e16c08dd3a855c13a66d99edca1db4fa75e6681"
+}

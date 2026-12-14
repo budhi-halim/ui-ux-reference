@@ -1,0 +1,10 @@
+/* Inspector-only surface and controls. The tooltip's visual measurements come
+   exclusively from precision-hover-data.js and precision-source-tree.css. */
+.precision-hover-viewport{position:relative;overflow:auto;background:var(--surface)}
+.precision-hover-scene{position:relative;--ef-unit:1px;--native-unit:1px;transform-origin:0 0;cursor:default}
+.precision-hover-native-host{position:absolute;inset:0;pointer-events:none}
+.precision-hover-native-host .pt-source-node{pointer-events:none}
+.precision-hover-fixtures{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-block:1rem}
+.precision-hover-fixtures>label:not(.n-checkline){display:flex;flex-direction:column;gap:.25rem}
+.precision-hover-fixtures input:not([type=checkbox]){font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);padding:.5rem;max-width:100%}
+.precision-hover-readout{overflow-wrap:anywhere}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/552730b2_-4228642650265765783.png",
+  "spriteObject": -4228642650265765783,
+  "spriteName": "mission_reward_bg_deco",
+  "cab": "CAB-552730b26cccf3f4867915af800bdfe3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a327baeb1f1902c11e2e9d4b.ab",
+      "bundleSha256": "fad58a503297af3f35e20b76cfddc79bcf8a45d5954ba98529cfd19bea1d3dd4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/common/mission_reward_bg_deco.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 73.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 73.0,
+    "height": 74.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2572290817341474711
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    73,
+    74
+  ],
+  "pngSha256": "c8a0e95a628099a4f5e0892f6e474c8d05d3320f91d7c0d9b33cadb32fdd1878"
+}

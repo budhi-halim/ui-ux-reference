@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/307f82db_-3720736083766295727.png",
+  "spriteObject": -3720736083766295727,
+  "spriteName": "login_btn_agekr_appropriate1",
+  "cab": "CAB-307f82db722c604fb2278ee7818eb4d4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/3e98e37afa02a2dca3528efb.ab",
+      "bundleSha256": "5392467515f0532ba90cfa5a641650e1b7dced7087f4fb251dbcfe5a7aa55054",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_agekr_appropriate1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 522.0,
+    "height": 583.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 62.07612228393555,
+    "y": 49.07612228393555,
+    "width": 417.8477783203125,
+    "height": 487.89715576171875
+  },
+  "textureRectOffset": {
+    "x": 62.07612228393555,
+    "y": 49.07612228393555
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7133952556013110097
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    522,
+    583
+  ],
+  "pngSha256": "68c0ede9872190d4e0af7514cf279302733665ee89fa033fad4de86b6255ada4"
+}

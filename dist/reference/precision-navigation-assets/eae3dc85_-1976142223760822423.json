@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/eae3dc85_-1976142223760822423.png",
+  "spriteObject": -1976142223760822423,
+  "spriteName": "btn_itembag_1",
+  "cab": "CAB-eae3dc8549e0ba62e844694649e0b6b7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/46bc46f17871e8839d0a5fb2.ab",
+      "bundleSha256": "49643e030d578a757fd1d821090edb6e39efd2aa55e63915c12f471b2f94e4e1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/btn_itembag_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 14.0,
+    "y": 14.0,
+    "z": 14.0,
+    "w": 14.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5808191908407480471
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "2478b49848b47b1eef4a21f7786a8aea8fd6d85ea84206176176b4c60aa587e9"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/d5b6dc02_5644237381685981604.png",
+  "spriteObject": 5644237381685981604,
+  "spriteName": "icon_transfer_exclamation_point",
+  "cab": "CAB-d5b6dc0210d07ae77d9c27c494bf8852",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c1ae4edf7dffdfdc93bec69c.ab",
+      "bundleSha256": "9c9b51d980e21cfff5ecca284d647e23c967436c405c42ccc186fd1f9b7fe291",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/domainitemtransfer/icon_transfer_exclamation_point.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2176383549308252580
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    24,
+    24
+  ],
+  "pngSha256": "ab36d77a855d83ffba5667dc87b87fc977ef7d75ffeaac76eac192c540707346"
+}

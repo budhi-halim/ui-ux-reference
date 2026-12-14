@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/3e10590e_-7304572495552247611.png",
+  "spriteObject": -7304572495552247611,
+  "spriteName": "deco_lostcontact",
+  "cab": "CAB-3e10590efe80e2424e4a24c1e25fd60a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/76bbfed8aaf3b59a37b7d633.ab",
+      "bundleSha256": "07d0c3cd7be8739d138ba1d64ee6ae33b5b6d9bb325a462e34a8a70907ccb181",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/deco_lostcontact.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 124.0,
+    "height": 148.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 124.0,
+    "height": 147.9238739013672
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8209255321342249157
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    124,
+    148
+  ],
+  "pngSha256": "1e64ccb9923836268703d72117735dae12466217a01dd84bbb11ba773e9ae534"
+}

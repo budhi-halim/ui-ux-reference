@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/095ea0e9_2869350202466192233.png",
+  "spriteObject": 2869350202466192233,
+  "spriteName": "icon_common_select_shadow",
+  "cab": "CAB-095ea0e9d4fb0b8fd970a4039b338533",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fc258803a8be1e2338f7555f.ab",
+      "bundleSha256": "4be98d2ef1dfd72e62b6384ed1c14fa8cf7068ea9571406e51712b6cb5baf654",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/charinfo/charinfotalentupgradepanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0761204957962036,
+    "width": 41.92387771606445,
+    "height": 38.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2651925822917397353
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    40
+  ],
+  "pngSha256": "0f5e21e12041d79075280f25e4454a250fec04df7e0ba32858c52a961db5bffc"
+}

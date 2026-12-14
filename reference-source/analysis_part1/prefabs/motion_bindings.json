@@ -1,0 +1,2678 @@
+[
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": -432621571680131404,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ItemNoed/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": -432621571680131404,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ItemNoed/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 2279352210954954420,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ReturnEquipNode/RewardsScrollList/ItemBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 2279352210954954420,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ReturnEquipNode/RewardsScrollList/ItemBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 3295589857727063732,
+    "node_path": "EquipEnhanceResultPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 9,
+      "m_PathID": -3304208306162292839
+    },
+    "referenced_cab": "CAB-b79c98f9922c32d63c0cce57952afab1",
+    "matched_prior_clip": true,
+    "clip_name": "equipenhanceresult_in02",
+    "target_id": 6900,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equipenhanceresult_in02.anim"
+    ],
+    "last_authored_key_seconds": 1.75
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 3295589857727063732,
+    "node_path": "EquipEnhanceResultPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 10,
+      "m_PathID": 5943685317796630679
+    },
+    "referenced_cab": "CAB-97b4716ca614d27656c04e24c82d4457",
+    "matched_prior_clip": true,
+    "clip_name": "equipenhanceresult_out",
+    "target_id": 12037,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equipenhanceresult_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 7054381958601877172,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ItemNoed/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 65,
+      "m_PathID": -5553484672141612388
+    },
+    "referenced_cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equipenhanceresultpanel",
+    "wrapper_object_id": 7054381958601877172,
+    "node_path": "EquipEnhanceResultPanel/Main/InformationNode/PropertyNode/ItemNoed/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 58,
+      "m_PathID": -1356347184721254456
+    },
+    "referenced_cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "commonnewtoastpanel",
+    "wrapper_object_id": -6080858282806443128,
+    "node_path": "CommonNewToastPanel/NewItemNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 16,
+      "m_PathID": -7782106628581624517
+    },
+    "referenced_cab": "CAB-98ff2f3dc2e8b0481336b4e9eb85a93c",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "commonnewtoastpanel",
+    "wrapper_object_id": -4297554876023143544,
+    "node_path": "CommonNewToastPanel/NewItemNode/MusicNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 13,
+      "m_PathID": -4821182158119166569
+    },
+    "referenced_cab": "CAB-e375395453301cf6c43b6ed94ce9897e",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "commonnewtoastpanel",
+    "wrapper_object_id": 655234406049022856,
+    "node_path": "CommonNewToastPanel/NewItemNode/InvestNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 0,
+      "m_PathID": -7112989931714046722
+    },
+    "referenced_cab": "CAB-b5f886442310db0d583cfaa1b6e5003e",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "commonnewtoastpanel",
+    "wrapper_object_id": 1911349862959776648,
+    "node_path": "CommonNewToastPanel/NewItemNode/StoryNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 0,
+      "m_PathID": 397980585174233106
+    },
+    "referenced_cab": "CAB-b5f886442310db0d583cfaa1b6e5003e",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "commonnewtoastpanel",
+    "wrapper_object_id": 6265055834100564872,
+    "node_path": "CommonNewToastPanel/NewItemNode/DomainNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 0,
+      "m_PathID": 4502496754963495243
+    },
+    "referenced_cab": "CAB-b5f886442310db0d583cfaa1b6e5003e",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": -7479404231865155745,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseCharPotentialPageRoot/CharLayout/CharCell/Anime/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 33,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": -7479404231865155745,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseCharPotentialPageRoot/CharLayout/CharCell/Anime/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 34,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": -6116064133826232481,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseItemPageRoot",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 63,
+      "m_PathID": 8553286127770370995
+    },
+    "referenced_cab": "CAB-abfbf34768808481d1e0cf61b6b506d1",
+    "matched_prior_clip": true,
+    "clip_name": "usableitempageroot_in",
+    "target_id": 14432,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitempageroot_in.anim"
+    ],
+    "last_authored_key_seconds": 0.5
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": -3443727776417005729,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseChestCountPageRoot",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 57,
+      "m_PathID": 5602335051766101815
+    },
+    "referenced_cab": "CAB-ecd2a85d9882160291bc6d3000376e0b",
+    "matched_prior_clip": true,
+    "clip_name": "usableitemchest_in",
+    "target_id": 15003,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitemchest_in.anim"
+    ],
+    "last_authored_key_seconds": 0.6000000238418579
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": -2605888266113007777,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/RandomChestPageRoot",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 81,
+      "m_PathID": -4368860298829683961
+    },
+    "referenced_cab": "CAB-0c567b9f8f4279e2cea0b0e4e50bc920",
+    "matched_prior_clip": true,
+    "clip_name": "usableitemrandompageroot_in",
+    "target_id": 14430,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitemrandompageroot_in.anim"
+    ],
+    "last_authored_key_seconds": 0.5
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 449236792009539423,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseCharPotentialPageRoot/CharLayout/CharCell/Anime/BgUnselected2/PotentialStar/Main/FinishGlowNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 2,
+      "m_PathID": 4977923053990187041
+    },
+    "referenced_cab": "CAB-b07f1ab75fd69be7e31d0773a6dbd303",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 774131471885451103,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseChestCountPageRoot/PopNode/BigItemCell/ItemBig/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 33,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 774131471885451103,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseChestCountPageRoot/PopNode/BigItemCell/ItemBig/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 34,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 930738775254744927,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/Container/SingleItem/AnimationWrapper/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 33,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 930738775254744927,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/ChooseItemPageRoot/ChooseItemPage/Container/SingleItem/AnimationWrapper/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 34,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 2406894040289689439,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/RandomChestPageRoot/RandomChestPage/Container/SingleItem/Root/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 33,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 2406894040289689439,
+    "node_path": "UsableItemChestPanel/Main/ThemeNode/RandomChestPageRoot/RandomChestPage/Container/SingleItem/Root/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 34,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 5387455395946872671,
+    "node_path": "UsableItemChestPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 129,
+      "m_PathID": 1938717239314198915
+    },
+    "referenced_cab": "CAB-f46278cebb571a3283db4d62c441444f",
+    "matched_prior_clip": true,
+    "clip_name": "usableitem_in_part_0",
+    "target_id": 15911,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitem_in_part_0.anim"
+    ],
+    "last_authored_key_seconds": 0.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 5387455395946872671,
+    "node_path": "UsableItemChestPanel",
+    "field": "_animationInEasing",
+    "reference": {
+      "m_FileID": 117,
+      "m_PathID": 4190507772134719464
+    },
+    "referenced_cab": "CAB-8199789a2749439fae78bb602637b62c",
+    "matched_prior_clip": true,
+    "clip_name": "usableitem_in_part_1",
+    "target_id": 16288,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitem_in_part_1.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "usableitemchestpanel",
+    "wrapper_object_id": 5387455395946872671,
+    "node_path": "UsableItemChestPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 101,
+      "m_PathID": 6039682314305659069
+    },
+    "referenced_cab": "CAB-1ff026adfe4db7d17ab3cb88d2a915a7",
+    "matched_prior_clip": true,
+    "clip_name": "usableitem_out",
+    "target_id": 15447,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/usableitemchest/usableitem_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -8529518966559031758,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/NotAvailable/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -8529518966559031758,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/NotAvailable/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -4499905592939397582,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/Available/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -4499905592939397582,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/Available/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -4315290813738992078,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/CardsCell/Animation/CardInfo/Cell/ItemBigBlack/AvailableEffect",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 29,
+      "m_PathID": 2199506151270093807
+    },
+    "referenced_cab": "CAB-8852be8cf03d18e5d2870935ef73badf",
+    "matched_prior_clip": true,
+    "clip_name": "cardcell_availableeffect_in",
+    "target_id": 12744,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/cardcell_availableeffect_in.anim"
+    ],
+    "last_authored_key_seconds": 5.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": -1868026465657897422,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/RedDotListDown/ContentState/Normal/Image",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 55,
+      "m_PathID": -8479952991701770679
+    },
+    "referenced_cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+    "matched_prior_clip": true,
+    "clip_name": "reddot_loop01",
+    "target_id": 12923,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot_loop01.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 285349687569399346,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/ReceivedNode/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 285349687569399346,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/ContentCardList/Node/RewardCell/Animation/ReceivedNode/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2511266039341563442,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/CardsCell/Animation/CardInfo/Cell/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2511266039341563442,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/CardsCell/Animation/CardInfo/Cell/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2632462267399716402,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 98,
+      "m_PathID": 4552364423386242967
+    },
+    "referenced_cab": "CAB-00096623a6748c4b989e1fdd46acbb7a",
+    "matched_prior_clip": true,
+    "clip_name": "manualcraftpopups_select_in",
+    "target_id": 13801,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/manualcraftpopups_select_in.anim"
+    ],
+    "last_authored_key_seconds": 0.6666666865348816
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2632462267399716402,
+    "node_path": "ManualCraftPopupsPanel/Main/SelectPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 116,
+      "m_PathID": -2611400609958886574
+    },
+    "referenced_cab": "CAB-db0d2f5b39f1c7d318077c51dcdfac6a",
+    "matched_prior_clip": true,
+    "clip_name": "manualcraftpopups_select_out",
+    "target_id": 13554,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/manualcraftpopups_select_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2759392177580850738,
+    "node_path": "ManualCraftPopupsPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 37,
+      "m_PathID": -3916686901167591202
+    },
+    "referenced_cab": "CAB-0a3a5a431a723e88be7be7a98ec08633",
+    "matched_prior_clip": true,
+    "clip_name": "manualcraftpopups_in",
+    "target_id": 14050,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/manualcraftpopups_in.anim"
+    ],
+    "last_authored_key_seconds": 0.5
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 2759392177580850738,
+    "node_path": "ManualCraftPopupsPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 38,
+      "m_PathID": -2028286029488218316
+    },
+    "referenced_cab": "CAB-cb5541ce1d055f7d519d91acb14d95ee",
+    "matched_prior_clip": true,
+    "clip_name": "manualcraftpopups_out",
+    "target_id": 13882,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/manualcraftpopups_out.anim"
+    ],
+    "last_authored_key_seconds": 0.13333334028720856
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 4739505719022829106,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/RedDotListUp/ContentState/Normal/Image",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 55,
+      "m_PathID": -8479952991701770679
+    },
+    "referenced_cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+    "matched_prior_clip": true,
+    "clip_name": "reddot_loop01",
+    "target_id": 12923,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot_loop01.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "manualcraftpopupspanel",
+    "wrapper_object_id": 6665766765314096690,
+    "node_path": "ManualCraftPopupsPanel/Main/Defalut/Content/ItemList/CardsCell",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 21,
+      "m_PathID": 6721274895516796499
+    },
+    "referenced_cab": "CAB-5637db6eb237b0cd71557406f9bb7c3d",
+    "matched_prior_clip": true,
+    "clip_name": "manualcraft_cell_in",
+    "target_id": 12380,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/manualcraft/manualcraft_cell_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -6462043786163899749,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeA/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 21,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -6462043786163899749,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeA/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 22,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -2130004396609555813,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeB/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 21,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -2130004396609555813,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeB/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 22,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -654336814673218917,
+    "node_path": "EquipFormulaPopUpPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 19,
+      "m_PathID": 6626525792691172910
+    },
+    "referenced_cab": "CAB-06da8ed09d10182cffde7d9b8613f591",
+    "matched_prior_clip": true,
+    "clip_name": "commonpopuo_in",
+    "target_id": 15785,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/commonpopuo_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": -654336814673218917,
+    "node_path": "EquipFormulaPopUpPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 20,
+      "m_PathID": 7179991843037561953
+    },
+    "referenced_cab": "CAB-098ebfde8ddba5cb57eba4178f119ea5",
+    "matched_prior_clip": true,
+    "clip_name": "commonpopuo_out",
+    "target_id": 12457,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/commonpopuo_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": 2549805574044660379,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeA/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 21,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": 2549805574044660379,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeA/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 22,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": 5948301438447661723,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeB/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 21,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equipformulapopuppanel",
+    "wrapper_object_id": 5948301438447661723,
+    "node_path": "EquipFormulaPopUpPanel/Main/Content/SwitchFormulaNode/CostItemNode/FormulaNodeB/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 22,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -9112300319029771657,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/CenterItem",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 8,
+      "m_PathID": -3192603586636630601
+    },
+    "referenced_cab": "CAB-edc078680fcc1ca27711c33ee75ab41c",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_centeritem_in",
+    "target_id": 13199,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_centeritem_in.anim"
+    ],
+    "last_authored_key_seconds": 0.20000000298023224
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -9063502064802839945,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 11,
+      "m_PathID": 2198161350654726228
+    },
+    "referenced_cab": "CAB-53c59a92c2e97b387527bc102361a5d3",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_left_in",
+    "target_id": 13275,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_left_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -9063502064802839945,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 12,
+      "m_PathID": -2286287615088570789
+    },
+    "referenced_cab": "CAB-0220f86197399cef29a271ec2166d4cf",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_left_out",
+    "target_id": 12463,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_left_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -9033191569663245705,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/TargetContent",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 13,
+      "m_PathID": -7602675670933880592
+    },
+    "referenced_cab": "CAB-8da280555787bd25e048eb8cf15f6a7c",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_targetcontent_in",
+    "target_id": 12898,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_targetcontent_in.anim"
+    ],
+    "last_authored_key_seconds": 0.30000001192092896
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -9033191569663245705,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/TargetContent",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 14,
+      "m_PathID": -1599557561762204439
+    },
+    "referenced_cab": "CAB-9b18a2568108db8fd307fbaeb64a2e21",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_targetcontent_out",
+    "target_id": 12887,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_targetcontent_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -8836799772746628489,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/ProduceContent",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 23,
+      "m_PathID": 5684018891371592654
+    },
+    "referenced_cab": "CAB-c3dda5f5f8a02ff28f87fc9e169e73c5",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_producecontent_in",
+    "target_id": 15593,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_producecontent_in.anim"
+    ],
+    "last_authored_key_seconds": 0.30000001192092896
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -8836799772746628489,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/ProduceContent",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 24,
+      "m_PathID": 8816214127563761064
+    },
+    "referenced_cab": "CAB-5d0fcf17e05653eca4b9f70ba79c9d01",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_producecontent_out",
+    "target_id": 12126,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_producecontent_out.anim"
+    ],
+    "last_authored_key_seconds": 0.03333333507180214
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -8547987366831832457,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 42,
+      "m_PathID": -5553484672141612388
+    },
+    "referenced_cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -8547987366831832457,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 43,
+      "m_PathID": -1356347184721254456
+    },
+    "referenced_cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -7997795586811673993,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListUp/New",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 68,
+      "m_PathID": -7838335443870923086
+    },
+    "referenced_cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+    "matched_prior_clip": true,
+    "clip_name": "item_reddot_scrollrect_in",
+    "target_id": 12265,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot/item_reddot_scrollrect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -7362733990720486793,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/Expend/SelectedEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 42,
+      "m_PathID": -5553484672141612388
+    },
+    "referenced_cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -7362733990720486793,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/Expend/SelectedEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 43,
+      "m_PathID": -1356347184721254456
+    },
+    "referenced_cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -7213054165238136201,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -7213054165238136201,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6909074264554716553,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListDown/Normal",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 68,
+      "m_PathID": -7838335443870923086
+    },
+    "referenced_cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+    "matched_prior_clip": true,
+    "clip_name": "item_reddot_scrollrect_in",
+    "target_id": 12265,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot/item_reddot_scrollrect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6835726728299068809,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 112,
+      "m_PathID": 6090294696142875257
+    },
+    "referenced_cab": "CAB-eb9dc85d98bcb66da0418f68ebe3171a",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebarcenterbg_in",
+    "target_id": 13540,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebarcenterbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.6166666746139526
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6708187597338033545,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6708187597338033545,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6541029404593208713,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell4",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6394976692831632777,
+    "node_path": "EquipTechPanel/Main/Content/RightBarEnhanceAttr",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 39,
+      "m_PathID": 5916550408610678378
+    },
+    "referenced_cab": "CAB-39ba614a77bc2392bf30a682b798ad4a",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_in",
+    "target_id": 12755,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6394976692831632777,
+    "node_path": "EquipTechPanel/Main/Content/RightBarEnhanceAttr",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 40,
+      "m_PathID": -5872501940537717938
+    },
+    "referenced_cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_out",
+    "target_id": 12721,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_out.anim"
+    ],
+    "last_authored_key_seconds": 0.10000000149011612
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6164814021928533385,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 127,
+      "m_PathID": 1847661073427808780
+    },
+    "referenced_cab": "CAB-78d92be8479259eeb8dec10606c248b2",
+    "matched_prior_clip": true,
+    "clip_name": "itembigleft_in",
+    "target_id": 12375,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembigleft_in.anim"
+    ],
+    "last_authored_key_seconds": 0.3333333432674408
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6066774455744314761,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/TemplateNode/ItemNode/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -6066774455744314761,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/TemplateNode/ItemNode/ItemBigBlack/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -5984443235315989897,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -5590088425485483401,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell1",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4787680908001000841,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EnhanceAttrNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 157,
+      "m_PathID": 5930668242186323000
+    },
+    "referenced_cab": "CAB-9a51bb2f0e5bcf0e40f9b100bc193ae0",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_newin",
+    "target_id": 6790,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_newin.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4787680908001000841,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EnhanceAttrNode",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 158,
+      "m_PathID": -4661265211774073754
+    },
+    "referenced_cab": "CAB-5b879901ab168f9fb0863b0645827a86",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_newout",
+    "target_id": 6788,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_newout.anim"
+    ],
+    "last_authored_key_seconds": 0.10000000149011612
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4705773715507232137,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4705773715507232137,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/CostItemCell2/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4460873137264180617,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListDown/Normal/Image",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 119,
+      "m_PathID": -8479952991701770679
+    },
+    "referenced_cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+    "matched_prior_clip": true,
+    "clip_name": "reddot_loop01",
+    "target_id": 12923,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot_loop01.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4404953720723848585,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell4",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4351162710486269321,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/CenterItem/ImgEquip/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4351162710486269321,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/CenterBg/CenterItem/ImgEquip/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4171517942211460489,
+    "node_path": "EquipTechPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 169,
+      "m_PathID": -3881102712238075668
+    },
+    "referenced_cab": "CAB-121039580b3ea520f161b08e6adbd3c5",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_in_part_0",
+    "target_id": 15616,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_in_part_0.anim"
+    ],
+    "last_authored_key_seconds": 0.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4171517942211460489,
+    "node_path": "EquipTechPanel",
+    "field": "_animationInEasing",
+    "reference": {
+      "m_FileID": 170,
+      "m_PathID": -1022904433551408744
+    },
+    "referenced_cab": "CAB-37c74a265bdcefe67786392c5533fe8c",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_in_part_1",
+    "target_id": 16404,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_in_part_1.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -4171517942211460489,
+    "node_path": "EquipTechPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 171,
+      "m_PathID": -5894635463644608748
+    },
+    "referenced_cab": "CAB-88de21bdc3fe4f5a1d0e08ace46e77ce",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_out",
+    "target_id": 14830,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -3459629283832348041,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListDown/New",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 68,
+      "m_PathID": -7838335443870923086
+    },
+    "referenced_cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+    "matched_prior_clip": true,
+    "clip_name": "item_reddot_scrollrect_in",
+    "target_id": 12265,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot/item_reddot_scrollrect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -3236597058085240201,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell6",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -3162007993132563849,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/MaterialToggleNode/MaterialToggleCell01/SlcBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 73,
+      "m_PathID": -6758800305350198046
+    },
+    "referenced_cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -3162007993132563849,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/MaterialToggleNode/MaterialToggleCell01/SlcBg",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 74,
+      "m_PathID": 1922619296856041339
+    },
+    "referenced_cab": "CAB-98060e57518895898c9bbd60d4e52f3b",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -2964175743114198409,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 127,
+      "m_PathID": 1847661073427808780
+    },
+    "referenced_cab": "CAB-78d92be8479259eeb8dec10606c248b2",
+    "matched_prior_clip": true,
+    "clip_name": "itembigleft_in",
+    "target_id": 12375,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembigleft_in.anim"
+    ],
+    "last_authored_key_seconds": 0.3333333432674408
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -2535515632452746633,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/DefaultArrows",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 190,
+      "m_PathID": 5123938686604518924
+    },
+    "referenced_cab": "CAB-9f5c61057b6155d0291574e693f2a3c5",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -2514243761488313737,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -2084265253803572617,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell2",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -1024571794646285705,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/UnusableRemind",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 98,
+      "m_PathID": 9000809686565285533
+    },
+    "referenced_cab": "CAB-807602b67d6636428313d40285aef01d",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -1022267220967996809,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell2",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -842717584209984905,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 189,
+      "m_PathID": 4667969515556763837
+    },
+    "referenced_cab": "CAB-c060151e462f620470c62b47a8688cb6",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -708830669266206089,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell5",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -401893478523452809,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/BottomNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 39,
+      "m_PathID": 5916550408610678378
+    },
+    "referenced_cab": "CAB-39ba614a77bc2392bf30a682b798ad4a",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_in",
+    "target_id": 12755,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -401893478523452809,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/BottomNode",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 40,
+      "m_PathID": -5872501940537717938
+    },
+    "referenced_cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_out",
+    "target_id": 12721,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_out.anim"
+    ],
+    "last_authored_key_seconds": 0.10000000149011612
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -266708222693522825,
+    "node_path": "EquipTechPanel/Main/CommonBg/BottomNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 86,
+      "m_PathID": 9168386016116897375
+    },
+    "referenced_cab": "CAB-88007dbba90d7bd7287b404608f32279",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_commonbg_bottomnode_in",
+    "target_id": 13986,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_commonbg_bottomnode_in.anim"
+    ],
+    "last_authored_key_seconds": 0.38333332538604736
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": -266708222693522825,
+    "node_path": "EquipTechPanel/Main/CommonBg/BottomNode",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 87,
+      "m_PathID": 945690370263842412
+    },
+    "referenced_cab": "CAB-8323fdc1b9012c32f4b0749881b2e58f",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_commonbg_bottomnode_out",
+    "target_id": 12070,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_commonbg_bottomnode_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 170664694249046647,
+    "node_path": "EquipTechPanel/Main/Content/RightProduceNode/AnimationNode/EquipDetails/Content/Content/WeaponAttributeNode/MainAttributeCell",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 225,
+      "m_PathID": 2187538016462111760
+    },
+    "referenced_cab": "CAB-0ce65f0e65dd78288430950d82661c02",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 570520484960617079,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell5",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 793110703911682679,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/ProduceContent/FormulaNode/ConNode/CostItemNode/CostItemCell/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 793110703911682679,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/ProduceContent/FormulaNode/ConNode/CostItemNode/CostItemCell/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 886051371320296055,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ImgSelectBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 88,
+      "m_PathID": -6667520686814525368
+    },
+    "referenced_cab": "CAB-6a76f413360d4235c53cf841bbc5b523",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_in",
+    "target_id": 11940,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.25
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 886051371320296055,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ImgSelectBg",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 89,
+      "m_PathID": -4176782705295701953
+    },
+    "referenced_cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_out",
+    "target_id": 13506,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 932058265777881719,
+    "node_path": "EquipTechPanel/Main/Content/TopNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 77,
+      "m_PathID": -8685049366355043211
+    },
+    "referenced_cab": "CAB-72859dfcf463049a258c34eda64faaea",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_top_in",
+    "target_id": 12347,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_top_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 932058265777881719,
+    "node_path": "EquipTechPanel/Main/Content/TopNode",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 78,
+      "m_PathID": -3498617476625409955
+    },
+    "referenced_cab": "CAB-3132b1f0f9728c51ea721b3349b6e640",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_top_out",
+    "target_id": 12268,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_top_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1530062566199542391,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell3",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1672190208853164663,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation/ParticleCell1",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1710655059695059575,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 42,
+      "m_PathID": -5553484672141612388
+    },
+    "referenced_cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1710655059695059575,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/PrimeEnhanceLayout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 43,
+      "m_PathID": -1356347184721254456
+    },
+    "referenced_cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1760445846155051639,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 11,
+      "m_PathID": 2198161350654726228
+    },
+    "referenced_cab": "CAB-53c59a92c2e97b387527bc102361a5d3",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_left_in",
+    "target_id": 13275,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_left_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1760445846155051639,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 12,
+      "m_PathID": -2286287615088570789
+    },
+    "referenced_cab": "CAB-0220f86197399cef29a271ec2166d4cf",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_left_out",
+    "target_id": 12463,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_left_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1858245724808036983,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 241,
+      "m_PathID": 8795475911423964215
+    },
+    "referenced_cab": "CAB-5014f00852a0f302cbc44b976764ad23",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_selectmaterials_in",
+    "target_id": 13657,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_selectmaterials_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 1858245724808036983,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 12,
+      "m_PathID": -2286287615088570789
+    },
+    "referenced_cab": "CAB-0220f86197399cef29a271ec2166d4cf",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_left_out",
+    "target_id": 12463,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_left_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2487349670040388215,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2487349670040388215,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/FormulaNode/CostItemNode/CostItemCell1/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2554592289224147575,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/MaterialContent",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 251,
+      "m_PathID": -4780334202126642606
+    },
+    "referenced_cab": "CAB-64b78e705c01390d96cd28fb62f71644",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_materialcontent_in",
+    "target_id": 14680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_materialcontent_in.anim"
+    ],
+    "last_authored_key_seconds": 0.6166666746139526
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2554592289224147575,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EquipNode/MaterialContent",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 269,
+      "m_PathID": 3579177973305449096
+    },
+    "referenced_cab": "CAB-c890fee6e2321efd5b4b8ef423f4737f",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_middlebar_materialcontent_out",
+    "target_id": 12646,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_middlebar_materialcontent_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2613395254744531575,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/BottomNode/AnimationNode/SelectBtn/ComplementRemind2",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 98,
+      "m_PathID": 9000809686565285533
+    },
+    "referenced_cab": "CAB-807602b67d6636428313d40285aef01d",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2932031296464044663,
+    "node_path": "EquipTechPanel/Main/Content/RightProduceNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 39,
+      "m_PathID": 5916550408610678378
+    },
+    "referenced_cab": "CAB-39ba614a77bc2392bf30a682b798ad4a",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_in",
+    "target_id": 12755,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 2932031296464044663,
+    "node_path": "EquipTechPanel/Main/Content/RightProduceNode",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 40,
+      "m_PathID": -5872501940537717938
+    },
+    "referenced_cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_content_right_out",
+    "target_id": 12721,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_content_right_out.anim"
+    ],
+    "last_authored_key_seconds": 0.10000000149011612
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 3107035445504393847,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell6",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 3745811596002738807,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListUp/Normal",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 68,
+      "m_PathID": -7838335443870923086
+    },
+    "referenced_cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+    "matched_prior_clip": true,
+    "clip_name": "item_reddot_scrollrect_in",
+    "target_id": 12265,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot/item_reddot_scrollrect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.4166666567325592
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 3885885896791179895,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ImgSelectBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 88,
+      "m_PathID": -6667520686814525368
+    },
+    "referenced_cab": "CAB-6a76f413360d4235c53cf841bbc5b523",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_in",
+    "target_id": 11940,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.25
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 3885885896791179895,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ImgSelectBg",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 89,
+      "m_PathID": -4176782705295701953
+    },
+    "referenced_cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_out",
+    "target_id": 13506,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 4011712450755838583,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarProduce/AnimationNode/EquipList/Main/ItemList/RedDotScrollRect/RedDotListUp/Normal/Image",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 119,
+      "m_PathID": -8479952991701770679
+    },
+    "referenced_cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+    "matched_prior_clip": true,
+    "clip_name": "reddot_loop01",
+    "target_id": 12923,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot_loop01.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 4047577409170195063,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 85,
+      "m_PathID": -1472136193217248326
+    },
+    "referenced_cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d",
+    "matched_prior_clip": true,
+    "clip_name": "common_particle_loop",
+    "target_id": 16228,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particle_loop.anim"
+    ],
+    "last_authored_key_seconds": 16.549999237060547
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 4746407642659832439,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 127,
+      "m_PathID": 1847661073427808780
+    },
+    "referenced_cab": "CAB-78d92be8479259eeb8dec10606c248b2",
+    "matched_prior_clip": true,
+    "clip_name": "itembigleft_in",
+    "target_id": 12375,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembigleft_in.anim"
+    ],
+    "last_authored_key_seconds": 0.3333333432674408
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 5505845530435273335,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/EnhanceAttrNode/AnimationNode/SuccessRationNode",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 228,
+      "m_PathID": -1979520799068036991
+    },
+    "referenced_cab": "CAB-152696ca74a29236bf4644a0df424ea1",
+    "matched_prior_clip": true,
+    "clip_name": "equiptech_successration_in",
+    "target_id": 6822,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/equiptech_successration_in.anim"
+    ],
+    "last_authored_key_seconds": 0.30000001192092896
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 5785797014405399159,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ImgSelectBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 88,
+      "m_PathID": -6667520686814525368
+    },
+    "referenced_cab": "CAB-6a76f413360d4235c53cf841bbc5b523",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_in",
+    "target_id": 11940,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_in.anim"
+    ],
+    "last_authored_key_seconds": 0.25
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 5785797014405399159,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ImgSelectBg",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 89,
+      "m_PathID": -4176782705295701953
+    },
+    "referenced_cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3",
+    "matched_prior_clip": true,
+    "clip_name": "template_imgselect_out",
+    "target_id": 13506,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/equiptech/template_imgselect_out.anim"
+    ],
+    "last_authored_key_seconds": 0.1666666716337204
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 6323844122403947127,
+    "node_path": "EquipTechPanel/Main/CommonBg/Bg/Paritical/Animation2/ParticleCell3",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 53,
+      "m_PathID": -5964124132216866960
+    },
+    "referenced_cab": "CAB-f61800202896f85e80b2184144de2682",
+    "matched_prior_clip": true,
+    "clip_name": "common_particlecell_loop",
+    "target_id": 17680,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_particlecell_loop.anim"
+    ],
+    "last_authored_key_seconds": 6.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 6472304748616565367,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 6472304748616565367,
+    "node_path": "EquipTechPanel/Main/Content/LeftBarEnhance/AnimationNode/EquipList/Main/CommonItemList/Main/ItemList/EquipEnhanceItemCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 6817272899116810871,
+    "node_path": "EquipTechPanel/Main/Content/MiddleBar/BottomNode/AnimationNode/BtnMake/ComplementRemind1",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 98,
+      "m_PathID": 9000809686565285533
+    },
+    "referenced_cab": "CAB-807602b67d6636428313d40285aef01d",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 7421230328014127735,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 42,
+      "m_PathID": -5553484672141612388
+    },
+    "referenced_cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 7421230328014127735,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Extra/ImageCharMask",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 43,
+      "m_PathID": -1356347184721254456
+    },
+    "referenced_cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 7916705310358782583,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/LightLine",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 28,
+      "m_PathID": 2160364927306125739
+    },
+    "referenced_cab": "CAB-6bd50c2ad85dd64641724d1c77a229dd",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8111685519585722999,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/Expend/SelectedEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8111685519585722999,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/Expend/SelectedEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8272662803838222967,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ManufacturedNode/ManufacturedList/ManufacturedListStateCell/AnimationNode/SlcArrows",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 190,
+      "m_PathID": 5123938686604518924
+    },
+    "referenced_cab": "CAB-9f5c61057b6155d0291574e693f2a3c5",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8653726280427913847,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/MaterialToggleNode/MaterialToggleCell02/SlcBg",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 73,
+      "m_PathID": -6758800305350198046
+    },
+    "referenced_cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8653726280427913847,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/MaterialToggleNode/MaterialToggleCell02/SlcBg",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 74,
+      "m_PathID": 1922619296856041339
+    },
+    "referenced_cab": "CAB-98060e57518895898c9bbd60d4e52f3b",
+    "matched_prior_clip": false
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8959925111667638903,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 95,
+      "m_PathID": -1913119986244732943
+    },
+    "referenced_cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_in",
+    "target_id": 13036,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_in.anim"
+    ],
+    "last_authored_key_seconds": 0.2666666805744171
+  },
+  {
+    "prefab": "equiptechpanel",
+    "wrapper_object_id": 8959925111667638903,
+    "node_path": "EquipTechPanel/Main/Content/SelectMaterials/AnimationNode/ListNode/Main/ItemList/Container/MaterialCell/Layout/EnhanceMaterialCell/AnimationNode/ListCellEquip/AnimationNode/Item/AnimationNode/SelectedBG",
+    "field": "_animationLoop",
+    "reference": {
+      "m_FileID": 96,
+      "m_PathID": 1888504429743744791
+    },
+    "referenced_cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+    "matched_prior_clip": true,
+    "clip_name": "itembig_selectedbg_loop",
+    "target_id": 12979,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/itembig_selectedbg_loop.anim"
+    ],
+    "last_authored_key_seconds": 1.0
+  },
+  {
+    "prefab": "commonitemtoastpanel",
+    "wrapper_object_id": -6637189759226952516,
+    "node_path": "CommonItemToastPanel",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 3,
+      "m_PathID": -4930556613294996536
+    },
+    "referenced_cab": "CAB-fe8aceee6df95af80b1ff1f7fdadc557",
+    "matched_prior_clip": true,
+    "clip_name": "common_toast_panel_in",
+    "target_id": 13650,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_toast_panel_in.anim"
+    ],
+    "last_authored_key_seconds": 0.6666666865348816
+  },
+  {
+    "prefab": "commonitemtoastpanel",
+    "wrapper_object_id": -6637189759226952516,
+    "node_path": "CommonItemToastPanel",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 4,
+      "m_PathID": -311145484281320900
+    },
+    "referenced_cab": "CAB-727b8bdfedfd0144ecc946b78a2a5142",
+    "matched_prior_clip": true,
+    "clip_name": "common_toast_panel_out",
+    "target_id": 13866,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_toast_panel_out.anim"
+    ],
+    "last_authored_key_seconds": 0.21666666865348816
+  },
+  {
+    "prefab": "commonhovertippanel",
+    "wrapper_object_id": 6568749719026643455,
+    "node_path": "CommonHoverTipPanel/Main/TipContent",
+    "field": "_animationIn",
+    "reference": {
+      "m_FileID": 8,
+      "m_PathID": -7676777568832740167
+    },
+    "referenced_cab": "CAB-ee74722bf6b60435f979a810620366eb",
+    "matched_prior_clip": true,
+    "clip_name": "common_hover_tip_in",
+    "target_id": 11886,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_hover_tip_in.anim"
+    ],
+    "last_authored_key_seconds": 0.3333333432674408
+  },
+  {
+    "prefab": "commonhovertippanel",
+    "wrapper_object_id": 6568749719026643455,
+    "node_path": "CommonHoverTipPanel/Main/TipContent",
+    "field": "_animationOut",
+    "reference": {
+      "m_FileID": 5,
+      "m_PathID": 3883655418713249673
+    },
+    "referenced_cab": "CAB-21df6e3bec9c4ff121cfb4ced3c50542",
+    "matched_prior_clip": true,
+    "clip_name": "common_hover_tip_out",
+    "target_id": 11914,
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/animations/common/common_hover_tip_out.anim"
+    ],
+    "last_authored_key_seconds": 0.3333333432674408
+  }
+]

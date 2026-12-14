@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/41b6a268_5673199072044087749.png",
+  "spriteObject": 5673199072044087749,
+  "spriteName": "icon_battle_pass_plan_lock",
+  "cab": "CAB-41b6a268223b001851eca85ea86aa6bd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0f6b5c5fd18aaa82b24c103a.ab",
+      "bundleSha256": "25592881fbecc95967db0f3906c78c73110fbc63f5b56687215db85f6094832e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/icon_battle_pass_plan_lock.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.076120376586914,
+    "y": 1.0761204957962036,
+    "width": 31.84775733947754,
+    "height": 37.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 3.076120376586914,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7070126635144611387
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "9f4c5ccf664a25ccff4461fab6775db099183d66d76c12f2a2cf2cdc2da128d4"
+}

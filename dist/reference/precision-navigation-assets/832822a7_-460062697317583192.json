@@ -1,0 +1,1263 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/832822a7_-460062697317583192.png",
+  "spriteObject": -460062697317583192,
+  "spriteName": "deco_skillbg_06",
+  "cab": "CAB-832822a73ac0210f5766f1fb402cb90e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/872bb5453a8735c3c48f7f76.ab",
+      "bundleSha256": "3cc6b79d5d4aafefb1bbec982fc02c12476bc7fdc6968ae3384902889cbe560d",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/charinfo/charinfotalentpanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58f48a3147b03992072cc8b1.ab",
+      "bundleSha256": "2e26a176c030b6c2f6d7ba523c83547b7bc20467b0365b4620d78950e85e5c13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c25fac0a9b555e34f7051f58.ab",
+      "bundleSha256": "d2ba5641813fc9dd23737465e2fe166d15b6a1d114d2d645ca3b58e9d87cc1cf",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/c972416c30251fdd7b042d72.ab",
+      "bundleSha256": "d1e56c1fbcc212b6b54fbd6e44fce21645752a71bbe1db7329ebc09979ff1244",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uidefault.shadervariants",
+        "assets/beyond/shaders/ui/uidefault.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4e93ee2ac1fe31f573cf777e.ab",
+      "bundleSha256": "62f4fd1887a0619ca47c254e1b26867f62a36d22b0540329278e3f6da3d3849f",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/23bb956eac158037e598cab0.ab",
+      "bundleSha256": "38ec5c71f0a2fe2fc2d510dd6a59a9cd8afb2349e86d917e5f29b5ce34719aa8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/deco_backpack_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8a204d91e92ac7f1080e7c1.ab",
+      "bundleSha256": "cd6e64b1f4ed6b385f09f920e3b6e68c33416a0e414c68dd668cb4da0b0a99d6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/textures/uieffect/red_dot_deco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/31b2891206915cab09276502.ab",
+      "bundleSha256": "33f52ded115f21f46be94fec4ae67c7dd4976c2a1453b5ab37aea8f05ad645ce",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skillline_15.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1693b6cbfbc5174f32ad36ed.ab",
+      "bundleSha256": "f3c65a2fbe0d0b314c6a7ef4996dbb041816c02a1dd48a281ca11857578ebb40",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_tag_recommend.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/b6f699e8c898e9747478b2c4.ab",
+      "bundleSha256": "ce12587c0cd1edb42171030806ba22b59623bfddb667dd75e2fd78894037f636",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/fonts/defaultfont_3500_scene_commonscenetext.mat"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8f1cae80c9b3e244b48dada4.ab",
+      "bundleSha256": "3f1c547ede5ffa8c4ca779547eb03c8339ea9be2a52d32e0e2aba72d48c1f9c6",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_hg_tmp_sdf.shadervariants",
+        "assets/beyond/shaders/ui/hg_tmp_sdf.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/5147c7e33ef48041bd1c7996.ab",
+      "bundleSha256": "a7c02a66b2425201a70a279e1767e0721a583c8aae8bebad05016abfe73cb3e7",
+      "assetPaths": [
+        "assets/thirdparty/textmesh pro/shaders/tmp_sdf-mobile.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+      "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/835a732f79790113344e73e6.ab",
+      "bundleSha256": "e5a41a39f0867673c17024853030c339afa3f623065ad8bc3591c2c2602278d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/inputmanager/common_deco_circle.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/24827993e02091cc68d663a9.ab",
+      "bundleSha256": "922bb4f8555d7f0db0ffb971f7f9e4a169f16491478e1d65aa0dbfcd71d524a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_normal_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f7156a5ee2dd990f1f5a42f4.ab",
+      "bundleSha256": "42888c9c8adc5f7c344554707d38e1e5ce47bb4d4b98fcc5bf1a14cb4a935bbf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_btn_bg_outline.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2ec15b710d7ccec024968c84.ab",
+      "bundleSha256": "02c37a2aaf8fa8268804a6b0406d14b6c6df9193d3da36b48460134480d2f71f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/attributecell_selected_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b907daf57d0bfa04e2fe3f5c.ab",
+      "bundleSha256": "14684d128ae3d771031b5ca3b82f98434dee923f9d77b36994728cc1a226625c",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/attributecell_selected_loop.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/086b2e5e752c61c6f290859f.ab",
+      "bundleSha256": "954ebc1b62b66ac14ab6003db63068c268a850ea5b8347dc124ec9ae2587ec30",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b56f6ca27ec60e0a10aeb8a9.ab",
+      "bundleSha256": "bebc813b67049c2d00405e25be61ada41c78bfbffae08fc120d2d254af46a96f",
+      "assetPaths": [
+        "assets/beyond/arts/effects/commonassets/arts/t_texture/color/noise/t_fx_flow_302_d.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a7ddef1562461a2ee6433c01.ab",
+      "bundleSha256": "4c54f8aeb4da7de16876ae2f5835e8bc6bbc440aaa12d1844e3106e603c55386",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/btn_basic_attack_bomb.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/btn_basic_attack_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillcolornew_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillcolornew_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skilliconnew_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skilliconnew_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skilliconnew_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skilliconnew_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_06.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_07.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/decal_skillline_08.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_claym.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_funnel.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_lance.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_melee_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_pistol.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_range_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_sword.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_bomb.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_claym.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_dodge.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_funnel.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_kill.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_lance.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_pistol.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_sword.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attackskillbig_zipline.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_aglina_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_antal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_ardelia_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_aurora_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_avywen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_azrila_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_bounda_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_camille_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_chen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_dapan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_deepfin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_endmin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_ikut_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_ikut_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_jsspsi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_karin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_laevat_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_lastrite_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_lifeng_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_liino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_lizhiyan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_lizhiyan_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_meurs_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_mifu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_mimino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_minghe_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_pelica_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_pograni_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_purrche_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_seraph_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_sweetpie_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_tangtang_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_typhoea_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_whiten_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_wolfgd_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_wulfa_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_yvonne_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_zhuangfy_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_power_attack_avywen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_power_attack_chen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_power_attack_endmin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_power_attack_pelica_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_power_attack_wolfgd_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_shu_rang_aim_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_aglina_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_antal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_ardelia_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_aurora_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_avywen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_avywen_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_azrila_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_bounda_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_camille_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_chen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_dapan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_deepfin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_deepfin_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_endmin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_endmin_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_ikut_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_ikut_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_jsspsi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_jsspsi_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_jsspsi_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_karin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_laevat_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_laevat_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_laevat_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_laevat_02_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_lastrite_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_lifeng_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_liino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_liino_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_lizhiyan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_lizhiyan_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_meurs_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mifu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mifu_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mifu_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mimino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mimino_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_minghe_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_minghe_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_pelica_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_pograni_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_purrche_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_purrche_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_seraph_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_sweetpie_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_tangtang_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_typhoea_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_whiten_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_wolfgd_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_wolfgd_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_wolfgd_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_wulfa_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_yvonne_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_yvonne_01_line.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_zhuangfy_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_aglina_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_aglina_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_antal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_antal_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_ardelia_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_ardelia_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_aurora_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_aurora_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_avywen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_avywen_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_azrila_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_azrila_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_bounda_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_bounda_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_camille_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_camille_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_chen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_chen_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_dapan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_dapan_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_deepfin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_deepfin_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_endminm_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_endminm_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_ikut_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_ikut_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_jsspsi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_jsspsi_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_karin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_karin_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_laevat_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_laevat_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lastrite_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lastrite_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lifeng_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lifeng_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_liino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_liino_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lizhiyan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_lizhiyan_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_meurs_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_meurs_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_mifu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_mifu_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_mimino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_mimino_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_minghe_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_minghe_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_pelica_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_pelica_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_pograni_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_pograni_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_purrche_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_purrche_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_seraph_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_seraph_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_sweetpie_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_sweetpie_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_tangtang_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_tangtang_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_typhoea_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_typhoea_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_whiten_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_whiten_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_wolfgd_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_wolfgd_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_wulfa_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_wulfa_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_yvonne_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_yvonne_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_zhuangfy_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talent_zhuangfy_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talenttree_talen01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_talenttree_talen02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_aglina_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_antal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_ardelia_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_aurora_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_avywen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_azrila_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_bounda_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_camille_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_chen_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_dapan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_deepfin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_endmin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_ikut_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_jsspsi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_karin_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_laevat_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_lastrite_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_lifeng_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_liino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_lizhiyan_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_lizhiyan_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_lizhiyan_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_meurs_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_mifu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_mimino_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_minghe_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_pelica_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_pograni_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_purrche_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_seraph_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_sweetpie_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_tangtang_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_typhoea_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_whiten_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_wolfgd_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_wulfa_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_yvonne_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_zhuangfy_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+      "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+      "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/27fb3e589ca582de731e4a50.ab",
+      "bundleSha256": "4dd186541a3747206c0e1a0983ded67c61de88b283e2c8afac719450ad3050ce",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_whiteline_img.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f4185c4a9d4921061725a91c.ab",
+      "bundleSha256": "3ab09200eabe608e902a56eb4b5ebe7e3b1c3b4f2de35a1af5523bd6eae37d58",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_talent_line02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/832de20b5e1dfffb1f6b1e6d.ab",
+      "bundleSha256": "f2f7c119b2af9dd79158644abc114a21655b1242392cbe0059bcd1aa6b9e957b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/bg_tag_recommend.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4c1480db8ab4d273faff65b5.ab",
+      "bundleSha256": "f45cda22f758ef855901c2daab3e80d468e18534ffdd2c259843cfd3bc0ec0f7",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_elite.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_equipment.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_skill.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/icon_talent_talent.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/chartalent/stage_level_03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e2cfa13aa53cfaa1d49d978.ab",
+      "bundleSha256": "bce53f6698d5285f3bbc8f6af3a74f716d2366bab4d89f964c850b3546694353",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_all_nor_power1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_mine_spd_20.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_hub_power_red_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_manu_prod_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_manu_prod_spd_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_mfg_exp_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_mfg_exp_spd_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_org_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_org_spd2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_uorg_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_miner_uorg_spd2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_proc_equip_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_proc_gem_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_rec_spd1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_recycle_prod_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_clue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_clue_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_efficiency_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_guestroom_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_efficiency_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_manufacture_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_physical_power.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_physical_power_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_efficient.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_efficient_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_flower.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_flower_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_fungus.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_fungus_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_mineral.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_mineral_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_power_consume.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_spaceship_plant_power_consume_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trade_ord_spd_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_spd_cost1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/spaceship/spaceshipskillicon/facskill_trd_order_spd_cost2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5e80f53ff72bef76978f588e.ab",
+      "bundleSha256": "0b3dae130a3ba492dbebb2c0c4244bd739ae170e65abe054a9d05f6647f0e309",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/common_skill_slc.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cc54486348a0bb3c9c5d3c9f.ab",
+      "bundleSha256": "97c7f8c5ab929be50b47010e739d43106f015764e56d2e07400dda9cede9d9f6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_proficient_02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b908a35f1b805603831a7a45.ab",
+      "bundleSha256": "cde5dba0e16c3fcaaa49b3ace48e177c0597edb9da8b625b723d35b74734adb7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r3_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2cc0bc4258448009071276bc.ab",
+      "bundleSha256": "635f786cd7a105bdcea36151c28a92ba1779647fc94698f29e1abe334185b3ea",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_talent_line01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0337597e25ee28f5494cbe10.ab",
+      "bundleSha256": "b2539c50f4b259978efe76faedfdc1cadfc57be3002ce05adcf5e32f606d1d7c",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/attributecell_recommendtag_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b816ae35c226b5420f6f3a53.ab",
+      "bundleSha256": "327123572364041cede5f5a90023494514e14d49cac78e218293e481e592fa53",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_04.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+      "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e575ab2fa424987009fbe653.ab",
+      "bundleSha256": "cdf3fb8b84aba412e8e178ad668c6363b2945ad334264fbaa53261abcb2a073f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_polygon_00_00_00_00_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/224bd82579f0f4b40fe40dc5.ab",
+      "bundleSha256": "fdb32f4b3fdd237fd7547f5f1e17c38730f8545be97a62c564949788492ac689",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfotalent_attribute_lock_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5f20a8d4b2e764ad53b8153b.ab",
+      "bundleSha256": "6b6c5c6ab5a73a920d1f51840ea19e64946810928bc562d9c0e3bc4fd7e14a56",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/bg_attributecell_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/97215bc22316861819a6d770.ab",
+      "bundleSha256": "eecfe4a52de952883ffce37a30e96191ea8b8ce6372e2106da0908fa9f47d0fe",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfotalent_elite_activated_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5042215f93a49a02bd9b4c4a.ab",
+      "bundleSha256": "a6d4c68e03470a8b7e24db4ea477fc2ac1fe25fb0d3fe1cbf0b86dae8e0015f8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btnline.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ceb6073fd04a9dea5d444447.ab",
+      "bundleSha256": "a752678b2c493bf42d1b043fe8d8e7b71401337374a7bffd1f0c7c3e00d97186",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_interactive.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e3ffb9ca47485eb3f8b93fe8.ab",
+      "bundleSha256": "88b489a20659527f3ba887c45577ea13a50cb13b14b9005e1b626f23a415c7b1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r38_s4_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/459df1b4c3f56a05c927fa92.ab",
+      "bundleSha256": "36f365b72e7015e5e295761de38d271862b3da1ff7d38e791052e8256a905ed6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btn_contour_lines.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3705b4720226e12c4f9fe694.ab",
+      "bundleSha256": "857ee11640dbefe5394280785e8493a8c2c0e9b480baf12e6aba5a87da59f4d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/new_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+      "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e7eb57b28543ff7260eff90e.ab",
+      "bundleSha256": "ec87af95d180c10f787ea8ca395ce4d6233cf8fd04fb22875994840c16cbf006",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/09b225071b243ad875420c5b.ab",
+      "bundleSha256": "a7d070133fadc1b2bc994e0a74fa524abd5c2871803ea5e7bf10c433632b4e5c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/17981ea69feb6476a878adfd.ab",
+      "bundleSha256": "b73f4a15fcc8bcd19fb3e53475da9a4d33bfcb1e083f423baaa8d80e33f8d295",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d03e873570c029c2ba428d15.ab",
+      "bundleSha256": "2aef623de776fe9e641e0ced8be1a36fc1f5c0f232a2d8a5bfaf5c49f320cc19",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a840d84d6a984b872f1682c0.ab",
+      "bundleSha256": "7c80b1d8f5abaa8636aa0127d2c7f71ee85a995869b34ebf27b5549a5fcafaed",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r0_p2white.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a630307227822d12b025bfb0.ab",
+      "bundleSha256": "b9a2813e371e9bcbb87341f454b9a09d8d108a68500242b0667e9cfe97e48187",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/red_dot.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+      "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a16cbb178c299b2ddc10c6cc.ab",
+      "bundleSha256": "f4e8cf50e65feb02fdb248b0b1265498c95c7cae66748d853a6222665fa80669",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_circle_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/28c5bee6e7add93e6bb18a6c.ab",
+      "bundleSha256": "07b1ba9b570cbb1ae33581948cdb2db01e9c7e534a442b863dea39835e38907b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/bg_common_circle_r18_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e437c15a44f98bc709e961f6.ab",
+      "bundleSha256": "5d12ac2db34392063cbf48ab4a4930e117ea282bd2c24892e2a24c655377d395",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attr_damage_to_broken_unit_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_agi.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_atk.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_agi.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_str.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_big_wisd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_cd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_cooldownreduction.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticaldamage_shadow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticaldamageincrease.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_criticalrate.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_crystdamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_def.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_firedamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_maxhp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_natural_damage_taken_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_pen.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_phy.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_physicaldamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_pulsedamagetakenscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_skillcooldownscalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_str.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_weight.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_wisd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_attribute_wisd_will.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_atk_up.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_cryst_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_fire_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_natural_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_phy_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_battle_buff_pulse_res_down.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_combo_skill_cooldown.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_combo_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_comboskill_cooldown_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_cryst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ether_damage_taken_scalar.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_fire_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_heal_output_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_heal_taken_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_natural_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_normal_atk_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_normal_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_originium_arts.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_physical_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_poise_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_abnormal_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_burst_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_pulse_damage_increase.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ultimate_skill_efficiency.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/attributeicon/icon_ultimate_sp_gain_scalar.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/026fe5cdf1eb5052c1efd914.ab",
+      "bundleSha256": "bc56456d861c5ee2653bf3eb87728191f158de85dc59cf9b619cf793918bd071",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_meunlocked.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/93522769ab512c840ee30c11.ab",
+      "bundleSha256": "fb4794d69637c99a073a32b81c040b36fca13657e91487da951c9ecc75856e25",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_lock_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/363fa9a6dee35fd255c04494.ab",
+      "bundleSha256": "22b312522fa435cd21d0d064be6e16a391f240ae446a2bc48b2d43648edbaedc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_unlock_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/37993c06b9aa2042e5efee9d.ab",
+      "bundleSha256": "7a8f003e621bde0480db5ebb761778cabc2058adfa0ae5a03e3fbc15083bec1d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_tips_common_w_1.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/15f7310f75057f026e08415b.ab",
+      "bundleSha256": "7db4e3a804c0659ac7933ba8536b37855105030998142b3744b68a6b20fbe4d3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/equip/deco_equip_info_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7d1924edc924002c7ead599e.ab",
+      "bundleSha256": "a872306728926fb151af5be025d835b8f2713efeab9454831ace3ca118537d5c",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/button/talent_btn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e59e58751e6ec9f755fc66d8.ab",
+      "bundleSha256": "f67449737e59c79b4ce7ecca3bf16e11d71bf0c6bbdc22ae9c9f74157340bfd0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_unlock_02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+      "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/662fa7494c5738175415cb35.ab",
+      "bundleSha256": "8b38432f2075662dee3e5d3eebbb099de2eadce302dc4bf18ba3e76827294968",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_00.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fa3bc0459dfed49643aba79b.ab",
+      "bundleSha256": "20024caf3707b97c5bb80302613f0f4594b7b401a36901d192b8194c14fc109b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_elitemarker_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3539af6ceb3ef7fab456148a.ab",
+      "bundleSha256": "abb2e5b9c3ce281a10bcf2c0b139399f99144a7d7dc3acde61f808e9a690a755",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfotalent_attribute_activated_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+      "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9b4bcac177b66ec74affce8e.ab",
+      "bundleSha256": "4ff38512fb308fb4dd2d566c286b7b962d73dac4fdf9c864f434f2ffba817513",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_pullwire.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c499a597da93a8211ee55127.ab",
+      "bundleSha256": "2bc3a13e20b3b520dc4568ef68ef97157b8847eb8c8803e232b498666c3cc3e3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skillline_10.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a43326fa2013c74c49deabd4.ab",
+      "bundleSha256": "f0c8738be1a7d3f80dc59e09ceea0357afe7f46c9cb1adcca015ddcb1d2b093b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_mask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9c6bbad70ebf697a41c00b1b.ab",
+      "bundleSha256": "706da86c65d8c8c009aa6681a7c7a692a5a1656dd5d6c3320fde3fa43c908b6a",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uiplayingcard.shadervariants",
+        "assets/beyond/shaders/ui/uiplayingcard.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e04b114a58d91190238a258d.ab",
+      "bundleSha256": "54debeedae465edd5a9d1f144a08cd9414ccc62b5062eae2ced4ae5a2a76fe00",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_first_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/256602cbc0d719d8c00eebf7.ab",
+      "bundleSha256": "bfb6d4f9819a0a77935f2ee4918575caed6bcf8ccf3d430aff8d246e1c7592d4",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_default_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/98db6abbd4cb0bac447a7232.ab",
+      "bundleSha256": "7ae4c5b6bc7e0d58facfe9c57c38fed79137095623348340954f28f4ddb40c47",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_adminifirst_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ba7576ce07b877912d02b917.ab",
+      "bundleSha256": "c466e7473cb673c21814f5dd223475d6d230218bff6e1e7dea3ae67ee6124791",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/suffixicon/icon_suffix_upgrade.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/13776492f88ccf9be0bc46fb.ab",
+      "bundleSha256": "112950374da4fa1c90a81423833ef58b1fa6ff276b9847e17ec7cb254ed3a967",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r3_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5c406a94568de7d7ab1b004f.ab",
+      "bundleSha256": "c0d8cad1e46e0ae9546a6d3ad189f797e9b407aeb179c6ea58dff1755a90adc5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/decal_formation_select.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0b74aed85bdeb6a3f728b1f3.ab",
+      "bundleSha256": "a869cd88ae32cefdf0bc353f3f3e0489a40d2287dff1c75100bf1fae37540d86",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/common_skill_slc4.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/35746fc782c129b788b5fdde.ab",
+      "bundleSha256": "72e4d9d68f131d5e4889ec578871453ce6b16511cff8971fed850fb2294f819a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv0.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ffeea5079dad829e6f15697f.ab",
+      "bundleSha256": "cb2ac2683dc296d955f257b09cad103c5cff9270d1b70761e5b5ae04a4184322",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv0_to_lv1.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ac8aeb54b5872689fe1756bd.ab",
+      "bundleSha256": "51472ace925e079a94275452cf7418c7333c93990191d1f41e90810a86d0d067",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv1.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c3d7adc746d7521fc6fa40d3.ab",
+      "bundleSha256": "2b0e7b472f2e2cb7e51984e4efe61fa1e4b115f0dacbffc88a6e981bfbeb826b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv1_to_lv2.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a5c92837c9905faa4231699.ab",
+      "bundleSha256": "711f8affff5ee02e26774527de261764209f1a34b285b86a8c305903ca97bfb9",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv2.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2f572cf571fa1e45346af56d.ab",
+      "bundleSha256": "ce490ff28fd43417fb3d0c55fac04c30260425f79c8ec061b906effd955b0093",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv2_to_lv3.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1d05fe23c49641d64fa85acf.ab",
+      "bundleSha256": "e7b818c635afa7129d57a0d7b0b39ac3567808af7b942c2f0f4d14bddd78f28d",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv3.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8e2575cb92b11e4e5943d94e.ab",
+      "bundleSha256": "04b6b5bd8f7bb226a7c82b0a05e061241f9b0efd345a75cd556eaa8c3a597a90",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv3_to_lv4.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b211b2377091645539b9aad5.ab",
+      "bundleSha256": "bce5a1c7a8ebdba39c286e0afb9504b4765956753492445aae908e255fb92edf",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_bg_lv4.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a952d074ac42a9d5f951e7cd.ab",
+      "bundleSha256": "6cc5351665cf8b2b008135118a3b8934b518b1bea131600ca9b3d34f0985f7f1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_common1_mask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/65d9314f9325fb1157fed4b2.ab",
+      "bundleSha256": "80667ed09e601422fd4b9f5f5035dc58c6485b5316a4941a0f6ca10f42a10b1b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/deco_weapon01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0b4af72b7b4495decfff45a1.ab",
+      "bundleSha256": "861024047ded3a95425368f40ae8eee95b24bf488b304c617a727f40fca5db26",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/deco_num02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7ea9feec460d02640ba21680.ab",
+      "bundleSha256": "dcc9ffc12c41e3147c199e4a4248d796f21edcb48920916a6de5e4cbd04e78bb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/icon_proficient.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/71f2f9e4d8f00c6f3fa677d6.ab",
+      "bundleSha256": "3bb99b517e57620b71088a91fa49b924222a4e2ecd628a4f201cd921c7480602",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_talent.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2c3a67d0fb5035bd091ae402.ab",
+      "bundleSha256": "969a6e7009350cb3fc0a32e5a06386c1e5edb68bdf869feefd69986e6f918d37",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skill_stance_switch_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e5ff7369f88c06159f082a97.ab",
+      "bundleSha256": "5ee44ed3033f560abafc26f01e5429fc632bfcd341dcd7aea70172c438e84b59",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_select.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ee77fadb4aa5dc8f0430cef8.ab",
+      "bundleSha256": "db0527c59087884e2a3a230476b7dc095a15eced548530c84f59c0f216417bf1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_hover_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1f67775c902dfaa47c63b253.ab",
+      "bundleSha256": "5cadd3b5082cf333326d931a2cb1bd25c814bb4df0c35f5b40adba6ed5cb8e28",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/icon_skill_exchange.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92e0915e430ee387c4cec7b5.ab",
+      "bundleSha256": "58ff8175c179417d10c165d3d18c5f648220b83000fd02e359db194bd92992df",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skill_stance_switch.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/113f2c6951ed7309f97df6df.ab",
+      "bundleSha256": "9f012b85fefacdf58d818680a30689239a6574669b67a90e3170816a8c35cd4e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_talentadmini.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dc1efa0488b450af494baa55.ab",
+      "bundleSha256": "2a02f6dafb349d91302307567b8be3ab3399542cba1b264b133c4300a088e192",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/button/skillicon_btn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0eb0c87715403e250e5c7261.ab",
+      "bundleSha256": "655425d3840785c3325dd6faab6663ed1b26f8ee633c528f24f3687600327b6b",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_default_admini.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6eb493219b09003851808b0a.ab",
+      "bundleSha256": "4da1fa0c5257f499bc61165d7bc88ba1f699b78c2b57396a8f8aa163ad95765a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skill_talent_admini.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c7cc07bdd2c215a1eb30392b.ab",
+      "bundleSha256": "de1c5e12f29045bd0d7990ff2e4994fb0b8362f95a2347bfc1fd23226e5fae78",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/button/white_btn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6335d217703f95f70dde4c07.ab",
+      "bundleSha256": "2b227ea5f8d2f702efb3a80ea940178e86b71be866f1d1ceff6b61f0e69f9f68",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skill_talent_adminiback.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b690194c5f353a0a59ea59b0.ab",
+      "bundleSha256": "71adc34bd093597c85ff1dac84baf8134c727c253cfe83b44f57facf3cc674d7",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skill_talent.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/37922f66168ba4aaea29bb00.ab",
+      "bundleSha256": "5186f058772f91c6712b957064e8dfb5046de6dd125df5623561425677c69277",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skilladmini.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b3591078b47d512e1dd8650a.ab",
+      "bundleSha256": "ee0b544eb8594a53fe00f86346fb0f7d4548dde20af7cb69f2b6817612ad5749",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skill_talent_back.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6a8b83f33935b2b14cd3147f.ab",
+      "bundleSha256": "71fbdca5255d4aabba15d83a8eb3598c185848c8b6d2bb605997f2d74da791eb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_belt_item_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0c2bb703d1f65c571d5740cc.ab",
+      "bundleSha256": "1573682332bdb3b7f9025dd123c2352bba5e9bbe13f9d94d80edcce90e078cc8",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a765e97958fa503a2d92abfc.ab",
+      "bundleSha256": "fd34088000767ccea27158cbc9d5ba0606f7031629f148f10f3bc7a5c6f03f65",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/watch/watch/ui_main_menu_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2e7926d7443aca2f1f420d5d.ab",
+      "bundleSha256": "1d38f3a93097a908415b3ae307368a0a3bf934019c2b508e5b83fa9157722a9a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skill.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b823bd60abc205bb19e088c9.ab",
+      "bundleSha256": "c2848815598e03edf2bc75bcb781232093622e8fe0612a1565f2bc9300360ae8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r30_p2_1.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/50aa7306d23f56ab0427d9e9.ab",
+      "bundleSha256": "d4814ade1612f1438e32dc967174d520c7573e61735c0833c88d4b09d7024bd2",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_default.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8d556f21791f869279a6d6c4.ab",
+      "bundleSha256": "956ca789f15fc874910478297953b94d7773385ac4c6708574732139a3e04928",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skillback.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/40834f089f3d9dc9f862ca5a.ab",
+      "bundleSha256": "914eb90f02416f90b26e346a23f285645f3d60d70bb2a5283b0c45a06475d21a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_bg_shadow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/59a2380b4e46e95344e3b7be.ab",
+      "bundleSha256": "14ea1f1ac910f41f65ec107a2b87a36e611bd60eb9866756fb44e8a109c628a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_wipes03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e1dc0f70cddac2c7e80521b3.ab",
+      "bundleSha256": "b95f7c70c464892a604bb26b734e3c4fa4ea4d2cf4accf41af0065cd14c93e24",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/deacl_arrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b895f3875493a3763eb3b83e.ab",
+      "bundleSha256": "a0c6cca749809e0b6cbdffe9809474ed1f1199c65bf6db4d4305120a81dd821c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_talent_equipment_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3f60ff6034b07e387892edbe.ab",
+      "bundleSha256": "0f30220f10996bc45f9c4c4670d7948620809ac7a4f3360447f92b6c7f6c0a8e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfo_talent_expand_skillbackadmini.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3db5523cd15c99e0779f5215.ab",
+      "bundleSha256": "2ca625f342b1cf745688a107b32e69e0b32e293ed74ad8956f0e9628d98f6ac7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/manualcraft/deco_ring01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3b5740f9049cba1eb61cdf22.ab",
+      "bundleSha256": "e8e51d06a19efbff0974a1a3393e91cc33c44137938a2f89ee291a38d07acf30",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/charinfo/charinfotalent_skillcell_upgradedshadow_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fdb1a9be841200577cda3cc4.ab",
+      "bundleSha256": "915b8451fdd6f6958bbf3dc41609f33df092e0a06308d8e63854f48f3af1204d",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_grey.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_grey02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_yellow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/deco_circle_yellow02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_agile_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_handle_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_knowledge_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_06.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_07.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_mainmenu_locked.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_power_big.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_power_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_skilltype_03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/charinfo/icon_will_big.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 103.0,
+    "height": 322.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 103.0,
+    "height": 322.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7920561146458786136
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    103,
+    322
+  ],
+  "pngSha256": "1011380c8bc588a925a7cf3a480ab9ad8f4ed4605feed0cea55e15a2e0b01543"
+}

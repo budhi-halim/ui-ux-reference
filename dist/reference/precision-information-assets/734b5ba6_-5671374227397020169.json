@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/734b5ba6_-5671374227397020169.png",
+  "spriteObject": -5671374227397020169,
+  "spriteName": "icon_lock_01",
+  "cab": "CAB-734b5ba62ffab99203318ecd380044e5",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/93522769ab512c840ee30c11.ab",
+      "bundleSha256": "fb4794d69637c99a073a32b81c040b36fca13657e91487da951c9ecc75856e25",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/bloc/icon_lock_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 51.0,
+    "height": 51.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 11.076120376586914,
+    "y": 7.076120376586914,
+    "width": 29.84775733947754,
+    "height": 37.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 10.076120376586914,
+    "y": 6.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6128145002156984841
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    51,
+    51
+  ],
+  "pngSha256": "3624fa643cf1eab7bd5a0817be98bcef8d684e3f2a75841160c6475fbe64e038"
+}

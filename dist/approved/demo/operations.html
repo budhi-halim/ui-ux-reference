@@ -1,0 +1,40 @@
+<section class="view experience-view ops-view" id="view-planning" aria-labelledby="planning-title" hidden>
+  <header class="page-heading experience-heading">
+    <div><p class="eyebrow"><span class="signal-square"></span> PRODUCTION CONTROL <span class="eyebrow-divider">/</span> SCHEDULE</p><h1 id="planning-title">Production planning</h1><p class="page-description">Move each batch from a considered plan to a finished run.</p></div>
+    <button class="suite-button is-primary" id="ops-new-batch" type="button">New batch <span aria-hidden="true">＋</span></button>
+  </header>
+  <nav class="suite-subnav" aria-label="Production views"><a href="#/production" data-route="/production">Batch register</a><a href="#/planning" data-route="/planning" aria-current="page">Planning</a><a href="#/recipes" data-route="/recipes">Recipes &amp; BOM</a></nav>
+  <div class="suite-kpis" id="ops-planning-kpis"></div>
+  <section class="suite-card ops-schedule">
+    <div class="suite-toolbar ops-toolbar">
+      <div class="ops-control-group"><label class="suite-field">Stage<select id="ops-stage"><option value="all">All stages</option><option value="planned">Planned</option><option value="fermenting">Fermenting</option><option value="packing">Packing</option><option value="complete">Complete</option></select></label><label class="suite-field">Assigned to<select id="ops-assignee"><option value="all">Everyone</option></select></label></div>
+      <div class="suite-tabs ops-view-switch" role="group" aria-label="Schedule view"><button type="button" data-ops-view="board" aria-pressed="true">Board</button><button type="button" data-ops-view="week" aria-pressed="false">Week</button><button type="button" data-ops-view="list" aria-pressed="false">List</button></div>
+    </div>
+    <div class="ops-week-nav" id="ops-week-nav" hidden><button class="suite-button" id="ops-week-prev" type="button" aria-label="Previous week">←</button><div><span class="micro">DUE DATE SCHEDULE</span><strong id="ops-week-label"></strong></div><button class="suite-button" id="ops-week-next" type="button" aria-label="Next week">→</button><button class="ops-text-button" id="ops-week-today" type="button">Current week</button></div>
+    <p class="ops-result-note" id="ops-planning-summary" aria-live="polite"></p>
+    <div id="ops-planning-content"></div>
+    <footer class="ops-footnote"><span>Inspect a batch to change its stage or schedule.</span><span>Live batch PB-261116-03 opens its production workspace.</span></footer>
+  </section>
+</section>
+
+<section class="view experience-view ops-view" id="view-recipes" aria-labelledby="recipes-title" hidden>
+  <header class="page-heading experience-heading"><div><p class="eyebrow"><span class="signal-square"></span> PRODUCTION CONTROL <span class="eyebrow-divider">/</span> FORMULATION</p><h1 id="recipes-title">Recipes &amp; bill of materials</h1><p class="page-description">One source for ingredients, packaging, and the sequence of work.</p></div><button class="suite-button" id="ops-edit-recipe" type="button">Edit recipe</button></header>
+  <nav class="suite-subnav" aria-label="Production views"><a href="#/production" data-route="/production">Batch register</a><a href="#/planning" data-route="/planning">Planning</a><a href="#/recipes" data-route="/recipes" aria-current="page">Recipes &amp; BOM</a></nav>
+  <div class="ops-recipes-layout">
+    <aside class="suite-card ops-recipe-index"><div class="ops-panel-heading"><span class="micro">PRODUCT LIBRARY</span><span id="ops-recipe-count" class="ops-mono"></span></div><div id="ops-recipe-list" role="group" aria-label="Select recipe"></div></aside>
+    <div class="ops-recipe-main"><section class="suite-card ops-formulation-head"><div id="ops-recipe-heading"></div><div class="ops-scale-control"><label class="suite-field" for="ops-target-packs">Target output <span class="ops-unit">packs</span><input id="ops-target-packs" type="number" min="1" max="1000000" step="1" value="120" inputmode="numeric"></label><button class="suite-button is-primary" id="ops-plan-recipe" type="button">Plan a batch <span aria-hidden="true">↗</span></button></div></section><div id="ops-recipe-body"></div></div>
+  </div>
+</section>
+
+<section class="view experience-view ops-view" id="view-contacts" aria-labelledby="contacts-title" hidden>
+  <header class="page-heading experience-heading"><div><p class="eyebrow"><span class="signal-square"></span> RELATIONSHIPS <span class="eyebrow-divider">/</span> MASTER DATA</p><h1 id="contacts-title">Customers &amp; suppliers</h1><p class="page-description">The people behind every order, delivery, and purchase.</p></div><button class="suite-button is-primary" id="ops-new-contact" type="button">New contact <span aria-hidden="true">＋</span></button></header>
+  <div class="suite-kpis" id="ops-contact-kpis"></div>
+  <section class="suite-card"><div class="suite-toolbar ops-contact-toolbar"><label class="suite-field ops-search-field">Search contacts<input id="ops-contact-search" type="search" placeholder="Name, company, city, or email…" autocomplete="off"></label><label class="suite-field">Type<select id="ops-contact-type"><option value="all">All contacts</option><option value="customer">Customers</option><option value="supplier">Suppliers</option></select></label><label class="suite-field">Status<select id="ops-contact-status"><option value="all">Any status</option><option value="active">Active</option><option value="inactive">Inactive</option></select></label><label class="suite-field">Sort<select id="ops-contact-sort"><option value="name">Name · A to Z</option><option value="name-desc">Name · Z to A</option><option value="city">City · A to Z</option><option value="volume">Most linked records</option></select></label><button class="suite-button" id="ops-export-contacts" type="button">Export CSV</button></div><p class="ops-result-note" id="ops-contact-count" aria-live="polite"></p><div class="suite-scroll"><table class="suite-table ops-contact-table"><thead><tr><th scope="col">Contact / company</th><th scope="col">Relationship</th><th scope="col">City</th><th scope="col">Payment terms</th><th scope="col">Status</th><th scope="col"><span class="ops-visually-hidden">Inspect contact</span></th></tr></thead><tbody id="ops-contact-rows"></tbody></table></div><div id="ops-contact-empty" hidden></div></section>
+</section>
+
+<section class="view experience-view ops-view" id="view-team" aria-labelledby="team-title" hidden>
+  <header class="page-heading experience-heading"><div><p class="eyebrow"><span class="signal-square"></span> PEOPLE &amp; CAPACITY <span class="eyebrow-divider">/</span> TEAM</p><h1 id="team-title">A team in rhythm</h1><p class="page-description">Daily availability, production ownership, and time away in one view.</p></div><button class="suite-button is-primary" id="ops-new-request" type="button">New request <span aria-hidden="true">＋</span></button></header>
+  <div class="suite-kpis" id="ops-team-kpis"></div>
+  <div class="ops-team-grid" id="ops-team-cards"></div>
+  <div class="ops-team-lower"><section class="suite-card ops-weekly-capacity"><div class="ops-panel-heading"><div><span class="micro">WEEK OF 16 NOVEMBER</span><h2>Team availability</h2></div><span class="suite-pill">Mon – Fri</span></div><div class="suite-scroll"><table class="suite-table ops-capacity-table"><thead id="ops-capacity-head"></thead><tbody id="ops-capacity-body"></tbody></table></div><p class="ops-footnote">Scheduled shifts with approved leave. Weekends are excluded from this planning view.</p></section><section class="suite-card ops-request-panel"><div class="ops-panel-heading"><div><span class="micro">DECISIONS</span><h2>Time &amp; shift requests</h2></div><label class="ops-visually-hidden" for="ops-request-filter">Request status</label><select id="ops-request-filter" class="ops-compact-select"><option value="pending">Pending</option><option value="all">All requests</option><option value="approved">Approved</option><option value="declined">Declined</option></select></div><div id="ops-request-list"></div></section></div>
+</section>

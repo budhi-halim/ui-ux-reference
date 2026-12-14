@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/hover-backing.png",
+  "spriteObject": 7220843780902264948,
+  "spriteName": "bg_common_shadow_05_20_05_05_p2",
+  "cab": "CAB-44884658c16188438d9c3fa753a6dc94",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/cf518fdd7b6afa593241c0ed.ab",
+      "bundleSha256": "509bf3d5c6328c986f104ff1b93d8c9d32e3064f3465db9c9b189723b340c3e2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_05_20_05_05_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 144.0,
+    "height": 144.0
+  },
+  "border": {
+    "x": 67.0,
+    "y": 69.0,
+    "z": 74.0,
+    "w": 71.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 142.98709106445312,
+    "height": 143.99595642089844
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2843577851426742388
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    144,
+    144
+  ],
+  "pngSha256": "cac797e59fddd924b3d90f7c5431f23588685a6ba5251c04a755c9c443fade8a"
+}

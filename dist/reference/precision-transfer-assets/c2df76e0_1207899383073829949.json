@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/c2df76e0_1207899383073829949.png",
+  "spriteObject": 1207899383073829949,
+  "spriteName": "icon_exclamation",
+  "cab": "CAB-c2df76e000cf0d35e7c6344d70bb18d7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/37d50bd2723f0e5a4fdd175e.ab",
+      "bundleSha256": "a6e8db083898b7d0688e0d4bb1e85aa911dece24811884a81051453717fa1b59",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/state/icon_exclamation.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.973249435424805,
+    "height": 30.973249435424805
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5285601718197521347
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "4ac3e2608e6c59249b006f5eb38d570591beb9f280ff5c8adb31a2d05ff941d4"
+}

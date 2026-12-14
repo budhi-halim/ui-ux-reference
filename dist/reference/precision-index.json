@@ -1,0 +1,412 @@
+{
+  "revision": "2026-12-14-daily-task-and-shared-controls",
+  "policy": [
+    "Correct owning prefab plus runtime/caller overrides",
+    "Source texture/font/animation/controller",
+    "Measured supplied video when source unavailable",
+    "Explicit web adaptation only after evidence searches"
+  ],
+  "families": [
+    {
+      "id": "quantity",
+      "title": "Connected quantity selector",
+      "basis": "Owning source + recording",
+      "evidence": "precision-controls-evidence.json",
+      "implementation": "precision-controls.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "compact",
+      "title": "Recipe-row quantity",
+      "basis": "Owning source + recording",
+      "evidence": "precision-controls-evidence.json",
+      "implementation": "precision-controls.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "endpoints",
+      "title": "Minimum / maximum controls",
+      "basis": "Owning source + recording",
+      "evidence": "precision-controls-evidence.json",
+      "implementation": "precision-controls.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "slider",
+      "title": "Purchase slider",
+      "basis": "Owning source + recording",
+      "evidence": "precision-controls-evidence.json",
+      "implementation": "precision-controls.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence. Accessible HTML range/number controls are the browser input transport; they do not supply the visual skin."
+    },
+    {
+      "id": "capsule",
+      "title": "Action capsule anatomy",
+      "basis": "Owning source + recording",
+      "evidence": "precision-foundations-evidence.json",
+      "implementation": "native-components.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "exchange",
+      "title": "Exchange preview",
+      "basis": "Owning source + recording",
+      "evidence": "precision-transfer-evidence.json",
+      "implementation": "precision-transfer.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "toggle",
+      "title": "Native two-state toggle",
+      "basis": "Owning source + recording",
+      "evidence": "precision-foundations-evidence.json",
+      "implementation": "native-components.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "tabs",
+      "title": "Gear tabs and separate selection axes",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Equipment names, statistics and the 12-cell list are inspection fixtures. Protected item illustrations and native material passes are unresolved. The separate recorded event owner was not matched to the supplied current dungeon/activity revision."
+    },
+    {
+      "id": "filter",
+      "title": "Filter draft and commit",
+      "basis": "Owning source + recording",
+      "evidence": "precision-filter-evidence.json",
+      "implementation": "precision-filter.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence. Missing gear-table records are not replaced by invented search results; unknown totals display —."
+    },
+    {
+      "id": "sort",
+      "title": "Sort criterion and direction",
+      "basis": "Owning source + recording",
+      "evidence": "precision-sort-evidence.json",
+      "implementation": "precision-sort.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "selection",
+      "title": "Hover, selected, pressed, locked",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. This is the shared item component, not a full consuming, material-selection or inventory owner. Item artwork and names are clearly identified inspection content."
+    },
+    {
+      "id": "rewardchoice",
+      "title": "Reward radio rows",
+      "basis": "Owning source + recording",
+      "evidence": "precision-transfer-evidence.json",
+      "implementation": "precision-transfer.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "radial",
+      "title": "Radial availability",
+      "basis": "Original composition + decoded layer inspector",
+      "evidence": "precision-world-evidence.json",
+      "implementation": "precision-world.js",
+      "limits": "The complete3D scene/camera output and runtime map data are preserved as recorded evidence. The optional authored-layer inspector is not presented as a populated game scene; the recording retains original yellow."
+    },
+    {
+      "id": "purchase",
+      "title": "Purchase popup",
+      "basis": "Owning source + recording",
+      "evidence": "precision-controls-evidence.json",
+      "implementation": "precision-controls.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "confirmation",
+      "title": "Confirmation ribbon",
+      "basis": "Owning source + recording",
+      "evidence": "precision-surfaces-evidence.json",
+      "implementation": "precision-surfaces.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "crate",
+      "title": "Crate conversion",
+      "basis": "Owning source + recording",
+      "evidence": "precision-transfer-evidence.json",
+      "implementation": "precision-transfer.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "tooltip",
+      "title": "Hover information",
+      "basis": "Owning source + runtime placement",
+      "evidence": "precision-hover-evidence.json",
+      "implementation": "precision-hover.js",
+      "limits": "The original five sprites, source hierarchy and alpha clips are recovered. The native blur material is identified, but its sampling radius is unavailable and is not invented. Runtime rarity-table colors remain unavailable."
+    },
+    {
+      "id": "material",
+      "title": "Material detail and sources",
+      "basis": "Owning source + recording",
+      "evidence": "precision-information-evidence.json",
+      "implementation": "precision-information.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "reader",
+      "title": "Reader and compact help",
+      "basis": "Owning source + recording",
+      "evidence": "precision-information-evidence.json",
+      "implementation": "precision-information.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "furnishing",
+      "title": "Technical-glass information",
+      "basis": "Owning source + recording",
+      "evidence": "precision-information-evidence.json",
+      "implementation": "precision-information.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "toast",
+      "title": "Common toast and queue",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "system",
+      "title": "System notification cycle",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "acquisition",
+      "title": "Acquired item feed",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "recordnotice",
+      "title": "New-record notice",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback-scenes.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "status",
+      "title": "Mission HUD",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback-scenes.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "banner",
+      "title": "Stage announcement",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback-scenes.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "dialogue",
+      "title": "Dialogue and portrait channels",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-feedback-scenes.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence. Portrait/conversation scene rendering is represented by its supplied recording, not by an invented card."
+    },
+    {
+      "id": "result",
+      "title": "Artificing result",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-results.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "skillresult",
+      "title": "Skill-upgrade acknowledgment",
+      "basis": "Decoded owning prefab + runtime + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-results.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "grid",
+      "title": "Shared item grid states",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. The fixture covers the shared item body and state artwork. Complete catalog navigation, list virtualization and a stable native detail pane belong to their owning screens and are not claimed by this gallery. Illustrations and names are inspection content."
+    },
+    {
+      "id": "inventory",
+      "title": "Inventory transfer",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Item artwork and rarity values are inspection fixtures. The sample implements depot/backpack transfer, replay and cancellation. Category switching, native scrollbar behavior and the separate hotbar owner are not complete; the earlier unmeasured hotbar warning overlay was removed."
+    },
+    {
+      "id": "purchase-grid",
+      "title": "Shared shop item body",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. This gallery does not claim the complete ShopPanel composition, price region, stock rules or card spacing. Those require the owning shop layout; the original shared body is exposed for reuse."
+    },
+    {
+      "id": "progression",
+      "title": "Ability progression matrix",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. The game places this plane in a character-specific 3D camera context. Its unavailable camera payload is supplemented by overview/focus endpoint projections measured from eight recorded anchors (0.78/0.27 recording-pixel RMS fit). Native quaternion, position and alpha tracks and connecting-line equations remain source-derived. The separate detail owner supports Combat, Attribute, Passive Talent, Base Skill, Elite and Equipment inspection, next-mastery preview, close and one reversible recorded Ultimate mastery result. The character model and HG_UI_BEND vertex deformation remain unrendered. Missing growth/localization tables, protected cost art and keyword popups constrain further upgrades. The authored detail title expansion is preserved despite the older recording's tighter spacing; this source-versus-recording discrepancy is documented."
+    },
+    {
+      "id": "daily-progress",
+      "title": "Daily task milestones",
+      "basis": "Recovered owning prefab + controller",
+      "evidence": "daily-progress-evidence.json",
+      "implementation": "daily-progress.js",
+      "limits": "The daily-task milestone component is reconstructed from its owning source. The surrounding game page and reward table are not recreated. Browser layout and keyboard transport are explicit adaptations. Original node artwork is retained for comparison."
+    },
+    {
+      "id": "progress",
+      "title": "Progress, claimable, collected",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Task descriptions and balances are local inspection data. Serialized seasonal artwork can differ from the recording revision. Protected dynamic item illustrations and the path-bound header progress texture remain unresolved."
+    },
+    {
+      "id": "timeline",
+      "title": "Current level vs inspected level",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Buttons and level cells inspect settled source poses. Native drag inertia is not implemented as an arbitrary browser spring. Camera/perspective context, special material passes and complete reward-table data remain outside this source-plane specimen."
+    },
+    {
+      "id": "achievements",
+      "title": "Achievement summary",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Reflective and glitch shader motion, the collection backend, full album search and medal-edit workflow are not recreated. Album row copy and its single-record dataset are inspection content."
+    },
+    {
+      "id": "navigation",
+      "title": "Native motion inspector",
+      "basis": "Owning source + recording",
+      "evidence": "precision-motion-evidence.json",
+      "implementation": "motion-specimens.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "workbench",
+      "title": "Preparation and commitment",
+      "basis": "Owning source + recording",
+      "evidence": "precision-workflows-evidence.json",
+      "implementation": "precision-workflows.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "document",
+      "title": "Unread, reviewed, archived",
+      "basis": "Owning source + recording",
+      "evidence": "precision-workflows-evidence.json",
+      "implementation": "precision-workflows.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "search",
+      "title": "Grouped search and return path",
+      "basis": "Owning source + recording",
+      "evidence": "precision-workflows-evidence.json",
+      "implementation": "precision-workflows.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "map",
+      "title": "Map level and selected place",
+      "basis": "Original composition + decoded layer inspector",
+      "evidence": "precision-world-evidence.json",
+      "implementation": "precision-world.js",
+      "limits": "The complete3D scene/camera output and runtime map data are preserved as recorded evidence. The optional authored-layer inspector is not presented as a populated game scene; the recording retains original yellow."
+    },
+    {
+      "id": "team",
+      "title": "Team composition",
+      "basis": "Original composition + decoded layer inspector",
+      "evidence": "precision-world-evidence.json",
+      "implementation": "precision-world.js",
+      "limits": "The complete3D scene/camera output and runtime map data are preserved as recorded evidence. The optional authored-layer inspector is not presented as a populated game scene; the recording retains original yellow."
+    },
+    {
+      "id": "material-foundation",
+      "title": "Surfaces and semantic color",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. These are original component planes, not a complete native scene or a universal surface recipe. The inventory’s local blur has its own recorded measurement; complete custom shader passes require separate reproduction."
+    },
+    {
+      "id": "typography",
+      "title": "Typography by information role",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. Source outlines and metrics are recovered. TMP bold is a separate SDF dilation; the documented recorded-numeral fit supplies an approximate browser stroke only where bold is requested. It is not an invented CSS font weight."
+    },
+    {
+      "id": "opening",
+      "title": "Registration and opening composition",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. The pale inspection substrate does not replace the original 3D title environment. Custom material dissolve, localized account/version data and service actions are not reproduced. English utility labels and the server value are inspection content."
+    },
+    {
+      "id": "loading",
+      "title": "Loading frame",
+      "basis": "Owning source + recording",
+      "evidence": "precision-navigation-evidence.json",
+      "implementation": "precision-navigation.js",
+      "limits": "Native canvas units scale uniformly in the inspector. The peach selector changes the primary highlight role. Browser glyph rasterization differs from Unity TMP/SDF; exact source values and remaining gaps are linked in the evidence. The recovered source backdrop is retained. Scene-specific illustration and loader behavior are not simulated; tip copy is inspection content."
+    },
+    {
+      "id": "recovery",
+      "title": "Resource recovery preview",
+      "basis": "Owning source + recording",
+      "evidence": "precision-transfer-evidence.json",
+      "implementation": "precision-transfer.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "acquiredresult",
+      "title": "Acquired reward result",
+      "basis": "Owning source + recording",
+      "evidence": "precision-transfer-evidence.json",
+      "implementation": "precision-transfer.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    },
+    {
+      "id": "hudmail",
+      "title": "Temporary HUD channels",
+      "basis": "Owning source + recording",
+      "evidence": "precision-feedback-evidence.json",
+      "implementation": "precision-results.js",
+      "limits": "All dimensions are native canvas units and scale uniformly in the inspector. Native yellow can be compared with the project peach. Browser font rasterization differs from Unity TMP/SDF; remaining missing textures and video estimates are identified in the evidence."
+    }
+  ],
+  "countPolicy": "50 reusable native families index 82 video observations and 97 source findings. Additional per-component recovery evidence is linked directly. Counts do not establish pixel identity or complete game coverage."
+}

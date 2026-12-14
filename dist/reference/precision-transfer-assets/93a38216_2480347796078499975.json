@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/93a38216_2480347796078499975.png",
+  "spriteObject": 2480347796078499975,
+  "spriteName": "line_shadow_short",
+  "cab": "CAB-93a38216a68667b824286545dce98692",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/97c4e194156aa86f8c9b8002.ab",
+      "bundleSha256": "00014832aea62aaf9b19e0283827df8881f962a23fe7456f9e88ef6e35917675",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/line_shadow_short.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 22.0,
+    "height": 42.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 22.0,
+    "height": 42.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3623470217298942087
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    22,
+    42
+  ],
+  "pngSha256": "ca3164bd72217988297b0def743be2b87e2e3a135dc51f1ba8f30d33a7893423"
+}

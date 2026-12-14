@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/986a98d4_-6514836675272791331.png",
+  "spriteObject": -6514836675272791331,
+  "spriteName": "dwr_cell_addicon",
+  "cab": "CAB-986a98d48685d8c60ca5cfcf1fde3745",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/dc4ecc95821d5979e42aaeed.ab",
+      "bundleSha256": "22f161d8174b2ac2a8a68e4904e58b5aeca8f47ebea47c93c0651f6a0954ed75",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonweeklyraid/dwr_cell_addicon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.92387771606445,
+    "height": 47.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -813504565545751843
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "271b8df9bee00d9d2bc34abce271f5e572f44561a58041d72c2392d107470ed7"
+}

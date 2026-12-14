@@ -1,0 +1,56 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/57288956_-7633855880359289377.png",
+  "spriteObject": -7633855880359289377,
+  "spriteName": "icon_key_p",
+  "cab": "CAB-57288956ebd71acac71a0af7285a0ec4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/b3cf7a57ad523e3885041f00.ab",
+      "bundleSha256": "d08340644b6f59077cfbf66a86c232c67d5be3f32bec7b6945eb8a5becdb2c4a",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_d.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_e.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_m.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_n.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_p.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 677307451113364959
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "1eca2b3b6d3419aafbc7bf6c6a2b81fb491fdd6c41b143a4459d5b78ec6e1d92"
+}

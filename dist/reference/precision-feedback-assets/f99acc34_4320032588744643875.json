@@ -1,0 +1,80 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/f99acc34_4320032588744643875.png",
+  "spriteObject": 4320032588744643875,
+  "spriteName": "challenge_icon_bg",
+  "cab": "CAB-f99acc346b0a53394135398a7ad18206",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/748e028d786aca22427a15fe.ab",
+      "bundleSha256": "5be8e680626436c2a8cd8ec45b10c7df2ba40a53431600a4730fe9775b35214f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/challenge_racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/chartrain_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/contingency_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_archery_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_contract_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/dungeon_icon_small.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/empty_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/hunter_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_common_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_typhoeaarchery_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_fail.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_normal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/icon_wulingparkour_task_succ.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/instances_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/micro_straighten_picture_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/racing_dungeon_icon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/settlementdefense_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/simulation_training_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/commontasktrack/wulingparkour_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 126.0,
+    "height": 126.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 25.01291275024414,
+    "y": 3.0267510414123535,
+    "width": 101.98709106445312,
+    "height": 123.97325134277344
+  },
+  "textureRectOffset": {
+    "x": 24.01291275024414,
+    "y": 2.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3382830670823402205
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    126,
+    126
+  ],
+  "pngSha256": "7cfca6b038d43554958a6cc3ca838de8a5ca4f8179826c58b2543dd484995eb0"
+}

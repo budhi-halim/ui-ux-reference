@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-7287468485423603876.png",
+  "spriteObject": 7287468485423603876,
+  "spriteName": "deco_floattriangle",
+  "cab": "CAB-6ba14d7f0aba95e6732e38180918aa7f",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5eb89e734709ecba0be6e212.ab",
+      "bundleSha256": "bae272da7c4d79dc264846c25593dfae76185205aa68768c39926cbc3abdbe76",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/level/deco_floattriangle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 168.0,
+    "height": 146.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 168.0,
+    "height": 146.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7228034166086491996
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    168,
+    146
+  ],
+  "pngSha256": "a15b30fc496a57846a446507732ecd1e214aa8ddb7072c9caee322b225797428"
+}

@@ -1,0 +1,58 @@
+{
+  "type": "video-measured shader translation",
+  "frames": {
+    "part": 2,
+    "localBefore": 7.6,
+    "localAfter": 8.5,
+    "offset": 214.017733,
+    "nativeScale": 0.96
+  },
+  "fitPatchVideo": [
+    1650,
+    435,
+    1760,
+    530
+  ],
+  "sourceClip": "item_tips_scroll",
+  "sourceAttribute": "scale",
+  "sourceFinalValue": 3.5,
+  "meaning": "ImageBlur shader property; not RectTransform localScale.",
+  "bestSigmaVideoPx": 7.0,
+  "bestSigmaNativePx": 7.291666666666667,
+  "rmse8bit": 13.278116562462873,
+  "candidates": [
+    [
+      13.278116562462873,
+      7.0
+    ],
+    [
+      13.279713767179869,
+      7.25
+    ],
+    [
+      13.300677638205158,
+      6.75
+    ],
+    [
+      13.303675556351084,
+      7.5
+    ],
+    [
+      13.348339109837397,
+      7.75
+    ],
+    [
+      13.349324978909314,
+      6.5
+    ],
+    [
+      13.412151495685569,
+      8.0
+    ],
+    [
+      13.426085509315639,
+      6.25
+    ]
+  ],
+  "confidence": "Medium: Gaussian is a browser approximation of the native ImageBlur shader. Only endpoint is video measured; intermediate blur samples scale linearly with the authored property."
+}

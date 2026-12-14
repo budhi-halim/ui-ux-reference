@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/de09e90d_517656720641316354.png",
+  "spriteObject": 517656720641316354,
+  "spriteName": "deco_levemark_01",
+  "cab": "CAB-de09e90d354a640b56d0ea01863277dd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/13d509a4914ee4354ce61dda.ab",
+      "bundleSha256": "950bcd3e533d6c89c2135cabdf792087e4dc58957379c0613f3af7bd8cc633ba",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/level/deco_levemark_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 19.0,
+    "height": 18.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 19.0,
+    "height": 18.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5441954328405125630
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    19,
+    18
+  ],
+  "pngSha256": "90d970e9e0ace24866f4ff552f82d3cf00ddbc4967757d9f36b3f8d46acef580"
+}

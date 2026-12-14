@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/checkbox-check.png",
+  "spriteObject": -6331610339870461141,
+  "spriteName": "icon_tog_select",
+  "cab": "CAB-59a20027fd721f535171a31fdf7343a4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8d77ebcf5de4085f1d21910e.ab",
+      "bundleSha256": "f4ed6336bd0a6ac479d20289332a876a59d4422db3cef76f0c3dcd05ba8d5d5c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_tog_select.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 36.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 35.92387771606445,
+    "height": 35.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5220881044913212629
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    36,
+    36
+  ],
+  "pngSha256": "f4f77c4d528a306202a4661a44f4841fd3fd4f12d78b974d9a9cfed85a727d2a"
+}

@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/btn-common-mask.png",
+  "spriteObject": "-5829573748419096031",
+  "spriteName": "btn_common_mask",
+  "cab": "CAB-c9375ec5f01cf431ec3a6f67c4e85121",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a43326fa2013c74c49deabd4.ab",
+      "bundleSha256": "f0c8738be1a7d3f80dc59e09ceea0357afe7f46c9cb1adcca015ddcb1d2b093b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 80.0,
+    "height": 72.0
+  },
+  "border": {
+    "x": 39.0,
+    "y": 0.0,
+    "z": 39.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0761204957962036,
+    "width": 79.97325134277344,
+    "height": 70.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-8790354922765643231"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    80,
+    72
+  ],
+  "pngSha256": "040e8ba6f0e5740a40e314228e43e643ab7efb932b218394b215626aa244d6de",
+  "slices": [
+    {
+      "role": "left",
+      "file": "btn-common-mask-left.png",
+      "originalPixelRect": [
+        0,
+        0,
+        39,
+        72
+      ]
+    },
+    {
+      "role": "center",
+      "file": "btn-common-mask-center.png",
+      "originalPixelRect": [
+        39,
+        0,
+        41,
+        72
+      ]
+    },
+    {
+      "role": "right",
+      "file": "btn-common-mask-right.png",
+      "originalPixelRect": [
+        41,
+        0,
+        80,
+        72
+      ]
+    }
+  ]
+}

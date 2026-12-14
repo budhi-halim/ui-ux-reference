@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/24609e83_8596006327396629516.png",
+  "spriteObject": 8596006327396629516,
+  "spriteName": "deco_formula_chain_16",
+  "cab": "CAB-24609e8362dd721f32fb71a3a345d4f7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/26fa331e599f5d0934bc786b.ab",
+      "bundleSha256": "13e088662049aaf57fee4d4306fce569c83ab1965ecb921356f8bd97d08d336c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/equip/deco_formula_chain_16.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 96.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 47.0,
+    "y": 0.0,
+    "z": 47.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 95.92388153076172,
+    "height": 78.97325134277344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7893932062683530228
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    96,
+    80
+  ],
+  "pngSha256": "6253a6934a228efd5fc3f4c7d0f7690f8a1a4d1de53b312db8a38616822e1b64"
+}

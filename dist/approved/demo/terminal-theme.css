@@ -1,0 +1,362 @@
+/* Revised material system, 2026-11-23.
+   Official neutral ink/paper anchors inform the palette; game work screens
+   inform the contrast between canvas, reading planes and dark inspectors.
+   These are authored ERP materials, not claimed exact game color tokens.
+   Briefing image-placeholder gradients are deliberately not the page skin.
+   Textures have separate roles: broad contour/grid, local selection hatching.
+   Navigation geometry and controls are owned by their respective stylesheets. */
+html[data-skin="field"] {
+  --ef-ease-out: cubic-bezier(.22,1,.36,1);
+  --ef-ease-snap: cubic-bezier(.16,1,.3,1);
+  --ef-ease-select: cubic-bezier(.33,1,.68,1);
+  --body: 'HarmonyOS Sans', Arial, Helvetica, sans-serif;
+  --display: STTerminalDisplay, 'HarmonyOS Sans', Arial, sans-serif;
+  --page: #dedede;
+  --ink: #191919;
+  --muted: #555555;
+  --line: #a6a6a6;
+  --line-soft: #cacaca;
+  --surface: #f2f2f2;
+  --surface-alt: #e6e6e6;
+  --input: #fafafa;
+  --header: #f2f2f2d9;
+  --nav: #f2f2f2;
+  --nav-ink: #191919;
+  --inverse: #242424;
+  --inverse-ink: #f2f2f2;
+  --ring-track: #b5b5b5;
+  --ring-frame: #747474;
+  --focus: #744f3d;
+  --ef-paper: #e6e6e6;
+  --ef-reading: #f2f2f2;
+  --ef-reading-alt: #e6e6e6;
+  --ef-selection: #242424;
+  --ef-selection-ink: #f2f2f2;
+  --ef-selection-hatch: #ffffff26;
+  --ef-inspector-top: #565656;
+  --ef-inspector-bottom: #242424;
+  --ef-inspector-ink: #f2f2f2;
+  --ef-inspector-muted: #d7d7d7;
+  --ef-inspector-line: #f2f2f240;
+  --ef-inspector-surface: #f2f2f216;
+  --ef-inspector-detail: #10101066;
+  --ef-plaque-bg: #292929;
+  --ef-plaque-ink: #f2f2f2;
+  --ef-instrument-core: #f2f2f2ad;
+  --ef-canvas-grid: #19191920;
+  --ef-contour-opacity: .15;
+  --ef-grid-ink: #1919190e;
+  --control-paper: #f2f2f2;
+  --control-paper-ink: #242424;
+  --control-paper-edge: #929292;
+  --control-action-fill: #f2f2f2;
+  --control-action-hover: #ffffff;
+  --control-action-pressed: #d9d9d9;
+  --control-action-ink: #242424;
+  --page-texture:
+    radial-gradient(ellipse at 5% 15%, #ffffffb3, transparent 56%),
+    linear-gradient(130deg, #f2f2f2, #dedede 58%, #cecece);
+  --terminal-glass: #f7f7f79c;
+  --terminal-glass-bottom: #e6e6e682;
+  --terminal-edge: #ffffffad;
+  --terminal-shadow: #19191912;
+  --terminal-accent-wash: #fdcfbb45;
+}
+
+html[data-skin="field"][data-theme="dark"] {
+  --page: #202020;
+  --ink: #f2f2f2;
+  --muted: #c1c1c1;
+  --line: #686868;
+  --line-soft: #484848;
+  --surface: #303030;
+  --surface-alt: #3d3d3d;
+  --input: #202020;
+  --header: #292929d9;
+  --nav: #191919;
+  --nav-ink: #f2f2f2;
+  --inverse: #e6e6e6;
+  --inverse-ink: #242424;
+  --ring-track: #555555;
+  --ring-frame: #a1a1a1;
+  --focus: #FDCFBB;
+  --ef-paper: #3d3d3d;
+  --ef-reading: #303030;
+  --ef-reading-alt: #3d3d3d;
+  --ef-selection: #e6e6e6;
+  --ef-selection-ink: #191919;
+  --ef-selection-hatch: #19191926;
+  --ef-inspector-top: #535353;
+  --ef-inspector-bottom: #1d1d1d;
+  --ef-inspector-ink: #f2f2f2;
+  --ef-inspector-muted: #d9d9d9;
+  --ef-inspector-line: #f2f2f240;
+  --ef-inspector-surface: #f2f2f216;
+  --ef-inspector-detail: #10101075;
+  --ef-plaque-bg: #e6e6e6;
+  --ef-plaque-ink: #2a2a2a;
+  --ef-instrument-core: #2d2d2da6;
+  --ef-canvas-grid: #f2f2f222;
+  --ef-contour-opacity: .2;
+  --ef-grid-ink: #f2f2f20f;
+  --page-texture:
+    radial-gradient(ellipse at 88% 5%, #7272724d, transparent 55%),
+    linear-gradient(130deg, #333333, #252525 58%, #171717);
+  --terminal-glass: #484848a3;
+  --terminal-glass-bottom: #2f2f2f94;
+  --terminal-edge: #f2f2f230;
+  --terminal-shadow: #08080840;
+  --terminal-accent-wash: #fdcfbb24;
+}
+
+/* Fewer type personalities, stronger and naturally wide numerical forms. */
+body { font-family: var(--body); font-weight: 400; font-size:16px; }
+:is(h1, h2, h3, .topbar-logo, .document-heading h2) {
+  font-family: var(--body);
+  font-synthesis: none;
+}
+html[data-skin] .page-heading h1 {
+  font-weight: 700;
+  letter-spacing: -.03em;
+  font-size: clamp(30px, 3.1vw, 43px);
+}
+.title-light { font-weight: 400; }
+.page-description { font-size: 16px; line-height:1.5; }
+.eyebrow, .micro, .mono { font-weight: 500; }
+.brand-mark { font-family: var(--body); font-weight: 800; }
+html[data-skin] :is(.date-number, .batch-number, .dispatch-date > span,
+  .inventory-totals strong, .output-metrics strong, .hub-number,
+  .record-amount, .review-metrics strong, .result-metric strong) {
+  font-family: var(--display);
+  font-stretch: 112%;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -.035em;
+}
+html[data-skin] .date-number { font-size: 52px; line-height: 1; }
+html[data-skin] .batch-number { font-size: 62px; line-height: 1; }
+html[data-skin] .batch-number span {
+  font-family: var(--body); font-weight: 500; letter-spacing: 1px;
+}
+.dial-reading output {
+  font-family: var(--display);
+  font-size: 88px;
+  font-stretch: 112%;
+  font-weight: 650;
+  letter-spacing: -.04em;
+  line-height: .98;
+  font-variant-numeric: tabular-nums;
+}
+.dial-target { font-family: var(--body); font-weight: 500; font-size: 18px; }
+.dial-label { font-family: var(--body); font-weight: 500; letter-spacing: 1.3px; }
+.instrument-index { font-family: var(--display); font-stretch: 112%; font-weight: 650; letter-spacing: -.05em; }
+.output-metrics strong { font-size: 28px; line-height: 1.15; }
+html[data-skin] .summary-total output {
+  font-family: var(--display);
+  font-weight: 600;
+  font-stretch: 100%;
+  font-size: clamp(25px, 2.3vw, 34px);
+  letter-spacing: -.045em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.dispatch-date > span { font-size: 52px; }
+.inventory-totals strong { font-size: 42px; }
+.stock-quantity { font: 650 25px/1.2 var(--display) !important; font-stretch: 105% !important; }
+.check-progress { font: 600 16px/1.3 var(--body); }
+.workflow-step > span, .section-index { font-family: var(--body); font-weight: 600; }
+.preview-total strong { font: 650 26px/1.25 var(--display); letter-spacing: -.025em; }
+html[data-skin] .document-heading h2 { font: 650 24px/1.25 var(--body); letter-spacing: -.025em; }
+html[data-skin] .summary-block h2 { font: 650 25px/1.2 var(--body); letter-spacing: -.025em; }
+.batch-title-row h2 { font-weight: 650; letter-spacing: -.035em; }
+.stock-table td strong { font-weight: 500; }
+.field > span, .line-input, .field :is(input, select, textarea) { font-weight: 400; }
+
+/* The canvas carries restrained structure. Reading surfaces stay translucent
+   without a large blur that would erase the linework behind them. */
+body { background-image: var(--page-texture); background-size: cover; }
+body::before {
+  opacity: var(--ef-contour-opacity);
+  background-position: right -95px bottom -40px;
+}
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(90deg, var(--ef-grid-ink) 1px, transparent 1px),
+    linear-gradient(var(--ef-grid-ink) 1px, transparent 1px),
+    linear-gradient(45deg, transparent calc(50% - .5px), var(--ef-grid-ink) calc(50% - .5px), var(--ef-grid-ink) calc(50% + .5px), transparent calc(50% + .5px));
+  background-size: 160px 160px;
+  mask-image: linear-gradient(135deg, transparent 8%, #000 75%);
+  opacity: 1;
+}
+.topbar {
+  background: linear-gradient(100deg, var(--header), color-mix(in srgb, var(--header) 68%, transparent));
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--terminal-edge);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--line) 50%, transparent);
+}
+html[data-skin] .surface:not(.output-panel):not(.batch-panel),
+.document, .dispatch-block {
+  background: linear-gradient(145deg, var(--terminal-glass), var(--terminal-glass-bottom));
+  border: 1px solid var(--terminal-edge);
+  border-bottom-color: color-mix(in srgb, var(--line) 75%, transparent);
+  backdrop-filter: none;
+  box-shadow: 0 8px 28px var(--terminal-shadow), inset 0 1px 0 #ffffff14;
+}
+html[data-skin="field"] .batch-panel {
+  background:
+    radial-gradient(ellipse at 100% 0, #ffffff18, transparent 67%),
+    linear-gradient(148deg, color-mix(in srgb, var(--ef-inspector-top) 84%, transparent) 0%,
+      color-mix(in srgb, var(--ef-inspector-bottom) 94%, transparent) 85%);
+  backdrop-filter: blur(8px);
+  border: 1px solid #f2f2f243;
+  border-top-color: #f2f2f278;
+  box-shadow: 0 16px 40px #19191918, inset 0 1px 0 #ffffff0d;
+}
+html[data-skin="field"]:not([data-theme="dark"]) .batch-panel { --ef-inspector-muted: #dedede; }
+html[data-skin] .batch-panel::before { opacity: .27; }
+html[data-skin] .batch-panel::after { opacity: .55; }
+.output-metrics > div {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--ef-paper) 85%, transparent),
+    color-mix(in srgb, var(--ef-paper) 45%, transparent));
+  border-top-color: var(--ring-frame);
+  backdrop-filter: none;
+}
+html[data-skin] .stage-inspector {
+  background: linear-gradient(90deg, var(--ef-inspector-detail), color-mix(in srgb, var(--ef-inspector-detail) 45%, transparent));
+  border-left-color: var(--peach);
+}
+.material-panel .section-head, .checklist-panel .section-head,
+.document-heading, .inventory-heading {
+  background: linear-gradient(105deg, color-mix(in srgb, var(--surface) 82%, transparent),
+    color-mix(in srgb, var(--surface-alt) 40%, transparent));
+}
+.document-section { background: transparent; }
+.hub-focus {
+  --hub-ink: #191919;
+  --ef-inspector-muted: #555555;
+  background: linear-gradient(135deg, #f2f2f2e6, #d2d2d2d9 72%, #e6e6e6e6);
+  border-color: #ffffffad;
+  backdrop-filter: none;
+}
+.hub-plane-lines { opacity: .16; }
+.hub-panel-heading {
+  color: #191919;
+  background: #e6e6e6;
+  border-bottom-color: #c6c6c6;
+}
+.field :is(input, textarea), .line-input {
+  background-image: linear-gradient(180deg, #00000003, #ffffff05);
+  box-shadow: inset 0 1px 2px #10121c06;
+}
+.field :is(input, textarea):focus, .line-input:focus {
+  box-shadow: inset 0 1px 0 color-mix(in srgb,var(--focus) 35%,transparent);
+}
+html[data-skin] .summary-block {
+  --inverse-ink: #f2f2f2;
+  --focus: #FDCFBB;
+  color: #f2f2f2;
+  background:
+    radial-gradient(ellipse at 100% 0, #ffffff1f 0%, transparent 65%),
+    linear-gradient(155deg, #484848ea, #242424f5 78%);
+  backdrop-filter: blur(8px);
+  border: 1px solid #f2f2f240;
+  box-shadow: 0 15px 36px #1919191a;
+}
+.summary-block .summary-total output { color: var(--peach); }
+.summary-block .summary-breakdown { border-color: #ffffff30; }
+.summary-block :is(.summary-note, .save-note, .micro) { color: #e2e2e2; }
+.summary-block::before { opacity: .75; }
+/* Stronger local hatching belongs to a selected record's trailing edge, not
+   to its text or to every reading surface. The selection ink stays explicit. */
+.stock-table tbody tr.is-inspected {
+  --control-selected-ink: var(--ef-selection-ink);
+  --focus: var(--ef-selection-ink);
+  color: var(--ef-selection-ink);
+  background-color: var(--ef-selection);
+  background-image:
+    linear-gradient(90deg, var(--ef-selection), transparent),
+    repeating-linear-gradient(135deg, var(--ef-selection-hatch) 0 2px, transparent 2px 5px);
+  background-size: 96px 100%;
+  background-position: right top;
+  background-repeat: no-repeat;
+}
+.stock-table .stock-code { font-size: 10px; }
+.stock-table td, .material-table td { font-variant-numeric: tabular-nums; }
+
+/* A contrasting header and bright reading plane follow the inspected game
+   dialog hierarchy. Values below are readable ERP choices in either theme. */
+.dialog {
+  --ink: #242424;
+  --muted: #595959;
+  --line: #a6a6a6;
+  --line-soft: #cccccc;
+  --input: #fafafa;
+  --surface: #f2f2f2;
+  --surface-alt: #e6e6e6;
+  --focus: #79503d;
+  --control-entry-fill: #fafafa;
+  --control-entry-line: #a6a6a6;
+  --control-plane-rule: #999999;
+  color: var(--ink);
+  background: linear-gradient(125deg, #fafafaf5, #e6e6e6f5);
+  border: 1px solid #ffffff9c;
+  border-top: 2px solid var(--peach);
+  box-shadow: 0 24px 90px #10101066, inset 0 1px 0 #fff;
+  backdrop-filter: blur(8px);
+}
+.dialog::backdrop { background: #11111190; backdrop-filter: blur(8px); }
+.dialog-header {
+  background: linear-gradient(110deg, #414141, #242424);
+  border-bottom: 1px solid #191919;
+  position: relative;
+}
+.dialog-header::after { content:none; }
+.dialog-header h2 { color: #f2f2f2; font-weight: 650; }
+.dialog-header .micro { color: #d6d6d6; font-weight: 500; }
+.dialog .field :is(input, select, textarea) { color: #242424; }
+.dialog .field select { background-color: #eeeeee; }
+.dialog .primary-button { --focus: #744f3d; }
+.page-footer { font-size: 10px; }
+.font-notice { font-size: 10px; color: var(--muted); }
+
+@media (max-width: 1000px) {
+  html[data-skin] .page-heading h1 { font-size: 32px; }
+  html[data-skin] .date-number { font-size: 44px; }
+  html[data-skin] .batch-number { font-size: 55px; }
+  .dial-reading output { font-size: 82px; }
+}
+@media (max-width: 760px) {
+  html[data-skin] .page-heading h1 { font-size: 30px; }
+  html[data-skin] .date-number { font-size: 39px; }
+  html[data-skin] .batch-number { font-size: 55px; }
+  .dial-reading output { font-size: 88px; }
+  .summary-total output { font-size: 32px; }
+  .field :is(input, select, textarea) { font-size: 16px; }
+  .topbar { backdrop-filter: blur(12px); }
+}
+@media (prefers-contrast: more) {
+  body::before, body::after { display: none; }
+  html[data-skin] .surface:not(.output-panel):not(.batch-panel), .document, .dispatch-block {
+    background: var(--surface); border-color: var(--line);
+  }
+  html[data-skin] .batch-panel { background: var(--ef-inspector-bottom); }
+  .stock-table tbody tr.is-inspected { background-image: none; }
+}
+@media (forced-colors: active) {
+  body::after { display: none; }
+  .dialog, .dialog-header, html[data-skin] .summary-block,
+  html[data-skin] .surface:not(.output-panel):not(.batch-panel), .document, .dispatch-block {
+    background: Canvas; color: CanvasText; border: 1px solid CanvasText; box-shadow: none;
+  }
+  .dialog-header :is(h2, .micro), .summary-block :is(.summary-total output, .micro, .summary-note, .save-note) { color: CanvasText; }
+  .stock-table tbody tr.is-inspected {
+    --control-selected-ink: HighlightText;
+    color: HighlightText;
+    background: Highlight;
+  }
+}

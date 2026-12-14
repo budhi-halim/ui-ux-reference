@@ -1,0 +1,2490 @@
+[
+  {
+    "name": "Selected",
+    "id": "-5963095155449175648",
+    "duration": 1.0,
+    "frames": [],
+    "dense": [],
+    "constants": [],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Pressed",
+    "id": "2874025218810732960",
+    "duration": 0.03333333507180214,
+    "frames": [],
+    "dense": [],
+    "constants": [
+      {
+        "path": "1734852",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 2110649717,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 269488542,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 1618666769,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.6509804129600525
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.r",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 2110649717,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.g",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 269488542,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.b",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 1618666769,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.47843137383461
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Alpha",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 1574349066,
+          "script": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "typeID": 225,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Normal",
+    "id": "4939478979527008672",
+    "duration": 0.03333333507180214,
+    "frames": [],
+    "dense": [],
+    "constants": [
+      {
+        "path": "1734852",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.0
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "1534419591",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1534419591,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.r",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 2110649717,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.g",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 269488542,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "2612594937",
+        "attr": "m_fontColor.b",
+        "sourceBinding": {
+          "path": 2612594937,
+          "attribute": 1618666769,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.29019609093666077
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.r",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 2110649717,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.g",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 269488542,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.b",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 1618666769,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "3316025061",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 3316025061,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 0,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Alpha",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 1574349066,
+          "script": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "typeID": 225,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Disabled",
+    "id": "5750814813008978336",
+    "duration": 0.03333333507180214,
+    "frames": [],
+    "dense": [],
+    "constants": [
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Arrow",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 132733713,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2666666805744171
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.r",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 2110649717,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.g",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 269488542,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent/Text",
+        "attr": "m_fontColor.b",
+        "sourceBinding": {
+          "path": 2245086059,
+          "attribute": 1618666769,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -1383315689472994052
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2235294133424759
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Alpha",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 1574349066,
+          "script": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "typeID": 225,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.5
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2980392277240753
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 0.2980392277240753
+      }
+    ],
+    "explicitFloatCurves": []
+  },
+  {
+    "name": "Highlighted",
+    "id": "9015613909559173536",
+    "duration": 0.0833333358168602,
+    "frames": [
+      {
+        "time": 0.0,
+        "keys": [
+          {
+            "path": "1734852",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 1734852,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.0,
+            "coefficients": [
+              -3456.0,
+              432.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.r",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 2110649717,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.g",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 269488542,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.b",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 1618666769,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.29019609093666077,
+            "coefficients": [
+              -2453.08251953125,
+              306.6352844238281,
+              0.0,
+              0.29019609093666077
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.r",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 2110649717,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2235294133424759,
+            "coefficients": [
+              -2683.482421875,
+              335.435302734375,
+              0.0,
+              0.2235294133424759
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.g",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 269488542,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2235294133424759,
+            "coefficients": [
+              -2683.482421875,
+              335.435302734375,
+              0.0,
+              0.2235294133424759
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.b",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 1618666769,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2235294133424759,
+            "coefficients": [
+              -2683.482421875,
+              335.435302734375,
+              0.0,
+              0.2235294133424759
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              -2534.400146484375,
+              316.8000183105469,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              460.8000183105469,
+              -57.600006103515625,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              460.8000183105469,
+              -57.600006103515625,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.2666666805744171,
+            "coefficients": [
+              460.8000183105469,
+              -57.600006103515625,
+              0.0,
+              0.2666666805744171
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.400390625,
+              -172.800048828125,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.400390625,
+              -172.800048828125,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.400390625,
+              -172.800048828125,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              1382.39990234375,
+              -172.79998779296875,
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "time": 0.0833333358168602,
+        "keys": [
+          {
+            "path": "1734852",
+            "attr": "m_Color.a",
+            "sourceBinding": {
+              "path": 1734852,
+              "attribute": 304273561,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "1534419591",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 1534419591,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.r",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 2110649717,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.g",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 269488542,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "2612594937",
+            "attr": "m_fontColor.b",
+            "sourceBinding": {
+              "path": 2612594937,
+              "attribute": 1618666769,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.r",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 2110649717,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.g",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 269488542,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Text",
+            "attr": "m_fontColor.b",
+            "sourceBinding": {
+              "path": 2245086059,
+              "attribute": 1618666769,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -1383315689472994052
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "CaptionContent/Arrow",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 132733713,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 1.0,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.13333334028720856,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.13333334028720856
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.13333334028720856,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.13333334028720856
+            ]
+          },
+          {
+            "path": "3316025061",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 3316025061,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.13333334028720856,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.13333334028720856
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 0,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.5999999046325684,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.5999999046325684
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.5999999046325684,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.5999999046325684
+            ]
+          },
+          {
+            "path": "CaptionContent",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 2464812478,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.5999999046325684,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.5999999046325684
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.r",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 2526845255,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.g",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 4215373228,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          },
+          {
+            "path": "3766947038",
+            "attr": "m_Color.b",
+            "sourceBinding": {
+              "path": 3766947038,
+              "attribute": 2334886179,
+              "script": {
+                "m_FileID": 1,
+                "m_PathID": -4167318944366303535
+              },
+              "typeID": 114,
+              "customType": 0,
+              "isPPtrCurve": 0
+            },
+            "value": 0.6000000238418579,
+            "coefficients": [
+              0.0,
+              0.0,
+              0.0,
+              0.6000000238418579
+            ]
+          }
+        ]
+      }
+    ],
+    "dense": [],
+    "constants": [
+      {
+        "path": "1734852",
+        "attr": "m_Color.r",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2526845255,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.g",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 4215373228,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "1734852",
+        "attr": "m_Color.b",
+        "sourceBinding": {
+          "path": 1734852,
+          "attribute": 2334886179,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Alpha",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 1574349066,
+          "script": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "typeID": 225,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "CaptionContent",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 2464812478,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      },
+      {
+        "path": "3766947038",
+        "attr": "m_Color.a",
+        "sourceBinding": {
+          "path": 3766947038,
+          "attribute": 304273561,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": -4167318944366303535
+          },
+          "typeID": 114,
+          "customType": 0,
+          "isPPtrCurve": 0
+        },
+        "value": 1.0
+      }
+    ],
+    "explicitFloatCurves": []
+  }
+]

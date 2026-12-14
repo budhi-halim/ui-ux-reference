@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/b5f88644_1232648568443382840.png",
+  "spriteObject": 1232648568443382840,
+  "spriteName": "bg_newitem04",
+  "cab": "CAB-b5f886442310db0d583cfaa1b6e5003e",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e04372598ff0cf2d73a31d2.ab",
+      "bundleSha256": "a4b0b2cd1e87a6743b7860f156250f0c630f0bb845264cd794bb98c1fe338c8e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonnewtoastpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 152.0,
+    "height": 104.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0761204957962036,
+    "width": 151.9238739013672,
+    "height": 102.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5608377561607253048
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    152,
+    104
+  ],
+  "pngSha256": "8658baafcd552a3a6d4bd01bab5135b0c47a463fff3d48bfa210eb8f67286fdd"
+}

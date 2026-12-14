@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-owned.png",
+  "spriteObject": 7036493032163990620,
+  "spriteName": "bg_depotbtn_1",
+  "cab": "CAB-66b16d1d0b840a756b3ec71d50e4d49f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fd7114558397f99ba484671b.ab",
+      "bundleSha256": "30a0f6aacd6c302c0de819bd352c9140c488ee8235e2b29152f0d61e9ccf9858",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/bg_depotbtn_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 24.0,
+    "y": 0.0,
+    "z": 24.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1160489203165078436
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    40
+  ],
+  "pngSha256": "a9a78790eef7ecf47738053890a5887045875cd938b02c2ac55869aa48aad694"
+}

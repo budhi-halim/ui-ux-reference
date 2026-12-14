@@ -1,0 +1,768 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/a5593e5e_6921759910949972427.png",
+  "spriteObject": 6921759910949972427,
+  "spriteName": "etchlist_lefttab_selectbglight",
+  "cab": "CAB-a5593e5e6a7a5abc66e5441c80027613",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/89f01ab1c19716adb8187bd6.ab",
+      "bundleSha256": "aace8d9c4e7efd3342b7796580202c0125d1d90fa1cf1344f592f8d4464e2377",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/achievement/achievementlistpanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1313df1e6aeded2c07e5ff2e.ab",
+      "bundleSha256": "7ea8557e2080e930568c0ec6f2d863dff87272581d1084bd67faa32bded031a5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_icon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b273366857bcfe97d2754a90.ab",
+      "bundleSha256": "9a06886f304dcf24e305a43597d1617835db3f64c40dc52ecdf4b25b1e8a2457",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot/item_reddot_scrollrect_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c0f32ab949eebf714c9aa795.ab",
+      "bundleSha256": "1437bf2a745df89985a825e59214e5fd4eb7f5e933d93af59dc4629b9860b053",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achievement_tab_icon03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_adventure.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_battle.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_event.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_growth.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_hide.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_quest.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/achievement/achv_type_social.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/674dedf82809d436387db76a.ab",
+      "bundleSha256": "362c430325e0990fad78fafa7efe61e2b65c6a8fa57a2b249f4f97483ee62ddb",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/reddot_loop01.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/cf5cd97c0ce9f0b503cacaa0.ab",
+      "bundleSha256": "90065b7a0e7118bcf12ae3ab63ddb70cafe9dd07f9f07a2bad052db5386fba45",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_triangle_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/acf919bd3003b5e28fd8958c.ab",
+      "bundleSha256": "2fb142befcb4cb38f4d85a501d448b089303e83aca3a56e4e33913270eb3180e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/694032368374ad790e1db5b3.ab",
+      "bundleSha256": "d707f1cdb648b43cd7a991aad7b2558c47c41ea6ccffd0081b793b394c2a8712",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_q.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a630307227822d12b025bfb0.ab",
+      "bundleSha256": "b9a2813e371e9bcbb87341f454b9a09d8d108a68500242b0667e9cfe97e48187",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/red_dot.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/423346c9ce67a1f11ca80950.ab",
+      "bundleSha256": "71f804bc319c78041f24d5cd9c5238271e7fef9034e91de37509941e6111d371",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/achievementcell_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/17981ea69feb6476a878adfd.ab",
+      "bundleSha256": "b73f4a15fcc8bcd19fb3e53475da9a4d33bfcb1e083f423baaa8d80e33f8d295",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d488b8f1038734e4c27dc18b.ab",
+      "bundleSha256": "15fa3c35e0b7e0782f0cf348368873d0c070f4978584a21f2f36db7e8c80fdd7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_40.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/dfe54f22bf7a72b223ab33ac.ab",
+      "bundleSha256": "1f41606f2101ceeff3d6b0e3e9cfeafaf60687b5afecd3f786bbc15b46dbd33f",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_plusmark.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/66f1ea2d7d9d3c24e093ae3a.ab",
+      "bundleSha256": "a73bf6dbbded38ac983dc5d3166383d6c17ab690bbd2bfdfca2a742eb62e7ea7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_y.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/453c298cd33f2b4c6633db0b.ab",
+      "bundleSha256": "71ce00c1bb4ca15c93eef5071a7a6844f8671a89eb83a0c7a53af88c8428604d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_deco_white.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c059c2dee07bca0b176480a9.ab",
+      "bundleSha256": "d6f7fa33500b31c6ccd284fd06ae6836b64bfa6f1310c797f64d5248440a4686",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_34.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4655eb48f243875d7acd808e.ab",
+      "bundleSha256": "3b3d1087f192278af9da4ed35727ad3cd871538736b1847a8dc5aa4aff9bf85d",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_leftshift.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/250d5a2e23febaf5c19ddec4.ab",
+      "bundleSha256": "43efbe4e070040dadf57c637c047c3cef24f10a43cf86355ccb4d91f74aede46",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_time.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7f385374338dde290a2f4296.ab",
+      "bundleSha256": "ad441bc1b1fbf92a03c5effd4a7c71a4d7e649476f9793134a5d11ebbbf1a950",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/reddot_listshadown.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d5b1a45df45603a799553d6a.ab",
+      "bundleSha256": "15979605a268cdc13b3ed4e0d3392d243fa2735b94a237a74502395295700dc6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r21_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8768f8d72238aff6397f5c49.ab",
+      "bundleSha256": "83bbf0edd475f806feee4b33eec8a1e6f63b389f1e513780f669eccd91973f6c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_progress_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58f5f0ba63c0a8ae38e8467d.ab",
+      "bundleSha256": "5115b103790b41d5bb9a5d78aa578634adb6f6fe327bc4e120ba1ecb5c34d990",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r6_0_6_0_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ad01c33d652f071de57b0253.ab",
+      "bundleSha256": "068a7b7dd0bf14688fcfaa9d83c43637cf86e5dee7f4d6e2387973abb52a8c6d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_gettimebg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/437012032e6b4f75fb174f45.ab",
+      "bundleSha256": "d928606d8f56536d561faa82ce51714c5936dad7bf325bbe1c74d95bec47a931",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r6_p2_02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0d3590cd6d7130374dbfb610.ab",
+      "bundleSha256": "329ffa9a7dad7f79cc33ec53cb1c42cb9f2194e008c5fe110aca59e3a7e688bc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/reddot_listarrow.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6ae6b46dcb504dc38f7ae2cf.ab",
+      "bundleSha256": "b071eef427eba689cc3f12759c3b7f8e83ec5b61d5f314179d6d79cf05403a4f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_searchnull_deco03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/74f24c40224ea0dcea539ed8.ab",
+      "bundleSha256": "0791e40f31b0248b202fcfe3deb25aa31f6eb61d9cc57af5eff75db2be8b43d0",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/achievementlist_searchnull_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/70fc8cdad282d7a360d653ab.ab",
+      "bundleSha256": "a8e7105fb168030dbe5e614d6f23b7637abc7331efd0e49d4aadfd98df980169",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco06.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/83e1d393ffe1d18b7e69136b.ab",
+      "bundleSha256": "24960803c1ba10338f59e3196b00b36f8287650380bc0b9c52f1042ce83a5186",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/wiki/wiki_search_btn_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7d8bd0014e5596e5865b86f6.ab",
+      "bundleSha256": "7d7e5f505986d27bccbf6e2b2b5dc1e97e6600f1008be715c86c372a27be59b0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/08d233bf064ee9791a9dfd2b.ab",
+      "bundleSha256": "6def24d19e832e0b94a7b9a4fe175c012ebe901334e94a6350f0e35ab5a27a13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_r6_s10.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/b4347b50b106c9311e53bed7.ab",
+      "bundleSha256": "dce159ae65d53232b8d88e50eea74d88d5b3ea1183d53e12c03e0899231d1769",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightmenubtn_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8771ebcc1fe72a8ba5248f1f.ab",
+      "bundleSha256": "e5eb55b49b12dccd3881036e7bba24571d03d3c1b71283c53710aab3009c9d91",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_selectdeco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b16ece2f94f64900cb931334.ab",
+      "bundleSha256": "eedad48d182589abb294019ab6ff0cea0766eedbe508349e90a2022e56e09030",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_selectdeco02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3705b4720226e12c4f9fe694.ab",
+      "bundleSha256": "857ee11640dbefe5394280785e8493a8c2c0e9b480baf12e6aba5a87da59f4d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/new_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/0ece6a81b5f62efd5136b566.ab",
+      "bundleSha256": "f423e03e63a007ebd6f3789334223cb11c028b1f56b48ba57e7a3cf90a3a19d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/slash_keyhint.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e017d4f81ff90918fc1540e.ab",
+      "bundleSha256": "81fbabf6ed21dc3b239facee73ec6ac3db4b0e42c6e7a7c1391ab0f5cc2a22f7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_38.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0be622fb9fe29e9702bcfab0.ab",
+      "bundleSha256": "1a148314959ca295ed85c417f7a931c12d80f110ba0d8f1a5f77814c9db19e58",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonweeklyraid/dwr_leftlist_nulldeco.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b60b3f6b4c6473b2ff61096d.ab",
+      "bundleSha256": "43ff3f9ff0806ff307952e5abada334690d420c999317d79afaf682d90a0848b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/achievement_bg_color.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d23877d92884c6604d48fe76.ab",
+      "bundleSha256": "2416ea6bca8b87375cf67bd63a5e8b0de189242c1f579fe8367069d0f8371463",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/lefttabcell_on.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/9e24bca21d0512df6f7fbc1e.ab",
+      "bundleSha256": "1ece1e8ba17dc79490876ad01e7f6115b4644f8d1d819e8b6ad39f39a016edd9",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/icon_common_playstation_base_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b91769542843cffd8db41b11.ab",
+      "bundleSha256": "31d25f20aba81f8f10b32fe3b78cb93b05198b0d4fb8815bc6b3b6faf705cec7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_topline01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/bf58fafbe8279bfab683412a.ab",
+      "bundleSha256": "c23e9c1c21adbc4b1989e1d035bf079ffa51805e56ab0ffe4ad74c5d4136f584",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_a_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bd22d8aa2819bb09389e5792.ab",
+      "bundleSha256": "c400a54a1eef18e0f407d3d283758befda4d2e005bf43cd0a7b3c73046b00812",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_close_search_bg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1ed506c823b3cf5d8ccdfa2b.ab",
+      "bundleSha256": "04a39b6ee412c33af11dfddc6bc211015e7d07e72c963951c144abe60e990af5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/tabcell_on.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4e93ee2ac1fe31f573cf777e.ab",
+      "bundleSha256": "62f4fd1887a0619ca47c254e1b26867f62a36d22b0540329278e3f6da3d3849f",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/23bb956eac158037e598cab0.ab",
+      "bundleSha256": "38ec5c71f0a2fe2fc2d510dd6a59a9cd8afb2349e86d917e5f29b5ce34719aa8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/deco_backpack_01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/c972416c30251fdd7b042d72.ab",
+      "bundleSha256": "d1e56c1fbcc212b6b54fbd6e44fce21645752a71bbe1db7329ebc09979ff1244",
+      "assetPaths": [
+        "assets/beyond/initialassets/shaders/split/svc_uidefault.shadervariants",
+        "assets/beyond/shaders/ui/uidefault.shader"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8a204d91e92ac7f1080e7c1.ab",
+      "bundleSha256": "cd6e64b1f4ed6b385f09f920e3b6e68c33416a0e414c68dd668cb4da0b0a99d6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/textures/uieffect/red_dot_deco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8c840cec1e2f86d79cb8398f.ab",
+      "bundleSha256": "45a1f6a4162a4cf9bead844c53a0f2ef7253989cb81620dbafd49a7a48fa5fb2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_settlement_icon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4e42e9d008d5da9fb94a8f11.ab",
+      "bundleSha256": "da071a93800b8bfb772d1dac2213f6ec3ed4fec606c6458a0002089d192879da",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/icon_arrow_down.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/72087e987dd5f8ca0d3d54ba.ab",
+      "bundleSha256": "9b0b7475afb464d0b281ce606800f95fa549669959146cb2a600924ec1ec7185",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_searchnull_deco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/b3cf7a57ad523e3885041f00.ab",
+      "bundleSha256": "d08340644b6f59077cfbf66a86c232c67d5be3f32bec7b6945eb8a5becdb2c4a",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_d.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_e.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_m.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_n.png",
+        "assets/beyond/initialassets/ui/sprites/keyicon/icon_key_p.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5ef518d92e632b68206863a2.ab",
+      "bundleSha256": "837906fe848380bf008ece4a37ab41fbb9957cfbe11adf506ac36282dfd3a401",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/achievement_slot_iconshdown0.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5c86bc2fd0bfb7287e0f84ae.ab",
+      "bundleSha256": "63e38c569ab71e44a154aa587928f6ac70e5c1d53d9468144efc77ea2cea25b4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r4_p2_3.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/131ff10abb95ef8aa599bd15.ab",
+      "bundleSha256": "a3fd94a14cc49a4278fd580bfbe51d407aa5f9b6f89cb2149fd6605cecf86763",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco03.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/d4dbb9ef5240816e0f74a438.ab",
+      "bundleSha256": "f7a583119d1f06cfbc254b67cc37d1b2028e066d359b0b43d178bee8861840c7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_touchpanel.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/96b6b9070f4392f2ac954567.ab",
+      "bundleSha256": "b8dd7098cff4886baa231dd17e74a2bbf6601a71c66521229b9a59aeaf2daef2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/close_btn_bg_shadeless.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bd18735163844500e30b3a2c.ab",
+      "bundleSha256": "5f1b52f454e9acf8513e3f46e2ff4ebdfaca5d4e81d849fc3bb09d7278e5061c",
+      "assetPaths": [
+        "assets/beyond/arts/effects/commonassets/arts/t_texture/mask/noise/t_fx_flow_323_m.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6a52481d46c5bdf39087d435.ab",
+      "bundleSha256": "f5474fd062ca0e1d02c79280676be0bfdbfe2321f8c7c2fbfce4f6fa6a19a126",
+      "assetPaths": [
+        "assets/beyond/arts/effects/commonassets/arts/t_texture/mask/noise/t_fx_flow_502_m.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5bfa4cad3b1ecdfa4efa54ff.ab",
+      "bundleSha256": "1feeeedc4c1d205491c7b68645921463837bbf3721dd1722fe3271900e50e839",
+      "assetPaths": [
+        "assets/beyond/arts/effects/ui/sprites/common/t_ui_deco_adventurelevelup_noise.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0e8a5b4b4b0083dc472ad0b1.ab",
+      "bundleSha256": "d50223277e5b1db28266d9396870729a734136e9f0a0699119af962407b52283",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_selectdbg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/039a236e383ab3921c1815cc.ab",
+      "bundleSha256": "60504335a58fda79e9185881c9cd10460bded04131f345f036a559b2da74bbb5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_deco07.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3a9aa43a99cc3ab40f7b70da.ab",
+      "bundleSha256": "d310dfb94b364c0af6223d27abfd46856a576a42f76f2a552638bffd7ff6c800",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/bg_common_line_r4_s2_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b3f6a82d7392a36a69980414.ab",
+      "bundleSha256": "3fd511fa24ee05241bdf8651bc7467ccbd14991f5c47e605999e13fd72ebf3b7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_deco01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/588cc9b3cac7d3015dae87a1.ab",
+      "bundleSha256": "703bc9f97eb78a0105d46d7e242ad55bd46dbae6375cd202212fdcd55c37d781",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/achievementlist_in.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3322da9555451b1da82d8e7d.ab",
+      "bundleSha256": "001316cf3cadf6daf5883c815db87f8a25ca9194af7b2c6bc895aff52ee5e6f2",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/achievementmain/achievementlist_out.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1deaf8a4928d7c1f6e2895c1.ab",
+      "bundleSha256": "ff37c37f1e29257cff99c28b8f53e8bc78430f60507c944a7af6e3d60975be49",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_arrow01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9cbd9bce75330317d13f3014.ab",
+      "bundleSha256": "7eb3b3ca4335cae27482b89d272a382d9249c3c1313210c32cb05008dfbbac4f",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/valuabledepot_tab_select_in_mobile.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/44abd201489b5d52e91ea5b4.ab",
+      "bundleSha256": "b5a39423da62a3423562ee85d8f9000af8f2bf7b4836c29b5cab0c07b50ecc14",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_topmask.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f75dd9f368dc67cd24623020.ab",
+      "bundleSha256": "2661fe0510efeec437cc0d98b52b1538c7c96a0d315908ec9de3a5ac479d5157",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/button/f_black_commom_btn.controller"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8a16046de0d5f5718ffd5bc.ab",
+      "bundleSha256": "c13f5517dd8e884baa9ef7f2faf40679efcac06d019d163339b584e0fdceef4c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_medalbg.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/97ea97c4c71ff6cee261744e.ab",
+      "bundleSha256": "989c51302865d577d6cc814b53489ff9a27377acd5ac28024579208f8c8b5231",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_arrow01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/71c797d99f868642661064e0.ab",
+      "bundleSha256": "1acd2f92de4733781fbfe9fadcb16b06b755dc6656d4f862dfadba7d818a438a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/wiki_magnifying_glass.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fe6601f00b40240cdf6b537f.ab",
+      "bundleSha256": "686d18164ec2d45ec2f154b51c0a2f59c35fbe902f7175f7ec0b7c3373b593c9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_promoteicon3.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0e3061500f6d4df8923bf1e3.ab",
+      "bundleSha256": "7ac8800d8c478df8044db6ce0ccd77a49dadd87c8d75be8960c44a21b55cb893",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_promoteicon2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5166ccdc24fee54d678d172e.ab",
+      "bundleSha256": "7a022910436aced1d98a9a50bfb1911efa72be35b25ed317c84f3b65beda61e9",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7cbb8daaddf670df6c74cd9d.ab",
+      "bundleSha256": "bd6b8476e1a0a9ecbac0a14b2d143a3bab3e1f6a2d6b12767d064c85c5efb5b1",
+      "assetPaths": [
+        "assets/beyond/arts/effects/ui/sprites/activity/achievement/t_ui_glitch_limited_edtion.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/d0c8ef76348637309c27573d.ab",
+      "bundleSha256": "f1ee3873cd3bb1622775b1cae930de3c2aaca898ec04ccf8a3e00d7821805e95",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_x_press.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a4b43c4cf4ca10408d9b0a29.ab",
+      "bundleSha256": "2eb53970f45c379659ed30ae37ff09b114f6679137721bde03d4b42837f806f4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_deco05.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9591f3456c6f62f24764c95f.ab",
+      "bundleSha256": "e957884ff59dca1e913e95f5862ef44413c45b047ad3eb7dfdcfe96801a4bfa7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco05.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/79fdde1c33b5ec2bbf535dac.ab",
+      "bundleSha256": "68b32f597e4d9ca0aee52aa446cd23db3403ba9a2684ae6f5b55ceaadb7ab8f9",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/common/valuabledepot_tab_select_out_mobile.anim"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/93a5212bd19573cc70b1e838.ab",
+      "bundleSha256": "c75639cb8b6b0b134b7c8135bdd3892b636b72438a7306666857f4f11804c35c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_35.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a6dc1901849899bbb1f17474.ab",
+      "bundleSha256": "1f552a0c5eeaa7f5cd1c041cf889f8555a1db09e40f1938db9f6ddc76fec55b5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/line_settlement_text02.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f29e37f603caca817bfd72e4.ab",
+      "bundleSha256": "7f7c442e19779c7f1d946a75b9fbdbd0f19fe2888b32ab2c35d6147118d6dad4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_37.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5cc3f89453102df03c0e7c77.ab",
+      "bundleSha256": "33d7e692697a5e5af721ea8734af069986564fc714252821fe240e6703cb84db",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_settlement_icon_new.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b2be9a7e434ce1955b5a0adb.ab",
+      "bundleSha256": "09380485653fc764bccc5dd68bba671c100368c02dd2e7fc7744fdbebd430995",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_36.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7a747df995a325a193507649.ab",
+      "bundleSha256": "822ec46a5a6290039e34b055c92ee8c3aea29142e028257e5655b4b9ef22d1f6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_unattainedicon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1a2031098243d86feab98966.ab",
+      "bundleSha256": "ee0cd88f7d9d13723e3a4fbd299d1b6ccc16c9dff94b77c7080c5faa69a850fe",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_deco06.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/81f076fd229e25fe7980e169.ab",
+      "bundleSha256": "45bc5cae3e218b99f1d46dcc7e8b81150318547eedab6189536f322cffa6b59b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/achievement_main_deco05.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/42fc934117f574e9216c6cc6.ab",
+      "bundleSha256": "ac275fde41218267b74c999458b41c0e41a77d0938bf7a41065d373bfe338d17",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/line_settlement_text01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0321da1ec904b0fb526bad04.ab",
+      "bundleSha256": "904daf5867bbe2f01506f7e68c660724f0bfde8a12b734592ad0b7ba70bd8455",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/friend/icon_friend_list_loading.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/df5afedd94c257b5466fd4da.ab",
+      "bundleSha256": "96271c8ec76d210edc822f156e08c8b8b8ede93797c5c1017bcd503add868718",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco04.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5e42864c6c5b1ca918a303a5.ab",
+      "bundleSha256": "4e9078907502bd69f498ab25d243b2a32f559c6f61ec8cde7e761a327ecc25af",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r4_p2_2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/adcf98d52e9b4bec846149c0.ab",
+      "bundleSha256": "7107db354d5545965b33e381ccc702202006cef29ca0e3ee9b58bcc6a283ab92",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r22_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/41a4825d0aa448bc8f7ec7bd.ab",
+      "bundleSha256": "70ec07112af1b594cb94430212505b35618929aab69d15f38d37e1e3b85720fd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_promoteicon1.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a59a3ac0ca2d89b2c1fb062.ab",
+      "bundleSha256": "4a079ef3ce3c6f967c400f24bf2ec22df12ecebf23f4f0192c4a7d2502273665",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_39.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b908a35f1b805603831a7a45.ab",
+      "bundleSha256": "cde5dba0e16c3fcaaa49b3ace48e177c0597edb9da8b625b723d35b74734adb7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r3_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/58f48a3147b03992072cc8b1.ab",
+      "bundleSha256": "2e26a176c030b6c2f6d7ba523c83547b7bc20467b0365b4620d78950e85e5c13",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r5_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/d8841b3f64e777511065cf9f.ab",
+      "bundleSha256": "3969caa9a68f397edeea9dbe23356893ce411dcdaf6d8e213c6f043191448f3c",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rt.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/106b11534a87d06ed3b35306.ab",
+      "bundleSha256": "189b313997737a6950f521dfb3873eebbe7206d94114c27b8b10ebec8b20a73c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_searchnull_deco02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 25.0,
+    "y": 25.0,
+    "z": 25.0,
+    "w": 25.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.97324752807617,
+    "height": 50.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5438321566907995701
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "94df61b987409aaa832fd49c5d1819658f57abca629a227f6ab73dbf183de187"
+}

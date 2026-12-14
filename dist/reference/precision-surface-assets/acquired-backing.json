@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/acquired-backing.png",
+  "spriteObject": -7004413775699142858,
+  "spriteName": "bg_acquiregoods",
+  "cab": "CAB-cb123de7383faab2fb4a11fb2096d4dd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/85b557200cd409ce3076b7d3.ab",
+      "bundleSha256": "ccd9b81d44dbc334a835b198f6cc03121318940611f280eddaaed73ffb33143c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_acquiregoods.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 433.0,
+    "height": 71.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 433.0,
+    "height": 71.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4038083791494736074
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    433,
+    71
+  ],
+  "pngSha256": "fac4c3c259b27872888facc6cb9f3197764e8033a81a4a0b13ecc040f43a2cb7"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/83a41b49_9151030470397378575.png",
+  "spriteObject": 9151030470397378575,
+  "spriteName": "bg_squarsedge_img",
+  "cab": "CAB-83a41b492f25257b933997bb237d01c6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/218161e4c87a219b9267eb55.ab",
+      "bundleSha256": "11265d7ec7d2d16c5c49288f21b048d5d125d8bd98308bafd56468023ea0f9fd",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_squarsedge_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 62.0,
+    "height": 62.0
+  },
+  "border": {
+    "x": 31.0,
+    "y": 31.0,
+    "z": 31.0,
+    "w": 31.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 62.0,
+    "height": 62.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8341864777951100913
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    62,
+    62
+  ],
+  "pngSha256": "99e537e2402f25097136d990c0e753c2a64fcd6ca07839c672468d7630095794"
+}

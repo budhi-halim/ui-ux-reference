@@ -1,0 +1,77 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/b75951a8_8536863943038387798.png",
+  "spriteObject": 8536863943038387798,
+  "spriteName": "icon_element_1",
+  "cab": "CAB-b75951a86f13bfa65b0dd72f9297f711",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e80c5e731328a29e88133254.ab",
+      "bundleSha256": "1e1f4930bace2b86971c6e9ac569a79f4f9c657ff86ef5b5c5dc63bbe983e8e3",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_charattrtype_cold.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_charattrtype_fire.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_charattrtype_nature.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_charattrtype_physical.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_charattrtype_pulse.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_5.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_6.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_7.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_8.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_9.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_white_0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_white_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_element_white_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_physics.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession_caster.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession_defender.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession_guard.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession_special.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/elementicon/icon_profession_support.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 7.076120376586914,
+    "y": 12.076120376586914,
+    "width": 57.92388153076172,
+    "height": 52.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 6.076120376586914,
+    "y": 11.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1491863384847563178
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "d34c8b7661643c66450d9b60ebf6db00744656b09f92ef103739dcd8408f32a4"
+}

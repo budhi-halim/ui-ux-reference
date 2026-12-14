@@ -1,0 +1,4575 @@
+{
+  "clips": [
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_centeritem_in",
+      "clipObject": "-3192603586636630601",
+      "cab": "CAB-edc078680fcc1ca27711c33ee75ab41c",
+      "bundle": "Data/Bundles/Windows/main/c136fbd47243546881996c78.ab",
+      "bundleSHA256": "f4c128507ebcd9d3dfcdb066cb7ff7e122276f1452a9613da1c317b6aab1773b"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_left_in",
+      "clipObject": "2198161350654726228",
+      "cab": "CAB-53c59a92c2e97b387527bc102361a5d3",
+      "bundle": "Data/Bundles/Windows/main/6c8149eaeafbf7fe10fc70eb.ab",
+      "bundleSHA256": "4b1d09e969217db7fb815fef013dcf7a191826073563da76443f6c768b358459"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_left_out",
+      "clipObject": "-2286287615088570789",
+      "cab": "CAB-0220f86197399cef29a271ec2166d4cf",
+      "bundle": "Data/Bundles/Windows/main/4be7d713030bb8fc306b0058.ab",
+      "bundleSHA256": "a770da04b2a82931e751c6020d9b211023ca8b850ca94683b9af7978b98473c0"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_targetcontent_in",
+      "clipObject": "-7602675670933880592",
+      "cab": "CAB-8da280555787bd25e048eb8cf15f6a7c",
+      "bundle": "Data/Bundles/Windows/main/890686bff3a504bee29437e9.ab",
+      "bundleSHA256": "cc05721b5d8ae0601ebec29c03c1dc49658de1ff3573e289a8144cb6697f9c77"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_targetcontent_out",
+      "clipObject": "-1599557561762204439",
+      "cab": "CAB-9b18a2568108db8fd307fbaeb64a2e21",
+      "bundle": "Data/Bundles/Windows/main/c51e7a8f90bc1fd24f3ac4da.ab",
+      "bundleSHA256": "a3e6464092c861da5416a403a7b5b0eed2529ab6ec3b4912c0868a1eaf185bb9"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_successrationlight_loop",
+      "clipObject": "-3661073720308542564",
+      "cab": "CAB-b56f9e92ba5d931397d84e2ed55cfa8b",
+      "bundle": "Data/Bundles/Windows/main/2c29012447c98ded227be3c7.ab",
+      "bundleSHA256": "427eb5c623abbe7c1605f69905115e9c6556ed3b6fa349d59903dd4fbf06d615"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_producecontent_in",
+      "clipObject": "5684018891371592654",
+      "cab": "CAB-c3dda5f5f8a02ff28f87fc9e169e73c5",
+      "bundle": "Data/Bundles/Windows/main/7ba5e7526077c8a1c3ec7f78.ab",
+      "bundleSHA256": "f8dc62ae9f5663b320dedd6b8c5367745ddc2b6de9788cd7c03d15c5181e484d"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_producecontent_out",
+      "clipObject": "8816214127563761064",
+      "cab": "CAB-5d0fcf17e05653eca4b9f70ba79c9d01",
+      "bundle": "Data/Bundles/Windows/main/ae295cab79117df6f5ab058c.ab",
+      "bundleSHA256": "4aa79f510cbe5e26ac52ac6dcbe97bcb85714ff6cff20eeb4f7f72cfe47d2474"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_manufactured_slcbg",
+      "clipObject": "2160364927306125739",
+      "cab": "CAB-6bd50c2ad85dd64641724d1c77a229dd",
+      "bundle": "Data/Bundles/Windows/main/c464c149628e24cdbb149277.ab",
+      "bundleSHA256": "a25f3af297ddbf0cd0c5838ab9efbc330b880c3dd0024d646ef90a77c03d2431"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptechtab_in",
+      "clipObject": "-7181228746543575031",
+      "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62",
+      "bundle": "Data/Bundles/Windows/main/ec78d5c6bd53ccf0968b0e8d.ab",
+      "bundleSHA256": "8a8518b5819f6b6e9d70a688cf42ff10cb234ca5a931b8fb27d475b268468a61"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptechtab_out",
+      "clipObject": "-518395387137954053",
+      "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220",
+      "bundle": "Data/Bundles/Windows/main/0f1df5c899aa7edee4bbc32c.ab",
+      "bundleSHA256": "d8b22e234e94e8ecb43487cf7cee93546286778669648439b4b4a836b76afd33"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_right_in",
+      "clipObject": "5916550408610678378",
+      "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a",
+      "bundle": "Data/Bundles/Windows/main/071718367ec9e0b34504d1e5.ab",
+      "bundleSHA256": "44fdcbc33bc632cfdabfd8540e7d35f6e3e41f9eaecaa22e6ca132021fdd4e13"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_right_out",
+      "clipObject": "-5872501940537717938",
+      "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297",
+      "bundle": "Data/Bundles/Windows/main/9d9e0231c67d8e61660121e3.ab",
+      "bundleSHA256": "fe0a059b212f126e489d856324aaa6b5612182146e10acd7e33a3c208f1a747a"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_right_switch",
+      "clipObject": "2240427470349318734",
+      "cab": "CAB-994e07ada2bbf52af16d86efd8edd60c",
+      "bundle": "Data/Bundles/Windows/main/fbd3a58fc0e463f6980d1f17.ab",
+      "bundleSHA256": "dd6111c93b52abf8f780bc0ad520f73fa70b366123bc260220170b601030fb5a"
+    },
+    {
+      "scene": "equip",
+      "name": "charinfoequip_imagechar_in",
+      "clipObject": "-5553484672141612388",
+      "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2",
+      "bundle": "Data/Bundles/Windows/main/f58dcec5481f325aa136b42e.ab",
+      "bundleSHA256": "da5b106cac9491f7fc2604dde2f2dd47c56dda4a6e65e8510f043a22ff3e513d"
+    },
+    {
+      "scene": "equip",
+      "name": "charinfoequip_imagechar_out",
+      "clipObject": "-1356347184721254456",
+      "cab": "CAB-c1cb896241e38828379b7ee6efb37003",
+      "bundle": "Data/Bundles/Windows/main/2446d29c67950f2247a137ff.ab",
+      "bundleSHA256": "601fc33d071fe4d0c3954deaeb7a43d0780a0e3cf2734dc4e45e6d6480ea7a42"
+    },
+    {
+      "scene": "equip",
+      "name": "common_particlecell_loop",
+      "clipObject": "-5964124132216866960",
+      "cab": "CAB-f61800202896f85e80b2184144de2682",
+      "bundle": "Data/Bundles/Windows/main/b548b856ec322d3e4c4b5597.ab",
+      "bundleSHA256": "fb72cdc9aa538ebef6861ec7abfd5c937c48f77c743816b9a3609449bfe47ea8"
+    },
+    {
+      "scene": "equip",
+      "name": "item_reddot_scrollrect_in",
+      "clipObject": "-7838335443870923086",
+      "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+      "bundle": "Data/Bundles/Windows/main/b273366857bcfe97d2754a90.ab",
+      "bundleSHA256": "9a06886f304dcf24e305a43597d1617835db3f64c40dc52ecdf4b25b1e8a2457"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_top_in",
+      "clipObject": "-8685049366355043211",
+      "cab": "CAB-72859dfcf463049a258c34eda64faaea",
+      "bundle": "Data/Bundles/Windows/main/5432cde3d5d2d9b59e36bfa2.ab",
+      "bundleSHA256": "279aebdf79ae501b5ed61ad5a9918ec573b167ef4f1c74599eed39ab0babf878"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_top_out",
+      "clipObject": "-3498617476625409955",
+      "cab": "CAB-3132b1f0f9728c51ea721b3349b6e640",
+      "bundle": "Data/Bundles/Windows/main/bc720c4c4e41785e1066c5e6.ab",
+      "bundleSHA256": "02e14bb76bb0087001a2f2ce1f087c07ed6fee37ffdacb5ac434701698cfd90d"
+    },
+    {
+      "scene": "equip",
+      "name": "common_particle_loop",
+      "clipObject": "-1472136193217248326",
+      "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d",
+      "bundle": "Data/Bundles/Windows/main/0eeb1417493fda18290bf77b.ab",
+      "bundleSHA256": "6fe51e8644d7d1706319134fa4c1c3e1028170c92288e3f6b88012f9ef5ff0c7"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_commonbg_bottomnode_in",
+      "clipObject": "9168386016116897375",
+      "cab": "CAB-88007dbba90d7bd7287b404608f32279",
+      "bundle": "Data/Bundles/Windows/main/f90d3b51fdfbb4575e78bf5c.ab",
+      "bundleSHA256": "955c07e1d8e4a8ed0ac5bf3621484191afe4fa83f830bb85c3bdff581e28711a"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_commonbg_bottomnode_out",
+      "clipObject": "945690370263842412",
+      "cab": "CAB-8323fdc1b9012c32f4b0749881b2e58f",
+      "bundle": "Data/Bundles/Windows/main/67c7ba91310a0b6538aa2782.ab",
+      "bundleSHA256": "de3fadb06130391831efce9c7b8a52922907f62b19e5a4645a3fd062ba3caae9"
+    },
+    {
+      "scene": "equip",
+      "name": "template_imgselect_in",
+      "clipObject": "-6667520686814525368",
+      "cab": "CAB-6a76f413360d4235c53cf841bbc5b523",
+      "bundle": "Data/Bundles/Windows/main/ae231ff1715e830a1393c894.ab",
+      "bundleSHA256": "7a3ea26b9cd8091bb24289dcad7e111b8bf856858eac92a2e4a98d9b27435211"
+    },
+    {
+      "scene": "equip",
+      "name": "template_imgselect_out",
+      "clipObject": "-4176782705295701953",
+      "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3",
+      "bundle": "Data/Bundles/Windows/main/aec14f91b0f522417cc0b8df.ab",
+      "bundleSHA256": "85195b5faee8457391ef4ed0904394b7ae3e1383e149831bbdc5890d4adc4395"
+    },
+    {
+      "scene": "equip",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "equip",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    },
+    {
+      "scene": "equip",
+      "name": "unusableremind_in",
+      "clipObject": "9000809686565285533",
+      "cab": "CAB-807602b67d6636428313d40285aef01d",
+      "bundle": "Data/Bundles/Windows/main/f4f6d1b0beae392f6a6e9d12.ab",
+      "bundleSHA256": "f3fddbb1fb8f5479e7097ed8f5d97d095b72cb777deba49d1e90d4c23d4a1d6e"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebarcenterbg_in",
+      "clipObject": "6090294696142875257",
+      "cab": "CAB-eb9dc85d98bcb66da0418f68ebe3171a",
+      "bundle": "Data/Bundles/Windows/main/0a93c253e85b2e3bb03c9a88.ab",
+      "bundleSHA256": "f0dec0436b8e7ad673ef5c3dd303cf508dd2e919c8fd763428c06817169a19bf"
+    },
+    {
+      "scene": "equip",
+      "name": "reddot_loop01",
+      "clipObject": "-8479952991701770679",
+      "cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+      "bundle": "Data/Bundles/Windows/main/674dedf82809d436387db76a.ab",
+      "bundleSHA256": "362c430325e0990fad78fafa7efe61e2b65c6a8fa57a2b249f4f97483ee62ddb"
+    },
+    {
+      "scene": "equip",
+      "name": "itembigleft_in",
+      "clipObject": "1847661073427808780",
+      "cab": "CAB-78d92be8479259eeb8dec10606c248b2",
+      "bundle": "Data/Bundles/Windows/main/c5b8c4a00d7b1fa1209a2683.ab",
+      "bundleSHA256": "1113ed5dd714a82ff13e11e2b43043328e140b63c346e7855b372b2baf1b5d49"
+    },
+    {
+      "scene": "equip",
+      "name": "mobile_typecell_in",
+      "clipObject": "5814833984537263785",
+      "cab": "CAB-c4e755d2930b56a5853c0627b1b77352",
+      "bundle": "Data/Bundles/Windows/main/8e4fa44c5baefd2ec6806547.ab",
+      "bundleSHA256": "5b7e4469fd6ba8dd331ed355c6ef7456d38515a0fa24342df0b09da03acde213"
+    },
+    {
+      "scene": "equip",
+      "name": "mobile_typecell_out",
+      "clipObject": "2063142736739947202",
+      "cab": "CAB-736d6b4d6c7aab569102689cfd4b9c35",
+      "bundle": "Data/Bundles/Windows/main/1dd65aac9b1eaa2a3d9faf86.ab",
+      "bundleSHA256": "72c42e0b76c30e4ede7e8e75eae540960fdc9f317ff7500363d49e51894ec033"
+    },
+    {
+      "scene": "equip",
+      "name": "pc_typecell_in",
+      "clipObject": "1901080207406968175",
+      "cab": "CAB-4a9dc51498cf925f4e9cb15d3a4356a6",
+      "bundle": "Data/Bundles/Windows/main/f8f5da18a26521da259d5b67.ab",
+      "bundleSHA256": "d0cd41fe1455c237b020c666cc9bca4b9515b92fee4f6c568ed4b43fb46dfdc6"
+    },
+    {
+      "scene": "equip",
+      "name": "pc_typecell_out",
+      "clipObject": "-2917052656269640044",
+      "cab": "CAB-fa1a476374fc36af35b97550143d6d5b",
+      "bundle": "Data/Bundles/Windows/main/2ba890c00519408cb6e01979.ab",
+      "bundleSHA256": "1e71dec0a4467b7a0c295c1b90fd736f26268a847a072bf2396db2aff4d29511"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_right_newin",
+      "clipObject": "5930668242186323000",
+      "cab": "CAB-9a51bb2f0e5bcf0e40f9b100bc193ae0",
+      "bundle": "Data/Bundles/Windows/main/90e304961fe59c13449a4ece.ab",
+      "bundleSHA256": "3f750f994e2a4bc085e49531e2f137795eea484fbb78c08c2dc765a2db931909"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_content_right_newout",
+      "clipObject": "-4661265211774073754",
+      "cab": "CAB-5b879901ab168f9fb0863b0645827a86",
+      "bundle": "Data/Bundles/Windows/main/c04a9a1857d42f5bbef82870.ab",
+      "bundleSHA256": "8c00f22277754b8be06c4640073537ff15c7dc5545386d1aa60f13b6cf257316"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_in_part_0",
+      "clipObject": "-3881102712238075668",
+      "cab": "CAB-121039580b3ea520f161b08e6adbd3c5",
+      "bundle": "Data/Bundles/Windows/main/af362b3e152a8e902c48be2c.ab",
+      "bundleSHA256": "3cb28cd401719d902d6746772600ceffbdc386b3cef9ba1a6ebf52c64e4eb1ad"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_in_part_1",
+      "clipObject": "-1022904433551408744",
+      "cab": "CAB-37c74a265bdcefe67786392c5533fe8c",
+      "bundle": "Data/Bundles/Windows/main/1ea438feea0e7ee0fa2c5539.ab",
+      "bundleSHA256": "d90a03140db5708dfe6d93d074330298c269642c4036125db1ff89e95815c500"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_out",
+      "clipObject": "-5894635463644608748",
+      "cab": "CAB-88de21bdc3fe4f5a1d0e08ace46e77ce",
+      "bundle": "Data/Bundles/Windows/main/8d0d96b65591c05ce72c7d03.ab",
+      "bundleSHA256": "beb95073043c11e29145beac1c595695774e2fe5a1e83bdbb8685a57219d2db9"
+    },
+    {
+      "scene": "equip",
+      "name": "CommonItemList_in",
+      "clipObject": "4667969515556763837",
+      "cab": "CAB-c060151e462f620470c62b47a8688cb6",
+      "bundle": "Data/Bundles/Windows/main/a87460fffb50726f88ea6a84.ab",
+      "bundleSHA256": "336429ddec66760e6f46de76a38be878133f7682314fbdcb541f24deb49eeaea"
+    },
+    {
+      "scene": "equip",
+      "name": "materialtogglecell_selectbg_in",
+      "clipObject": "-6758800305350198046",
+      "cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b",
+      "bundle": "Data/Bundles/Windows/main/d8104825b896cc8e83ebbf56.ab",
+      "bundleSHA256": "70fb51cdc95dafd4a4d31e2c4f874bb6eb76e522521c7b30ba6f73c2b7e2458a"
+    },
+    {
+      "scene": "equip",
+      "name": "materialtogglecell_selectbg_out",
+      "clipObject": "1922619296856041339",
+      "cab": "CAB-98060e57518895898c9bbd60d4e52f3b",
+      "bundle": "Data/Bundles/Windows/main/ddf27f7be8dc8ca47932adc2.ab",
+      "bundleSHA256": "8176eb4747f2e7bf0495c507d7fddcf404fd44f058d2ed8730510fe9711c45f6"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_manufactured_arrow",
+      "clipObject": "5123938686604518924",
+      "cab": "CAB-9f5c61057b6155d0291574e693f2a3c5",
+      "bundle": "Data/Bundles/Windows/main/5326a5bb61b6d3e257ab15a4.ab",
+      "bundleSHA256": "a0aa5f4dcd384fbf5e7c2857cdc8acdda8ab431ef83a83d526c74b8edee97ecf"
+    },
+    {
+      "scene": "equip",
+      "name": "equip_tech_produce_cell_collapse",
+      "clipObject": "6345807545733809520",
+      "cab": "CAB-14fa41ac5b47d9d78ba15f05f109a87d",
+      "bundle": "Data/Bundles/Windows/main/f304fae9c5789f7660cabb88.ab",
+      "bundleSHA256": "1641d4c569d66c86bfd1f90c3a4147d2996c921088ad6206e06cb7e5a02db3a2"
+    },
+    {
+      "scene": "equip",
+      "name": "equip_tech_produce_cell_expand",
+      "clipObject": "1937915047059202711",
+      "cab": "CAB-ecf6c24caefb1698b22c34ef702fce29",
+      "bundle": "Data/Bundles/Windows/main/529d6b9b3615cf336d257780.ab",
+      "bundleSHA256": "786364aa218d24e1f9f5fca024bf2a68c33d172481d0db090c2dfa970a411aaa"
+    },
+    {
+      "scene": "equip",
+      "name": "charupgrade_upgrade_light",
+      "clipObject": "2187538016462111760",
+      "cab": "CAB-0ce65f0e65dd78288430950d82661c02",
+      "bundle": "Data/Bundles/Windows/main/415fe41c541cd51906af9199.ab",
+      "bundleSHA256": "4c1886d94070ce1e7ab42eb0bb0bb7cb880c940b2eca07a16ee88bb37a899bf4"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_selectmaterials_in",
+      "clipObject": "8795475911423964215",
+      "cab": "CAB-5014f00852a0f302cbc44b976764ad23",
+      "bundle": "Data/Bundles/Windows/main/7faa660cbbd075e03d142fbe.ab",
+      "bundleSHA256": "88c39d32a69fe3dae21b67e05fc8bce7320d5a4e6d5f816d2d6715e7408bcb49"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_in",
+      "clipObject": "2079509558851386167",
+      "cab": "CAB-a643800df2f409faf230e996a265321e",
+      "bundle": "Data/Bundles/Windows/main/c7190361be39bfeb237c5796.ab",
+      "bundleSHA256": "841be5e215706092b172514204d365634e32670c7a9625bf122c8a5c3a6e285f"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_materialcontent_in",
+      "clipObject": "-4780334202126642606",
+      "cab": "CAB-64b78e705c01390d96cd28fb62f71644",
+      "bundle": "Data/Bundles/Windows/main/eac71cb686df8c163f402809.ab",
+      "bundleSHA256": "b6d9f94a2b051733602d2d3946bac38f1f37e6d660449b4dc30f9e6027230ef8"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_middlebar_materialcontent_out",
+      "clipObject": "3579177973305449096",
+      "cab": "CAB-c890fee6e2321efd5b4b8ef423f4737f",
+      "bundle": "Data/Bundles/Windows/main/24d63d5251a452af60c5e2f8.ab",
+      "bundleSHA256": "f5f21cd421354fff3d9797b83eca47572b35e2362210f24407054f07f5fe5bc9"
+    },
+    {
+      "scene": "equip",
+      "name": "equiptech_successration_in",
+      "clipObject": "-1979520799068036991",
+      "cab": "CAB-152696ca74a29236bf4644a0df424ea1",
+      "bundle": "Data/Bundles/Windows/main/6f5adc3952a5a3d7c76d711b.ab",
+      "bundleSHA256": "120f6e84d1008ebaba3c08e1c25a00f7963fd30337c5c9ede3b32a6158e2c66e"
+    },
+    {
+      "scene": "talent",
+      "name": "attributecell_selected_in",
+      "clipObject": "4703982048858540792",
+      "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017",
+      "bundle": "Data/Bundles/Windows/main/2ec15b710d7ccec024968c84.ab",
+      "bundleSHA256": "02c37a2aaf8fa8268804a6b0406d14b6c6df9193d3da36b48460134480d2f71f"
+    },
+    {
+      "scene": "talent",
+      "name": "attributecell_selected_loop",
+      "clipObject": "8113051410520996923",
+      "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5",
+      "bundle": "Data/Bundles/Windows/main/b907daf57d0bfa04e2fe3f5c.ab",
+      "bundleSHA256": "14684d128ae3d771031b5ca3b82f98434dee923f9d77b36994728cc1a226625c"
+    },
+    {
+      "scene": "talent",
+      "name": "attributecell_recommendtag_in",
+      "clipObject": "3046721418250572299",
+      "cab": "CAB-660abdc36452c29e47e296e91f5aadfd",
+      "bundle": "Data/Bundles/Windows/main/0337597e25ee28f5494cbe10.ab",
+      "bundleSHA256": "b2539c50f4b259978efe76faedfdc1cadfc57be3002ce05adcf5e32f606d1d7c"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfotalent_attribute_lock_in",
+      "clipObject": "-4865413842330274805",
+      "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663",
+      "bundle": "Data/Bundles/Windows/main/224bd82579f0f4b40fe40dc5.ab",
+      "bundleSHA256": "fdb32f4b3fdd237fd7547f5f1e17c38730f8545be97a62c564949788492ac689"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfotalent_elite_activated_in",
+      "clipObject": "-4731991312329844778",
+      "cab": "CAB-4d984ca2861c3edafb8fae9878150431",
+      "bundle": "Data/Bundles/Windows/main/97215bc22316861819a6d770.ab",
+      "bundleSHA256": "eecfe4a52de952883ffce37a30e96191ea8b8ce6372e2106da0908fa9f47d0fe"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfotalent_attribute_activated_in",
+      "clipObject": "-157679160767214684",
+      "cab": "CAB-69f05e435d358b24c27df8425a43aff1",
+      "bundle": "Data/Bundles/Windows/main/3539af6ceb3ef7fab456148a.ab",
+      "bundleSHA256": "abb2e5b9c3ce281a10bcf2c0b139399f99144a7d7dc3acde61f808e9a690a755"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_first_in",
+      "clipObject": "-4496730378883231132",
+      "cab": "CAB-e4b7364ecd8f560a986834ce6e0f0cb7",
+      "bundle": "Data/Bundles/Windows/main/e04b114a58d91190238a258d.ab",
+      "bundleSHA256": "54debeedae465edd5a9d1f144a08cd9414ccc62b5062eae2ced4ae5a2a76fe00"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_default_out",
+      "clipObject": "3267575063139871715",
+      "cab": "CAB-8fdc7fba40ab5944e3264c2e262cbbad",
+      "bundle": "Data/Bundles/Windows/main/256602cbc0d719d8c00eebf7.ab",
+      "bundleSHA256": "bfb6d4f9819a0a77935f2ee4918575caed6bcf8ccf3d430aff8d246e1c7592d4"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_adminifirst_in",
+      "clipObject": "8974095469947069958",
+      "cab": "CAB-f0cef44511013fc7c65dca80b6c2ce34",
+      "bundle": "Data/Bundles/Windows/main/98db6abbd4cb0bac447a7232.ab",
+      "bundleSHA256": "7ae4c5b6bc7e0d58facfe9c57c38fed79137095623348340954f28f4ddb40c47"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv0",
+      "clipObject": "4549326637170446253",
+      "cab": "CAB-e4acb0607f13c7becd509e51c27e437c",
+      "bundle": "Data/Bundles/Windows/main/35746fc782c129b788b5fdde.ab",
+      "bundleSHA256": "72e4d9d68f131d5e4889ec578871453ce6b16511cff8971fed850fb2294f819a"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv0_to_lv1",
+      "clipObject": "-9141548208145911881",
+      "cab": "CAB-506d6be02ebf7eeddf7e08646b4feb6f",
+      "bundle": "Data/Bundles/Windows/main/ffeea5079dad829e6f15697f.ab",
+      "bundleSHA256": "cb2ac2683dc296d955f257b09cad103c5cff9270d1b70761e5b5ae04a4184322"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv1",
+      "clipObject": "5660170568804284104",
+      "cab": "CAB-d1bab53fec0989eb1491a3dcd9e740ff",
+      "bundle": "Data/Bundles/Windows/main/ac8aeb54b5872689fe1756bd.ab",
+      "bundleSHA256": "51472ace925e079a94275452cf7418c7333c93990191d1f41e90810a86d0d067"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv1_to_lv2",
+      "clipObject": "8649154862193527514",
+      "cab": "CAB-ad7d026b050cef7c7b2828131f0811ff",
+      "bundle": "Data/Bundles/Windows/main/c3d7adc746d7521fc6fa40d3.ab",
+      "bundleSHA256": "2b0e7b472f2e2cb7e51984e4efe61fa1e4b115f0dacbffc88a6e981bfbeb826b"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv2",
+      "clipObject": "-1476746089215770358",
+      "cab": "CAB-d250586bc96d24e018b43c6e55e45fff",
+      "bundle": "Data/Bundles/Windows/main/5a5c92837c9905faa4231699.ab",
+      "bundleSHA256": "711f8affff5ee02e26774527de261764209f1a34b285b86a8c305903ca97bfb9"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv2_to_lv3",
+      "clipObject": "-1624369115699178414",
+      "cab": "CAB-75743d6f5bc4721fea14c36e5c97c6a6",
+      "bundle": "Data/Bundles/Windows/main/2f572cf571fa1e45346af56d.ab",
+      "bundleSHA256": "ce490ff28fd43417fb3d0c55fac04c30260425f79c8ec061b906effd955b0093"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv3",
+      "clipObject": "680848768277716644",
+      "cab": "CAB-61ebbecdc412e602f632311c3a4bf870",
+      "bundle": "Data/Bundles/Windows/main/1d05fe23c49641d64fa85acf.ab",
+      "bundleSHA256": "e7b818c635afa7129d57a0d7b0b39ac3567808af7b942c2f0f4d14bddd78f28d"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv3_to_lv4",
+      "clipObject": "-420790020443324266",
+      "cab": "CAB-70af8adbcfa34cc52957c5571e9fb0a5",
+      "bundle": "Data/Bundles/Windows/main/8e2575cb92b11e4e5943d94e.ab",
+      "bundleSHA256": "04b6b5bd8f7bb226a7c82b0a05e061241f9b0efd345a75cd556eaa8c3a597a90"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_bg_lv4",
+      "clipObject": "-4940368492635054240",
+      "cab": "CAB-228ad7747833264247580bd33281decb",
+      "bundle": "Data/Bundles/Windows/main/b211b2377091645539b9aad5.ab",
+      "bundleSHA256": "bce5a1c7a8ebdba39c286e0afb9504b4765956753492445aae908e255fb92edf"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_default",
+      "clipObject": "-8428969877062047533",
+      "cab": "CAB-9053f6e6fbe6254bddb95ce200023800",
+      "bundle": "Data/Bundles/Windows/main/50aa7306d23f56ab0427d9e9.ab",
+      "bundleSHA256": "d4814ade1612f1438e32dc967174d520c7573e61735c0833c88d4b09d7024bd2"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skill",
+      "clipObject": "7329124869141754332",
+      "cab": "CAB-8003d360a4411ceb9d697453885727e9",
+      "bundle": "Data/Bundles/Windows/main/2e7926d7443aca2f1f420d5d.ab",
+      "bundleSHA256": "1d38f3a93097a908415b3ae307368a0a3bf934019c2b508e5b83fa9157722a9a"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skilladmini",
+      "clipObject": "6991706619181222639",
+      "cab": "CAB-751e889141273e3ad3a38304fd805ba4",
+      "bundle": "Data/Bundles/Windows/main/37922f66168ba4aaea29bb00.ab",
+      "bundleSHA256": "5186f058772f91c6712b957064e8dfb5046de6dd125df5623561425677c69277"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skillback",
+      "clipObject": "-4310494348600530978",
+      "cab": "CAB-9bb5222ad27b999cc6b7efb5f4142294",
+      "bundle": "Data/Bundles/Windows/main/8d556f21791f869279a6d6c4.ab",
+      "bundleSHA256": "956ca789f15fc874910478297953b94d7773385ac4c6708574732139a3e04928"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skillbackadmini",
+      "clipObject": "-5527428521875220618",
+      "cab": "CAB-dc599d721520bfb67582386b61951032",
+      "bundle": "Data/Bundles/Windows/main/3f60ff6034b07e387892edbe.ab",
+      "bundleSHA256": "0f30220f10996bc45f9c4c4670d7948620809ac7a4f3360447f92b6c7f6c0a8e"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_default_admini",
+      "clipObject": "-3214507470718763201",
+      "cab": "CAB-59eb67c57f3a8f34a0a8f82aa5d9981d",
+      "bundle": "Data/Bundles/Windows/main/0eb0c87715403e250e5c7261.ab",
+      "bundleSHA256": "655425d3840785c3325dd6faab6663ed1b26f8ee633c528f24f3687600327b6b"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_talent",
+      "clipObject": "8355649189738618331",
+      "cab": "CAB-14d63a29865397f274732eaf4e14afbc",
+      "bundle": "Data/Bundles/Windows/main/71f2f9e4d8f00c6f3fa677d6.ab",
+      "bundleSHA256": "3bb99b517e57620b71088a91fa49b924222a4e2ecd628a4f201cd921c7480602"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_talentadmini",
+      "clipObject": "-8430674505061077012",
+      "cab": "CAB-54aae2c853df4e36d12f2735d29ebd28",
+      "bundle": "Data/Bundles/Windows/main/113f2c6951ed7309f97df6df.ab",
+      "bundleSHA256": "9f012b85fefacdf58d818680a30689239a6574669b67a90e3170816a8c35cd4e"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skill_talent",
+      "clipObject": "-3222459419656657524",
+      "cab": "CAB-6f910f32d8b9d6d7ac1b01c38d4a3028",
+      "bundle": "Data/Bundles/Windows/main/b690194c5f353a0a59ea59b0.ab",
+      "bundleSHA256": "71adc34bd093597c85ff1dac84baf8134c727c253cfe83b44f57facf3cc674d7"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skill_talent_admini",
+      "clipObject": "-4796093595552192193",
+      "cab": "CAB-61f603b39066a97ba73adcae0c55c16d",
+      "bundle": "Data/Bundles/Windows/main/6eb493219b09003851808b0a.ab",
+      "bundleSHA256": "4da1fa0c5257f499bc61165d7bc88ba1f699b78c2b57396a8f8aa163ad95765a"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skill_talent_adminiback",
+      "clipObject": "-277714568849238594",
+      "cab": "CAB-6f82ad87467e402d75d457d615bd3e63",
+      "bundle": "Data/Bundles/Windows/main/6335d217703f95f70dde4c07.ab",
+      "bundleSHA256": "2b227ea5f8d2f702efb3a80ea940178e86b71be866f1d1ceff6b61f0e69f9f68"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfo_talent_expand_skill_talent_back",
+      "clipObject": "54782818494547071",
+      "cab": "CAB-78449bb4f4deed8c0a83eb9f73f42404",
+      "bundle": "Data/Bundles/Windows/main/b3591078b47d512e1dd8650a.ab",
+      "bundleSHA256": "ee0b544eb8594a53fe00f86346fb0f7d4548dde20af7cb69f2b6817612ad5749"
+    },
+    {
+      "scene": "talent",
+      "name": "charinfotalent_skillcell_upgradedshadow_in",
+      "clipObject": "-8755554750456957153",
+      "cab": "CAB-edb12692a240f5dd28b358d8c5ac35c6",
+      "bundle": "Data/Bundles/Windows/main/3b5740f9049cba1eb61cdf22.ab",
+      "bundleSHA256": "e8e51d06a19efbff0974a1a3393e91cc33c44137938a2f89ee291a38d07acf30"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charInfoskillnodenew_selected_in",
+      "clipObject": "3593345345485406772",
+      "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe",
+      "bundle": "Data/Bundles/Windows/main/2eeab4a02389bf2a9f677d25.ab",
+      "bundleSHA256": "c92c3aed95abf9dd0ade36796187a5857eb2fc33b4fafc0490e704e7c2715df9"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfotalentupgrade_right_refresh",
+      "clipObject": "2240638060519648933",
+      "cab": "CAB-872b8c8b43417e377d7754a6a1777851",
+      "bundle": "Data/Bundles/Windows/main/d7116cf3cda9c4cc808172d7.ab",
+      "bundleSHA256": "add2d1b709c0d594d8afee61228ec6a1ec328d7679485478366bd25a7c39972a"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfotalentupgrade_right_in",
+      "clipObject": "7087049778130513614",
+      "cab": "CAB-a941c1aae77f162922f092760281670a",
+      "bundle": "Data/Bundles/Windows/main/262c802443373abe38cc0892.ab",
+      "bundleSHA256": "cbd4061a1f1bbcd4c1d5c996e2ff4411af7726ca5469d903d1b4226e7392bbe8"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfotalentupgrade_right_out",
+      "clipObject": "-7182738552779985333",
+      "cab": "CAB-e5f68af3a366409b8d6c09c708322bfe",
+      "bundle": "Data/Bundles/Windows/main/054b4b628c8ab5cc5a3ce374.ab",
+      "bundleSHA256": "013adb9be45649a51e6de8268864d42532411133230202bbeb4270a0d9700108"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfoskillupgrade_in",
+      "clipObject": "-506042929897711182",
+      "cab": "CAB-9ea464495a9f79b46a8d64de7d6c1ba3",
+      "bundle": "Data/Bundles/Windows/main/ce0c106f581789e474218aac.ab",
+      "bundleSHA256": "b1f1488a3dad86dcdf1b4cabce5cbb131019b330ca770b77e0bde49e67e996b5"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfoskillupgrade_out",
+      "clipObject": "719648484633253518",
+      "cab": "CAB-643faf21a1186c0f6f07a2b73ffd23e2",
+      "bundle": "Data/Bundles/Windows/main/cf95ed5c50882c7268d452af.ab",
+      "bundleSHA256": "04f0e6d36ea219543abddeb046a0305277bf35012dab4eecc4eaf50296c4135f"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charInfoskillnodenew_refresh",
+      "clipObject": "2309468710738721697",
+      "cab": "CAB-c173c23686fb9273b988beb403777251",
+      "bundle": "Data/Bundles/Windows/main/0aa4e635b973a4ca4b317b15.ab",
+      "bundleSHA256": "deeacd43bdb382d3216f860ff9dcadfbc96644f67700277888c0b96260d643d2"
+    },
+    {
+      "scene": "talentDetail",
+      "name": "charinfoskillupgrade_factoryskillscrollview_slc_in",
+      "clipObject": "8298445992854784443",
+      "cab": "CAB-fd99d9310f17c2e8edcdf15a421bf442",
+      "bundle": "Data/Bundles/Windows/main/4e42837fba8004b1a126470c.ab",
+      "bundleSHA256": "72a57bbda9ab30a92c02ee3eafe1edddfaefc27468eb40d3d656fed4e50e0dff"
+    },
+    {
+      "scene": "loading",
+      "name": "loadingicon_loop",
+      "clipObject": "4205005189119748951",
+      "cab": "CAB-3470de9767068eaee09dac3689a50b8c",
+      "bundle": "Data/Bundles/Windows/main/edbd17c3109fe938bbb3f02a.ab",
+      "bundleSHA256": "741f1b62bae54a6aad4051b459ba8f4a75cabb94cb43a45e686ec34c8432e092"
+    },
+    {
+      "scene": "pass",
+      "name": "common_particlecell_loop",
+      "clipObject": "-5964124132216866960",
+      "cab": "CAB-f61800202896f85e80b2184144de2682",
+      "bundle": "Data/Bundles/Windows/main/b548b856ec322d3e4c4b5597.ab",
+      "bundleSHA256": "fb72cdc9aa538ebef6861ec7abfd5c937c48f77c743816b9a3609449bfe47ea8"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_maxlevel_in",
+      "clipObject": "-4471218573994640724",
+      "cab": "CAB-a4d9f74c92ba6feebc3b7dedf77259ce",
+      "bundle": "Data/Bundles/Windows/main/951f6900992f0d024a276fb8.ab",
+      "bundleSHA256": "324b0fd4c09abb33063431e1225a1bfb0dd969efc2e5790af10703bae9f3d7cb"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_in_part_0",
+      "clipObject": "7245993663675161919",
+      "cab": "CAB-8d30ffc710539bb9a6602a629322d0da",
+      "bundle": "Data/Bundles/Windows/main/db36bb4fc02a99e7826cf081.ab",
+      "bundleSHA256": "4bbff4b7735f98e511e9ec24ad34cada53fe44121caf2362a3d9f5ef4399e88d"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_in_part_1",
+      "clipObject": "7765109749814547999",
+      "cab": "CAB-d1f1bc2a116a8269540c2935f57ddb06",
+      "bundle": "Data/Bundles/Windows/main/5a961cecd0368f27f0ef5867.ab",
+      "bundleSHA256": "ad3f6f834adeed9d3d9595b63672b9b3c7b5f6da619264ad50171b3cbad7159d"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_out",
+      "clipObject": "-2562432479652005187",
+      "cab": "CAB-0070791e977711e601e3a6cd605e823c",
+      "bundle": "Data/Bundles/Windows/main/66c92e0ce6bd40f7860e6e41.ab",
+      "bundleSHA256": "0641cf1a035d06e5497083f30ae0586f0eef59d515077d00eb00f0643aa21ba7"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_levelup_in",
+      "clipObject": "-5894740681820351634",
+      "cab": "CAB-eaf86411e89c6ff4d778d2f09455d444",
+      "bundle": "Data/Bundles/Windows/main/1aeeba2a65317017193dfb0c.ab",
+      "bundleSHA256": "9f8e47d1786042fea5a38ebde414d1be9019ef58ba0a6c8af790ef864d292d2e"
+    },
+    {
+      "scene": "pass",
+      "name": "wiki_topwidget_loop",
+      "clipObject": "7884528424736477548",
+      "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9",
+      "bundle": "Data/Bundles/Windows/main/5d48047cd5001975ed1bf0c8.ab",
+      "bundleSHA256": "3e26b258fbd2fd7f9c1ba859492e5cd824feb1f5508cc02e6b7f2548036a579b"
+    },
+    {
+      "scene": "pass",
+      "name": "common_particle_loop",
+      "clipObject": "-1472136193217248326",
+      "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d",
+      "bundle": "Data/Bundles/Windows/main/0eeb1417493fda18290bf77b.ab",
+      "bundleSHA256": "6fe51e8644d7d1706319134fa4c1c3e1028170c92288e3f6b88012f9ef5ff0c7"
+    },
+    {
+      "scene": "pass",
+      "name": "battlepass_maxlevel_advanced_in",
+      "clipObject": "3591444121288806451",
+      "cab": "CAB-51e8efaefc187c0aa4ae4d9f0e85adc0",
+      "bundle": "Data/Bundles/Windows/main/c3bb8830071454dd71e57fd8.ab",
+      "bundleSHA256": "179c4d87ec086f4edc8628e75bf554b41c44c47f0582c834f1187304014cda6a"
+    },
+    {
+      "scene": "pass",
+      "name": "equiptechtab_in",
+      "clipObject": "-7181228746543575031",
+      "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62",
+      "bundle": "Data/Bundles/Windows/main/ec78d5c6bd53ccf0968b0e8d.ab",
+      "bundleSHA256": "8a8518b5819f6b6e9d70a688cf42ff10cb234ca5a931b8fb27d475b268468a61"
+    },
+    {
+      "scene": "pass",
+      "name": "equiptechtab_out",
+      "clipObject": "-518395387137954053",
+      "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220",
+      "bundle": "Data/Bundles/Windows/main/0f1df5c899aa7edee4bbc32c.ab",
+      "bundleSHA256": "d8b22e234e94e8ecb43487cf7cee93546286778669648439b4b4a836b76afd33"
+    },
+    {
+      "scene": "passTask",
+      "name": "battlepasstask_labelcell_select_in",
+      "clipObject": "-7704562526673920328",
+      "cab": "CAB-4801bfeb1430aaf156a5a240193ec535",
+      "bundle": "Data/Bundles/Windows/main/5c051b2b2590e0097686c3b0.ab",
+      "bundleSHA256": "22a8fbafffebc9d17c47119de9ef2af1b0d51fc5edb55e9e76214c26fdc493d3"
+    },
+    {
+      "scene": "passTask",
+      "name": "item_reddot_scrollrect_in",
+      "clipObject": "-7838335443870923086",
+      "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4",
+      "bundle": "Data/Bundles/Windows/main/b273366857bcfe97d2754a90.ab",
+      "bundleSHA256": "9a06886f304dcf24e305a43597d1617835db3f64c40dc52ecdf4b25b1e8a2457"
+    },
+    {
+      "scene": "passTask",
+      "name": "reddot_loop01",
+      "clipObject": "-8479952991701770679",
+      "cab": "CAB-4c81a2988047dd950e45fe63a08340ad",
+      "bundle": "Data/Bundles/Windows/main/674dedf82809d436387db76a.ab",
+      "bundleSHA256": "362c430325e0990fad78fafa7efe61e2b65c6a8fa57a2b249f4f97483ee62ddb"
+    },
+    {
+      "scene": "passTask",
+      "name": "exist_taskscroll_cell_in",
+      "clipObject": "4278794964181140390",
+      "cab": "CAB-313950089d34ec197c10aa1423b90d2a",
+      "bundle": "Data/Bundles/Windows/main/712c17d027079ee7c0da81a0.ab",
+      "bundleSHA256": "3f5e39580cc94a81b5c17bcf1e3a6c27259960c993c7f0920220a4090698d211"
+    },
+    {
+      "scene": "passTask",
+      "name": "battlepasstask_empty_in",
+      "clipObject": "-1435645288416162710",
+      "cab": "CAB-6606f2a4883589aa328063e91c7cdeec",
+      "bundle": "Data/Bundles/Windows/main/65d8aa9f60448c0683d18dad.ab",
+      "bundleSHA256": "e7982a88991fe251da70c90dc0ec8eab6ebf762e77378ddde270771c9be460d9"
+    },
+    {
+      "scene": "passTask",
+      "name": "battlepasstask_labelcell_in",
+      "clipObject": "1967331319366421288",
+      "cab": "CAB-52c927e4ea4626fdbd2bb6a13d9cd033",
+      "bundle": "Data/Bundles/Windows/main/5b5512de389ef37911e20fe7.ab",
+      "bundleSHA256": "5d2b1764e37ab176dbc99ec134897fc2b91fea97c08d6b70efac6d990eb10ab7"
+    },
+    {
+      "scene": "passTask",
+      "name": "sublabelcell_on",
+      "clipObject": "-589155346516021020",
+      "cab": "CAB-7e765bf0a2c7afa5d2e519d3993ac889",
+      "bundle": "Data/Bundles/Windows/main/14454225193406487ca2e299.ab",
+      "bundleSHA256": "f200b85c02a60a0e660ce752cc53b4e7cb4bbcf485cac942a58098911ae18c2a"
+    },
+    {
+      "scene": "passTask",
+      "name": "battlepasstask_in",
+      "clipObject": "5974415892819711135",
+      "cab": "CAB-110fc3a762f91625842980c56d685b32",
+      "bundle": "Data/Bundles/Windows/main/25e75ac7a6c5f670edea1be2.ab",
+      "bundleSHA256": "c363a9023fba38f9c104205752898f30028bdfd65027977912e48dad4dc15697"
+    },
+    {
+      "scene": "passTask",
+      "name": "battlepasstask_out",
+      "clipObject": "-2628751252477917530",
+      "cab": "CAB-efb9aed2b91f490ba0539fbe98e0aeee",
+      "bundle": "Data/Bundles/Windows/main/9d2c14d61f048cd60bee494e.ab",
+      "bundleSHA256": "50828085643cc9dcd6cf552169a4e974cb78a1831975931539aeae9af2816131"
+    },
+    {
+      "scene": "passTask",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "passTask",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    },
+    {
+      "scene": "passTask",
+      "name": "bp_panel_left_in",
+      "clipObject": "-1361285088639022660",
+      "cab": "CAB-c468cbd87e85bf8b16f702b2a42dbbf8",
+      "bundle": "Data/Bundles/Windows/main/60eca21af5a2119dfcd1b971.ab",
+      "bundleSHA256": "8d83772128d59ed35e395cca24d7d0138359fe37672f4a67c241d4e4aeb8507a"
+    },
+    {
+      "scene": "passTask",
+      "name": "bp_panel_left_out",
+      "clipObject": "-5811579226964849672",
+      "cab": "CAB-05b48cda6fbc0b5a4069f3286b975d11",
+      "bundle": "Data/Bundles/Windows/main/1df4ee5a480ab976bf3e57c1.ab",
+      "bundleSHA256": "0fb1e7e8edd6b19173d66ea674a8153779a4bc39b128dc28d3d41778652f588e"
+    },
+    {
+      "scene": "passTask",
+      "name": "bp_panel_right_in",
+      "clipObject": "-8292399076892188702",
+      "cab": "CAB-ca91e542fceea66ddcc45cf48a12d41d",
+      "bundle": "Data/Bundles/Windows/main/f54ef4ab62614e0e3ad898a3.ab",
+      "bundleSHA256": "383b563633352c533ba2b3373c572798611c9c09e0c0ceb5c057dbb446e379c7"
+    },
+    {
+      "scene": "passTask",
+      "name": "bp_panel_right_out",
+      "clipObject": "-4880883788111211480",
+      "cab": "CAB-efae48b96a891ea4441d6924516d8ee9",
+      "bundle": "Data/Bundles/Windows/main/d1b5ee174382d9be6a3acf8b.ab",
+      "bundleSHA256": "88fbc5e22bbb1bec476e21dd06106d87af90897fab7d6dd42103ef8ec5d4c387"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeoncommoninfochange_in_2",
+      "clipObject": "857260556998278758",
+      "cab": "CAB-272c39bc4c41071eda865a275f28ad3e",
+      "bundle": "Data/Bundles/Windows/main/fe43cd03a5bef1fda62efb3c.ab",
+      "bundleSHA256": "4d4f0f220104834da05ce8aff30346a59961608ed78f7aa878b612a6a3942842"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeoncommoninfochange_out_2",
+      "clipObject": "-8343154023206820027",
+      "cab": "CAB-b4e16e6d22e99dfb7ab82af1cdba28df",
+      "bundle": "Data/Bundles/Windows/main/12f1443251198fe1e306a6c3.ab",
+      "bundleSHA256": "6956cf0d4056676369153c3233e29a56bb05f722cd2f43c83a3eabf496171bdd"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_empty",
+      "clipObject": "-647126537746715040",
+      "cab": "CAB-708dcae781feb9c3931086e7c4587bc9",
+      "bundle": "Data/Bundles/Windows/main/5aee928d9ee4c1e0128e7282.ab",
+      "bundleSHA256": "9401e6bf37c07a48ff8f12177dacd33624eda4209ca640750b0302658d124cf6"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_levelcell",
+      "clipObject": "-1281764402415555689",
+      "cab": "CAB-93b8197672a7b0557d97350c0fe980ac",
+      "bundle": "Data/Bundles/Windows/main/d784becdf90390e51501832c.ab",
+      "bundleSHA256": "93b6c86e911b47a5885d3072d34c1707f4f2c5eb50fe5f14b3384e8a49a5d0c0"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_levelcell_glow",
+      "clipObject": "-4782333988505744009",
+      "cab": "CAB-c9d23187e8c02931c53c913bc9932ea3",
+      "bundle": "Data/Bundles/Windows/main/71754d4e7a0710bc115819b0.ab",
+      "bundleSHA256": "86ccdd3cdea9a5243040c5cbbd0bede3996dda377ec45219c41b67a36ed37c1a"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_infocell",
+      "clipObject": "-7144209270354678291",
+      "cab": "CAB-8d5751c92ef040f3f62cbfa2ad3cd446",
+      "bundle": "Data/Bundles/Windows/main/a5825261318eb95838fc7d16.ab",
+      "bundleSHA256": "91409e756a60594981c078b429fb56a14592452be7e90cc9cf173fe51f5ab43f"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_infocell_select",
+      "clipObject": "1319814559900636723",
+      "cab": "CAB-c411b2a5b4c5d67003565163f3c3fbce",
+      "bundle": "Data/Bundles/Windows/main/211dfd40953cd76ef6e910bb.ab",
+      "bundleSHA256": "05e8ea6f3ad3859cf3a9e1dd75729df5d85c5d101e987b16d644bd9296149a0a"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_infocell_unselect",
+      "clipObject": "-2570417756123890524",
+      "cab": "CAB-de112db10d6a3083b3b15dfa6c4f21eb",
+      "bundle": "Data/Bundles/Windows/main/3697d63167b536fdb466e76e.ab",
+      "bundleSHA256": "3dbc99ce1cc2957f5d6f4266c8dad51699aba648be827115400f2c09c1071fc9"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_in_part_0",
+      "clipObject": "2766339970100105619",
+      "cab": "CAB-86258fd027d53015f566fc11a10b3565",
+      "bundle": "Data/Bundles/Windows/main/84bbe66aac97cd34649a9bb9.ab",
+      "bundleSHA256": "c21abc56ed2cbb7d165c189f603afc956aeb3e209a1490d3641ab71c142dd38e"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_in_part_1",
+      "clipObject": "6962810682026596867",
+      "cab": "CAB-4842f4138893eb8d5d2eb61cd8911058",
+      "bundle": "Data/Bundles/Windows/main/68ffcce6171f5fde0026d8b7.ab",
+      "bundleSHA256": "232ef25ee941862a5ca73c1c67721ce229d135f9edae27539d7b7256fcfc1f55"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_out",
+      "clipObject": "3458837736628570441",
+      "cab": "CAB-08bde0c466c783196a78a6d871d71b6a",
+      "bundle": "Data/Bundles/Windows/main/c9b14c4ccd147173e795e2f2.ab",
+      "bundleSHA256": "6ca9073bb84c9ccc8747d939d6adf3e9ed6a7bb30f4a1e08a92faa0f12c2b797"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeoncommoninfochange_in_3",
+      "clipObject": "966794538768792401",
+      "cab": "CAB-6b808029b3985cb8dbdb7e9883f07950",
+      "bundle": "Data/Bundles/Windows/main/4a2dc1370423207c410f005f.ab",
+      "bundleSHA256": "b26444e8161ae82ee8c5f931ef3bcbf649016e1cf69059d479901ec049ef404f"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_in",
+      "clipObject": "-3884654632551025734",
+      "cab": "CAB-daaa4665f8da4b91f4c82f2389ef0035",
+      "bundle": "Data/Bundles/Windows/main/924b861af1519fee2d5130b3.ab",
+      "bundleSHA256": "b35c223aa62b92cc16a25f88acba6a455d4bd569aef5895540765c5660f6c8d2"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_unlock_in",
+      "clipObject": "-1982518965590894516",
+      "cab": "CAB-a1d4f4e9b9ba6bb6401582e950528be6",
+      "bundle": "Data/Bundles/Windows/main/957bb635fcc0c300043ceb57.ab",
+      "bundleSHA256": "fb9f3c5b841614fc92c11cd997ad3c42c8145596864fa66e79e88b5690066f69"
+    },
+    {
+      "scene": "challenge",
+      "name": "dungeonbossentry_selectcell",
+      "clipObject": "8789253253487051832",
+      "cab": "CAB-94bd373a11aaf3df530917f711bd6a38",
+      "bundle": "Data/Bundles/Windows/main/1e781e83b19974d1b332ab95.ab",
+      "bundleSHA256": "82f544c55289fe21aa1473673a4dec33b57d5711fe7516bb9bac503452bdb0ac"
+    },
+    {
+      "scene": "challenge",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "challenge",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    }
+  ],
+  "bindings": {
+    "equip": [
+      {
+        "owner": "-9112300319029771657",
+        "field": "_animationIn",
+        "clip": "equiptech_middlebar_centeritem_in",
+        "clipObject": "-3192603586636630601",
+        "cab": "CAB-edc078680fcc1ca27711c33ee75ab41c"
+      },
+      {
+        "owner": "-9063502064802839945",
+        "field": "_animationIn",
+        "clip": "equiptech_content_left_in",
+        "clipObject": "2198161350654726228",
+        "cab": "CAB-53c59a92c2e97b387527bc102361a5d3"
+      },
+      {
+        "owner": "-9063502064802839945",
+        "field": "_animationOut",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "-9033191569663245705",
+        "field": "_animationIn",
+        "clip": "equiptech_middlebar_targetcontent_in",
+        "clipObject": "-7602675670933880592",
+        "cab": "CAB-8da280555787bd25e048eb8cf15f6a7c"
+      },
+      {
+        "owner": "-9033191569663245705",
+        "field": "_animationOut",
+        "clip": "equiptech_middlebar_targetcontent_out",
+        "clipObject": "-1599557561762204439",
+        "cab": "CAB-9b18a2568108db8fd307fbaeb64a2e21"
+      },
+      {
+        "owner": "-8929933648476749193",
+        "field": "Animation",
+        "clip": "equiptech_successrationlight_loop",
+        "clipObject": "-3661073720308542564",
+        "cab": "CAB-b56f9e92ba5d931397d84e2ed55cfa8b"
+      },
+      {
+        "owner": "-8836799772746628489",
+        "field": "_animationIn",
+        "clip": "equiptech_middlebar_producecontent_in",
+        "clipObject": "5684018891371592654",
+        "cab": "CAB-c3dda5f5f8a02ff28f87fc9e169e73c5"
+      },
+      {
+        "owner": "-8836799772746628489",
+        "field": "_animationOut",
+        "clip": "equiptech_middlebar_producecontent_out",
+        "clipObject": "8816214127563761064",
+        "cab": "CAB-5d0fcf17e05653eca4b9f70ba79c9d01"
+      },
+      {
+        "owner": "-8801417914424409481",
+        "field": "Animation",
+        "clip": "equiptech_manufactured_slcbg",
+        "clipObject": "2160364927306125739",
+        "cab": "CAB-6bd50c2ad85dd64641724d1c77a229dd"
+      },
+      {
+        "owner": "-8732909143892409737",
+        "field": "Animation",
+        "clip": "equiptechtab_in",
+        "clipObject": "-7181228746543575031",
+        "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62"
+      },
+      {
+        "owner": "-8732909143892409737",
+        "field": "Animation",
+        "clip": "equiptechtab_out",
+        "clipObject": "-518395387137954053",
+        "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220"
+      },
+      {
+        "owner": "-8569518811897970057",
+        "field": "Animation",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "-8569518811897970057",
+        "field": "Animation",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "-8569518811897970057",
+        "field": "Animation",
+        "clip": "equiptech_content_right_switch",
+        "clipObject": "2240427470349318734",
+        "cab": "CAB-994e07ada2bbf52af16d86efd8edd60c"
+      },
+      {
+        "owner": "-8547987366831832457",
+        "field": "_animationIn",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "-8547987366831832457",
+        "field": "_animationOut",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "-8323447879721860489",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7997795586811673993",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-7941612814753316233",
+        "field": "Animation",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "-7941612814753316233",
+        "field": "Animation",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "-7711928362691837321",
+        "field": "Animation",
+        "clip": "equiptech_top_in",
+        "clipObject": "-8685049366355043211",
+        "cab": "CAB-72859dfcf463049a258c34eda64faaea"
+      },
+      {
+        "owner": "-7711928362691837321",
+        "field": "Animation",
+        "clip": "equiptech_top_out",
+        "clipObject": "-3498617476625409955",
+        "cab": "CAB-3132b1f0f9728c51ea721b3349b6e640"
+      },
+      {
+        "owner": "-7530938858639572361",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "-7530938858639572361",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "-7412479792848616841",
+        "field": "Animation",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "-7412075982419049865",
+        "field": "Animation",
+        "clip": "equiptech_commonbg_bottomnode_in",
+        "clipObject": "9168386016116897375",
+        "cab": "CAB-88007dbba90d7bd7287b404608f32279"
+      },
+      {
+        "owner": "-7412075982419049865",
+        "field": "Animation",
+        "clip": "equiptech_commonbg_bottomnode_out",
+        "clipObject": "945690370263842412",
+        "cab": "CAB-8323fdc1b9012c32f4b0749881b2e58f"
+      },
+      {
+        "owner": "-7376697825573977481",
+        "field": "Animation",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "-7376697825573977481",
+        "field": "Animation",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "-7362733990720486793",
+        "field": "_animationIn",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "-7362733990720486793",
+        "field": "_animationOut",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "-7230563071685803401",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7213054165238136201",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-7213054165238136201",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-7119504767457803657",
+        "field": "Animation",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "-6965501080902745481",
+        "field": "Animation",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "-6965501080902745481",
+        "field": "Animation",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "-6909074264554716553",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-6835726728299068809",
+        "field": "_animationIn",
+        "clip": "equiptech_middlebarcenterbg_in",
+        "clipObject": "6090294696142875257",
+        "cab": "CAB-eb9dc85d98bcb66da0418f68ebe3171a"
+      },
+      {
+        "owner": "-6708187597338033545",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-6708187597338033545",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-6562113195935055241",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-6541029404593208713",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6533128686446099849",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6394976692831632777",
+        "field": "_animationIn",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "-6394976692831632777",
+        "field": "_animationOut",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "-6164814021928533385",
+        "field": "_animationIn",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "-6066774455744314761",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-6066774455744314761",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-6061202775033822601",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-5984443235315989897",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5590088425485483401",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5371858251542543753",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-5227480517079842185",
+        "field": "Animation",
+        "clip": "mobile_typecell_in",
+        "clipObject": "5814833984537263785",
+        "cab": "CAB-c4e755d2930b56a5853c0627b1b77352"
+      },
+      {
+        "owner": "-5227480517079842185",
+        "field": "Animation",
+        "clip": "mobile_typecell_out",
+        "clipObject": "2063142736739947202",
+        "cab": "CAB-736d6b4d6c7aab569102689cfd4b9c35"
+      },
+      {
+        "owner": "-5104850763250253193",
+        "field": "Animation",
+        "clip": "pc_typecell_in",
+        "clipObject": "1901080207406968175",
+        "cab": "CAB-4a9dc51498cf925f4e9cb15d3a4356a6"
+      },
+      {
+        "owner": "-5104850763250253193",
+        "field": "Animation",
+        "clip": "pc_typecell_out",
+        "clipObject": "-2917052656269640044",
+        "cab": "CAB-fa1a476374fc36af35b97550143d6d5b"
+      },
+      {
+        "owner": "-4947399425697955209",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-4947399425697955209",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-4918063476382219657",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_targetcontent_in",
+        "clipObject": "-7602675670933880592",
+        "cab": "CAB-8da280555787bd25e048eb8cf15f6a7c"
+      },
+      {
+        "owner": "-4918063476382219657",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_targetcontent_out",
+        "clipObject": "-1599557561762204439",
+        "cab": "CAB-9b18a2568108db8fd307fbaeb64a2e21"
+      },
+      {
+        "owner": "-4827169188295327113",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4787680908001000841",
+        "field": "_animationIn",
+        "clip": "equiptech_content_right_newin",
+        "clipObject": "5930668242186323000",
+        "cab": "CAB-9a51bb2f0e5bcf0e40f9b100bc193ae0"
+      },
+      {
+        "owner": "-4787680908001000841",
+        "field": "_animationOut",
+        "clip": "equiptech_content_right_newout",
+        "clipObject": "-4661265211774073754",
+        "cab": "CAB-5b879901ab168f9fb0863b0645827a86"
+      },
+      {
+        "owner": "-4705773715507232137",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-4705773715507232137",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-4600240560050519433",
+        "field": "Animation",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "-4583479201606319497",
+        "field": "Animation",
+        "clip": "equiptech_content_right_newin",
+        "clipObject": "5930668242186323000",
+        "cab": "CAB-9a51bb2f0e5bcf0e40f9b100bc193ae0"
+      },
+      {
+        "owner": "-4583479201606319497",
+        "field": "Animation",
+        "clip": "equiptech_content_right_newout",
+        "clipObject": "-4661265211774073754",
+        "cab": "CAB-5b879901ab168f9fb0863b0645827a86"
+      },
+      {
+        "owner": "-4460873137264180617",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-4404953720723848585",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4373857795793468809",
+        "field": "Animation",
+        "clip": "equiptech_content_left_in",
+        "clipObject": "2198161350654726228",
+        "cab": "CAB-53c59a92c2e97b387527bc102361a5d3"
+      },
+      {
+        "owner": "-4373857795793468809",
+        "field": "Animation",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "-4351162710486269321",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-4351162710486269321",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-4171517942211460489",
+        "field": "_animationIn",
+        "clip": "equiptech_in_part_0",
+        "clipObject": "-3881102712238075668",
+        "cab": "CAB-121039580b3ea520f161b08e6adbd3c5"
+      },
+      {
+        "owner": "-4171517942211460489",
+        "field": "_animationInEasing",
+        "clip": "equiptech_in_part_1",
+        "clipObject": "-1022904433551408744",
+        "cab": "CAB-37c74a265bdcefe67786392c5533fe8c"
+      },
+      {
+        "owner": "-4171517942211460489",
+        "field": "_animationOut",
+        "clip": "equiptech_out",
+        "clipObject": "-5894635463644608748",
+        "cab": "CAB-88de21bdc3fe4f5a1d0e08ace46e77ce"
+      },
+      {
+        "owner": "-4168815482652114313",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-4168815482652114313",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-3927928909109509513",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-3927928909109509513",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-3459629283832348041",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3298104747581160841",
+        "field": "Animation",
+        "clip": "CommonItemList_in",
+        "clipObject": "4667969515556763837",
+        "cab": "CAB-c060151e462f620470c62b47a8688cb6"
+      },
+      {
+        "owner": "-3236597058085240201",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3175518417925291401",
+        "field": "Animation",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "-3173037069326859657",
+        "field": "Animation",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "-3173037069326859657",
+        "field": "Animation",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "-3162007993132563849",
+        "field": "_animationIn",
+        "clip": "materialtogglecell_selectbg_in",
+        "clipObject": "-6758800305350198046",
+        "cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b"
+      },
+      {
+        "owner": "-3162007993132563849",
+        "field": "_animationOut",
+        "clip": "materialtogglecell_selectbg_out",
+        "clipObject": "1922619296856041339",
+        "cab": "CAB-98060e57518895898c9bbd60d4e52f3b"
+      },
+      {
+        "owner": "-3099172963164142985",
+        "field": "Animation",
+        "clip": "equiptech_manufactured_arrow",
+        "clipObject": "5123938686604518924",
+        "cab": "CAB-9f5c61057b6155d0291574e693f2a3c5"
+      },
+      {
+        "owner": "-2964175743114198409",
+        "field": "_animationIn",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "-2741614934423879049",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "-2741614934423879049",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "-2543604812762561929",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-2543604812762561929",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-2535515632452746633",
+        "field": "_animationIn",
+        "clip": "equiptech_manufactured_arrow",
+        "clipObject": "5123938686604518924",
+        "cab": "CAB-9f5c61057b6155d0291574e693f2a3c5"
+      },
+      {
+        "owner": "-2514243761488313737",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-2084265253803572617",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-2075865464005246345",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1966912698811989385",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-1658959296235814281",
+        "field": "Animation",
+        "clip": "materialtogglecell_selectbg_in",
+        "clipObject": "-6758800305350198046",
+        "cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b"
+      },
+      {
+        "owner": "-1658959296235814281",
+        "field": "Animation",
+        "clip": "materialtogglecell_selectbg_out",
+        "clipObject": "1922619296856041339",
+        "cab": "CAB-98060e57518895898c9bbd60d4e52f3b"
+      },
+      {
+        "owner": "-1403086350261927305",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1378733190760676745",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "-1378733190760676745",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "-1024571794646285705",
+        "field": "_animationIn",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "-1022267220967996809",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-970127026323701129",
+        "field": "Animation",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "-954108085147254153",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-842717584209984905",
+        "field": "_animationIn",
+        "clip": "CommonItemList_in",
+        "clipObject": "4667969515556763837",
+        "cab": "CAB-c060151e462f620470c62b47a8688cb6"
+      },
+      {
+        "owner": "-708830669266206089",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-626482698972020105",
+        "field": "Animation",
+        "clip": "equip_tech_produce_cell_collapse",
+        "clipObject": "6345807545733809520",
+        "cab": "CAB-14fa41ac5b47d9d78ba15f05f109a87d"
+      },
+      {
+        "owner": "-626482698972020105",
+        "field": "Animation",
+        "clip": "equip_tech_produce_cell_expand",
+        "clipObject": "1937915047059202711",
+        "cab": "CAB-ecf6c24caefb1698b22c34ef702fce29"
+      },
+      {
+        "owner": "-609749038372535689",
+        "field": "Animation",
+        "clip": "materialtogglecell_selectbg_in",
+        "clipObject": "-6758800305350198046",
+        "cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b"
+      },
+      {
+        "owner": "-609749038372535689",
+        "field": "Animation",
+        "clip": "materialtogglecell_selectbg_out",
+        "clipObject": "1922619296856041339",
+        "cab": "CAB-98060e57518895898c9bbd60d4e52f3b"
+      },
+      {
+        "owner": "-572704173715471753",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-572704173715471753",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-401893478523452809",
+        "field": "_animationIn",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "-401893478523452809",
+        "field": "_animationOut",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "-266708222693522825",
+        "field": "_animationIn",
+        "clip": "equiptech_commonbg_bottomnode_in",
+        "clipObject": "9168386016116897375",
+        "cab": "CAB-88007dbba90d7bd7287b404608f32279"
+      },
+      {
+        "owner": "-266708222693522825",
+        "field": "_animationOut",
+        "clip": "equiptech_commonbg_bottomnode_out",
+        "clipObject": "945690370263842412",
+        "cab": "CAB-8323fdc1b9012c32f4b0749881b2e58f"
+      },
+      {
+        "owner": "170664694249046647",
+        "field": "_animationIn",
+        "clip": "charupgrade_upgrade_light",
+        "clipObject": "2187538016462111760",
+        "cab": "CAB-0ce65f0e65dd78288430950d82661c02"
+      },
+      {
+        "owner": "570520484960617079",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "740482778183123575",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_centeritem_in",
+        "clipObject": "-3192603586636630601",
+        "cab": "CAB-edc078680fcc1ca27711c33ee75ab41c"
+      },
+      {
+        "owner": "793110703911682679",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "793110703911682679",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "886051371320296055",
+        "field": "_animationIn",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "886051371320296055",
+        "field": "_animationOut",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "932058265777881719",
+        "field": "_animationIn",
+        "clip": "equiptech_top_in",
+        "clipObject": "-8685049366355043211",
+        "cab": "CAB-72859dfcf463049a258c34eda64faaea"
+      },
+      {
+        "owner": "932058265777881719",
+        "field": "_animationOut",
+        "clip": "equiptech_top_out",
+        "clipObject": "-3498617476625409955",
+        "cab": "CAB-3132b1f0f9728c51ea721b3349b6e640"
+      },
+      {
+        "owner": "1530062566199542391",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "1672190208853164663",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "1710655059695059575",
+        "field": "_animationIn",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "1710655059695059575",
+        "field": "_animationOut",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "1760445846155051639",
+        "field": "_animationIn",
+        "clip": "equiptech_content_left_in",
+        "clipObject": "2198161350654726228",
+        "cab": "CAB-53c59a92c2e97b387527bc102361a5d3"
+      },
+      {
+        "owner": "1760445846155051639",
+        "field": "_animationOut",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "1784496912911254135",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "1784496912911254135",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "1858245724808036983",
+        "field": "_animationIn",
+        "clip": "equiptech_selectmaterials_in",
+        "clipObject": "8795475911423964215",
+        "cab": "CAB-5014f00852a0f302cbc44b976764ad23"
+      },
+      {
+        "owner": "1858245724808036983",
+        "field": "_animationOut",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "2453551204279992951",
+        "field": "Animation",
+        "clip": "equiptech_in_part_0",
+        "clipObject": "-3881102712238075668",
+        "cab": "CAB-121039580b3ea520f161b08e6adbd3c5"
+      },
+      {
+        "owner": "2453551204279992951",
+        "field": "Animation",
+        "clip": "equiptech_in_part_1",
+        "clipObject": "-1022904433551408744",
+        "cab": "CAB-37c74a265bdcefe67786392c5533fe8c"
+      },
+      {
+        "owner": "2453551204279992951",
+        "field": "Animation",
+        "clip": "equiptech_out",
+        "clipObject": "-5894635463644608748",
+        "cab": "CAB-88de21bdc3fe4f5a1d0e08ace46e77ce"
+      },
+      {
+        "owner": "2453551204279992951",
+        "field": "Animation",
+        "clip": "equiptech_in",
+        "clipObject": "2079509558851386167",
+        "cab": "CAB-a643800df2f409faf230e996a265321e"
+      },
+      {
+        "owner": "2487349670040388215",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "2487349670040388215",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "2554592289224147575",
+        "field": "_animationIn",
+        "clip": "equiptech_middlebar_materialcontent_in",
+        "clipObject": "-4780334202126642606",
+        "cab": "CAB-64b78e705c01390d96cd28fb62f71644"
+      },
+      {
+        "owner": "2554592289224147575",
+        "field": "_animationOut",
+        "clip": "equiptech_middlebar_materialcontent_out",
+        "clipObject": "3579177973305449096",
+        "cab": "CAB-c890fee6e2321efd5b4b8ef423f4737f"
+      },
+      {
+        "owner": "2613395254744531575",
+        "field": "_animationIn",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "2736459053547733623",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "2751691175029064311",
+        "field": "Animation",
+        "clip": "equiptech_successration_in",
+        "clipObject": "-1979520799068036991",
+        "cab": "CAB-152696ca74a29236bf4644a0df424ea1"
+      },
+      {
+        "owner": "2932031296464044663",
+        "field": "_animationIn",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "2932031296464044663",
+        "field": "_animationOut",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "2933960335779316343",
+        "field": "Animation",
+        "clip": "charupgrade_upgrade_light",
+        "clipObject": "2187538016462111760",
+        "cab": "CAB-0ce65f0e65dd78288430950d82661c02"
+      },
+      {
+        "owner": "3059985610854515319",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_producecontent_in",
+        "clipObject": "5684018891371592654",
+        "cab": "CAB-c3dda5f5f8a02ff28f87fc9e169e73c5"
+      },
+      {
+        "owner": "3059985610854515319",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_producecontent_out",
+        "clipObject": "8816214127563761064",
+        "cab": "CAB-5d0fcf17e05653eca4b9f70ba79c9d01"
+      },
+      {
+        "owner": "3107035445504393847",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "3745811596002738807",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "3807996019745636983",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "3817605229366887031",
+        "field": "Animation",
+        "clip": "equiptech_content_left_in",
+        "clipObject": "2198161350654726228",
+        "cab": "CAB-53c59a92c2e97b387527bc102361a5d3"
+      },
+      {
+        "owner": "3817605229366887031",
+        "field": "Animation",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "3885885896791179895",
+        "field": "_animationIn",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "3885885896791179895",
+        "field": "_animationOut",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "4011712450755838583",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "4047577409170195063",
+        "field": "_animationLoop",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "4336413660664906359",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "4438741018214417015",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "4438741018214417015",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "4746407642659832439",
+        "field": "_animationIn",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "4997439909487002231",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "4997439909487002231",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5505845530435273335",
+        "field": "_animationIn",
+        "clip": "equiptech_successration_in",
+        "clipObject": "-1979520799068036991",
+        "cab": "CAB-152696ca74a29236bf4644a0df424ea1"
+      },
+      {
+        "owner": "5785797014405399159",
+        "field": "_animationIn",
+        "clip": "template_imgselect_in",
+        "clipObject": "-6667520686814525368",
+        "cab": "CAB-6a76f413360d4235c53cf841bbc5b523"
+      },
+      {
+        "owner": "5785797014405399159",
+        "field": "_animationOut",
+        "clip": "template_imgselect_out",
+        "clipObject": "-4176782705295701953",
+        "cab": "CAB-5b5744f5d7ee1406b44dd1a376e18ee3"
+      },
+      {
+        "owner": "6016265654615229047",
+        "field": "Animation",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "6245645678848590455",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "6245645678848590455",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "6323844122403947127",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6359279113872097911",
+        "field": "Animation",
+        "clip": "itembigleft_in",
+        "clipObject": "1847661073427808780",
+        "cab": "CAB-78d92be8479259eeb8dec10606c248b2"
+      },
+      {
+        "owner": "6472304748616565367",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "6472304748616565367",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "6621023606227157623",
+        "field": "Animation",
+        "clip": "equiptechtab_in",
+        "clipObject": "-7181228746543575031",
+        "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62"
+      },
+      {
+        "owner": "6621023606227157623",
+        "field": "Animation",
+        "clip": "equiptechtab_out",
+        "clipObject": "-518395387137954053",
+        "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220"
+      },
+      {
+        "owner": "6662460834209940087",
+        "field": "Animation",
+        "clip": "equiptech_middlebarcenterbg_in",
+        "clipObject": "6090294696142875257",
+        "cab": "CAB-eb9dc85d98bcb66da0418f68ebe3171a"
+      },
+      {
+        "owner": "6737759464501953143",
+        "field": "Animation",
+        "clip": "equiptechtab_in",
+        "clipObject": "-7181228746543575031",
+        "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62"
+      },
+      {
+        "owner": "6737759464501953143",
+        "field": "Animation",
+        "clip": "equiptechtab_out",
+        "clipObject": "-518395387137954053",
+        "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220"
+      },
+      {
+        "owner": "6817272899116810871",
+        "field": "_animationIn",
+        "clip": "unusableremind_in",
+        "clipObject": "9000809686565285533",
+        "cab": "CAB-807602b67d6636428313d40285aef01d"
+      },
+      {
+        "owner": "6818306244254646903",
+        "field": "Animation",
+        "clip": "equiptech_manufactured_arrow",
+        "clipObject": "5123938686604518924",
+        "cab": "CAB-9f5c61057b6155d0291574e693f2a3c5"
+      },
+      {
+        "owner": "6910477327950496375",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6994031020394562167",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "7021644168110948983",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "7021644168110948983",
+        "field": "Animation",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "7421230328014127735",
+        "field": "_animationIn",
+        "clip": "charinfoequip_imagechar_in",
+        "clipObject": "-5553484672141612388",
+        "cab": "CAB-f2bf8344c537450be513c7dcbc607ba2"
+      },
+      {
+        "owner": "7421230328014127735",
+        "field": "_animationOut",
+        "clip": "charinfoequip_imagechar_out",
+        "clipObject": "-1356347184721254456",
+        "cab": "CAB-c1cb896241e38828379b7ee6efb37003"
+      },
+      {
+        "owner": "7680174901145322103",
+        "field": "Animation",
+        "clip": "equiptech_content_right_in",
+        "clipObject": "5916550408610678378",
+        "cab": "CAB-39ba614a77bc2392bf30a682b798ad4a"
+      },
+      {
+        "owner": "7680174901145322103",
+        "field": "Animation",
+        "clip": "equiptech_content_right_out",
+        "clipObject": "-5872501940537717938",
+        "cab": "CAB-5f167f44f0bc366d4d5c80c28d6ab297"
+      },
+      {
+        "owner": "7916705310358782583",
+        "field": "_animationIn",
+        "clip": "equiptech_manufactured_slcbg",
+        "clipObject": "2160364927306125739",
+        "cab": "CAB-6bd50c2ad85dd64641724d1c77a229dd"
+      },
+      {
+        "owner": "8103288439854154359",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "8111685519585722999",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "8111685519585722999",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "8217863272291844727",
+        "field": "Animation",
+        "clip": "equiptech_selectmaterials_in",
+        "clipObject": "8795475911423964215",
+        "cab": "CAB-5014f00852a0f302cbc44b976764ad23"
+      },
+      {
+        "owner": "8217863272291844727",
+        "field": "Animation",
+        "clip": "equiptech_content_left_out",
+        "clipObject": "-2286287615088570789",
+        "cab": "CAB-0220f86197399cef29a271ec2166d4cf"
+      },
+      {
+        "owner": "8240556013243023991",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_materialcontent_in",
+        "clipObject": "-4780334202126642606",
+        "cab": "CAB-64b78e705c01390d96cd28fb62f71644"
+      },
+      {
+        "owner": "8240556013243023991",
+        "field": "Animation",
+        "clip": "equiptech_middlebar_materialcontent_out",
+        "clipObject": "3579177973305449096",
+        "cab": "CAB-c890fee6e2321efd5b4b8ef423f4737f"
+      },
+      {
+        "owner": "8249555751544701559",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "8272662803838222967",
+        "field": "_animationIn",
+        "clip": "equiptech_manufactured_arrow",
+        "clipObject": "5123938686604518924",
+        "cab": "CAB-9f5c61057b6155d0291574e693f2a3c5"
+      },
+      {
+        "owner": "8441439275520246391",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "8441439275520246391",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "8635238300787819127",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8653726280427913847",
+        "field": "_animationIn",
+        "clip": "materialtogglecell_selectbg_in",
+        "clipObject": "-6758800305350198046",
+        "cab": "CAB-0d91589e23f9e1352aea35a0ea62db1b"
+      },
+      {
+        "owner": "8653726280427913847",
+        "field": "_animationOut",
+        "clip": "materialtogglecell_selectbg_out",
+        "clipObject": "1922619296856041339",
+        "cab": "CAB-98060e57518895898c9bbd60d4e52f3b"
+      },
+      {
+        "owner": "8706160169500820087",
+        "field": "Animation",
+        "clip": "equiptechtab_in",
+        "clipObject": "-7181228746543575031",
+        "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62"
+      },
+      {
+        "owner": "8706160169500820087",
+        "field": "Animation",
+        "clip": "equiptechtab_out",
+        "clipObject": "-518395387137954053",
+        "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220"
+      },
+      {
+        "owner": "8824997924577231479",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8959925111667638903",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "8959925111667638903",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      }
+    ],
+    "talent": [
+      {
+        "owner": "-8752746441576260890",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-8752746441576260890",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-7817797227595539738",
+        "field": "Animation",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "-7272479450479502618",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "-7040900027158930714",
+        "field": "Animation",
+        "clip": "charinfotalent_elite_activated_in",
+        "clipObject": "-4731991312329844778",
+        "cab": "CAB-4d984ca2861c3edafb8fae9878150431"
+      },
+      {
+        "owner": "-6865554175578645786",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "-6402592513253221658",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-6402592513253221658",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-5822903972830618906",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "-5226225841408812314",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-5226225841408812314",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-3876555526611707162",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-3876555526611707162",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-3255234190846240026",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "-3064998924624897306",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-3064998924624897306",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-2803266694025684250",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "-2546246048910648602",
+        "field": "Animation",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "-2283823082431358234",
+        "field": "Animation",
+        "clip": "charinfo_talent_first_in",
+        "clipObject": "-4496730378883231132",
+        "cab": "CAB-e4b7364ecd8f560a986834ce6e0f0cb7"
+      },
+      {
+        "owner": "-2283823082431358234",
+        "field": "Animation",
+        "clip": "charinfo_talent_default_out",
+        "clipObject": "3267575063139871715",
+        "cab": "CAB-8fdc7fba40ab5944e3264c2e262cbbad"
+      },
+      {
+        "owner": "-2283823082431358234",
+        "field": "Animation",
+        "clip": "charinfo_talent_adminifirst_in",
+        "clipObject": "8974095469947069958",
+        "cab": "CAB-f0cef44511013fc7c65dca80b6c2ce34"
+      },
+      {
+        "owner": "-2245054670280500506",
+        "field": "_animationIn",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "-1911092732553700634",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-1911092732553700634",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-1562343338901808410",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "-1436752536248821018",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-1436752536248821018",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-1254249186476467482",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-1254249186476467482",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-1092686263302333722",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-1092686263302333722",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv0",
+        "clipObject": "4549326637170446253",
+        "cab": "CAB-e4acb0607f13c7becd509e51c27e437c"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv0_to_lv1",
+        "clipObject": "-9141548208145911881",
+        "cab": "CAB-506d6be02ebf7eeddf7e08646b4feb6f"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv1",
+        "clipObject": "5660170568804284104",
+        "cab": "CAB-d1bab53fec0989eb1491a3dcd9e740ff"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv1_to_lv2",
+        "clipObject": "8649154862193527514",
+        "cab": "CAB-ad7d026b050cef7c7b2828131f0811ff"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv2",
+        "clipObject": "-1476746089215770358",
+        "cab": "CAB-d250586bc96d24e018b43c6e55e45fff"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv2_to_lv3",
+        "clipObject": "-1624369115699178414",
+        "cab": "CAB-75743d6f5bc4721fea14c36e5c97c6a6"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv3",
+        "clipObject": "680848768277716644",
+        "cab": "CAB-61ebbecdc412e602f632311c3a4bf870"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv3_to_lv4",
+        "clipObject": "-420790020443324266",
+        "cab": "CAB-70af8adbcfa34cc52957c5571e9fb0a5"
+      },
+      {
+        "owner": "-870839155925034266",
+        "field": "Animation",
+        "clip": "charinfo_talent_bg_lv4",
+        "clipObject": "-4940368492635054240",
+        "cab": "CAB-228ad7747833264247580bd33281decb"
+      },
+      {
+        "owner": "-198380251483579674",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "-198380251483579674",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "449051426019695334",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "449051426019695334",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "736210627650673382",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "1542188030248442598",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "1651111775425878758",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "1955494688123214566",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "1955494688123214566",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "2245999060545723110",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "2245999060545723110",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "2363802521454795494",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "2363802521454795494",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "2896191103587801830",
+        "field": "_animationIn",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "2907246345312033510",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "2907246345312033510",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "2991413298160949990",
+        "field": "_animationIn",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "3193626790454844134",
+        "field": "_animationIn",
+        "clip": "charinfo_talent_first_in",
+        "clipObject": "-4496730378883231132",
+        "cab": "CAB-e4b7364ecd8f560a986834ce6e0f0cb7"
+      },
+      {
+        "owner": "3193626790454844134",
+        "field": "_animationOut",
+        "clip": "charinfo_talent_default_out",
+        "clipObject": "3267575063139871715",
+        "cab": "CAB-8fdc7fba40ab5944e3264c2e262cbbad"
+      },
+      {
+        "owner": "3283146199541504742",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "3283146199541504742",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "3392862175817325286",
+        "field": "_animationIn",
+        "clip": "charinfotalent_elite_activated_in",
+        "clipObject": "-4731991312329844778",
+        "cab": "CAB-4d984ca2861c3edafb8fae9878150431"
+      },
+      {
+        "owner": "3808038835090316006",
+        "field": "_animationIn",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "3808038835090316006",
+        "field": "_animationLoop",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      },
+      {
+        "owner": "4061649934174870246",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_default",
+        "clipObject": "-8428969877062047533",
+        "cab": "CAB-9053f6e6fbe6254bddb95ce200023800"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skill",
+        "clipObject": "7329124869141754332",
+        "cab": "CAB-8003d360a4411ceb9d697453885727e9"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skilladmini",
+        "clipObject": "6991706619181222639",
+        "cab": "CAB-751e889141273e3ad3a38304fd805ba4"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skillback",
+        "clipObject": "-4310494348600530978",
+        "cab": "CAB-9bb5222ad27b999cc6b7efb5f4142294"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skillbackadmini",
+        "clipObject": "-5527428521875220618",
+        "cab": "CAB-dc599d721520bfb67582386b61951032"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_default_admini",
+        "clipObject": "-3214507470718763201",
+        "cab": "CAB-59eb67c57f3a8f34a0a8f82aa5d9981d"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_talent",
+        "clipObject": "8355649189738618331",
+        "cab": "CAB-14d63a29865397f274732eaf4e14afbc"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_talentadmini",
+        "clipObject": "-8430674505061077012",
+        "cab": "CAB-54aae2c853df4e36d12f2735d29ebd28"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skill_talent",
+        "clipObject": "-3222459419656657524",
+        "cab": "CAB-6f910f32d8b9d6d7ac1b01c38d4a3028"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skill_talent_admini",
+        "clipObject": "-4796093595552192193",
+        "cab": "CAB-61f603b39066a97ba73adcae0c55c16d"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skill_talent_adminiback",
+        "clipObject": "-277714568849238594",
+        "cab": "CAB-6f82ad87467e402d75d457d615bd3e63"
+      },
+      {
+        "owner": "4180045450661288678",
+        "field": "Animation",
+        "clip": "charinfo_talent_expand_skill_talent_back",
+        "clipObject": "54782818494547071",
+        "cab": "CAB-78449bb4f4deed8c0a83eb9f73f42404"
+      },
+      {
+        "owner": "4434814025578666726",
+        "field": "_animationIn",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "5204132662301186790",
+        "field": "Animation",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "5461910488867232486",
+        "field": "Animation",
+        "clip": "attributecell_recommendtag_in",
+        "clipObject": "3046721418250572299",
+        "cab": "CAB-660abdc36452c29e47e296e91f5aadfd"
+      },
+      {
+        "owner": "5569027817596607206",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "6548576295796693734",
+        "field": "Animation",
+        "clip": "charinfotalent_skillcell_upgradedshadow_in",
+        "clipObject": "-8755554750456957153",
+        "cab": "CAB-edb12692a240f5dd28b358d8c5ac35c6"
+      },
+      {
+        "owner": "6787001695788227302",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "7086635852807625446",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "7470557357634116326",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "7565302635429059302",
+        "field": "_animationIn",
+        "clip": "charinfotalent_attribute_activated_in",
+        "clipObject": "-157679160767214684",
+        "cab": "CAB-69f05e435d358b24c27df8425a43aff1"
+      },
+      {
+        "owner": "7729118424452913894",
+        "field": "Animation",
+        "clip": "charinfotalent_attribute_lock_in",
+        "clipObject": "-4865413842330274805",
+        "cab": "CAB-ec4cd70348e4f5ff80baa94a18de6663"
+      },
+      {
+        "owner": "7998922549124618982",
+        "field": "Animation",
+        "clip": "attributecell_selected_in",
+        "clipObject": "4703982048858540792",
+        "cab": "CAB-5dc14c303ceb9aceff2561a7d20cc017"
+      },
+      {
+        "owner": "7998922549124618982",
+        "field": "Animation",
+        "clip": "attributecell_selected_loop",
+        "clipObject": "8113051410520996923",
+        "cab": "CAB-378c4d9ff6fa512994dc358779ebcfc5"
+      }
+    ],
+    "talentDetail": [
+      {
+        "owner": "-8330211064936883978",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "-8166947810931599114",
+        "field": "_animationIn",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "-6647375875851446026",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-6553613808772081418",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-6553613808772081418",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-6405235632923174666",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-6147616476884592394",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-5929217313019553546",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-5073559796408215306",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_in",
+        "clipObject": "7087049778130513614",
+        "cab": "CAB-a941c1aae77f162922f092760281670a"
+      },
+      {
+        "owner": "-5073559796408215306",
+        "field": "_animationOut",
+        "clip": "charinfotalentupgrade_right_out",
+        "clipObject": "-7182738552779985333",
+        "cab": "CAB-e5f68af3a366409b8d6c09c708322bfe"
+      },
+      {
+        "owner": "-4692482626012079882",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-4496572035893061386",
+        "field": "Animation",
+        "clip": "charinfoskillupgrade_in",
+        "clipObject": "-506042929897711182",
+        "cab": "CAB-9ea464495a9f79b46a8d64de7d6c1ba3"
+      },
+      {
+        "owner": "-4496572035893061386",
+        "field": "Animation",
+        "clip": "charinfoskillupgrade_out",
+        "clipObject": "719648484633253518",
+        "cab": "CAB-643faf21a1186c0f6f07a2b73ffd23e2"
+      },
+      {
+        "owner": "-4202433064527685386",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-3660371102232438538",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_refresh",
+        "clipObject": "2309468710738721697",
+        "cab": "CAB-c173c23686fb9273b988beb403777251"
+      },
+      {
+        "owner": "-3644742839633405706",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-3346464486569895690",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_in",
+        "clipObject": "7087049778130513614",
+        "cab": "CAB-a941c1aae77f162922f092760281670a"
+      },
+      {
+        "owner": "-3346464486569895690",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_out",
+        "clipObject": "-7182738552779985333",
+        "cab": "CAB-e5f68af3a366409b8d6c09c708322bfe"
+      },
+      {
+        "owner": "-2381217435831002890",
+        "field": "_animationIn",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "-1854860382422263562",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-1854860382422263562",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-1088626100790519562",
+        "field": "_animationIn",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "-884132337440614154",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "-792351615937570570",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-792351615937570570",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-181763006941914890",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "-98128029936281354",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "388615982771902710",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_refresh",
+        "clipObject": "2309468710738721697",
+        "cab": "CAB-c173c23686fb9273b988beb403777251"
+      },
+      {
+        "owner": "606884075243542774",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "606884075243542774",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "631569099792161014",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "1133543002487560438",
+        "field": "Animation",
+        "clip": "charinfoskillupgrade_factoryskillscrollview_slc_in",
+        "clipObject": "8298445992854784443",
+        "cab": "CAB-fd99d9310f17c2e8edcdf15a421bf442"
+      },
+      {
+        "owner": "1435779818461108470",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "1540656191634643190",
+        "field": "_animationIn",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "1795845147818432758",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "1795845147818432758",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "1820766093819812086",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "1820766093819812086",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "1938933118636562678",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "1973133670383917302",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "1973133670383917302",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "2407228793836574966",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "3370193582319835382",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "3370193582319835382",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "3964562349567940854",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "3964562349567940854",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "4058479827433134326",
+        "field": "Animation",
+        "clip": "charInfoskillnodenew_selected_in",
+        "clipObject": "3593345345485406772",
+        "cab": "CAB-e6548d4819025dc62ee46c2328dcd7fe"
+      },
+      {
+        "owner": "4489601309618772214",
+        "field": "_animationIn",
+        "clip": "charinfoskillupgrade_in",
+        "clipObject": "-506042929897711182",
+        "cab": "CAB-9ea464495a9f79b46a8d64de7d6c1ba3"
+      },
+      {
+        "owner": "4489601309618772214",
+        "field": "_animationOut",
+        "clip": "charinfoskillupgrade_out",
+        "clipObject": "719648484633253518",
+        "cab": "CAB-643faf21a1186c0f6f07a2b73ffd23e2"
+      },
+      {
+        "owner": "5243462837951305974",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5243462837951305974",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5430518394423122166",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5430518394423122166",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5819280692797151478",
+        "field": "Animation",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "5892256316966017270",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5892256316966017270",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "6440444783586547958",
+        "field": "_animationIn",
+        "clip": "charinfotalentupgrade_right_refresh",
+        "clipObject": "2240638060519648933",
+        "cab": "CAB-872b8c8b43417e377d7754a6a1777851"
+      },
+      {
+        "owner": "8193177568804444406",
+        "field": "_animationIn",
+        "clip": "charinfoskillupgrade_factoryskillscrollview_slc_in",
+        "clipObject": "8298445992854784443",
+        "cab": "CAB-fd99d9310f17c2e8edcdf15a421bf442"
+      }
+    ],
+    "loading": [
+      {
+        "owner": "2901454884814488978",
+        "field": "Animation",
+        "clip": "loadingicon_loop",
+        "clipObject": "4205005189119748951",
+        "cab": "CAB-3470de9767068eaee09dac3689a50b8c"
+      },
+      {
+        "owner": "6414293770891396498",
+        "field": "_animationLoop",
+        "clip": "loadingicon_loop",
+        "clipObject": "4205005189119748951",
+        "cab": "CAB-3470de9767068eaee09dac3689a50b8c"
+      }
+    ],
+    "pass": [
+      {
+        "owner": "-8326152438886405999",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-8133873758510946159",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7994909551792330607",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-7642963810355943279",
+        "field": "_animationIn",
+        "clip": "battlepass_maxlevel_in",
+        "clipObject": "-4471218573994640724",
+        "cab": "CAB-a4d9f74c92ba6feebc3b7dedf77259ce"
+      },
+      {
+        "owner": "-7085029140526176111",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-6016776977981085551",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5946177925180462959",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5747945673734199151",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-5679055582310733679",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4985360346727356271",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4724822517724649327",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4446221770707146607",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4422621552663107439",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-4204457721282664303",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3990768255819028335",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3550686958718195567",
+        "field": "_animationIn",
+        "clip": "battlepass_in_part_0",
+        "clipObject": "7245993663675161919",
+        "cab": "CAB-8d30ffc710539bb9a6602a629322d0da"
+      },
+      {
+        "owner": "-3550686958718195567",
+        "field": "_animationInEasing",
+        "clip": "battlepass_in_part_1",
+        "clipObject": "7765109749814547999",
+        "cab": "CAB-d1f1bc2a116a8269540c2935f57ddb06"
+      },
+      {
+        "owner": "-3550686958718195567",
+        "field": "_animationOut",
+        "clip": "battlepass_out",
+        "clipObject": "-2562432479652005187",
+        "cab": "CAB-0070791e977711e601e3a6cd605e823c"
+      },
+      {
+        "owner": "-3510073105922561903",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-3469940154497800047",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-2581106866382935919",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-2430265096089933679",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-2261869485545133935",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-1416092110437455727",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "-551861354717419375",
+        "field": "Animation",
+        "clip": "battlepass_in_part_0",
+        "clipObject": "7245993663675161919",
+        "cab": "CAB-8d30ffc710539bb9a6602a629322d0da"
+      },
+      {
+        "owner": "-551861354717419375",
+        "field": "Animation",
+        "clip": "battlepass_in_part_1",
+        "clipObject": "7765109749814547999",
+        "cab": "CAB-d1f1bc2a116a8269540c2935f57ddb06"
+      },
+      {
+        "owner": "-551861354717419375",
+        "field": "Animation",
+        "clip": "battlepass_out",
+        "clipObject": "-2562432479652005187",
+        "cab": "CAB-0070791e977711e601e3a6cd605e823c"
+      },
+      {
+        "owner": "758352013887236241",
+        "field": "Animation",
+        "clip": "battlepass_levelup_in",
+        "clipObject": "-5894740681820351634",
+        "cab": "CAB-eaf86411e89c6ff4d778d2f09455d444"
+      },
+      {
+        "owner": "1131688849960560785",
+        "field": "_animationLoop",
+        "clip": "wiki_topwidget_loop",
+        "clipObject": "7884528424736477548",
+        "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9"
+      },
+      {
+        "owner": "2584042252765128849",
+        "field": "Animation",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "3127281704151312529",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "3261707097269037201",
+        "field": "Animation",
+        "clip": "battlepass_maxlevel_in",
+        "clipObject": "-4471218573994640724",
+        "cab": "CAB-a4d9f74c92ba6feebc3b7dedf77259ce"
+      },
+      {
+        "owner": "3261707097269037201",
+        "field": "Animation",
+        "clip": "battlepass_maxlevel_advanced_in",
+        "clipObject": "3591444121288806451",
+        "cab": "CAB-51e8efaefc187c0aa4ae4d9f0e85adc0"
+      },
+      {
+        "owner": "3333241003126843537",
+        "field": "Animation",
+        "clip": "wiki_topwidget_loop",
+        "clipObject": "7884528424736477548",
+        "cab": "CAB-7bc80c861b6714f7afb6917ab4ea8ac9"
+      },
+      {
+        "owner": "3812155698003077265",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "4407404074124077201",
+        "field": "_animationLoop",
+        "clip": "common_particle_loop",
+        "clipObject": "-1472136193217248326",
+        "cab": "CAB-9eea5b1bb586402f663d4db27eaeb20d"
+      },
+      {
+        "owner": "5535695003226564753",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6384340564736174225",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "6797300744296753297",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "7466878020518766737",
+        "field": "_animationIn",
+        "clip": "battlepass_levelup_in",
+        "clipObject": "-5894740681820351634",
+        "cab": "CAB-eaf86411e89c6ff4d778d2f09455d444"
+      },
+      {
+        "owner": "7969220281044002961",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8221321241909946513",
+        "field": "Animation",
+        "clip": "equiptechtab_in",
+        "clipObject": "-7181228746543575031",
+        "cab": "CAB-acb681f8a4aff7b1ded50bb4678e2e62"
+      },
+      {
+        "owner": "8221321241909946513",
+        "field": "Animation",
+        "clip": "equiptechtab_out",
+        "clipObject": "-518395387137954053",
+        "cab": "CAB-e2c4c10fc7ebef7ffa161b7fd4c78220"
+      },
+      {
+        "owner": "8384402394211510417",
+        "field": "Animation",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      },
+      {
+        "owner": "8697921083939973265",
+        "field": "_animationLoop",
+        "clip": "common_particlecell_loop",
+        "clipObject": "-5964124132216866960",
+        "cab": "CAB-f61800202896f85e80b2184144de2682"
+      }
+    ],
+    "passTask": [
+      {
+        "owner": "-9167412110755853563",
+        "field": "_animationIn",
+        "clip": "battlepasstask_labelcell_select_in",
+        "clipObject": "-7704562526673920328",
+        "cab": "CAB-4801bfeb1430aaf156a5a240193ec535"
+      },
+      {
+        "owner": "-9038747341839299835",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-8958519784305620219",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-8597300873046095099",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-7556323707095577851",
+        "field": "_animationIn",
+        "clip": "exist_taskscroll_cell_in",
+        "clipObject": "4278794964181140390",
+        "cab": "CAB-313950089d34ec197c10aa1423b90d2a"
+      },
+      {
+        "owner": "-7490561691884877051",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-6998143738112668923",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-6480387664647582971",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-6098314596703761659",
+        "field": "_animationIn",
+        "clip": "battlepasstask_empty_in",
+        "clipObject": "-1435645288416162710",
+        "cab": "CAB-6606f2a4883589aa328063e91c7cdeec"
+      },
+      {
+        "owner": "-5641554742872798459",
+        "field": "_animationIn",
+        "clip": "battlepasstask_labelcell_in",
+        "clipObject": "1967331319366421288",
+        "cab": "CAB-52c927e4ea4626fdbd2bb6a13d9cd033"
+      },
+      {
+        "owner": "-5452855469384365307",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-3903945347244717307",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3811007681362556155",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3565608460266271995",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-3533917226294670587",
+        "field": "_animationIn",
+        "clip": "sublabelcell_on",
+        "clipObject": "-589155346516021020",
+        "cab": "CAB-7e765bf0a2c7afa5d2e519d3993ac889"
+      },
+      {
+        "owner": "-3291424479800161531",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-2869506486649386235",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-1658108673057191163",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-1595239575392580859",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-1477223930676999419",
+        "field": "_animationIn",
+        "clip": "battlepasstask_in",
+        "clipObject": "5974415892819711135",
+        "cab": "CAB-110fc3a762f91625842980c56d685b32"
+      },
+      {
+        "owner": "-1477223930676999419",
+        "field": "_animationOut",
+        "clip": "battlepasstask_out",
+        "clipObject": "-2628751252477917530",
+        "cab": "CAB-efb9aed2b91f490ba0539fbe98e0aeee"
+      },
+      {
+        "owner": "-1403358520701842683",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-1309525481453352187",
+        "field": "Animation",
+        "clip": "battlepasstask_labelcell_in",
+        "clipObject": "1967331319366421288",
+        "cab": "CAB-52c927e4ea4626fdbd2bb6a13d9cd033"
+      },
+      {
+        "owner": "-924616705522758907",
+        "field": "Animation",
+        "clip": "battlepasstask_labelcell_select_in",
+        "clipObject": "-7704562526673920328",
+        "cab": "CAB-4801bfeb1430aaf156a5a240193ec535"
+      },
+      {
+        "owner": "-628540179486307579",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "-522311299139794171",
+        "field": "_animationLoop",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "-2822142658704635",
+        "field": "Animation",
+        "clip": "sublabelcell_on",
+        "clipObject": "-589155346516021020",
+        "cab": "CAB-7e765bf0a2c7afa5d2e519d3993ac889"
+      },
+      {
+        "owner": "694347044974070533",
+        "field": "Animation",
+        "clip": "battlepasstask_empty_in",
+        "clipObject": "-1435645288416162710",
+        "cab": "CAB-6606f2a4883589aa328063e91c7cdeec"
+      },
+      {
+        "owner": "844492299496819461",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "844492299496819461",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "1185913810633067269",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "2278889846845180677",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "4058648479556995845",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "4125271943418186501",
+        "field": "Animation",
+        "clip": "reddot_loop01",
+        "clipObject": "-8479952991701770679",
+        "cab": "CAB-4c81a2988047dd950e45fe63a08340ad"
+      },
+      {
+        "owner": "5055583870058793733",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "5355692446243261189",
+        "field": "Animation",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "5405780540302658309",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5405780540302658309",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "7710349004277254917",
+        "field": "_animationIn",
+        "clip": "item_reddot_scrollrect_in",
+        "clipObject": "-7838335443870923086",
+        "cab": "CAB-d712f9b01b5362e710f7ce496630bdf4"
+      },
+      {
+        "owner": "8586983059008424709",
+        "field": "Animation",
+        "clip": "exist_taskscroll_cell_in",
+        "clipObject": "4278794964181140390",
+        "cab": "CAB-313950089d34ec197c10aa1423b90d2a"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "bp_panel_left_in",
+        "clipObject": "-1361285088639022660",
+        "cab": "CAB-c468cbd87e85bf8b16f702b2a42dbbf8"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "bp_panel_left_out",
+        "clipObject": "-5811579226964849672",
+        "cab": "CAB-05b48cda6fbc0b5a4069f3286b975d11"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "bp_panel_right_in",
+        "clipObject": "-8292399076892188702",
+        "cab": "CAB-ca91e542fceea66ddcc45cf48a12d41d"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "bp_panel_right_out",
+        "clipObject": "-4880883788111211480",
+        "cab": "CAB-efae48b96a891ea4441d6924516d8ee9"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "battlepasstask_in",
+        "clipObject": "5974415892819711135",
+        "cab": "CAB-110fc3a762f91625842980c56d685b32"
+      },
+      {
+        "owner": "8600123803625622277",
+        "field": "Animation",
+        "clip": "battlepasstask_out",
+        "clipObject": "-2628751252477917530",
+        "cab": "CAB-efb9aed2b91f490ba0539fbe98e0aeee"
+      }
+    ],
+    "challenge": [
+      {
+        "owner": "-9099607090646520953",
+        "field": "_animationIn",
+        "clip": "dungeoncommoninfochange_in_2",
+        "clipObject": "857260556998278758",
+        "cab": "CAB-272c39bc4c41071eda865a275f28ad3e"
+      },
+      {
+        "owner": "-9099607090646520953",
+        "field": "_animationOut",
+        "clip": "dungeoncommoninfochange_out_2",
+        "clipObject": "-8343154023206820027",
+        "cab": "CAB-b4e16e6d22e99dfb7ab82af1cdba28df"
+      },
+      {
+        "owner": "-6715582151366579321",
+        "field": "Animation",
+        "clip": "dungeonbossentry_empty",
+        "clipObject": "-647126537746715040",
+        "cab": "CAB-708dcae781feb9c3931086e7c4587bc9"
+      },
+      {
+        "owner": "-5980037617680356473",
+        "field": "Animation",
+        "clip": "dungeonbossentry_levelcell",
+        "clipObject": "-1281764402415555689",
+        "cab": "CAB-93b8197672a7b0557d97350c0fe980ac"
+      },
+      {
+        "owner": "-5980037617680356473",
+        "field": "Animation",
+        "clip": "dungeonbossentry_levelcell_glow",
+        "clipObject": "-4782333988505744009",
+        "cab": "CAB-c9d23187e8c02931c53c913bc9932ea3"
+      },
+      {
+        "owner": "-4710108110151193721",
+        "field": "_animationIn",
+        "clip": "dungeonbossentry_empty",
+        "clipObject": "-647126537746715040",
+        "cab": "CAB-708dcae781feb9c3931086e7c4587bc9"
+      },
+      {
+        "owner": "-3156923843750761593",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell",
+        "clipObject": "-7144209270354678291",
+        "cab": "CAB-8d5751c92ef040f3f62cbfa2ad3cd446"
+      },
+      {
+        "owner": "-3156923843750761593",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell_select",
+        "clipObject": "1319814559900636723",
+        "cab": "CAB-c411b2a5b4c5d67003565163f3c3fbce"
+      },
+      {
+        "owner": "-3156923843750761593",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell_unselect",
+        "clipObject": "-2570417756123890524",
+        "cab": "CAB-de112db10d6a3083b3b15dfa6c4f21eb"
+      },
+      {
+        "owner": "-2586822579476206713",
+        "field": "_animationIn",
+        "clip": "dungeonbossentry_infocell",
+        "clipObject": "-7144209270354678291",
+        "cab": "CAB-8d5751c92ef040f3f62cbfa2ad3cd446"
+      },
+      {
+        "owner": "-2122126067087873145",
+        "field": "Animation",
+        "clip": "dungeonbossentry_levelcell",
+        "clipObject": "-1281764402415555689",
+        "cab": "CAB-93b8197672a7b0557d97350c0fe980ac"
+      },
+      {
+        "owner": "-2122126067087873145",
+        "field": "Animation",
+        "clip": "dungeonbossentry_levelcell_glow",
+        "clipObject": "-4782333988505744009",
+        "cab": "CAB-c9d23187e8c02931c53c913bc9932ea3"
+      },
+      {
+        "owner": "-2118483829023741049",
+        "field": "Animation",
+        "clip": "dungeonbossentry_levelcell_glow",
+        "clipObject": "-4782333988505744009",
+        "cab": "CAB-c9d23187e8c02931c53c913bc9932ea3"
+      },
+      {
+        "owner": "-98467278461047929",
+        "field": "_animationIn",
+        "clip": "dungeonbossentry_in_part_0",
+        "clipObject": "2766339970100105619",
+        "cab": "CAB-86258fd027d53015f566fc11a10b3565"
+      },
+      {
+        "owner": "-98467278461047929",
+        "field": "_animationInEasing",
+        "clip": "dungeonbossentry_in_part_1",
+        "clipObject": "6962810682026596867",
+        "cab": "CAB-4842f4138893eb8d5d2eb61cd8911058"
+      },
+      {
+        "owner": "-98467278461047929",
+        "field": "_animationOut",
+        "clip": "dungeonbossentry_out",
+        "clipObject": "3458837736628570441",
+        "cab": "CAB-08bde0c466c783196a78a6d871d71b6a"
+      },
+      {
+        "owner": "1799078040456358791",
+        "field": "Animation",
+        "clip": "dungeoncommoninfochange_in_3",
+        "clipObject": "966794538768792401",
+        "cab": "CAB-6b808029b3985cb8dbdb7e9883f07950"
+      },
+      {
+        "owner": "3652835528781294471",
+        "field": "Animation",
+        "clip": "dungeonbossentry_in",
+        "clipObject": "-3884654632551025734",
+        "cab": "CAB-daaa4665f8da4b91f4c82f2389ef0035"
+      },
+      {
+        "owner": "3652835528781294471",
+        "field": "Animation",
+        "clip": "dungeonbossentry_in_part_0",
+        "clipObject": "2766339970100105619",
+        "cab": "CAB-86258fd027d53015f566fc11a10b3565"
+      },
+      {
+        "owner": "3652835528781294471",
+        "field": "Animation",
+        "clip": "dungeonbossentry_in_part_1",
+        "clipObject": "6962810682026596867",
+        "cab": "CAB-4842f4138893eb8d5d2eb61cd8911058"
+      },
+      {
+        "owner": "3652835528781294471",
+        "field": "Animation",
+        "clip": "dungeonbossentry_out",
+        "clipObject": "3458837736628570441",
+        "cab": "CAB-08bde0c466c783196a78a6d871d71b6a"
+      },
+      {
+        "owner": "3652835528781294471",
+        "field": "Animation",
+        "clip": "dungeonbossentry_unlock_in",
+        "clipObject": "-1982518965590894516",
+        "cab": "CAB-a1d4f4e9b9ba6bb6401582e950528be6"
+      },
+      {
+        "owner": "4604181015594101639",
+        "field": "Animation",
+        "clip": "dungeonbossentry_selectcell",
+        "clipObject": "8789253253487051832",
+        "cab": "CAB-94bd373a11aaf3df530917f711bd6a38"
+      },
+      {
+        "owner": "4679428020563569543",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "4679428020563569543",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5279561798134229895",
+        "field": "_animationIn",
+        "clip": "dungeoncommoninfochange_in_3",
+        "clipObject": "966794538768792401",
+        "cab": "CAB-6b808029b3985cb8dbdb7e9883f07950"
+      },
+      {
+        "owner": "7148772072197090183",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell",
+        "clipObject": "-7144209270354678291",
+        "cab": "CAB-8d5751c92ef040f3f62cbfa2ad3cd446"
+      },
+      {
+        "owner": "7148772072197090183",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell_select",
+        "clipObject": "1319814559900636723",
+        "cab": "CAB-c411b2a5b4c5d67003565163f3c3fbce"
+      },
+      {
+        "owner": "7148772072197090183",
+        "field": "Animation",
+        "clip": "dungeonbossentry_infocell_unselect",
+        "clipObject": "-2570417756123890524",
+        "cab": "CAB-de112db10d6a3083b3b15dfa6c4f21eb"
+      },
+      {
+        "owner": "7215745158735620999",
+        "field": "_animationLoop",
+        "clip": "dungeonbossentry_levelcell",
+        "clipObject": "-1281764402415555689",
+        "cab": "CAB-93b8197672a7b0557d97350c0fe980ac"
+      },
+      {
+        "owner": "7971013462239308679",
+        "field": "Animation",
+        "clip": "dungeoncommoninfochange_in_2",
+        "clipObject": "857260556998278758",
+        "cab": "CAB-272c39bc4c41071eda865a275f28ad3e"
+      },
+      {
+        "owner": "7971013462239308679",
+        "field": "Animation",
+        "clip": "dungeoncommoninfochange_out_2",
+        "clipObject": "-8343154023206820027",
+        "cab": "CAB-b4e16e6d22e99dfb7ab82af1cdba28df"
+      },
+      {
+        "owner": "8154066121909955463",
+        "field": "_animationIn",
+        "clip": "dungeonbossentry_infocell",
+        "clipObject": "-7144209270354678291",
+        "cab": "CAB-8d5751c92ef040f3f62cbfa2ad3cd446"
+      },
+      {
+        "owner": "8220372331772865415",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "8220372331772865415",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "8881813921648831367",
+        "field": "_animationLoop",
+        "clip": "dungeonbossentry_levelcell",
+        "clipObject": "-1281764402415555689",
+        "cab": "CAB-93b8197672a7b0557d97350c0fe980ac"
+      },
+      {
+        "owner": "8908201320788814727",
+        "field": "_animationLoop",
+        "clip": "dungeonbossentry_selectcell",
+        "clipObject": "8789253253487051832",
+        "cab": "CAB-94bd373a11aaf3df530917f711bd6a38"
+      }
+    ]
+  },
+  "errors": []
+}

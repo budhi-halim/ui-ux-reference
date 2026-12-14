@@ -1,0 +1,52 @@
+{
+  "file": "reference/precision-foundations-assets/item-toggle-check.png",
+  "spriteObject": "-3898144606130460664",
+  "spriteName": "icon_common_select",
+  "cab": "CAB-239f50541b59ac571346fb3368e1b2ce",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e5ff7369f88c06159f082a97.ab",
+      "bundleSha256": "5ee44ed3033f560abafc26f01e5429fc632bfcd341dcd7aea70172c438e84b59",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_select.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 18.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 24.0,
+    "height": 18.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-3188851809361713144"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    24,
+    18
+  ],
+  "pngSha256": "8692610328d6a3472d4f4b3836caa6d198fde5c7029e6a4c8f613e5a3de1b731"
+}

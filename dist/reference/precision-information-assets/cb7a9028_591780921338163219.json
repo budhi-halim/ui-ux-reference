@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/cb7a9028_591780921338163219.png",
+  "spriteObject": 591780921338163219,
+  "spriteName": "icon_powerpolefasttravel_arrow",
+  "cab": "CAB-cb7a90287266c2fe1c81580b16248f2c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e619ba6b87ed5578a2397c9a.ab",
+      "bundleSha256": "36cd635d78f679601b7525b7da6eff831608a977ece279e504eabf64841585d2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/icon_powerpolefasttravel_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5585075929530765293
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "eb60692fed1a5bda9a73a00cd51f7605c8ca111db79f19b19dd78ffae2005751"
+}

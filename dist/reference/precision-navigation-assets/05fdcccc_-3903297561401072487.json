@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/05fdcccc_-3903297561401072487.png",
+  "spriteObject": -3903297561401072487,
+  "spriteName": "etchlist_leftlist_deco02",
+  "cab": "CAB-05fdcccc513d99ddc5eb3226073c4831",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7d8bd0014e5596e5865b86f6.ab",
+      "bundleSha256": "7d7e5f505986d27bccbf6e2b2b5dc1e97e6600f1008be715c86c372a27be59b0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_leftlist_deco02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 156.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 156.0,
+    "height": 156.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -754523998327249767
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    156,
+    156
+  ],
+  "pngSha256": "558ac82c35d5d4ee9bd35bf568b60c86a40ba67749917afc9a8dcc0035d22ad8"
+}

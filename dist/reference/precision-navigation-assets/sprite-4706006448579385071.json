@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-4706006448579385071.png",
+  "spriteObject": 4706006448579385071,
+  "spriteName": "icon_common_switch",
+  "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+      "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.0,
+    "height": 42.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 4.076120376586914,
+    "width": 40.92387771606445,
+    "height": 34.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 3.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3056738823153674513
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    42,
+    42
+  ],
+  "pngSha256": "ea35db167f5229adeef4155e74e7f2eb9c3ec72a938df10dd14680b9250f96f6"
+}

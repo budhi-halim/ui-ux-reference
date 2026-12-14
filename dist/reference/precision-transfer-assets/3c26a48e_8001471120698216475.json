@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/3c26a48e_8001471120698216475.png",
+  "spriteObject": 8001471120698216475,
+  "spriteName": "common_mask_bg",
+  "cab": "CAB-3c26a48eb6df22cdcb6e2262cc80dc71",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4a1229582be12ad25b069d07.ab",
+      "bundleSha256": "2a4464f4923d6e26c7220955f75dd0d41db13409d16de55f8c6d21287b25e346",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_mask_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 132.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 132.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 109362610939793435
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    188,
+    132
+  ],
+  "pngSha256": "70e215bb08dfadb9254df3ed13a531f1905b82073534117fa4252f2789dc2e56"
+}

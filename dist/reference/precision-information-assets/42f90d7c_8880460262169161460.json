@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/42f90d7c_8880460262169161460.png",
+  "spriteObject": 8880460262169161460,
+  "spriteName": "deco_arrow_icon",
+  "cab": "CAB-42f90d7c37294bc04d1ca1bff8201112",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e1422a022e54f331745ae328.ab",
+      "bundleSha256": "cf39a85c8565083cce9f4ea5f816472ca49c150a4ba564bc40cc94604f24d668",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_arrow_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 18.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 18.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8400220528304738572
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    18
+  ],
+  "pngSha256": "e9617c735bdc5d1d09143b45aac17c4d80eb95fcea242b876f3484c576aebb1a"
+}

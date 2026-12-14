@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/06860757_6218057136779306985.png",
+  "spriteObject": 6218057136779306985,
+  "spriteName": "bg_exchange_hint_bubble",
+  "cab": "CAB-06860757de6819e16a572374e58ea30d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1446b35e90ad6e74059b3584.ab",
+      "bundleSha256": "e23b09a1a92061d89ec0e56b940c1166e0f3568a43141ccf95f8a538dfe281d3",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonmoneyexchangepanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 368.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0761204957962036,
+    "width": 367.92388916015625,
+    "height": 78.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4165660036123056151
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    368,
+    80
+  ],
+  "pngSha256": "fa92db12532ec63a68d5ae2e222db90fa22c964c0b6ecee65ad7f22092855156"
+}

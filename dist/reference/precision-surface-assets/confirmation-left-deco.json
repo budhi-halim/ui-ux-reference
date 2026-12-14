@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-left-deco.png",
+  "spriteObject": -6012338902906014321,
+  "spriteName": "common_pop_up_logo",
+  "cab": "CAB-b1b0b92799d75e27ef120f6cfa5d92af",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/645225557730922e3c2270ff.ab",
+      "bundleSha256": "bc8d1ec2e7f98efe804315eed5e48f2df370e9aeb3ebf0d602d62d9c73240ea4",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/common_pop_up_logo.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 392.0,
+    "height": 340.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 392.0,
+    "height": 340.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8660045800835680881
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    392,
+    340
+  ],
+  "pngSha256": "f20014d336bc0fb79f3388c84fc9457311e6ec6ac72e7155730293504a5bc87a"
+}

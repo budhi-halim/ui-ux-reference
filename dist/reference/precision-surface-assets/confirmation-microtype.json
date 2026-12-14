@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-microtype.png",
+  "spriteObject": 2838463847597821182,
+  "spriteName": "common_pop_up_text",
+  "cab": "CAB-b5752cc8931c83cc3725f1ebf10aa4ac",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e751dbaa97aba899d07e11da.ab",
+      "bundleSha256": "69e3af30ddd940a6d1ff49bd90424cd85242863c9b5ca1423425589d822b419b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/common_pop_up_text.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 212.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 212.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4908540056381443326
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    212,
+    16
+  ],
+  "pngSha256": "1fbc2ac1cb0f3e926aa0731040f016f9419ec117949803697ef2c08cb987aa8b"
+}

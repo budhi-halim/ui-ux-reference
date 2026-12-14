@@ -1,0 +1,84 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-foundations-assets/item-new-badge.png",
+  "spriteObject": -315661501574421994,
+  "spriteName": "new_bg",
+  "cab": "CAB-14ad054d0b3ecb6415a9d756f0373a0d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3705b4720226e12c4f9fe694.ab",
+      "bundleSha256": "857ee11640dbefe5394280785e8493a8c2c0e9b480baf12e6aba5a87da59f4d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/new_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 65.0,
+    "height": 34.0
+  },
+  "border": {
+    "x": 29.0,
+    "y": 0.0,
+    "z": 29.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 65.0,
+    "height": 34.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6166617647220596202
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    65,
+    34
+  ],
+  "pngSha256": "f46d7d739f858d72699c5d96234bee36a58fc7e8741e596d9559eccfd2196276",
+  "nineSlices": [
+    {
+      "file": "item-new-badge-slice-10.png",
+      "nativePixelRect": [
+        0,
+        0,
+        29,
+        34
+      ],
+      "sha256": "1db194c66d176e9d5ba40b870c37926c283f35b58d759abf3e568785f5dcfa20"
+    },
+    {
+      "file": "item-new-badge-slice-11.png",
+      "nativePixelRect": [
+        29,
+        0,
+        36,
+        34
+      ],
+      "sha256": "e609f728eaa3b8f7f5c2be6fc3d945f468eebe347635fcde098fac106ec7ce45"
+    },
+    {
+      "file": "item-new-badge-slice-12.png",
+      "nativePixelRect": [
+        36,
+        0,
+        65,
+        34
+      ],
+      "sha256": "fe50cad1cd5e068dbe3b1ba7f01e1d9831f54b7c3298009d24432e5d15046374"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/0dff7a6e_-936432591487664142.png",
+  "spriteObject": -936432591487664142,
+  "spriteName": "icon_transparent_star",
+  "cab": "CAB-0dff7a6ee0ded198edcafd2d62ac5d75",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9301ee69d6393cc0b90b81b2.ab",
+      "bundleSha256": "ea0286c11e07fcee8cf45b357c67cc44dcbd759953f598db7f9d2eb9ccbfb447",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_transparent_star.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 130.0,
+    "height": 138.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 130.0,
+    "height": 138.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1050742857357033486
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    130,
+    138
+  ],
+  "pngSha256": "12b842daea8284af248d148d4224cd3b5202bf06f606a10b2aefbc3c40e85014"
+}

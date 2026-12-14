@@ -1,0 +1,175 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/1b7383eb_-6990518097449606604.png",
+  "spriteObject": -6990518097449606604,
+  "spriteName": "deco_loading_txtimage",
+  "cab": "CAB-1b7383ebdd6a0adf9af7595aed603952",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/26e2f8796f022879bf56ed5c.ab",
+      "bundleSha256": "f34f4aee7de7f9aa13c648fd839da7bb05759c5633c2939c437b3fdb52f3a0fc",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/loading/loadingpanel.prefab"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/2dbc0ac4e142db9292c8949b.ab",
+      "bundleSha256": "215fc5a0306f2b388f917f0c045f63d74d7c55e7a4bd5f3e129eab9bb87609ac",
+      "assetPaths": []
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/85ff402ffa2fcf2be778cd11.ab",
+      "bundleSha256": "93bef1679a4b50d0129a6bceca2e708f4f97b1f95ca5dc8914e5a463021d9478",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/watch/watchnew/watch_circle.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/243086264b9e474c2f820dda.ab",
+      "bundleSha256": "74fe5836e6f57cbb6eeef52b18c0c8611f59ad22fc4be9e1acd1bb7353d1c859",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/profile/icon_profile_arrow_2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c90715dda73b724a242e36fa.ab",
+      "bundleSha256": "c3c5d4694c2073f7f95f475e85928d52dabb81ae5157b910ca9d90a9827af694",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_combat_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_default_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dijiang_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung02_bdg005_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_aglina_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_bf_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_0_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_0_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_0_03_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_1_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_1_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_1_03_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_dg002_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_dg003_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_dg004_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_kamiu_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_laevat_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_laevat_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_lino_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_lino_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_lzy_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_mifu_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_mifu_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_mifu_03_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_racingdungeon_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_seasontower_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_tangtang_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_typhoea_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_typhoea_archery_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wolfgd_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wulfa_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wuling_racing_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_ymh_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_ymh_02_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_yvonne_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_zhuangfy_01_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_factory_map01_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_factory_map02_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_indie_dg017_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv001_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv002_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv003_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv005_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv006_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv007_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv001_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv001_2_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv001_3_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv002_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv002_2_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv003_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv004_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv005_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv006_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv007_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv008_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv009_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv010_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv011_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv011_2_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv011_3_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_upgrade_1_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/deco_loading_txtlo.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/453c298cd33f2b4c6633db0b.ab",
+      "bundleSha256": "71ce00c1bb4ca15c93eef5071a7a6844f8671a89eb83a0c7a53af88c8428604d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_deco_white.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/fa1bc817e48b544eb1aa8ee4.ab",
+      "bundleSha256": "7a02d128b19c9ea44fb95ca6f3d52ed4da6f85af25c74ad1c1ef35f28cad00b7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_s6_p2.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/b5f2fcc4a927aaf6d04e1bfd.ab",
+      "bundleSha256": "3ad55da85f492d2577a3f28f15d7ecb4b643aa24893931a7cc0038fee537b381",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_loading_bg01.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a6cbf85352ea043fa448380a.ab",
+      "bundleSha256": "2f3c76777ae32e9305a9735710fece9425b5e89efe14df543102511f3d514724",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/loadingicon/cs_loading_icon.png"
+      ]
+    },
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/edbd17c3109fe938bbb3f02a.ab",
+      "bundleSha256": "741f1b62bae54a6aad4051b459ba8f4a75cabb94cb43a45e686ec34c8432e092",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/animations/loading/loadingicon_loop.anim"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 113.0,
+    "height": 17.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 113.0,
+    "height": 17.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -592407136723099084
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    113,
+    17
+  ],
+  "pngSha256": "d578837b91fbd59da3e33595d70a523d1c11133b64d8e6eed6ddb2781c5fc556"
+}

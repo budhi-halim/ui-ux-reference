@@ -1,0 +1,84 @@
+{
+  "file": "reference/precision-foundations-assets/btn-common-hover-bg.png",
+  "spriteObject": "-1877471609721093746",
+  "spriteName": "btn_common_hover_bg",
+  "cab": "CAB-2e2a4fbc76490b2f5867907371ed85d0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ee77fadb4aa5dc8f0430cef8.ab",
+      "bundleSha256": "db0527c59087884e2a3a230476b7dc095a15eced548530c84f59c0f216417bf1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_hover_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 92.0,
+    "height": 80.0
+  },
+  "border": {
+    "x": 45.0,
+    "y": 0.0,
+    "z": 45.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 90.92388153076172,
+    "height": 79.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-4312282807578492530"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    92,
+    80
+  ],
+  "pngSha256": "a48ce772c8bd2b50532133539d81c0b9a2aabf79529d12ee7c145caea3bed508",
+  "slices": [
+    {
+      "role": "left",
+      "file": "btn-common-hover-bg-left.png",
+      "originalPixelRect": [
+        0,
+        0,
+        45,
+        80
+      ]
+    },
+    {
+      "role": "center",
+      "file": "btn-common-hover-bg-center.png",
+      "originalPixelRect": [
+        45,
+        0,
+        47,
+        80
+      ]
+    },
+    {
+      "role": "right",
+      "file": "btn-common-hover-bg-right.png",
+      "originalPixelRect": [
+        47,
+        0,
+        92,
+        80
+      ]
+    }
+  ]
+}

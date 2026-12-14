@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-footer-hatch.png",
+  "spriteObject": -7491796592924138045,
+  "spriteName": "deco_factechtree_line_bg",
+  "cab": "CAB-ecda8d1bdfce514e29a6ecaa247854c4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/51d4cff7703b221fbc5d0798.ab",
+      "bundleSha256": "1efab74ceb5f9770decb288e5ad0a9686e974e5730bcb68337d72cbf8b97ebe8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/factechtree/deco_factechtree_line_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 110.0,
+    "height": 110.0
+  },
+  "border": {
+    "x": 6.0,
+    "y": 6.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 110.0,
+    "height": 110.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6734260693995461181
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    110,
+    110
+  ],
+  "pngSha256": "fd677d9840299af71ee6d32bb19a4aa2e48071b1f56f01a999bffa0288dae2d8"
+}

@@ -1,0 +1,48 @@
+<section class="view experience-view cm-view" id="view-purchasing" aria-labelledby="purchasing-title" hidden>
+  <header class="page-heading experience-heading">
+    <div><p class="eyebrow"><span class="signal-square"></span> RESOURCE CONTROL <span class="eyebrow-divider">/</span> PROCUREMENT</p><h1 id="purchasing-title">Purchasing</h1><p class="page-description">Plan supply, place orders, and receive materials into stock.</p></div>
+    <div class="cm-header-actions"><button class="suite-button" type="button" id="cm-po-export">Export CSV</button><button class="suite-button is-primary" type="button" id="cm-po-new">Create purchase order <span aria-hidden="true">＋</span></button></div>
+  </header>
+  <div class="suite-kpis cm-kpis" id="cm-po-kpis" aria-label="Purchasing summary"></div>
+  <section class="suite-card cm-register" aria-labelledby="cm-po-register-title">
+    <div class="cm-section-heading"><div><span class="micro">01 / SUPPLY REGISTER</span><h2 id="cm-po-register-title">Purchase orders</h2></div><div class="suite-tabs cm-view-switch" aria-label="Purchase register presentation"><button type="button" data-cm-po-mode="table" aria-pressed="true">Table</button><button type="button" data-cm-po-mode="board" aria-pressed="false">Workflow</button></div></div>
+    <div class="suite-toolbar cm-filters">
+      <label class="suite-field cm-search"><span>Search orders</span><input id="cm-po-search" type="search" placeholder="PO number, supplier, reference…" autocomplete="off"></label>
+      <label class="suite-field"><span>Supplier</span><select id="cm-po-supplier"><option value="">All suppliers</option></select></label>
+      <label class="suite-field"><span>Status</span><select id="cm-po-status"><option value="">All stages</option><option value="draft">Draft</option><option value="ordered">Awaiting receipt</option><option value="received">Received</option></select></label>
+      <label class="suite-field"><span>Sort by</span><select id="cm-po-sort"><option value="expected">Expected · soonest</option><option value="date">Created · newest</option><option value="value">Value · highest</option><option value="supplier">Supplier · A–Z</option></select></label>
+      <button class="suite-button cm-reset" id="cm-po-reset" type="button">Reset</button>
+    </div>
+    <div class="cm-result-strip"><span id="cm-po-count" role="status" aria-live="polite"></span><span>Expected delivery · Main kitchen</span></div>
+    <div class="suite-scroll" id="cm-po-table-wrap"><table class="suite-table cm-table"><caption class="cm-sr-only">Purchase orders matching the current filters</caption><thead><tr><th scope="col">Purchase order</th><th scope="col">Supplier</th><th scope="col">Expected</th><th scope="col">Stage</th><th scope="col" class="cm-numeric">Value</th><th scope="col"><span class="cm-sr-only">Actions</span></th></tr></thead><tbody id="cm-po-rows"></tbody></table></div>
+    <div class="cm-board" id="cm-po-board" hidden></div>
+    <div id="cm-po-empty" hidden></div>
+    <footer class="cm-register-footer"><p id="cm-po-footer">Purchase orders are stored in this browser.</p><div class="cm-pagination" id="cm-po-pagination"><button class="suite-button" type="button" id="cm-po-prev" aria-label="Previous purchase order page">Previous</button><span id="cm-po-page"></span><button class="suite-button" type="button" id="cm-po-next" aria-label="Next purchase order page">Next</button></div></footer>
+  </section>
+  <div class="cm-context-banner"><span class="cm-terminal-mark" aria-hidden="true">↳</span><div><strong>Receipt connects to inventory.</strong><p>Receiving an ordered purchase updates the material balance and records a stock movement.</p></div><a class="suite-button" href="#/inventory" data-route="/inventory">Open inventory <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="view experience-view cm-view" id="view-finance" aria-labelledby="finance-title" hidden>
+  <header class="page-heading experience-heading">
+    <div><p class="eyebrow"><span class="signal-square"></span> FINANCIAL CONTROL <span class="eyebrow-divider">/</span> RECEIVABLES</p><h1 id="finance-title">Finance</h1><p class="page-description">Track invoices, record collections, and reconcile each payment.</p></div>
+    <div class="cm-header-actions"><button class="suite-button" type="button" id="cm-inv-export">Export CSV</button><button class="suite-button is-primary" type="button" id="cm-inv-new">Create invoice <span aria-hidden="true">＋</span></button></div>
+  </header>
+  <div class="suite-kpis cm-kpis" id="cm-inv-kpis" aria-label="Receivables summary"></div>
+  <section class="cm-aging" aria-label="Outstanding balance by age"><div class="cm-aging-caption"><span class="micro">RECEIVABLE AGING</span><span>As of 16 Nov 2026 · all invoices</span></div><div id="cm-aging-buckets" class="cm-aging-grid"></div></section>
+  <section class="suite-card cm-register" aria-labelledby="cm-inv-register-title">
+    <div class="cm-section-heading"><div><span class="micro">02 / COLLECTION REGISTER</span><h2 id="cm-inv-register-title">Invoice register</h2></div><div class="suite-tabs" aria-label="Finance register"><button type="button" data-cm-fin-mode="invoices" aria-pressed="true">Invoices</button><button type="button" data-cm-fin-mode="payments" aria-pressed="false">Payment ledger</button></div></div>
+    <div class="suite-toolbar cm-filters cm-fin-filters">
+      <label class="suite-field cm-search"><span>Search records</span><input id="cm-inv-search" type="search" placeholder="Invoice, customer, order…" autocomplete="off"></label>
+      <label class="suite-field"><span>Invoice status</span><select id="cm-inv-status"><option value="">All statuses</option><option value="open">Unpaid</option><option value="partial">Partially paid</option><option value="paid">Paid</option><option value="overdue">Overdue</option></select></label>
+      <label class="suite-field"><span id="cm-fin-from-label">Invoice date from</span><input id="cm-inv-from" type="date" max="2026-11-16"></label>
+      <label class="suite-field"><span id="cm-fin-to-label">Invoice date to</span><input id="cm-inv-to" type="date" max="2026-11-16"></label>
+      <label class="suite-field"><span>Sort by</span><select id="cm-inv-sort"><option value="due">Due · soonest</option><option value="date">Date · newest</option><option value="balance">Balance · highest</option><option value="amount">Amount · highest</option><option value="customer">Customer · A–Z</option></select></label>
+      <button class="suite-button cm-reset" id="cm-inv-reset" type="button">Reset</button>
+    </div>
+    <div class="cm-result-strip"><span id="cm-inv-count" role="status" aria-live="polite"></span><button type="button" id="cm-aging-clear" class="cm-text-button" hidden>Clear aging filter ×</button><span>Currency / IDR</span></div>
+    <p id="cm-inv-range-error" class="cm-inline-error" role="alert" hidden>Choose a start date on or before the end date.</p>
+    <div class="suite-scroll" id="cm-inv-table-wrap"><table class="suite-table cm-table"><caption class="cm-sr-only" id="cm-fin-caption">Invoices matching the current filters</caption><thead id="cm-inv-head"></thead><tbody id="cm-inv-rows"></tbody></table></div>
+    <div id="cm-inv-empty" hidden></div>
+    <footer class="cm-register-footer"><p id="cm-inv-footer">Payment records are local demo entries.</p><div class="cm-pagination"><button class="suite-button" type="button" id="cm-inv-prev" aria-label="Previous finance page">Previous</button><span id="cm-inv-page"></span><button class="suite-button" type="button" id="cm-inv-next" aria-label="Next finance page">Next</button></div></footer>
+  </section>
+</section>

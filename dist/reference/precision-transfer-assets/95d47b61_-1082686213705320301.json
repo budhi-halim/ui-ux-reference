@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/95d47b61_-1082686213705320301.png",
+  "spriteObject": -1082686213705320301,
+  "spriteName": "bg_split_b_2",
+  "cab": "CAB-95d47b61eab3979fce2920bf8f1c8af0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2d6b4fdbe6e5f1650590c729.ab",
+      "bundleSha256": "2caec2892d6303528e05cb8c95e3a82abef9ed3046aec1d03eef081e345983d8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/bg_split_b_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 17.0,
+    "y": 19.0,
+    "z": 18.0,
+    "w": 21.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5353822257439881363
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "dabbf49b87749fb90267a5c5ebbbbe8e4f845108b5cdf2848ef7b81e8bce5a5e"
+}

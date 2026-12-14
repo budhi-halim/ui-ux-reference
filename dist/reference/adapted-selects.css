@@ -1,0 +1,101 @@
+/* The approved ERP dropdown contract, reused in the independent reference.
+   Inset arrow:34px label reserve; the existing5px halves at right17/right12.
+   Geometry and exit timing belong to approved browser adaptation, not the game. */
+@import url('../demo/search-controls.css');
+@import url('./reserved-scrollbar.css');
+@import url('./sort-menu-background.css');
+:root {--body:'Endfield Sans',sans-serif;--line:var(--rule);--surface:var(--paper);--input:var(--paper);--peach:#fdcfbb;--focus:var(--ink);--focus-clearance:6px;--focus-ring-width:0px;--focus-ring-gap:0px;--ef-selection:#353533;--ef-selection-ink:#f7f7f5;--ef-option-surface:var(--paper);--ef-option-hover:#f6dfd3;--ef-option-hover-ink:#252525;--ef-option-keyline:#705b51}
+:is(.adapted-stage,.preview-settings,.loading-studio,.ef-icons) select {appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:right 17px center,right 12px center;background-size:5px 5px;background-repeat:no-repeat;padding-inline-end:34px!important;}
+[dir='rtl'] :is(.adapted-stage,.preview-settings,.loading-studio,.ef-icons) select{background-position:left 12px center,left 17px center;}
+.ef-select-popup{--body:'Endfield Sans',sans-serif;--line:var(--rule);--surface:var(--paper);--input:var(--paper);--peach:#fdcfbb;--focus:var(--ink);--ef-selection:#353533;--ef-selection-ink:#f7f7f5;--ef-option-surface:var(--paper);font-size:16px;}
+.ef-select-popup input.ef-select-search,.ef-select-popup .ef-select-footer button.ef-select-action{font-family:'Endfield Sans',sans-serif;}
+.adapted-stage .a-field .ef-select{font-size:inherit}
+.adapted-stage .ef-select-trigger:focus-visible{box-shadow:inset 0 -2px var(--a-ink)}
+html[data-theme='dark'] .ef-select-popup{--ef-option-hover:#5e534d;--ef-option-hover-ink:#f7f7f5;--ef-option-keyline:#fdcfbb;}
+.ef-select-option-label{white-space:normal}
+.ef-select-popup[data-adapted='true']{font-size:calc(16px * var(--adapted-scale,1))}
+.ef-select-popup[data-adapted='true'] :is(input.ef-select-search,button.ef-select-action){font-size:1em}
+
+/* The choice affects adapted business selectors only. Settings and the Native
+   Endfield source specimen retain their own component ownership. */
+.ef-select-native-shadow,.ef-select-native-bg,.ef-select-native-arrow{display:none}
+.ef-select:not(.is-multiple)[data-dropdown='approved'] .ef-select-face-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ef-select[data-dropdown='native']{--ef-select-unit:max(calc(44px / 63),calc(1em / 26));height:calc(63 * var(--ef-select-unit));min-height:44px;border:0;background:transparent}
+.ef-select[data-dropdown='native'] > select.ef-select-source{height:100%;min-height:0!important;padding:0!important;border:0!important;background:none!important;color:transparent!important;opacity:0;box-shadow:none!important}
+.ef-select[data-dropdown='native'] > button.ef-select-trigger{display:flex;align-items:center;height:100%;padding:0 calc(66 * var(--ef-select-unit)) 0 calc(32.5 * var(--ef-select-unit));text-align:start;isolation:isolate;font:400 calc(26 * var(--ef-select-unit))/1 'Endfield Sans',sans-serif;color:#393939;background:none;border:0;overflow:visible}
+.ef-select[data-dropdown='native'] > button.ef-select-trigger::after{content:none}
+.ef-select[data-dropdown='native'] .ef-select-native-shadow,.ef-select[data-dropdown='native'] .ef-select-native-bg{display:block;position:absolute;inset:0;border:0 solid transparent;border-image-slice:0 34 0 34 fill;border-image-width:0 calc(34 * var(--ef-select-unit));border-image-repeat:stretch;pointer-events:none;z-index:-1}
+.ef-select[data-dropdown='native'] .ef-select-native-bg{border-image-source:url('./vector-assets/primitives/demo-select-capsule.svg');transition:filter 100.00000149011612ms linear}
+.ef-select[data-dropdown='native'] .ef-select-native-shadow{border-image-source:url('./precision-sort-assets/capsule-complete-shadow.png');z-index:-2}
+.ef-select[data-dropdown='native'] .ef-select-face-label{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-block:calc(7 * var(--ef-select-unit))}
+.ef-select[data-dropdown='native'] .ef-select-native-arrow{display:block;position:absolute;width:calc(22 * var(--ef-select-unit));height:calc(12 * var(--ef-select-unit));right:calc(22 * var(--ef-select-unit));top:50%;transform:translateY(-50%);background:currentColor;mask:url('./vector-assets/primitives/demo-dropdown-arrow.svg') center/100% 100% no-repeat;pointer-events:none}
+.ef-select[data-dropdown='native'] .ef-select-trigger[aria-expanded='true'] .ef-select-native-arrow{transform:translateY(-50%) scaleY(-1)}
+.ef-select[data-dropdown='native'] .ef-select-trigger:hover:not(:disabled){color:#fff}
+.ef-select[data-dropdown='native'] .ef-select-trigger:hover:not(:disabled) .ef-select-native-bg{filter:brightness(.6000000238418579);transition-duration:83.3333358168602ms;transition-timing-function:cubic-bezier(.3333333333333333,0,.6666666666666666,1)}
+.ef-select[data-dropdown='native'] .ef-select-trigger:active:not(:disabled){color:#393939}
+.ef-select[data-dropdown='native'] .ef-select-trigger:active:not(:disabled) .ef-select-native-bg{filter:brightness(.47843137383461)}
+.ef-select[data-dropdown='native'] .ef-select-trigger:disabled{opacity:.4}
+html[data-shadow='off'] .ef-select-native-shadow{display:none!important}
+[dir='rtl'] .ef-select[data-dropdown='native'] .ef-select-trigger{padding-inline:calc(32.5 * var(--ef-select-unit)) calc(66 * var(--ef-select-unit))}
+[dir='rtl'] .ef-select[data-dropdown='native'] .ef-select-native-arrow{right:auto;left:calc(22 * var(--ef-select-unit))}
+
+/* Native SortNode option geometry is generalized to single/multiple business
+   choices. Search, chips and footer are the previously approved ERP additions.
+   Unit = rendered live trigger height/63, shared by source26px face and30px
+   option text. Source max options viewport is250 units. A44px minimum target
+   is the approved browser adaptation. */
+.ef-select-popup[data-dropdown='native']{--ef-native-unit:calc(1em / 30);--ef-option-surface:#d1d1d1;--ef-option-hover:#fff;--ef-option-hover-ink:#444;--ef-selection:#656565;--ef-selection-ink:#eee;--line:rgb(68 68 68 / .09803921729326248);--ink:#444;--muted:#666;--surface:#d1d1d1;--input:#eee;background:#d1d1d1;color:#444;border:0}
+.ef-select-popup[data-dropdown='native'] .ef-select-options{display:flex;flex-direction:column;gap:calc(8 * var(--ef-native-unit));padding:calc(15 * var(--ef-native-unit)) calc(1 * var(--ef-native-unit));--rs-rail:#d1d1d1;--rs-thumb:#707070;--rs-hover:#444;--rs-active:#191919}
+.ef-select-popup[data-dropdown='native'] .ef-select-option{position:relative;flex:0 0 auto;min-height:max(44px,calc(66 * var(--ef-native-unit)));padding:0 calc(20 * var(--ef-native-unit)) 0 calc(28 * var(--ef-native-unit));gap:calc(20 * var(--ef-native-unit));border:0;border-top:calc(2 * var(--ef-native-unit)) solid rgb(68 68 68 / .09803921729326248);font:400 1em/1.2 'Endfield Sans',sans-serif;background:transparent;color:#444;transition:background 100.00000149011612ms linear,color 100.00000149011612ms linear}
+.ef-select-popup[data-dropdown='native'] .ef-select-option:first-child{border-top-color:transparent}
+.ef-select-popup[data-dropdown='native'] .ef-select-option.is-active:not([aria-disabled='true']):not([aria-selected='true']){background:#fff;color:#444;box-shadow:none}
+.ef-select-popup[data-dropdown='native'] .ef-select-option[aria-selected='true']{background:#656565;color:#eee;border-color:transparent;box-shadow:none}
+.ef-select-popup[data-dropdown='native'] .ef-select-option[aria-selected='true']::before{content:'';position:absolute;left:calc(4 * var(--ef-native-unit));top:50%;height:calc(41 * var(--ef-native-unit));width:calc(5 * var(--ef-native-unit));transform:translateY(-50%);background:#eee}
+.ef-select-popup .ef-select-option-mark{display:block;flex:0 0 16px;width:16px;height:16px;background:currentColor;mask:url('./vector-assets/primitives/demo-selection-check.svg') center/contain no-repeat;visibility:hidden}
+.ef-select-popup .ef-select-option[aria-selected='true'] .ef-select-option-mark{visibility:visible}
+.ef-select-popup[data-dropdown='native'] .ef-select-option-mark{flex-basis:calc(40 * var(--ef-native-unit));width:calc(40 * var(--ef-native-unit));height:calc(40 * var(--ef-native-unit))}
+.ef-select-popup[data-compact='true'] .rs-full-thumb{display:none!important}
+.ef-select-popup[data-compact='true'] .rs-scroller{overflow:visible;scrollbar-gutter:auto}
+.ef-select-popup.rs-scroller:not([data-compact='true']){overflow:visible;scrollbar-gutter:auto}
+html[data-motion='reduced'] .ef-select-native-bg,html[data-motion='reduced'] .ef-select-option{transition:none}
+@media(prefers-reduced-motion:reduce){html:not([data-motion='full']) .ef-select-native-bg,html:not([data-motion='full']) .ef-select-option{transition:none}}
+@media(forced-colors:active){.ef-select[data-dropdown='native'] .ef-select-trigger{color:ButtonText;border:1px solid ButtonText;background:ButtonFace}.ef-select-native-bg,.ef-select-native-shadow{display:none!important}.ef-select-popup[data-dropdown='native']{background:Canvas;color:CanvasText}.ef-select-popup[data-dropdown='native'] .ef-select-option{color:CanvasText}.ef-select-popup[data-dropdown='native'] .ef-select-option[aria-selected='true'],.ef-select-popup[data-dropdown='native'] .ef-select-option.is-active{color:HighlightText;background:Highlight}}
+
+/* Source List/BG includes its fill and rounded attachment, not only shadow.
+   The native popup and its actual live trigger occupy a single top-layer owner;
+   original select/wrapper remain in the form. Up/down metrics share SortNode's
+   source owner with precision-sort.js through sort-menu-geometry.js. */
+.ef-select-native-owner{position:fixed;inset:auto;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;max-width:none;max-height:none;overflow:visible;isolation:isolate;z-index:10000}
+.ef-select-native-owner[hidden]{display:none!important}
+.ef-select-native-owner::backdrop{background:transparent}
+.ef-select-native-menu{position:absolute;top:0;overflow:visible;z-index:0}
+.ef-select-native-menu-background{position:absolute;display:block;border:0 solid transparent;border-image-slice:45 fill;border-image-repeat:stretch;filter:brightness(.8196078538894653);pointer-events:none}
+.ef-select-native-owner > .ef-select-floating-face{position:absolute;left:0;min-height:0;max-inline-size:none;z-index:1}
+.ef-select-native-menu > .ef-select-popup[data-dropdown='native']{position:absolute;margin:0;background:transparent;box-shadow:none;border:0;max-width:none;max-height:none}
+.ef-select-native-menu .ef-select-popup[data-dropdown='native'] .ef-select-options{padding-block:0}
+@media(forced-colors:active){.ef-select-native-menu-background{background:Canvas;border:1px solid CanvasText;border-image:none;filter:none}}
+
+/* Absolute live faces do not contribute intrinsic width. Use the longest
+   actual option, measured in refresh(), plus source label/arrow insets so a
+   flex parent cannot collapse the wrapper below its visible capsule. Form
+   owners retain their available width; narrow containers may still constrain
+   the full field and expose long labels in the searchable menu. */
+.ef-select[data-dropdown='native']:not(.ef-select-floating-face){min-inline-size:min(100%,var(--ef-select-required-width,0px))}
+.ef-select-native-width{display:none}
+.ef-select[data-dropdown='native'] > .ef-select-native-width{display:block;grid-area:1 / 1;inline-size:var(--ef-select-required-width,0px);max-inline-size:100%;block-size:0;min-inline-size:0;visibility:hidden;pointer-events:none;overflow:clip}
+.ef-select-gutter-probe{display:block;inline-size:calc(63 * var(--ef-select-unit));block-size:calc(63 * var(--ef-select-unit));padding:0;border:0;margin:0;overflow-y:scroll;scrollbar-gutter:stable}
+
+/* Approved ERP arrow belongs to the live trigger, so a source input's hover
+   background shorthand cannot erase it. These are the existing5px gradient
+   halves at right17/right12, with the existing34px text reserve. */
+.ef-select-approved-arrow{display:none;pointer-events:none}
+.ef-select[data-dropdown='approved'] > select.ef-select-source{background-image:none!important}
+.ef-select[data-dropdown='approved'] > button.ef-select-trigger::after{content:none}
+.ef-select[data-dropdown='approved'] .ef-select-approved-arrow{display:block;position:absolute;right:12px;top:50%;width:10px;height:5px;transform:translateY(-50%);background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-size:5px 5px;background-position:left center,right center;background-repeat:no-repeat}
+[dir='rtl'] .ef-select[data-dropdown='approved'] .ef-select-approved-arrow{right:auto;left:12px}
+
+/* Search is an ERP policy independent of the visual dropdown style. Hiding it
+   removes its grid track; native source-sort specimens remain separate owners. */
+.ef-select-search-row[hidden]{display:none!important}
+.ef-select-popup[data-searchable='false']{grid-template-rows:minmax(0,1fr) auto}
+.ef-select-popup[data-searchable='false'].has-selected-tray{grid-template-rows:var(--ef-tray-height,0px) minmax(0,1fr) auto}

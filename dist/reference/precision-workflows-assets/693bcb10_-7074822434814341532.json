@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/693bcb10_-7074822434814341532.png",
+  "spriteObject": -7074822434814341532,
+  "spriteName": "bg_wiki_light_2",
+  "cab": "CAB-693bcb105a5e09a8f701737ecaaa8f1b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8377d3d72597134792eeda5e.ab",
+      "bundleSha256": "7327818b9a6689db773b115202a753d0eff240acdb7613ee64038c648fc44551",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/bg_wiki_light_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 232.0,
+    "height": 108.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 232.0,
+    "height": 108.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5731357562390859364
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    232,
+    108
+  ],
+  "pngSha256": "45e59b0e2961da24dee722730db50f16a4d35082a245e8173ebae0ff11cd99d8"
+}

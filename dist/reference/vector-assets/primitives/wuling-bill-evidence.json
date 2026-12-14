@@ -1,0 +1,44 @@
+{
+  "sourcePath": "assets/beyond/dynamicassets/gameplay/ui/sprites/domaindepot/domainbgmoneyicon/item_domain_jinlong_coupon.png",
+  "cab": "CAB-dc2f04719715a23e67d8b3cda5b2337c",
+  "object": "-754642950532655004",
+  "sourceSize": [
+    200,
+    200
+  ],
+  "sourceCrop": [
+    47,
+    69,
+    155,
+    131
+  ],
+  "frameComponent": "4-connected foreground component; native motif outer frame and two inset holes retained, inner currency mark excluded",
+  "extraction": "Foreground RGB<126 and alpha>128, component1; quantization thresholds distinguish native112 foreground from140 surrounding background, not design constants",
+  "method": "Original fullbounds sourcePNG then contour trace; grayscale native motif rendered via currentColor for adapted usage only",
+  "limitations": [
+    "This is the recoverable DomainBGMoneyIcon motif. WalletIcon and ItemIcon variants are protected/unavailable, so no claim of original wallet SVG identity.",
+    "Rp and $ substitutions are explicit ERP adaptations."
+  ],
+  "revision20261211": {
+    "method": "Straight polygon primitives. Native binary frame boundary observations:inner x8/x87,top9,outer108×62,two8×8holes at90,49 and98,41. Top-right cut constrained45deg and halfpixel intercept99.5. Lower-left line ends61.5 from matching source edge coverage.",
+    "removed": "Tracing cubics that rounded rectangular frame corners and made slight waves on straight edges.",
+    "silhouetteIoU": 0.999137187230371,
+    "comparison": "Reconstructed SVG alpha>=.5 against source connected component at RGB<126 andalpha>128; only2pixels differ of2318union. Not a browser pixel certification.",
+    "files": [
+      "wuling-bill-frame.svg",
+      "currency-rp.svg",
+      "currency-usd.svg"
+    ],
+    "reusability": "Currency files now enclose the frame and currency mark together in#icon; external SVG use includes both."
+  },
+  "revision10Currency": {
+    "classification": "ERP adaptation; the dollar glyph is authored for this bill and is not claimed as a recovered native asset.",
+    "stemWidth": 6.75,
+    "stemBasis": "Existing Rp vertical R stem 2.7 × scale 2.5",
+    "centerX": 47.5,
+    "centerBasis": "Midpoint of native bill interior x8..87 and S path horizontal extrema x35.4..59.6",
+    "sPath": "Same cubic control points as the existing USD curve, scaled2.2 and shifted0.4 right",
+    "verticalBar": "Absolute centered path instead of relative move from S endpoint",
+    "sharedOwner": "ERP callers use the same curated currency SVG #icon as the gallery; no inline duplicate currency paths."
+  }
+}

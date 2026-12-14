@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/075621b7_-6144003970908242498.png",
+  "spriteObject": -6144003970908242498,
+  "spriteName": "circle_btnhintlight_d54",
+  "cab": "CAB-075621b7f645d1f54cb137e3ea8fe248",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b0f85f3ad15484afc3fc49af.ab",
+      "bundleSha256": "26875dceb5e344b2e0b2512f453a70b13f1632bdabfacb79f984ec564676b55a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/circle_btnhintlight_d54.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 58.0,
+    "height": 58.0
+  },
+  "border": {
+    "x": 29.0,
+    "y": 29.0,
+    "z": 29.0,
+    "w": 29.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 56.92387771606445,
+    "height": 56.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4155656644311825854
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    58,
+    58
+  ],
+  "pngSha256": "b4277d798cdfb8f182627b193da6600fc8977088d87f4955ce4c2097f29eba37"
+}

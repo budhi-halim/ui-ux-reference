@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/7ad8c783_6513112683168750311.png",
+  "spriteObject": 6513112683168750311,
+  "spriteName": "gachapool_headhunt_free_deco_3",
+  "cab": "CAB-7ad8c783018b4ec6fd88035561cbb836",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ae847fddb4ff40f8d594ad58.ab",
+      "bundleSha256": "3682d0eb39fc15944c85a74c42b9ebad3daa0eba3d78e553da6059472925edfc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/gachapool/gachapool_headhunt_free_deco_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 51.0,
+    "height": 49.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 51.0,
+    "height": 49.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5884020513431378663
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    51,
+    49
+  ],
+  "pngSha256": "c855004d8b164f96675a4bf0132c3675c06d2524db83be33b1a8b5b709666974"
+}

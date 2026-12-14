@@ -1,0 +1,552 @@
+[
+  {
+    "slot": 1,
+    "file": "precision-navigation-assets/recorded-medal-1.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      376.80000000000007,
+      544.32,
+      698.4,
+      865.92
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      -76,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 2,
+    "file": "precision-navigation-assets/recorded-medal-2.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      525.6,
+      792.96,
+      847.1999999999999,
+      1114.56
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      79,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 3,
+    "file": "precision-navigation-assets/recorded-medal-3.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      674.4,
+      544.32,
+      995.9999999999999,
+      865.92
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      -76,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 4,
+    "file": "precision-navigation-assets/recorded-medal-4.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      823.2,
+      792.96,
+      1144.8,
+      1114.56
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      79,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 5,
+    "file": "precision-navigation-assets/recorded-medal-5.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      972.0,
+      544.32,
+      1293.6,
+      865.92
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      -76,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 6,
+    "file": "precision-navigation-assets/recorded-medal-6.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      1120.8,
+      792.96,
+      1442.3999999999999,
+      1114.56
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      79,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 7,
+    "file": "precision-navigation-assets/recorded-medal-7.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      1269.6,
+      544.32,
+      1591.1999999999998,
+      865.92
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      -76,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 8,
+    "file": "precision-navigation-assets/recorded-medal-8.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      1418.4,
+      792.96,
+      1740.0,
+      1114.56
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      79,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 9,
+    "file": "precision-navigation-assets/recorded-medal-9.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      1567.2,
+      544.32,
+      1888.8,
+      865.92
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      -76,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "slot": 10,
+    "file": "precision-navigation-assets/recorded-medal-10.webp",
+    "sourceFrame": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_144.png",
+    "sourceFrameSHA256": "4246ccf4b38290859d769c5019af842fe24d15ac60ec629901d803c87a9117a0",
+    "recordingPixelBox": [
+      1716.0,
+      792.96,
+      2037.6,
+      1114.56
+    ],
+    "nativeIconSize": [
+      335,
+      335
+    ],
+    "sourceSlot": [
+      300,
+      250
+    ],
+    "sourceSpace": [
+      10,
+      9
+    ],
+    "sourceHolderOffset": [
+      79,
+      0
+    ],
+    "silhouetteStatus": "Video estimate after source MedalIcon/MedalIconBig asset paths absent across24855-node manifest index",
+    "silhouetteNativeVertices": [
+      [
+        167.5,
+        5.5
+      ],
+      [
+        307.5,
+        86.5
+      ],
+      [
+        307.5,
+        249
+      ],
+      [
+        167.5,
+        330
+      ],
+      [
+        27.5,
+        249
+      ],
+      [
+        27.5,
+        86.5
+      ]
+    ]
+  }
+]

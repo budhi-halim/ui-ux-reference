@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/7c46a55a_8433659758736857858.png",
+  "spriteObject": 8433659758736857858,
+  "spriteName": "deco_stretch_line",
+  "cab": "CAB-7c46a55a340447346fce7a5b129a0033",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d7feeaba468ccef4de32d1c9.ab",
+      "bundleSha256": "f968b18b4128ac0184325333aceaab3fdc23b4ebbb80cafde8ed4e8b4e8f14a9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/deco_stretch_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 28.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0,
+    "w": 1.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 28.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2407646394282564354
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    32
+  ],
+  "pngSha256": "435d55517d82e95719cc2c80e8c0497d961517c45108c41f5aa8965147c1c107"
+}

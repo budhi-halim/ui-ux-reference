@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/a63048b4_5477017077098812453.png",
+  "spriteObject": 5477017077098812453,
+  "spriteName": "bg_ultimate_skill_glow",
+  "cab": "CAB-a63048b4f6c6873d4b1c44381bcee6d3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/60b2f4e113d9c5c3691de374.ab",
+      "bundleSha256": "9189abd84bad6d6cb1bad50b0a9ce985f7f680e5db409063095a01fe39ed4129",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battle/battleactionpanel/bg_ultimate_skill_glow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 92.0,
+    "height": 92.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 91.92388153076172,
+    "height": 91.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8055005299307779109
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    92,
+    92
+  ],
+  "pngSha256": "970f3ac3707225639572f8af5f986d2af317d7502407c49e986f04f4cb31ca23"
+}

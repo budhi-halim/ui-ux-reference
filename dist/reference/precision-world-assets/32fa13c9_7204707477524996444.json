@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/32fa13c9_7204707477524996444.png",
+  "spriteObject": 7204707477524996444,
+  "spriteName": "battery_normal",
+  "cab": "CAB-32fa13c95a9318ad7edab60f367ecfb0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/626ff80ba2b64493da565e0b.ab",
+      "bundleSha256": "e9b7bcfa04b813c570d2c30febfdeb3872ed25aaf52da0464df9cbb2caa6617b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/00temporary/battery_normal.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 52054945286152540
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "540c35746ec12c6fbd5715af915f60ff42d03a32f5ce08f9565698a681d08316"
+}

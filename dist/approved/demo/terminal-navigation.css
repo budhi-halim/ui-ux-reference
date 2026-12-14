@@ -1,0 +1,241 @@
+/* Shared official-site navigation behavior, implemented for the ERP.
+   Desktop: fixed compact footprint, an overlaid backing plane, 300ms ease
+   width/translation, 200ms label opacity, no hover timer or row stagger.
+   Portrait: right hamburger, left-entering full-screen plane, crossfaded X.
+   Readable ERP dimensions, keyboard access and reduced-motion endpoints are
+   adaptations; see the source-fidelity note. This file owns navigation. */
+:root {
+  --terminal-nav-compact: 80px;
+  --terminal-nav-expanded: 240px;
+  --terminal-nav-travel: calc(var(--terminal-nav-expanded) - var(--terminal-nav-compact));
+  --terminal-nav-time: 300ms;
+  --terminal-nav-ease: ease;
+  --terminal-nav-paper: #f2f2f2;
+  --terminal-nav-ink: #191919;
+  --terminal-nav-muted: #707070;
+  --terminal-nav-icon: #999;
+  --terminal-nav-hover: #e5e5e5;
+  --terminal-nav-selection: #dedede;
+  --terminal-nav-edge: #d2d2d2;
+  --terminal-nav-grid: #19191919;
+  --terminal-nav-row: #f2f2f2;
+  --terminal-nav-panel: #fff;
+}
+html[data-theme="dark"] {
+  --terminal-nav-paper: #191919;
+  --terminal-nav-ink: #f2f2f2;
+  --terminal-nav-muted: #b3b3b3;
+  --terminal-nav-icon: #949494;
+  --terminal-nav-hover: #343434;
+  --terminal-nav-selection: #e6e6e6;
+  --terminal-nav-edge: #424242;
+  --terminal-nav-grid: #ffffff19;
+  --terminal-nav-row: #303030;
+  --terminal-nav-panel: #191919;
+}
+.application { margin-left:var(--terminal-nav-compact); transition:none; }
+.terminal-navigation {
+  --nav-visible-width:var(--terminal-nav-compact);
+  position:fixed; top:var(--st-version-height,0px); bottom:0; left:0;
+  width:var(--terminal-nav-compact); z-index:60;
+  display:flex; flex-direction:column; isolation:isolate;
+  color:var(--terminal-nav-ink); overflow:visible;
+}
+.terminal-navigation[data-expanded="true"] { --nav-visible-width:var(--terminal-nav-expanded); }
+.terminal-navigation::before {
+  content:''; position:absolute; z-index:-1; top:0; bottom:0; right:0;
+  width:calc(var(--terminal-nav-expanded) + 16px);
+  background:var(--terminal-nav-paper); border-right:1px solid var(--terminal-nav-edge);
+  box-shadow:3px 0 12px #0000000b;
+  transform:translateX(0); transition:transform var(--terminal-nav-time) var(--terminal-nav-ease);
+}
+.terminal-navigation[data-expanded="true"]::before { transform:translateX(var(--terminal-nav-travel)); }
+.terminal-brand {
+  position:relative; flex:0 0 76px; width:calc(var(--nav-visible-width) - 12px); margin:6px;
+  display:block; color:inherit; text-decoration:none;
+  transition:width var(--terminal-nav-time) var(--terminal-nav-ease);
+}
+.terminal-brand-mark {
+  position:absolute; top:18px; left:12px; font:800 28px/1 var(--body);
+  letter-spacing:-2px; transform-origin:left top;
+  transition:transform var(--terminal-nav-time) var(--terminal-nav-ease);
+}
+.terminal-brand-mark > span { color:#b98068; font-weight:500; margin-inline:1px; }
+html[data-theme="dark"] .terminal-brand-mark > span { color:var(--peach,#FDCFBB); }
+.terminal-brand-caption {
+  position:absolute; top:25px; left:92px; font:600 12px/1.35 var(--body);
+  letter-spacing:.08em; opacity:0; transform:translateX(-16px); white-space:nowrap;
+  transition:opacity 200ms ease,transform 300ms ease; pointer-events:none;
+}
+.terminal-navigation[data-expanded="true"] .terminal-brand-mark { transform:translateX(4px) scale(1.5); }
+.terminal-navigation[data-expanded="true"] .terminal-brand-caption { opacity:1; transform:none; }
+.terminal-nav-scroll {
+  flex:1; min-height:0; width:var(--nav-visible-width); overflow:auto; overflow-x:hidden;
+  overscroll-behavior:contain; padding:6px; scroll-padding:6px;
+  transition:width 300ms ease;
+}
+.terminal-nav-links { position:relative; display:flex; flex-direction:column; gap:12px; padding-block:6px; }
+.terminal-nav-selection {
+  position:absolute; top:0; left:0; right:0; height:52px;
+  background:var(--terminal-nav-selection); border-left:6px solid #191919;
+  border-radius:2px; pointer-events:none;
+  transition:transform 300ms ease,height 300ms ease;
+}
+html[data-theme="dark"] .terminal-nav-selection { border-left-color:var(--peach,#FDCFBB); }
+.terminal-navigation:not([data-ready="true"]) .terminal-nav-selection { transition:none; }
+.terminal-nav-link {
+  position:relative; display:flex; align-items:center; flex:0 0 52px; min-height:52px;
+  width:100%; color:var(--terminal-nav-ink); border-radius:2px; text-decoration:none;
+  font:500 14px/1.25 var(--body); isolation:isolate;
+}
+.terminal-nav-link::before {
+  content:''; position:absolute; inset:0; border-radius:2px; z-index:-1;
+  background:var(--terminal-nav-hover); opacity:0; transition:opacity 200ms ease;
+}
+.terminal-nav-link:hover:not(.is-active)::before { opacity:1; }
+.terminal-nav-link > svg:first-child {
+  position:absolute; left:16px; width:24px; height:24px; color:var(--terminal-nav-icon);
+  fill:none; stroke:currentColor; stroke-width:1.6; transition:color 200ms ease;
+}
+.terminal-nav-link:hover > svg:first-child { color:var(--terminal-nav-ink); }
+.terminal-nav-link > span {
+  display:block; position:absolute; left:72px; right:12px; opacity:0;
+  transform:translateX(-16px); transition:opacity 200ms ease,transform 300ms ease;
+  white-space:nowrap; pointer-events:none;
+}
+.terminal-navigation[data-expanded="true"] .terminal-nav-link > span { opacity:1; transform:none; }
+.terminal-nav-link.is-active { color:#191919; font-weight:650; }
+.terminal-nav-link.is-active > svg:first-child { color:#191919; }
+.terminal-nav-chevron { display:none; }
+.terminal-nav-footer {
+  flex:0 0 76px; width:var(--nav-visible-width); padding:12px 6px 18px;
+  border-top:1px solid var(--terminal-nav-edge); transition:width 300ms ease;
+}
+.terminal-nav-switcher {
+  position:relative; display:flex; align-items:center; width:100%; min-height:44px;
+  color:var(--terminal-nav-ink); background:var(--terminal-nav-row); border-radius:2px;
+}
+.terminal-nav-switcher > svg { width:23px; height:23px; margin-left:16px; fill:none; stroke:currentColor; stroke-width:1.5; }
+.terminal-nav-switcher > span {
+  position:absolute; left:72px; right:8px; text-align:left; font:500 13px/1.3 var(--body);
+  opacity:0; transform:translateX(-16px); transition:opacity 200ms ease,transform 300ms ease;
+}
+.terminal-navigation[data-expanded="true"] .terminal-nav-switcher > span { opacity:1; transform:none; }
+.terminal-nav-switcher:hover { background:var(--terminal-nav-hover); }
+.terminal-navigation[data-expanded="true"] .terminal-nav-switcher > svg { transform:rotate(180deg); }
+.terminal-navigation :is(a,button):focus-visible { outline-color:var(--focus); }
+.topbar-context { display:flex; align-items:center; min-width:0; gap:12px; }
+.terminal-mobile-home,.terminal-mobile-toggle { display:none; }
+
+/* Native dialog supplies modal focus, inert background and Escape semantics.
+   Its independently moving plane cannot clip the stationary close control. */
+dialog.terminal-mobile-menu {
+  position:fixed; inset:var(--st-version-height,0px) 0 0; margin:0; padding:0;
+  width:auto; max-width:none; height:calc(100dvh - var(--st-version-height,0px)); max-height:none;
+  border:0; background:transparent; color:var(--terminal-nav-ink); overflow:hidden;
+}
+dialog.terminal-mobile-menu:not([open]) { display:none; }
+dialog.terminal-mobile-menu::backdrop { background:transparent; }
+.terminal-mobile-panel {
+  position:absolute; inset:0; display:flex; flex-direction:column;
+  background:var(--terminal-nav-panel); transform:translateX(-105%);
+  transition:transform 300ms ease; isolation:isolate;
+}
+.terminal-mobile-panel::before {
+  content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background-image:linear-gradient(45deg,transparent 49.5%,var(--terminal-nav-grid) 50%,transparent 50.5%),
+    linear-gradient(to right,var(--terminal-nav-grid) 1px,transparent 1px),
+    linear-gradient(to bottom,var(--terminal-nav-grid) 1px,transparent 1px);
+  background-size:108.5px 108.5px;
+}
+.terminal-mobile-menu[data-open="true"] .terminal-mobile-panel { transform:translateX(0); }
+.terminal-mobile-brand {
+  position:absolute; top:18px; left:18px; z-index:2; color:var(--terminal-nav-ink);
+  font:800 27px/1 var(--body); letter-spacing:-2px; text-decoration:none;
+  transform-origin:left top; transform:none; transition:transform 300ms ease;
+}
+.terminal-mobile-brand > span { color:#b98068; font-weight:500; }
+html[data-theme="dark"] .terminal-mobile-brand > span { color:var(--peach,#FDCFBB); }
+.terminal-mobile-menu[data-open="true"] .terminal-mobile-brand {
+  transform:translateX(max(6px,calc((100vw - 500px)/2 - 18px))) scale(1.5);
+}
+.terminal-mobile-menu > .terminal-mobile-toggle { display:grid; position:absolute; z-index:3; right:14px; top:10px; }
+.terminal-mobile-scroll {
+  flex:1; min-height:0; overflow:auto; overscroll-behavior:contain;
+  margin-top:96px; padding:6px max(18px,calc((100% - 500px)/2)) 30px; scroll-padding:6px;
+}
+.terminal-mobile-links { display:flex; flex-direction:column; gap:12px; padding:6px; }
+.terminal-mobile-links .terminal-nav-link { min-height:54px; flex-basis:54px; background:var(--terminal-nav-row); }
+.terminal-mobile-links .terminal-nav-link > svg:first-child { left:18px; color:var(--terminal-nav-muted); }
+.terminal-mobile-links .terminal-nav-link > span {
+  position:static; margin-left:64px; padding:6px 32px 6px 18px; border-left:1px solid var(--terminal-nav-edge);
+  opacity:1; transform:none; font-size:16px; line-height:1.4; white-space:normal;
+}
+.terminal-mobile-links .terminal-nav-link .terminal-nav-chevron {
+  display:block; position:absolute; right:16px; width:12px; height:18px;
+  fill:none; stroke:currentColor; stroke-width:1.6; opacity:.6;
+}
+.terminal-mobile-links .terminal-nav-link.is-active { background:var(--peach,#FDCFBB); color:#191919; }
+.terminal-mobile-links .terminal-nav-link.is-active > svg:first-child { color:#191919; }
+.terminal-mobile-links .terminal-nav-link.is-active > span { border-left-color:#19191970; }
+.terminal-mobile-footer { margin:24px 6px 0; border-top:1px solid var(--terminal-nav-edge); padding-top:18px; }
+.terminal-mobile-footer > p { margin:0 0 14px; color:var(--terminal-nav-muted); font-size:12px; letter-spacing:.06em; }
+.terminal-mobile-wordmark {
+  display:block; font:800 clamp(34px,8vw,64px)/1.15 var(--display); letter-spacing:-.04em;
+  color:transparent; -webkit-text-stroke:1px var(--terminal-nav-muted); opacity:.35;
+}
+.terminal-mobile-toggle {
+  flex:0 0 44px; width:44px; height:44px; min-height:44px; padding:8px;
+  place-items:center; color:var(--ink); position:relative;
+}
+.terminal-mobile-toggle > svg { position:absolute; inset:10px; width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2.6; transition:opacity 200ms ease-out; }
+.terminal-mobile-toggle .nav-menu-cross { opacity:0; }
+.terminal-mobile-toggle[data-open="true"] .nav-menu-lines { opacity:0; }
+.terminal-mobile-toggle[data-open="true"] .nav-menu-cross { opacity:1; }
+.terminal-mobile-toggle:hover { background:color-mix(in srgb,var(--ink) 7%,transparent); }
+html[data-mobile-menu-open="true"] { overflow:hidden; }
+
+/* The official uses portrait orientation. Compact landscape ERP windows also
+   get the same mobile menu so labels never depend on hovering a tiny screen. */
+@media (orientation:portrait),(max-width:760px) {
+  .terminal-navigation { display:none; }
+  .application { margin-left:0; }
+  html.st-version-enabled[data-st-version="revised"] .topbar {
+    position:sticky; top:var(--st-version-height,0px); height:64px; min-height:64px;
+    padding:0 14px; gap:12px; background:var(--header); backdrop-filter:blur(12px);
+  }
+  .topbar-context { flex:0 0 auto; }
+  .topbar-context > :not(.terminal-mobile-home) { display:none; }
+  .terminal-mobile-home { display:block; font:800 27px/1 var(--body); letter-spacing:-2px; color:var(--ink); text-decoration:none; padding:6px; }
+  .terminal-mobile-home > span { color:#b98068; font-weight:500; }
+  html[data-theme="dark"] .terminal-mobile-home > span { color:var(--peach,#FDCFBB); }
+  .topbar-right { gap:12px; margin-left:auto; width:auto; }
+  .topbar-right .global-search-button { padding:0; min-width:32px; border:0; }
+  .topbar-right :is(.global-search-button > span,.global-search-button kbd,.theme-button > span,.interface-settings summary > span) { display:none; }
+  .topbar-right .suite-icon-button { min-width:32px; }
+  .topbar-right .terminal-mobile-toggle { display:grid; }
+  .topbar .interface-settings summary { padding:0 4px; }
+}
+@media (max-width:380px) {
+  html.st-version-enabled[data-st-version="revised"] .topbar { padding-inline:8px; }
+  .topbar-right { gap:12px; }
+  .terminal-mobile-scroll { padding-inline:12px; }
+}
+html[data-motion="reduced"] :is(.terminal-brand,.terminal-brand-mark,.terminal-brand-caption,.terminal-nav-scroll,.terminal-nav-selection,.terminal-nav-footer,.terminal-nav-link > span,.terminal-nav-switcher > span,.terminal-mobile-panel,.terminal-mobile-brand) { transition:none; }
+html[data-motion="reduced"] .terminal-mobile-toggle > svg { transition-duration:130ms; }
+html[data-motion="reduced"] .terminal-navigation::before { transition:none; }
+@media(prefers-reduced-motion:reduce) {
+  :is(.terminal-brand,.terminal-brand-mark,.terminal-brand-caption,.terminal-nav-scroll,.terminal-nav-selection,.terminal-nav-footer,.terminal-nav-link > span,.terminal-nav-switcher > span,.terminal-mobile-panel,.terminal-mobile-brand) { transition:none; }
+  .terminal-mobile-toggle > svg { transition-duration:130ms; }
+  .terminal-navigation::before { transition:none; }
+}
+@media(forced-colors:active) {
+  .terminal-navigation,.terminal-mobile-menu { --terminal-nav-paper:Canvas; --terminal-nav-panel:Canvas; --terminal-nav-ink:CanvasText; --terminal-nav-muted:CanvasText; --terminal-nav-icon:CanvasText; --terminal-nav-hover:Canvas; --terminal-nav-row:Canvas; --terminal-nav-selection:Highlight; --terminal-nav-edge:CanvasText; }
+  .terminal-nav-selection { border-color:Highlight; }
+  .terminal-nav-link.is-active,.terminal-nav-link.is-active > svg:first-child { color:HighlightText; }
+  .terminal-mobile-links .terminal-nav-link.is-active { background:Highlight; color:HighlightText; }
+  .terminal-mobile-links .terminal-nav-link.is-active > svg:first-child { color:HighlightText; }
+  .terminal-mobile-links .terminal-nav-link.is-active > span { border-left-color:HighlightText; }
+  .terminal-mobile-panel::before,.terminal-mobile-wordmark { display:none; }
+}
+@media print { .terminal-navigation,.terminal-mobile-menu,.terminal-mobile-toggle { display:none !important; }.application { margin-left:0; } }

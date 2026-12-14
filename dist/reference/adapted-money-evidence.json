@@ -1,0 +1,96 @@
+{
+  "revision": "2026-12-11 exact decimal input recovery",
+  "classification": "ERP/browser adaptation; no claim of native game price input",
+  "sourceOwners": {
+    "numberSelector": "precision-controls.js / Gear NumberSelector",
+    "percentageSlider": "precision-controls.js / ShopDetailPanel",
+    "currencySelector": "source-toggle.js / CommonToggle",
+    "formLayout": "existing adapted form tokens and explicitly documented browser layout"
+  },
+  "policy": {
+    "canonicalStorage": "decimal string",
+    "arithmetic": "BigInt coefficient and integer scale",
+    "defaultCurrencyPrecisionCap": null,
+    "defaultWholeDigitCap": null,
+    "typedDecimalKeys": [
+      ".",
+      ","
+    ],
+    "liveGrouping": true,
+    "unknownLocaleAmbiguousPaste": "reject with message and preserve preceding entry",
+    "division": "explicit result scale; exact or explicitly chosen rounding policy",
+    "currencySwitch": "separate drafts and saved values, no conversion"
+  },
+  "automatedVerification": {
+    "command": "node --test tests/adapted-money.test.mjs",
+    "passed": 15,
+    "failed": 0,
+    "scope": [
+      "exact large/fractional arithmetic",
+      "explicit division rounding",
+      "typed live grouping and both decimal keys",
+      "middle edits and grouping-boundary deletion",
+      "undo and redo",
+      "paste/copy/cut",
+      "locale and currency draft preservation",
+      "IME and uncancelable native input fallback",
+      "single input event per native edit",
+      "rejected empty paste, required validation persistence and explicit clear recovery",
+      "explicit constraints",
+      "disposal"
+    ]
+  },
+  "moduleVerification": [
+    "node --check dist/reference/adapted-numeric-specimens.js",
+    "Node import without browser globals at module evaluation"
+  ],
+  "browserVerification": {
+    "status": "not run in restored environment",
+    "reason": "browser verification surface unavailable",
+    "notClaimed": [
+      "visual equivalence",
+      "physical phone editing",
+      "physical HDR output"
+    ]
+  },
+  "boundaries": [
+    "Does not migrate the older full ERP store to decimal strings.",
+    "Legacy minor-unit formatter remains for predefined integer fixture records.",
+    "Percentage slider visual detents do not cap direct input precision."
+  ],
+  "files": [
+    {
+      "path": "dist/reference/adapted-money.js",
+      "sha256": "ed68cb783677822b6fb165019199a2a2bb6ffbae6be930cef2f348ddf53b137c"
+    },
+    {
+      "path": "dist/reference/adapted-numeric-specimens.js",
+      "sha256": "79cf7e4b85aa95d6348dd91231ad34001a8009c4ef4bd7299186747089601656"
+    },
+    {
+      "path": "dist/reference/adapted-numeric-specimens.css",
+      "sha256": "bcf514432a398e207372e0f0ca61433e7c77b52d6e501cdd0f5783535a22a62a"
+    },
+    {
+      "path": "tests/adapted-money.test.mjs",
+      "sha256": "b3ac7e99f5f3af7233dac5acc14fb01e2359d8a48f60f719081578722b29edd1"
+    }
+  ],
+  "integrationReview": {
+    "method": "Source/API and lifecycle review; no new browser QA",
+    "corrected": [
+      "Implicit label wrapping a multi-control pack stepper removed",
+      "Line removal restores focus to adjacent row or Add line",
+      "Empty rejected paste remains invalid in ARIA and native form validity",
+      "Price errors and validation visibility survive locale/currency draft switches"
+    ],
+    "checked": [
+      "No price/record output selectors collide with source toggle values",
+      "No monetary amount converts to Number in numeric specimens",
+      "Controller construction does not emit before family state initialization",
+      "Line controllers dispose before row replacement",
+      "Rp and USD keep independent draft and saved values",
+      "Generic field styles exclude source controls"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/696513ab_-7227281495927177481.png",
+  "spriteObject": -7227281495927177481,
+  "spriteName": "icon_facshadowpin",
+  "cab": "CAB-696513abece2919e99b8f104249aaab6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/214db69095cebc9ee49fe3c1.ab",
+      "bundleSha256": "5b07dad9eece7275c01b9748d4b08cc30ad130cf4f5f3e6a15d11d544b57c9b1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_facshadowpin.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 33.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 33.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8771987752404958967
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    33
+  ],
+  "pngSha256": "273feb87a75362b23985e07ed685da4cf29f9375744444022388f6f7f7ba27c6"
+}

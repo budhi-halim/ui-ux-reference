@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-7648812396021225786.png",
+  "spriteObject": 7648812396021225786,
+  "spriteName": "icon_playstation_leftstickbtn",
+  "cab": "CAB-805bcc1db97374176b94c7153b6fd1f8",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/582e1ead9a2ca2e715129c40.ab",
+      "bundleSha256": "0e100e1792f981ffca9966c4c3fabfc15cf31cdd785aa6d13a2e5fd800eeadf5",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_leftstickbtn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0761204957962036,
+    "width": 71.84776306152344,
+    "height": 71.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2026148939943241414
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "4155bb794cfa9d8d5fc91854e1dd82bb2cbbfedeede7c6e6d0c455148f2b6d98"
+}

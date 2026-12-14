@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/d01dfb94_-417498222993693572.png",
+  "spriteObject": -417498222993693572,
+  "spriteName": "deco_levelchangearrow",
+  "cab": "CAB-d01dfb9418ab279226b06595990b6f8f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/14610b0647f53c223f13451d.ab",
+      "bundleSha256": "f92469dcd156ed82a50ff429763f6e39b16ff936ab01fa42d7d254c165ac0c04",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/deco_levelchangearrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6604033987435256708
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    30,
+    30
+  ],
+  "pngSha256": "fe5e297940067991541f6db9f62992bd9a216e59cb80a3b9e9cf7570794c6fa2"
+}

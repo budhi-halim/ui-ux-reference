@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/bd9d0e34_5058913664488083048.png",
+  "spriteObject": 5058913664488083048,
+  "spriteName": "deco_mission_mask_01",
+  "cab": "CAB-bd9d0e34ce25b6f9c1eea484a201756c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f1a3e367f40d22d86b43b897.ab",
+      "bundleSha256": "09c8b404bdcea7629380ecffa55c133f788614e921013174f1417258893eb339",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/deco_mission_mask_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 63.0,
+    "height": 63.0
+  },
+  "border": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 30.0,
+    "w": 30.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 63.0,
+    "height": 63.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2888338917333430680
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    63,
+    63
+  ],
+  "pngSha256": "107ca81fce941e65fee0824e79bd37fbf3b849a47f440975aed0e72b5150cf4f"
+}

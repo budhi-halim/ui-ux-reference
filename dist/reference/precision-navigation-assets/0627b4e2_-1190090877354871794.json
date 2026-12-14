@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/0627b4e2_-1190090877354871794.png",
+  "spriteObject": -1190090877354871794,
+  "spriteName": "deco_uparrow_01",
+  "cab": "CAB-0627b4e2cb4f2c2b1c5e6aa763733771",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/aa12953eaaffad754cbea295.ab",
+      "bundleSha256": "54e090caa17116569f80ee5a81cd6171237a1a1cb68f4bf65eca5e79c800e41a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/battlepass/battlepasspanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 58.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 58.0,
+    "height": 44.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1679635183095417842
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    58,
+    44
+  ],
+  "pngSha256": "f8b69e39479dfed293ec448881f11afb1523024be901a0ca22b60c9ca010137c"
+}

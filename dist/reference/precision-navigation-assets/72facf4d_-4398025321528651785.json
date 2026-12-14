@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/72facf4d_-4398025321528651785.png",
+  "spriteObject": -4398025321528651785,
+  "spriteName": "bg_pullwire",
+  "cab": "CAB-72facf4dd19097b49f8634000db4797c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9b4bcac177b66ec74affce8e.ab",
+      "bundleSha256": "4ff38512fb308fb4dd2d566c286b7b962d73dac4fdf9c864f434f2ffba817513",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_pullwire.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 58.0
+  },
+  "border": {
+    "x": 28.0,
+    "y": 29.0,
+    "z": 30.0,
+    "w": 28.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 58.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3866716411186540553
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    58
+  ],
+  "pngSha256": "d07de68cfefe4a66cdc83503b75d4c131906ec8c902ac512f7c6946202c55dde"
+}

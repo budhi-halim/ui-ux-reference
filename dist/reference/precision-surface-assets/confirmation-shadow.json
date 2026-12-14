@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/confirmation-shadow.png",
+  "spriteObject": -2259338136111074994,
+  "spriteName": "pup_up_Shadow",
+  "cab": "CAB-bfc4bef563b1f0f94af5a480b294d345",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0e5e5f0c80ea3c631d708c58.ab",
+      "bundleSha256": "5f3e373e38c929e7782585cd3ab61dca61abdc43a8162189cc75d4aedeec06b5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/commonpopup/pup_up_shadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 8.0,
+    "height": 215.0
+  },
+  "border": {
+    "x": 3.0,
+    "y": 0.0,
+    "z": 3.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 8.0,
+    "height": 215.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5152256907021136206
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    8,
+    215
+  ],
+  "pngSha256": "8209f3532f075988f6cf527b8eb372377452d5fc3abb883163abd848e957299c"
+}

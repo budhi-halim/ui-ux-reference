@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/2da3deb7_-8301571901437907873.png",
+  "spriteObject": -8301571901437907873,
+  "spriteName": "bg_whitemask_new",
+  "cab": "CAB-2da3deb76c500c31a95ae042e560113a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d9af04a395c3f0655a0e669b.ab",
+      "bundleSha256": "6edcec3e37b9e3174622781a79a72ea8029e55875cfc512d076c38fabf7175fc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_whitemask_new.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 241.0,
+    "height": 46.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 238.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 200.98709106445312,
+    "height": 46.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4571963306900188255
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    241,
+    46
+  ],
+  "pngSha256": "08904f21b6fe846897b860a41b54fe54b0e7fd76d473799291c29da6812b8193"
+}

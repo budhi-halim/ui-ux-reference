@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "family": "confirmation",
+  "nativeCanvas": [
+    2400,
+    1500
+  ],
+  "source": "number_fidelity/decoded_popups/commonpopuppanel.json",
+  "runtime": "UI/Panels/CommonPopUp/CommonPopUpCtrl.lua",
+  "content": {
+    "heightMin": 390,
+    "layoutPadding": [
+      0,
+      75,
+      0,
+      75
+    ],
+    "gap": 15,
+    "alignment": "middle center"
+  },
+  "text": {
+    "question": {
+      "size": 36,
+      "weight": 400,
+      "style": 0,
+      "color": "#000000",
+      "width": 1800,
+      "margin": [
+        16,
+        -8.5,
+        0,
+        0
+      ]
+    },
+    "subtitle": {
+      "size": 26.299999237060547,
+      "color": "#707070",
+      "width": 1210
+    },
+    "toggle": {
+      "size": 26,
+      "color": "#7a7a7a",
+      "spacing": 10,
+      "leftPadding": -13,
+      "topPadding": 15,
+      "minHeight": 50,
+      "graphicLayout": [
+        68,
+        40
+      ],
+      "frame": [
+        48,
+        48
+      ]
+    }
+  },
+  "fontMetrics": {
+    "fontAsset": "DefaultFont_EN_Static",
+    "pointSize": 42,
+    "ascent": 39,
+    "descent": 10,
+    "lineHeight": 49
+  },
+  "actions": {
+    "size": [
+      401,
+      99
+    ],
+    "gap": 27,
+    "railHeight": 120,
+    "topPadding": 10
+  },
+  "background": {
+    "widthDelta": 427.9999694824219,
+    "heightDelta": 141.99998474121094,
+    "anchoredPosition": [
+      214,
+      -5.500003814697266
+    ],
+    "pivot": [
+      1,
+      0.5
+    ]
+  },
+  "motion": {
+    "enter": "commonpopuo_in",
+    "exit": "commonpopuo_out",
+    "sourceContracts": "source-contracts.json#clipContracts"
+  },
+  "videoCheck": {
+    "frame": "evidence/frames/05-confirmation.webp",
+    "scale": 0.96,
+    "opaqueRibbonTop": 524.64,
+    "opaqueRibbonBottom": 919.2,
+    "observedBounds": [
+      524,
+      920
+    ]
+  },
+  "missingAssets": [
+    {
+      "path": "Assets/Beyond/Arts/UI/Sprites/CommonPopUp/common_pop_up_line.png",
+      "checked": [
+        "all 16,457 supplied source bundles indexed by asset path",
+        "Part 1 and Part 2 manifests",
+        "collection_plan.json"
+      ],
+      "fallback": "Recorded decoration crop; its source rectangle remains available in the prefab."
+    }
+  ],
+  "presentation": "Uniform reference-viewer fit/zoom. Original backdrop is non-interactive context. Native text, actions, checkbox, plane expansion and dismissal are live DOM."
+}

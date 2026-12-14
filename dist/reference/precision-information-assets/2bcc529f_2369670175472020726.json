@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/2bcc529f_2369670175472020726.png",
+  "spriteObject": 2369670175472020726,
+  "spriteName": "icon_common_hot",
+  "cab": "CAB-2bcc529f9093e668aa69be7dbe066b03",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ea69a73b183fb58e01e0d4aa.ab",
+      "bundleSha256": "8caccc6baa1c8b117e90f45e0c8cf0f50d3459f61ca9947fd099047b03575922",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_hot.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8850976044619328758
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    28
+  ],
+  "pngSha256": "f951e71161fc8c67bb516663d43accd64d2b0da36f8506119cba8bfd0d270e75"
+}

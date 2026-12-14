@@ -1,0 +1,581 @@
+/* Endfield reference study — material roles, not a universal card treatment.
+   ERP palette values and dimensions are design choices, not official game tokens.
+   All six appearances share the same DOM, layout and component geometry. */
+
+:root {
+  --ef-contour: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='360' viewBox='0 0 480 360' fill='none' stroke='%238d9395' stroke-width='1'%3E%3Cpath d='M210-30C161 21 232 41 208 88S97 103 109 157 195 171 176 226 109 300 151 385M235-30C184 18 257 45 231 93S121 113 133 159 217 180 199 230 132 309 176 385M260-30C210 20 283 53 256 101S148 120 158 165 242 191 225 238 160 317 202 385M285-30C239 20 309 64 282 111S174 131 185 175 270 202 251 249 189 327 231 385M310-30C267 28 337 74 309 122S200 143 214 188 297 214 279 261 218 338 260 385M335-30C295 38 367 85 338 136S229 157 244 202 327 228 309 274 248 348 290 385M361-30C326 49 397 98 369 150S260 172 276 219 359 243 342 291 280 361 321 395M388-30C358 62 430 112 402 166S292 190 310 237 394 261 376 310 316 382 356 415M416-30C392 75 464 129 437 185S328 211 347 257 430 282 412 334 353 401 392 435M445-30C428 89 500 148 474 207S367 236 388 282 471 310 452 361 395 425 435 460'/%3E%3C/svg%3E");
+  --ef-inspector-ink: #f2f2ee;
+  --ef-inspector-muted: #c4c9c8;
+  --ef-inspector-line: #ffffff35;
+  --ef-inspector-surface: #ffffff13;
+  --ef-inspector-detail: #11171975;
+  --ef-plaque-bg: #282d2f;
+  --ef-plaque-ink: #f4f4ef;
+  --ef-contour-opacity: .22;
+  --ef-canvas-grid: #343d4210;
+  --ef-instrument-core: #f0f1eb99;
+  --ef-paper: #efefeb;
+}
+
+/* 01 Terminal: pale technical plane beside a smoke-gray information pane. */
+html[data-skin="field"] {
+  --page: #d9dcdb;
+  --ink: #292d2f;
+  --muted: #586062;
+  --line: #acb2b2;
+  --line-soft: #c3c8c5;
+  --surface: #edf0ec;
+  --surface-alt: #dde1de;
+  --input: #f8f9f5;
+  --header: #ecefeaed;
+  --nav: #e6e8e3;
+  --nav-ink: #2b3032;
+  --inverse: #2a3032;
+  --inverse-ink: #f3f4ee;
+  --ring-track: #a9b0af;
+  --ring-frame: #6d7779;
+  --focus: #714733;
+  --shadow: none;
+  --surface-texture: none;
+  --page-texture: linear-gradient(116deg, #f1f3ee8c 0%, #d8ddda12 45%, #b4bcbc4d 100%);
+  --ef-paper: #eef0ec;
+  --ef-inspector-top: #555d60;
+  --ef-inspector-bottom: #282e31;
+  --ef-inspector-ink: #f4f4f0;
+  --ef-inspector-muted: #d2d7d5;
+  --ef-inspector-line: #ffffff38;
+  --ef-inspector-surface: #e4e8e514;
+  --ef-inspector-detail: #1d242775;
+  --ef-plaque-bg: #2b3133;
+  --ef-plaque-ink: #f3f4ee;
+  --ef-instrument-core: #f0f2eead;
+}
+
+html[data-skin="field"][data-theme="dark"] {
+  --page: #24282b;
+  --ink: #eff0ec;
+  --muted: #bfc4c3;
+  --line: #5c6366;
+  --line-soft: #464e51;
+  --surface: #343b3e;
+  --surface-alt: #414a4d;
+  --input: #293134;
+  --header: #2e3539ed;
+  --nav: #1b2225;
+  --nav-ink: #ebeeea;
+  --inverse: #eceedf;
+  --inverse-ink: #293134;
+  --ring-track: #626d70;
+  --ring-frame: #aab4b5;
+  --focus: #FDCFBB;
+  --page-texture: linear-gradient(116deg, #40494e4d 0%, #20272c00 48%, #12181d5c 100%);
+  --ef-paper: #343b3e;
+  --ef-inspector-top: #4b555a;
+  --ef-inspector-bottom: #202a30;
+  --ef-inspector-ink: #f4f4ef;
+  --ef-inspector-muted: #cbd0cf;
+  --ef-inspector-line: #ffffff30;
+  --ef-inspector-surface: #e4e8e512;
+  --ef-inspector-detail: #17212780;
+  --ef-plaque-bg: #ebeee7;
+  --ef-plaque-ink: #2b3337;
+  --ef-canvas-grid: #e6eae914;
+  --ef-instrument-core: #2d393fb0;
+  --ef-contour-opacity: .17;
+}
+
+/* 02 Technical: neutral drawing paper, clear registration and flat surfaces. */
+html[data-skin="signal"] {
+  --page: #efefef;
+  --ink: #2d2d2d;
+  --muted: #676767;
+  --line: #bababa;
+  --line-soft: #d1d1d1;
+  --surface: #f7f7f7;
+  --surface-alt: #e5e5e5;
+  --input: #fdfdfd;
+  --header: #efefef;
+  --nav: #e5e5e5;
+  --nav-ink: #323232;
+  --inverse: #373737;
+  --inverse-ink: #f4f4f4;
+  --ring-track: #bbbbbb;
+  --ring-frame: #7e7e7e;
+  --focus: #714733;
+  --shadow: none;
+  --surface-texture: none;
+  --page-texture: linear-gradient(90deg, #40404010 1px, transparent 1px), linear-gradient(#40404010 1px, transparent 1px);
+  --ef-paper: #f7f7f7;
+  --ef-inspector-top: #e5e5e5;
+  --ef-inspector-bottom: #dfdfdf;
+  --ef-inspector-ink: #343434;
+  --ef-inspector-muted: #606060;
+  --ef-inspector-line: #69696940;
+  --ef-inspector-surface: #fbfbfb80;
+  --ef-inspector-detail: #fbfbfbb3;
+  --ef-plaque-bg: #3d3d3d;
+  --ef-plaque-ink: #f5f5f5;
+  --ef-canvas-grid: #40404010;
+  --ef-instrument-core: #f5f5f5c7;
+  --ef-contour-opacity: .13;
+}
+
+html[data-skin="signal"][data-theme="dark"] {
+  --page: #272727;
+  --ink: #ededed;
+  --muted: #c5c5c5;
+  --line: #707070;
+  --line-soft: #515151;
+  --surface: #3c3c3c;
+  --surface-alt: #4a4a4a;
+  --input: #343434;
+  --header: #363636;
+  --nav: #2a2a2a;
+  --nav-ink: #ededed;
+  --inverse: #eeeeee;
+  --inverse-ink: #373737;
+  --ring-track: #6b6b6b;
+  --ring-frame: #b9b9b9;
+  --focus: #FDCFBB;
+  --page-texture: linear-gradient(90deg, #e2e2e20b 1px, transparent 1px), linear-gradient(#e2e2e20b 1px, transparent 1px);
+  --ef-paper: #3c3c3c;
+  --ef-inspector-top: #474747;
+  --ef-inspector-bottom: #404040;
+  --ef-inspector-ink: #f3f3f3;
+  --ef-inspector-muted: #d1d1d1;
+  --ef-inspector-line: #e8e8e83d;
+  --ef-inspector-surface: #e8e8e814;
+  --ef-inspector-detail: #32323280;
+  --ef-plaque-bg: #ededed;
+  --ef-plaque-ink: #3e3e3e;
+  --ef-canvas-grid: #e2e2e210;
+  --ef-instrument-core: #3b3b3bc7;
+  --ef-contour-opacity: .13;
+}
+
+/* 03 Console: stronger near-black / warm-white polarity. */
+html[data-skin="ledger"] {
+  --page: #dedede;
+  --ink: #272727;
+  --muted: #5e5e5e;
+  --line: #b8b8b8;
+  --line-soft: #cdcdcd;
+  --surface: #f2f2f2;
+  --surface-alt: #e0e0e0;
+  --input: #fcfcfc;
+  --header: #e7e7e7;
+  --nav: #272727;
+  --nav-ink: #f1f1f1;
+  --inverse: #292929;
+  --inverse-ink: #f4f4f4;
+  --ring-track: #acacac;
+  --ring-frame: #6c6c6c;
+  --focus: #714733;
+  --shadow: none;
+  --surface-texture: none;
+  --page-texture: linear-gradient(130deg, #f2f2f25c 0%, transparent 60%);
+  --ef-paper: #f2f2f2;
+  --ef-inspector-top: #3b3b3b;
+  --ef-inspector-bottom: #292929;
+  --ef-inspector-ink: #f6f6f6;
+  --ef-inspector-muted: #d2d2d2;
+  --ef-inspector-line: #f3f3f33d;
+  --ef-inspector-surface: #eeeeee17;
+  --ef-inspector-detail: #1a1a1a73;
+  --ef-plaque-bg: #353535;
+  --ef-plaque-ink: #f7f7f7;
+  --ef-canvas-grid: #45454512;
+  --ef-instrument-core: #f3f3f3a6;
+  --ef-contour-opacity: .17;
+}
+
+html[data-skin="ledger"][data-theme="dark"] {
+  --page: #171717;
+  --ink: #f2f2f2;
+  --muted: #c5c5c5;
+  --line: #676767;
+  --line-soft: #464646;
+  --surface: #383838;
+  --surface-alt: #484848;
+  --input: #363636;
+  --header: #383838;
+  --nav: #292929;
+  --nav-ink: #f4f4f4;
+  --inverse: #f5f5f5;
+  --inverse-ink: #444444;
+  --ring-track: #717171;
+  --ring-frame: #c8c8c8;
+  --focus: #FDCFBB;
+  --page-texture: linear-gradient(130deg, #57575736 0%, transparent 60%);
+  --ef-paper: #383838;
+  --ef-inspector-top: #f3f3f3;
+  --ef-inspector-bottom: #e2e2e2;
+  --ef-inspector-ink: #434343;
+  --ef-inspector-muted: #626262;
+  --ef-inspector-line: #6b6b6b45;
+  --ef-inspector-surface: #ffffff68;
+  --ef-inspector-detail: #fefefe99;
+  --ef-plaque-bg: #f6f6f6;
+  --ef-plaque-ink: #464646;
+  --ef-canvas-grid: #e9e9e911;
+  --ef-instrument-core: #424242ba;
+  --ef-contour-opacity: .15;
+}
+
+/* Shared shell. Interface text stays regular-width; display type is reserved
+   for instrument readings and identifiers. */
+body {
+  background-color: var(--page);
+  background-image: var(--page-texture);
+  font-family: var(--body);
+}
+html[data-skin="signal"] body { background-size: 96px 96px; }
+body::before {
+  inset: 0;
+  z-index: 0;
+  background: var(--ef-contour) right -90px bottom -80px / 850px auto no-repeat;
+  opacity: var(--ef-contour-opacity);
+}
+.application { position: relative; z-index: 1; }
+.rail {
+  border-right: 1px solid var(--line);
+  background-image: linear-gradient(180deg, #ffffff08, transparent 45%);
+}
+.brand { border-bottom: 1px solid color-mix(in srgb, var(--nav-ink) 14%, transparent); }
+.brand-mark { font-family: var(--body); font-size: 29px; font-weight: 800; letter-spacing: -2.8px; }
+.brand-caption { font-size: 7px; letter-spacing: 1.3px; }
+.module {
+  border-radius: 0 0 5px 5px;
+  background-image: none;
+}
+.module > span { font-size: 10px; font-weight: 600; }
+.module > small { font-family: var(--body); font-size: 8px; }
+html[data-skin] .module.is-active {
+  background-color: var(--peach);
+  background-image: var(--ef-contour);
+  background-size: 180px auto;
+  background-position: 56% 45%;
+  color: #29312e;
+  box-shadow: none;
+}
+.module.is-active::after {
+  background: currentColor;
+  width: 3px;
+  height: 26px;
+  right: 0;
+}
+.module > svg { stroke-width: 1.8; }
+.rail-user { border-color: color-mix(in srgb, var(--nav-ink) 45%, transparent); }
+.topbar {
+  background: var(--header);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-logo { font-size: 15px; font-weight: 750; letter-spacing: -.6px; }
+.topbar-context #current-module { font-size: 10px; letter-spacing: .8px; }
+.demo-badge { border: 0; border-left: 3px solid var(--muted); padding: 1px 7px; }
+.page-heading { min-height: 82px; margin-bottom: 20px; }
+.page-heading h1 {
+  font-family: var(--body);
+  font-size: clamp(28px, 2.6vw, 36px);
+  font-weight: 650;
+  letter-spacing: -1.2px;
+  line-height: 1.15;
+}
+.title-light { font-weight: 350; }
+.heading-slash { opacity: .35; margin: 0 3px; }
+.eyebrow { font-size: 9px; letter-spacing: 1.1px; font-weight: 600; }
+.signal-square { background: var(--ink); box-shadow: 3px 3px 0 var(--peach); }
+.date-number { font-size: 64px; line-height: .88; }
+.heading-meta strong { font-size: 10px; letter-spacing: .3px; }
+.heading-meta span:not(.date-number) { font-size: 11px; }
+.workspace-tabs {
+  background: repeating-linear-gradient(135deg, transparent 0 3px, color-mix(in srgb, var(--ink) 4%, transparent) 3px 4px);
+  border-top-color: var(--line);
+  border-bottom-color: var(--line);
+}
+.workspace-tab { padding-left: 14px; padding-right: 18px; background: var(--ink); color: var(--page); border-radius: 0 0 4px 4px; }
+.workspace-tab::before { height: 0; }
+.tab-index { background: transparent; border-right: 1px solid currentColor; color: inherit; padding: 0 10px 0 0; font-family: var(--body); font-size: 10px; }
+.workspace-tab-info { font-size: 11px; }
+.workspace-tab-info .status-dot { box-shadow: none; }
+
+/* Remove the universal framed-card substrate. Individual roles below, and
+   the companion controls stylesheet, supply their own boundaries. */
+html[data-skin] .surface {
+  border: 1px solid transparent;
+  background: var(--surface);
+  background-image: none;
+  background-size: auto;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+html[data-skin] .surface::before,
+html[data-skin] .surface::after { content: none; background: none; border: 0; box-shadow: none; }
+html[data-skin] .panel-topline { background: transparent; color: inherit; box-shadow: none; }
+html[data-skin] .panel-topline > .micro { color: var(--muted); opacity: 1; }
+
+/* The production instrument belongs to the canvas, not another card. */
+html[data-skin] .output-panel {
+  background: transparent;
+  background-image: none;
+  border-color: transparent;
+  overflow: hidden;
+}
+.output-panel .panel-topline h2 {
+  font-family: var(--body);
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: -.15px;
+  padding: 7px 17px;
+  color: var(--ef-plaque-ink);
+  background: var(--ef-plaque-bg);
+  border-radius: 30px;
+  line-height: 1.2;
+}
+.output-panel .panel-topline > .micro { font-size: 9px; letter-spacing: .5px; }
+.output-instrument { margin-top: 6px; }
+.schematic-underlay {
+  background-image: radial-gradient(circle at center, transparent 25%, var(--ef-canvas-grid) 25.5%, transparent 26%), linear-gradient(90deg, var(--ef-canvas-grid) 1px, transparent 1px), linear-gradient(var(--ef-canvas-grid) 1px, transparent 1px);
+  background-size: auto, 48px 48px, 48px 48px;
+  opacity: .7;
+  transform: none;
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 15%, transparent 72%);
+}
+html[data-skin] .dial-ticks { stroke: var(--ring-frame); stroke-width: 1; opacity: .55; }
+.dial-ticks path:nth-child(3n + 1) { opacity: 0; }
+.dial-ticks path:nth-child(5n) { stroke-width: 2; }
+html[data-skin] .dial-outer {
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-dasharray: 200 45 145 78 180 378;
+  stroke-dashoffset: 55;
+  opacity: .84;
+}
+html[data-skin] .dial-track { stroke: var(--ring-track); stroke-width: 12; stroke-dasharray: 280 14 132 24 245 254; }
+html[data-skin] .dial-progress { stroke: var(--peach); stroke-width: 12; stroke-linecap: butt; }
+html[data-skin] .dial-inner { stroke: var(--ring-frame); stroke-width: 1; stroke-dasharray: 180 10 110 16 260 234; opacity: .72; }
+.dial-brackets { stroke: var(--ink); stroke-width: 1.5; opacity: .4; }
+.dial-cross { opacity: 0; }
+html[data-skin] .dial-reading {
+  background: radial-gradient(ellipse, var(--ef-instrument-core) 35%, transparent 72%);
+}
+.dial-label { font-size: 9px; letter-spacing: 1px; font-weight: 650; margin-bottom: 7px; }
+.dial-reading output { font-size: 108px; line-height: .9; letter-spacing: -2.5px; font-weight: 400; }
+.dial-target { font-size: 22px; margin-top: 8px; }
+html[data-skin] .dial-percent {
+  color: var(--ef-plaque-ink);
+  background: var(--ef-plaque-bg);
+  border: 0;
+  border-radius: 2px;
+  padding: 4px 9px;
+  font-size: 8px;
+  font-weight: 550;
+  margin-top: 15px;
+}
+.instrument-index { font-size: 120px; left: -8px; bottom: 0; opacity: .07; }
+.instrument-marker { font-family: var(--body); font-size: 8px; letter-spacing: .7px; opacity: .8; }
+.output-metrics { border-bottom: 0; padding-bottom: 14px; gap: 12px; }
+.output-metrics > div {
+  position: relative;
+  background: color-mix(in srgb, var(--ef-paper) 72%, transparent);
+  border-top: 1px solid var(--ring-frame);
+  padding: 8px 10px 7px;
+  gap: 6px;
+}
+.output-metrics > div::before { content: ''; position: absolute; left: 0; top: -2px; width: 4px; height: 4px; background: var(--ink); }
+.output-metrics > div + div { border-left: 0; padding-left: 10px; }
+.output-metrics .micro { font-size: 9px; letter-spacing: .6px; }
+.output-metrics strong { font-size: 30px; letter-spacing: -.2px; }
+
+/* Dark/light polarity belongs to the inspector role, independently of the
+   page mode. Scoped tokens keep every label and status legible. */
+html[data-skin] .batch-panel {
+  --focus: var(--ef-inspector-ink);
+  --ink: var(--ef-inspector-ink);
+  --muted: var(--ef-inspector-muted);
+  --line: var(--ef-inspector-line);
+  --line-soft: var(--ef-inspector-line);
+  --surface: var(--ef-inspector-surface);
+  --surface-alt: var(--ef-inspector-detail);
+  color: var(--ef-inspector-ink);
+  background: linear-gradient(155deg, var(--ef-inspector-top), var(--ef-inspector-bottom) 78%);
+  border-color: var(--ef-inspector-line);
+  border-radius: 2px;
+}
+html[data-skin="field"] .batch-panel {
+  background: linear-gradient(155deg,
+    color-mix(in srgb, var(--ef-inspector-top) 94%, transparent),
+    color-mix(in srgb, var(--ef-inspector-bottom) 97%, transparent) 78%);
+  backdrop-filter: blur(12px);
+}
+html[data-skin="field"]:not([data-theme="dark"]) .batch-panel {
+  --ef-inspector-muted: #d2d6d4;
+}
+html[data-skin] .batch-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--ef-contour) right -55px bottom -35px / 430px auto no-repeat;
+  opacity: .2;
+}
+html[data-skin] .batch-panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border: 0;
+  background: repeating-linear-gradient(135deg, transparent 0 3px, var(--ef-inspector-line) 3px 4px);
+  mask-image: linear-gradient(180deg, #000 0%, transparent 27%);
+  opacity: .15;
+}
+.batch-panel .panel-topline > .micro { display: flex; align-items: center; gap: 9px; font-size: 9px; letter-spacing: 1px; }
+.batch-panel .panel-topline > .micro::before {
+  content: '';
+  width: 27px;
+  height: 3px;
+  background: linear-gradient(90deg, currentColor 0 15px, transparent 15px 17px, currentColor 17px 20px, transparent 20px 22px, currentColor 22px 25px, transparent 25px 26px, currentColor 26px);
+  opacity: .6;
+}
+html[data-skin] .panel-topline .status-pill {
+  background: var(--ef-inspector-surface);
+  color: var(--ef-inspector-ink);
+  border: 1px solid var(--ef-inspector-line);
+  padding: 4px 10px;
+  opacity: 1;
+  font-size: 10px;
+  font-weight: 550;
+}
+.batch-panel .status-pill .status-dot { color: var(--peach); box-shadow: none; }
+html[data-skin="signal"]:not([data-theme="dark"]) .batch-panel .status-pill .status-dot,
+html[data-skin="ledger"][data-theme="dark"] .batch-panel .status-pill .status-dot { color: var(--ef-inspector-ink); }
+.batch-title-row { padding-top: 24px; padding-bottom: 22px; border-bottom-color: var(--ef-inspector-line); }
+.batch-record { color: var(--ef-inspector-muted); font-size: 10px; letter-spacing: .8px; }
+.batch-title-row h2 { font-family: var(--body); font-size: 32px; line-height: 1.15; font-weight: 650; letter-spacing: -1px; margin-top: 9px; margin-bottom: 10px; }
+.batch-title-row p { color: var(--ef-inspector-muted); font-size: 12px; }
+html[data-skin] .batch-number {
+  font-size: 77px;
+  line-height: .84;
+  color: var(--ef-inspector-ink);
+  background: transparent;
+  border-left: 1px solid var(--ef-inspector-line);
+  box-shadow: none;
+  padding-left: 20px;
+}
+html[data-skin] .batch-number span { color: var(--ef-inspector-muted); font-size: 9px; letter-spacing: 1.2px; }
+.stage-track::before { background: var(--ef-inspector-line); }
+.stage-button { color: var(--ef-inspector-ink); }
+html[data-skin] .stage-node {
+  position: relative;
+  color: var(--ef-inspector-ink);
+  background: var(--ef-inspector-surface);
+  border: 1px solid var(--ef-inspector-line);
+  border-radius: 2px;
+  outline: 0;
+  box-shadow: 0 0 0 5px var(--ef-inspector-bottom);
+}
+.stage-node::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  pointer-events: none;
+  background: linear-gradient(currentColor, currentColor) left top / 9px 1px no-repeat, linear-gradient(currentColor, currentColor) left top / 1px 9px no-repeat, linear-gradient(currentColor, currentColor) right bottom / 9px 1px no-repeat, linear-gradient(currentColor, currentColor) right bottom / 1px 9px no-repeat;
+  opacity: .32;
+}
+.stage-node svg { stroke-width: 2; }
+html[data-skin] .stage-button.complete .stage-node { color: var(--ef-inspector-ink); background: var(--ef-inspector-surface); border-color: var(--ef-inspector-line); }
+html[data-skin] .stage-button.current .stage-node { color: #29312e; background: var(--peach); border-color: var(--peach); border-radius: 2px; outline: 0; }
+.stage-button.current .stage-node::before { color: var(--peach); opacity: .95; }
+html[data-skin="signal"]:not([data-theme="dark"]) .stage-button.current .stage-node::before,
+html[data-skin="ledger"][data-theme="dark"] .stage-button.current .stage-node::before { color: var(--ef-inspector-ink); }
+.stage-button.is-inspected { border-bottom-color: transparent; }
+.stage-button.is-inspected .stage-node::before { opacity: .95; }
+.stage-button.is-inspected strong { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+html[data-skin] .stage-button:hover .stage-node { box-shadow: 0 0 0 5px var(--ef-inspector-bottom), 0 0 0 6px var(--ef-inspector-line); }
+html[data-skin] .stage-button:active .stage-node { filter: brightness(.88); }
+.module:not(.is-active):active { box-shadow: inset 0 0 0 1px currentColor; }
+.stage-button strong { font-family: var(--body); font-size: 12px; font-weight: 600; }
+.stage-button small { color: var(--ef-inspector-muted); font-size: 10px; }
+.stage-step { font-family: var(--body); color: var(--ef-inspector-muted); font-size: 10px; }
+html[data-skin] .stage-inspector {
+  color: var(--ef-inspector-ink);
+  background: var(--ef-inspector-detail);
+  border-top: 1px solid var(--ef-inspector-line);
+  border-left: 3px solid var(--peach);
+  border-radius: 0;
+}
+.stage-detail-heading .micro { font-size: 11px; letter-spacing: .4px; font-weight: 600; }
+html[data-skin] .stage-inspector p,
+html[data-skin] .stage-timing { color: var(--ef-inspector-muted); opacity: 1; }
+html[data-skin] .stage-inspector p { font-size: 12px; line-height: 1.65; }
+.batch-strip { border-top-color: var(--ef-inspector-line); }
+.batch-strip > span:first-child,
+.batch-customer { color: var(--ef-inspector-muted); }
+.batch-strip .record-link { color: var(--ef-inspector-ink); }
+
+/* Shared responsive type and decoration. No skin changes the layout. */
+@media (min-width: 1600px) {
+  .batch-title-row { padding-top: 30px; padding-bottom: 28px; }
+  .page-heading h1 { font-size: 36px; }
+}
+@media (max-width: 1200px) {
+  .batch-title-row h2 { font-size: 29px; }
+  html[data-skin] .batch-number { font-size: 70px; }
+}
+@media (max-width: 1000px) {
+  .page-heading h1 { font-size: 30px; }
+  .heading-meta .date-number { font-size: 56px; }
+  .batch-title-row h2 { font-size: 27px; }
+  html[data-skin] .batch-number { font-size: 60px; padding-left: 15px; }
+  .stage-button strong { font-size: 11px; }
+  .output-panel .panel-topline h2 { font-size: 13px; padding: 7px 12px; }
+  .output-panel .panel-topline > .micro { font-size: 8px; }
+  .dial-reading output { font-size: 100px; }
+  .brand-mark { font-size: 27px; }
+}
+@media (max-width: 760px) {
+  body::before { background-size: 620px auto; background-position: right -170px bottom -60px; }
+  .rail { border-bottom: 1px solid var(--line); }
+  .brand { border: 0; }
+  .brand-mark { font-size: 26px; }
+  .module > span { font-size: 9px; }
+  .module.is-active::after { width: auto; height: 2px; left: 16px; right: 16px; bottom: 0; }
+  .topbar { backdrop-filter: none; }
+  .page-heading { min-height: 88px; margin-bottom: 17px; }
+  .page-heading h1 { font-size: 29px; letter-spacing: -.9px; }
+  .title-light { font-size: 22px; line-height: 1.2; margin-top: 3px; }
+  .heading-meta .date-number { font-size: 46px; }
+  .heading-meta strong { font-size: 9px; }
+  .heading-meta span:not(.date-number) { font-size: 9px; }
+  .workspace-tab { padding-left: 9px; padding-right: 12px; }
+  .workspace-tab-info { font-size: 9px; }
+  .output-panel .panel-topline h2 { font-size: 14px; padding: 7px 17px; }
+  .output-panel .panel-topline > .micro { font-size: 9px; }
+  .dial-reading output { font-size: 108px; }
+  .instrument-marker { font-size: 7px; }
+  .batch-title-row h2 { font-size: 30px; }
+  html[data-skin] .batch-number { font-size: 72px; }
+  .batch-title-row { padding-top: 24px; padding-bottom: 24px; }
+  .stage-button strong { font-size: 12px; }
+  .stage-button small { font-size: 10px; }
+  .output-metrics { padding-top: 5px; padding-bottom: 15px; }
+}
+@media (max-width: 380px) {
+  .page-heading h1 { font-size: 27px; }
+  .title-light { font-size: 21px; }
+  .heading-meta .date-number { font-size: 41px; }
+  .batch-title-row h2 { font-size: 27px; }
+  html[data-skin] .batch-number { font-size: 62px; }
+  .stage-button strong { font-size: 11px; }
+}
+@media (forced-colors: active) {
+  body::before, .schematic-underlay, .batch-panel::before, .batch-panel::after { display: none; }
+  html[data-skin] .surface, html[data-skin] .batch-panel { background: Canvas; color: CanvasText; border: 1px solid CanvasText; }
+  html[data-skin] .batch-panel { --ef-inspector-ink: CanvasText; --ef-inspector-muted: CanvasText; --ef-inspector-line: CanvasText; --ef-inspector-surface: Canvas; --ef-inspector-detail: Canvas; --ef-inspector-bottom: Canvas; }
+  html[data-skin] .stage-button.current .stage-node { color: HighlightText; background: Highlight; border-color: Highlight; }
+  html[data-skin] .dial-progress { stroke: Highlight; }
+  .output-panel .panel-topline h2, html[data-skin] .dial-percent { background: CanvasText; color: Canvas; }
+}

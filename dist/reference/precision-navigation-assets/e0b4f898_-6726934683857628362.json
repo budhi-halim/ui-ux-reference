@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/e0b4f898_-6726934683857628362.png",
+  "spriteObject": -6726934683857628362,
+  "spriteName": "deco_sns_tweet_decorate_11",
+  "cab": "CAB-e0b4f898cd5688e53c594cc91dbb0584",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f0645ef2d02ac88655de8143.ab",
+      "bundleSha256": "ec58eaacbdb6352b76f136b2d32ad7a226dfaa47d4dc4277ac69a0f8bd8efafa",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/sns/deco_sns_tweet_decorate_11.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 179.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 179.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5421464822081475382
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    179,
+    12
+  ],
+  "pngSha256": "53825c71c57ca39aad7a03f09ebf9e20a9a497caaa4a02f6729a318d383bac00"
+}

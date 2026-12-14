@@ -1,0 +1,11 @@
+{
+  "cab": "CAB-832822a73ac0210f5766f1fb402cb90e",
+  "textureObject": "-5586019266178568448",
+  "textureName": "bg_skillcolor_02",
+  "dimensions": [
+    512,
+    512
+  ],
+  "bundle": "Data/Bundles/Windows/main/872bb5453a8735c3c48f7f76.ab",
+  "bundleSHA256": "3cc6b79d5d4aafefb1bbec982fc02c12476bc7fdc6968ae3384902889cbe560d"
+}

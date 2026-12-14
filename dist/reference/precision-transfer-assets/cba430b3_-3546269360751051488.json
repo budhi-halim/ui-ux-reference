@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/cba430b3_-3546269360751051488.png",
+  "spriteObject": -3546269360751051488,
+  "spriteName": "cover_quality_light01",
+  "cab": "CAB-cba430b347eb5cb61f8ec7803333ca8f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/13aca5194be80a298027315e.ab",
+      "bundleSha256": "171e568db72cb46d11861acae4878ebecd0eb5b25d87bab1c7bbd0a8c6bac70c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/cover_quality_light01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 76.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 180.0,
+    "height": 59.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2646435179806326048
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    180,
+    76
+  ],
+  "pngSha256": "f348822f38def66e86850e4382ca17f51576b5d10f2fa9c3abcfcf2820920a45"
+}

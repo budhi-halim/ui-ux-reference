@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/a2c0db48_-459687628134138029.png",
+  "spriteObject": -459687628134138029,
+  "spriteName": "icon_dungeon_boss_choose",
+  "cab": "CAB-a2c0db485b2ee46b2dc7ef662775e278",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/940b4b733378c109dc090657.ab",
+      "bundleSha256": "ab30e9bd7ce699eaa05203c5580d5590169b30cc3f76badfc4380389c7a8674f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonboss/icon_dungeon_boss_choose.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 11.0,
+    "y": 0.0,
+    "z": 12.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2138962104960237395
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    24
+  ],
+  "pngSha256": "1675a6ee925d25f790989c968ff9cc7af7111a3b38721a5c243340a8543e3c7f"
+}

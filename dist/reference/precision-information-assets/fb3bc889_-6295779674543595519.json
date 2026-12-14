@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/fb3bc889_-6295779674543595519.png",
+  "spriteObject": -6295779674543595519,
+  "spriteName": "deco_skillline_10",
+  "cab": "CAB-fb3bc889b8a43be986efd9c66e6af98f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c499a597da93a8211ee55127.ab",
+      "bundleSha256": "2bc3a13e20b3b520dc4568ef68ef97157b8847eb8c8803e232b498666c3cc3e3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/skill/deco_skillline_10.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 16.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4905975481140092927
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    16,
+    16
+  ],
+  "pngSha256": "1b30a456cf05a1f0e6ce68a8deea6b795af6d64b617ec09da42bc1cf1da4e8d4"
+}

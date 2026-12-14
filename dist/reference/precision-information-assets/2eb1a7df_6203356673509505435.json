@@ -1,0 +1,67 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/2eb1a7df_6203356673509505435.png",
+  "spriteObject": 6203356673509505435,
+  "spriteName": "icon_fac_environment_shadow_stable",
+  "cab": "CAB-2eb1a7df20a609600f6cf862d9ca68a6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/2447fc9ab119ebdc91dae678.ab",
+      "bundleSha256": "ab7bfce5fad61b5d06cfd9278c265ecc8fa0a1dadec4d583701ff1ed32d29133",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_acidic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_magic_heng.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_magic_hui.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_magic_ming.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_moist.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_shadow_acidic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_shadow_empty.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_shadow_moist.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_shadow_stable.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_shadow_xirang.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_stable.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_texture_acidic.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_texture_moist.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_texture_stable.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_texture_xirang.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/factory/environmenticon/icon_fac_environment_xirang.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 44.0,
+    "height": 44.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.076120376586914,
+    "y": 2.076120376586914,
+    "width": 39.847755432128906,
+    "height": 39.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 1.076120376586914,
+    "y": 1.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -166196066384791141
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    44,
+    44
+  ],
+  "pngSha256": "f188cea89fd445518e35f7a70211749a97310bb1856418d87535899a9350cc05"
+}

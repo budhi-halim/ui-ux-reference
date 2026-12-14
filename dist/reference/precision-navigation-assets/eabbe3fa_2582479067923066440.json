@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/eabbe3fa_2582479067923066440.png",
+  "spriteObject": 2582479067923066440,
+  "spriteName": "close_btn_bg_shadeless02",
+  "cab": "CAB-eabbe3faf4f05f5a0a94e79ef6a24404",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/54f95c7ae82c6769b0434a8f.ab",
+      "bundleSha256": "dd0ee9ee178a996d387e0acecc42580f3092557af0c666c18538cd355e4a901b",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/close_btn_bg_shadeless02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 38.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 38.0,
+    "height": 38.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -272897497613685176
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    38,
+    38
+  ],
+  "pngSha256": "1a560f251eec9ae324dd58d908ebec91a6b2e146820d3a257d57dce6c65e6b2d"
+}

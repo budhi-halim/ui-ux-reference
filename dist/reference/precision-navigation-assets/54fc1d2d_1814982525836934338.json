@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/54fc1d2d_1814982525836934338.png",
+  "spriteObject": 1814982525836934338,
+  "spriteName": "deco_plan_buy_3",
+  "cab": "CAB-54fc1d2d9c63f8c14d03a787b72c9e9d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0d800a35fa941fdadae2de16.ab",
+      "bundleSha256": "27bcdeafdd71594dd6e120d62c45477a2c0a354f3dc29527e851f958e0313c5d",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/battlepass/battlepassplanpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 39.0,
+    "y": 0.0,
+    "z": 43.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 67.93197631835938
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6016109984967017278
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    120,
+    68
+  ],
+  "pngSha256": "4db42b991d5be35a14f927a19afdcfbe02d4aeca71be806ecdc95e2a1a3825b3"
+}

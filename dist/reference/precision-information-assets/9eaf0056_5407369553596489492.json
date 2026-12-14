@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/9eaf0056_5407369553596489492.png",
+  "spriteObject": 5407369553596489492,
+  "spriteName": "map_unnormal_line",
+  "cab": "CAB-9eaf005674526ff2176fde721c43a58b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1a44a38d109c4f1f12959a04.ab",
+      "bundleSha256": "6c4bc43c878d027b37ad74cf28c0a556eea76c4ed679b447151d5b76a0bf59a9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/faczipline/map_unnormal_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 13.0,
+    "y": 0.0,
+    "z": 11.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 88.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 890156191462104852
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    88,
+    24
+  ],
+  "pngSha256": "a7ffe11b133cd5af3b7b2d61280f44acf8cb57e24523a0f100ce3c4e5dbb2277"
+}

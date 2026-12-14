@@ -1,0 +1,354 @@
+{
+  "clips": [
+    {
+      "scene": "passPlan",
+      "name": "itembig_selectedbg_in",
+      "clipObject": "-1913119986244732943",
+      "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7",
+      "bundle": "Data/Bundles/Windows/main/29278893cb854240e175ad48.ab",
+      "bundleSHA256": "c955556f4d64bf67aeffb0e987842df88b3a9f033efb3c5cbbefb233cbeec81c"
+    },
+    {
+      "scene": "passPlan",
+      "name": "itembig_selectedbg_loop",
+      "clipObject": "1888504429743744791",
+      "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817",
+      "bundle": "Data/Bundles/Windows/main/673d485109b962371e92f24d.ab",
+      "bundleSHA256": "0b118726b93518cf93db6a329f6b23dbdf784c6169dac8ef2485637af0125a6d"
+    },
+    {
+      "scene": "passPlan",
+      "name": "gachapoolnodelimitedbase_freetentips_loop1",
+      "clipObject": "-2965055882026564440",
+      "cab": "CAB-878a50308a3bfff97997dee0b0ee5545",
+      "bundle": "Data/Bundles/Windows/main/d94528df3b93d0cb97d511ed.ab",
+      "bundleSHA256": "fd57ca6028c9df9b6f6ae1fe707b1978e3be82c09f1c04f5e93d9b9577659638"
+    },
+    {
+      "scene": "passPlan",
+      "name": "gachapoolnodelimitedbase_freetentips_loop",
+      "clipObject": "-1136600858622800419",
+      "cab": "CAB-d20e3fce5b51bdc1b451179efb4cec28",
+      "bundle": "Data/Bundles/Windows/main/3d0138c33d095dfe8d7def61.ab",
+      "bundleSHA256": "cf986336af9e8a4236a02f11ec5da159d007f2ea5a37af771d1b97074f204829"
+    },
+    {
+      "scene": "passPlan",
+      "name": "bp_panel_right_in",
+      "clipObject": "-8292399076892188702",
+      "cab": "CAB-ca91e542fceea66ddcc45cf48a12d41d",
+      "bundle": "Data/Bundles/Windows/main/f54ef4ab62614e0e3ad898a3.ab",
+      "bundleSHA256": "383b563633352c533ba2b3373c572798611c9c09e0c0ceb5c057dbb446e379c7"
+    },
+    {
+      "scene": "passPlan",
+      "name": "bp_panel_right_out",
+      "clipObject": "-4880883788111211480",
+      "cab": "CAB-efae48b96a891ea4441d6924516d8ee9",
+      "bundle": "Data/Bundles/Windows/main/d1b5ee174382d9be6a3acf8b.ab",
+      "bundleSHA256": "88fbc5e22bbb1bec476e21dd06106d87af90897fab7d6dd42103ef8ec5d4c387"
+    },
+    {
+      "scene": "passPlan",
+      "name": "bp_panel_left_in",
+      "clipObject": "-1361285088639022660",
+      "cab": "CAB-c468cbd87e85bf8b16f702b2a42dbbf8",
+      "bundle": "Data/Bundles/Windows/main/60eca21af5a2119dfcd1b971.ab",
+      "bundleSHA256": "8d83772128d59ed35e395cca24d7d0138359fe37672f4a67c241d4e4aeb8507a"
+    },
+    {
+      "scene": "passPlan",
+      "name": "bp_panel_left_out",
+      "clipObject": "-5811579226964849672",
+      "cab": "CAB-05b48cda6fbc0b5a4069f3286b975d11",
+      "bundle": "Data/Bundles/Windows/main/1df4ee5a480ab976bf3e57c1.ab",
+      "bundleSHA256": "0fb1e7e8edd6b19173d66ea674a8153779a4bc39b128dc28d3d41778652f588e"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_in",
+      "clipObject": "7337089443494712422",
+      "cab": "CAB-44b1eaf7f8e59cc5e094d06f727c04ce",
+      "bundle": "Data/Bundles/Windows/main/8654ce57c96761139a665be8.ab",
+      "bundleSHA256": "a50ff172fdbae4b222ba6e2c0d8df20983f0dcf8908b3b16241ca596ab549d58"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_out",
+      "clipObject": "-4874769116240679306",
+      "cab": "CAB-b11300c5b609632f22456d1f3426b453",
+      "bundle": "Data/Bundles/Windows/main/01966047ee8ef7033421ef29.ab",
+      "bundleSHA256": "e5c29fd48ccf3d7923a98086777916af64985dc43b4081a7d9ee87af08e560cb"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_frontloopglow_loop",
+      "clipObject": "5018675892956291449",
+      "cab": "CAB-c7bdc3bf2eff816f7a2df66c84c1daad",
+      "bundle": "Data/Bundles/Windows/main/5c9028c3b1ed4e316253008f.ab",
+      "bundleSHA256": "3f091010296b4b60059f9a18805ea96e4b028a373dbfa170cf6bcd9420b3edb3"
+    },
+    {
+      "scene": "passPlan",
+      "name": "bp_banner_switch",
+      "clipObject": "-1173508344862756171",
+      "cab": "CAB-bbd03ef55ff3dd202e59c4a24c5fc163",
+      "bundle": "Data/Bundles/Windows/main/46499849eac7e8ec41fdeb0a.ab",
+      "bundleSHA256": "852f66294d722ecc08af2ad9bed137912501d84a6d172697a167f98498adb945"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassl_banner_icon_switch",
+      "clipObject": "5173493164191336125",
+      "cab": "CAB-9d7c1afa98c044bdf209203056801482",
+      "bundle": "Data/Bundles/Windows/main/8b9b777dbad956a750255f2f.ab",
+      "bundleSHA256": "26ba2a6874aae544bb29ae189fe8bdba800d068e78aac2222ddbbfe14b974535"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_originium_unlock",
+      "clipObject": "3021095030982592567",
+      "cab": "CAB-c207256ec1a47e9b80135c9a750cb223",
+      "bundle": "Data/Bundles/Windows/main/43e574e35dd02a5f7fb1d421.ab",
+      "bundleSHA256": "f401d4141e77203c5f563470d59ac924ce37e822b5e3dad1eccbe1bbadb1e884"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_elite_unlock",
+      "clipObject": "-5896828756349207259",
+      "cab": "CAB-9ae647b30ada47d76e92f394950ce9ba",
+      "bundle": "Data/Bundles/Windows/main/b45f5b92cc19eaf5bb4ad205.ab",
+      "bundleSHA256": "0d15b3244222ca593382a1bec9c41b09f98b8d34e7aa375301785e53e269fe7f"
+    },
+    {
+      "scene": "passPlan",
+      "name": "battlepassplan_both_unlock",
+      "clipObject": "7888299182394201704",
+      "cab": "CAB-9c71843eaaa641c71089171ca78e1a54",
+      "bundle": "Data/Bundles/Windows/main/b05c63c881abe372d8ca264c.ab",
+      "bundleSHA256": "9c77f635f802d969d26f9f1b6ef7e4cc15b0caa38b97243f54da2afa12ed943b"
+    }
+  ],
+  "bindings": {
+    "passPlan": [
+      {
+        "owner": "-7883634235722305703",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "-7883634235722305703",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "-7667677785563861159",
+        "field": "Animation",
+        "clip": "gachapoolnodelimitedbase_freetentips_loop1",
+        "clipObject": "-2965055882026564440",
+        "cab": "CAB-878a50308a3bfff97997dee0b0ee5545"
+      },
+      {
+        "owner": "-6386473135552663719",
+        "field": "Animation",
+        "clip": "gachapoolnodelimitedbase_freetentips_loop",
+        "clipObject": "-1136600858622800419",
+        "cab": "CAB-d20e3fce5b51bdc1b451179efb4cec28"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "bp_panel_right_in",
+        "clipObject": "-8292399076892188702",
+        "cab": "CAB-ca91e542fceea66ddcc45cf48a12d41d"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "bp_panel_right_out",
+        "clipObject": "-4880883788111211480",
+        "cab": "CAB-efae48b96a891ea4441d6924516d8ee9"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "bp_panel_left_in",
+        "clipObject": "-1361285088639022660",
+        "cab": "CAB-c468cbd87e85bf8b16f702b2a42dbbf8"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "bp_panel_left_out",
+        "clipObject": "-5811579226964849672",
+        "cab": "CAB-05b48cda6fbc0b5a4069f3286b975d11"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "battlepassplan_in",
+        "clipObject": "7337089443494712422",
+        "cab": "CAB-44b1eaf7f8e59cc5e094d06f727c04ce"
+      },
+      {
+        "owner": "-3626425340790575271",
+        "field": "Animation",
+        "clip": "battlepassplan_out",
+        "clipObject": "-4874769116240679306",
+        "cab": "CAB-b11300c5b609632f22456d1f3426b453"
+      },
+      {
+        "owner": "250802463298482009",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "250802463298482009",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "955154322605797209",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "955154322605797209",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "3768001145363165017",
+        "field": "_animationLoop",
+        "clip": "battlepassplan_frontloopglow_loop",
+        "clipObject": "5018675892956291449",
+        "cab": "CAB-c7bdc3bf2eff816f7a2df66c84c1daad"
+      },
+      {
+        "owner": "4595912775675998041",
+        "field": "_animationIn",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "4595912775675998041",
+        "field": "_animationLoop",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5123343025316491097",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5123343025316491097",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "5727313123977260889",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_in",
+        "clipObject": "-1913119986244732943",
+        "cab": "CAB-9731faa28a7c52db7b11d2dfe969acf7"
+      },
+      {
+        "owner": "5727313123977260889",
+        "field": "Animation",
+        "clip": "itembig_selectedbg_loop",
+        "clipObject": "1888504429743744791",
+        "cab": "CAB-ee33b37291fa25922d41ff5cc5dfb817"
+      },
+      {
+        "owner": "6049798070684938073",
+        "field": "_animationLoop",
+        "clip": "gachapoolnodelimitedbase_freetentips_loop",
+        "clipObject": "-1136600858622800419",
+        "cab": "CAB-d20e3fce5b51bdc1b451179efb4cec28"
+      },
+      {
+        "owner": "6994587080387063641",
+        "field": "Animation",
+        "clip": "battlepassplan_frontloopglow_loop",
+        "clipObject": "5018675892956291449",
+        "cab": "CAB-c7bdc3bf2eff816f7a2df66c84c1daad"
+      },
+      {
+        "owner": "7196170728177266521",
+        "field": "_animationIn",
+        "clip": "battlepassplan_in",
+        "clipObject": "7337089443494712422",
+        "cab": "CAB-44b1eaf7f8e59cc5e094d06f727c04ce"
+      },
+      {
+        "owner": "7196170728177266521",
+        "field": "_animationOut",
+        "clip": "battlepassplan_out",
+        "clipObject": "-4874769116240679306",
+        "cab": "CAB-b11300c5b609632f22456d1f3426b453"
+      },
+      {
+        "owner": "7641910396602609497",
+        "field": "Animation",
+        "clip": "bp_banner_switch",
+        "clipObject": "-1173508344862756171",
+        "cab": "CAB-bbd03ef55ff3dd202e59c4a24c5fc163"
+      },
+      {
+        "owner": "7641910396602609497",
+        "field": "Animation",
+        "clip": "battlepassl_banner_icon_switch",
+        "clipObject": "5173493164191336125",
+        "cab": "CAB-9d7c1afa98c044bdf209203056801482"
+      },
+      {
+        "owner": "8309148258757635929",
+        "field": "Animation",
+        "clip": "battlepassplan_originium_unlock",
+        "clipObject": "3021095030982592567",
+        "cab": "CAB-c207256ec1a47e9b80135c9a750cb223"
+      },
+      {
+        "owner": "8309148258757635929",
+        "field": "Animation",
+        "clip": "battlepassplan_elite_unlock",
+        "clipObject": "-5896828756349207259",
+        "cab": "CAB-9ae647b30ada47d76e92f394950ce9ba"
+      },
+      {
+        "owner": "8309148258757635929",
+        "field": "Animation",
+        "clip": "battlepassplan_both_unlock",
+        "clipObject": "7888299182394201704",
+        "cab": "CAB-9c71843eaaa641c71089171ca78e1a54"
+      },
+      {
+        "owner": "9103690313614290777",
+        "field": "_animationLoop",
+        "clip": "gachapoolnodelimitedbase_freetentips_loop1",
+        "clipObject": "-2965055882026564440",
+        "cab": "CAB-878a50308a3bfff97997dee0b0ee5545"
+      }
+    ]
+  },
+  "errors": []
+}

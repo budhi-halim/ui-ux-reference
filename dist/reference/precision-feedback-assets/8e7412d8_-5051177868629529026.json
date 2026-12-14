@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/8e7412d8_-5051177868629529026.png",
+  "spriteObject": -5051177868629529026,
+  "spriteName": "btn_mc_tips_arrows",
+  "cab": "CAB-8e7412d8e371cdb37bb431fe323c7a32",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/62b8c17a117458623a9a5526.ab",
+      "bundleSha256": "93c623a8712d5f6ac1c37d03ea1d619bdaef804b560aaa6fcc5618a598642a18",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/machinecrafter/btn_mc_tips_arrows.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 19.0,
+    "height": 31.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 19.0,
+    "height": 31.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -370603840200659394
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    19,
+    31
+  ],
+  "pngSha256": "d4fcded31ca42093445e85ced56bea9dd6a8f5c6b06877a41abf14cc72d96987"
+}

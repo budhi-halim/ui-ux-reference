@@ -1,0 +1,588 @@
+{
+  "clips": [
+    {
+      "scene": "opening",
+      "name": "loginagetips_in",
+      "clipObject": "-4715100028733591973",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loginagetips_out",
+      "clipObject": "7795685360660082710",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "entergame_in",
+      "clipObject": "9022328705431452821",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "entergame_out",
+      "clipObject": "7289315940563633181",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "menu_in",
+      "clipObject": "9001738493203675147",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "menu_in02",
+      "clipObject": "7365715139490253355",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "menu_in01",
+      "clipObject": "-1967121866886121959",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "voiceselect_in",
+      "clipObject": "-3016228026974847733",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "voiceselect_out",
+      "clipObject": "-4746022591228446",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "reddot_loop",
+      "clipObject": "-1371042513578403841",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loadingicon_loop",
+      "clipObject": "3508977262802071690",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loginalertdialog_in",
+      "clipObject": "8619535868624083125",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loginalertdialog_out",
+      "clipObject": "-2612532002413535962",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "BtnRight01",
+      "clipObject": "1099705123636526653",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "BtnRight02",
+      "clipObject": "4642404683709318111",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loginjudgedialog_in",
+      "clipObject": "-3320298584391802741",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "loginjudgedialog_out",
+      "clipObject": "-5991235568709290820",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "btn_voice_select",
+      "clipObject": "-5095736509639221145",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    },
+    {
+      "scene": "opening",
+      "name": "btn_voice_unselect",
+      "clipObject": "1692609127283080377",
+      "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f",
+      "bundle": "Data/Bundles/Windows/initial/d3c6ce3d6daa39edbda78d2d.ab",
+      "bundleSHA256": "47ef8cb8fb0b9704a9f4cfb730d08f57b76ab4cf0e04ade756bf65e4bb2117cb"
+    }
+  ],
+  "bindings": {
+    "opening": [
+      {
+        "owner": "-8619502424658228924",
+        "field": "_animationIn",
+        "clip": "loginagetips_in",
+        "clipObject": "-4715100028733591973",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-8619502424658228924",
+        "field": "_animationOut",
+        "clip": "loginagetips_out",
+        "clipObject": "7795685360660082710",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-8105192992641332924",
+        "field": "_animationIn",
+        "clip": "entergame_in",
+        "clipObject": "9022328705431452821",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-8105192992641332924",
+        "field": "_animationOut",
+        "clip": "entergame_out",
+        "clipObject": "7289315940563633181",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-7713340066549937852",
+        "field": "_animationIn",
+        "clip": "menu_in",
+        "clipObject": "9001738493203675147",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-7574752738612164284",
+        "field": "Animation",
+        "clip": "menu_in",
+        "clipObject": "9001738493203675147",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-7574752738612164284",
+        "field": "Animation",
+        "clip": "menu_in02",
+        "clipObject": "7365715139490253355",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-7574752738612164284",
+        "field": "Animation",
+        "clip": "menu_in01",
+        "clipObject": "-1967121866886121959",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-6243715127796795037",
+        "field": "_animationIn",
+        "clip": "voiceselect_in",
+        "clipObject": "-3016228026974847733",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-6243715127796795037",
+        "field": "_animationOut",
+        "clip": "voiceselect_out",
+        "clipObject": "-4746022591228446",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-5562502915249026748",
+        "field": "Animation",
+        "clip": "loginagetips_in",
+        "clipObject": "-4715100028733591973",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-5562502915249026748",
+        "field": "Animation",
+        "clip": "loginagetips_out",
+        "clipObject": "7795685360660082710",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-5214050530118612668",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-5065358816935753404",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-3966060444440803004",
+        "field": "Animation",
+        "clip": "entergame_in",
+        "clipObject": "9022328705431452821",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-3966060444440803004",
+        "field": "Animation",
+        "clip": "entergame_out",
+        "clipObject": "7289315940563633181",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-3835694703142581948",
+        "field": "Animation",
+        "clip": "loadingicon_loop",
+        "clipObject": "3508977262802071690",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-3471173553914263228",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-2864327809495787340",
+        "field": "Animation",
+        "clip": "loginalertdialog_in",
+        "clipObject": "8619535868624083125",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-2864327809495787340",
+        "field": "Animation",
+        "clip": "loginalertdialog_out",
+        "clipObject": "-2612532002413535962",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-2432338633908240976",
+        "field": "Animation",
+        "clip": "voiceselect_in",
+        "clipObject": "-3016228026974847733",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-2432338633908240976",
+        "field": "Animation",
+        "clip": "voiceselect_out",
+        "clipObject": "-4746022591228446",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-1832804706839574204",
+        "field": "_animationIn",
+        "clip": "voiceselect_in",
+        "clipObject": "-3016228026974847733",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-1832804706839574204",
+        "field": "_animationOut",
+        "clip": "voiceselect_out",
+        "clipObject": "-4746022591228446",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-1140063713280472764",
+        "field": "_animationLoop",
+        "clip": "loadingicon_loop",
+        "clipObject": "3508977262802071690",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-802494682164573884",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-718228641607601485",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "-718228641607601485",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "654812366621952324",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "706303143128975684",
+        "field": "Animation",
+        "clip": "menu_in",
+        "clipObject": "9001738493203675147",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "875501966327334984",
+        "field": "Animation",
+        "clip": "loginjudgedialog_in",
+        "clipObject": "-3320298584391802741",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "875501966327334984",
+        "field": "Animation",
+        "clip": "loginjudgedialog_out",
+        "clipObject": "-5991235568709290820",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "1307142565447145652",
+        "field": "_animationIn",
+        "clip": "loginalertdialog_in",
+        "clipObject": "8619535868624083125",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "1307142565447145652",
+        "field": "_animationOut",
+        "clip": "loginalertdialog_out",
+        "clipObject": "-2612532002413535962",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "1857840983755966788",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "1887603635126192452",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "1887603635126192452",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "2444116215822600516",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "2444116215822600516",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "3748003396142543539",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4164295316953352516",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4164295316953352516",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4394271940413928115",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4706573283309308228",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4706573283309308228",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4968159147139103075",
+        "field": "Animation",
+        "clip": "voiceselect_in",
+        "clipObject": "-3016228026974847733",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "4968159147139103075",
+        "field": "Animation",
+        "clip": "voiceselect_out",
+        "clipObject": "-4746022591228446",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "5789845978587187524",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "5954066973156034884",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "6300430246959630408",
+        "field": "_animationIn",
+        "clip": "loginjudgedialog_in",
+        "clipObject": "-3320298584391802741",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "6300430246959630408",
+        "field": "_animationOut",
+        "clip": "loginjudgedialog_out",
+        "clipObject": "-5991235568709290820",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "7967373575214582084",
+        "field": "_animationLoop",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8278575572614236484",
+        "field": "Animation",
+        "clip": "voiceselect_in",
+        "clipObject": "-3016228026974847733",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8278575572614236484",
+        "field": "Animation",
+        "clip": "voiceselect_out",
+        "clipObject": "-4746022591228446",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8447782661479904116",
+        "field": "Animation",
+        "clip": "btn_voice_select",
+        "clipObject": "-5095736509639221145",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8447782661479904116",
+        "field": "Animation",
+        "clip": "btn_voice_unselect",
+        "clipObject": "1692609127283080377",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8450015328530969460",
+        "field": "_animationIn",
+        "clip": "btn_voice_select",
+        "clipObject": "-5095736509639221145",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8450015328530969460",
+        "field": "_animationOut",
+        "clip": "btn_voice_unselect",
+        "clipObject": "1692609127283080377",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8834726443706796356",
+        "field": "Animation",
+        "clip": "reddot_loop",
+        "clipObject": "-1371042513578403841",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8954418173046606148",
+        "field": "Animation",
+        "clip": "BtnRight01",
+        "clipObject": "1099705123636526653",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      },
+      {
+        "owner": "8954418173046606148",
+        "field": "Animation",
+        "clip": "BtnRight02",
+        "clipObject": "4642404683709318111",
+        "cab": "CAB-963b629da1b7978f9a58146aae2b4f6f"
+      }
+    ]
+  },
+  "errors": []
+}

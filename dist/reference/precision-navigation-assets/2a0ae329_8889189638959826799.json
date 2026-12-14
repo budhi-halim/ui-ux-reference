@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/2a0ae329_8889189638959826799.png",
+  "spriteObject": 8889189638959826799,
+  "spriteName": "icon_emptymark_img",
+  "cab": "CAB-2a0ae329fb4d4d0e9e5ff05b2b4ca767",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b7b170d89a7b5af8d727a896.ab",
+      "bundleSha256": "d7cf47b01b0872b9715fb93b77cc844070221df27dcef6e75cb1ca93be29881a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_emptymark_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 26.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 26.0,
+    "height": 26.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7346628325736937617
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    26,
+    26
+  ],
+  "pngSha256": "d95d6dc874b179b842c6f612f60a3f28b74341f9e184f0dd8b8d807c596837b8"
+}

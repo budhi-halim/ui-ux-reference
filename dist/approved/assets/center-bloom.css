@@ -1,0 +1,202 @@
+/* Center bloom — Checkbox Atlas #206.
+   A native checkbox controls all visuals. This component needs no runtime JS.
+   Public tokens are optional; defaults reproduce the chosen 24px design.
+   --_cb206-* variables are internal motion-mode switches. */
+
+.cb206 {
+  --_cb206-focus-width: var(--cb206-focus-width, 2px);
+  --_cb206-focus-gap: var(--cb206-focus-gap, 3px);
+  --_cb206-focus-space: calc(var(--_cb206-focus-width) + var(--_cb206-focus-gap));
+  --_cb206-live-display: block;
+  --_cb206-static-display: none;
+  --_cb206-border-transition: transform var(--cb206-turn, 360ms) var(--cb206-ease, cubic-bezier(.2,.7,.18,1));
+  --_cb206-fill-transition: transform var(--cb206-bloom, 280ms) var(--cb206-ease, cubic-bezier(.2,.7,.18,1)) var(--cb206-bloom-delay, 40ms);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: max(0px, calc(var(--cb206-gap, 10px) - var(--_cb206-focus-space)));
+  min-inline-size: var(--cb206-hit-size, 44px);
+  min-block-size: var(--cb206-hit-size, 44px);
+  max-inline-size: 100%;
+  box-sizing: border-box;
+  padding: var(--cb206-padding, 6px 4px);
+  color: var(--cb206-text, inherit);
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Keep the one native input focusable and in the accessibility tree.
+   Do not replace this with display:none, visibility:hidden, or aria-hidden. */
+.cb206__input {
+  position: absolute;
+  inset-inline-start: 4px;
+  inset-block-start: 50%;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The ring extends beyond the visual, inside this permanent focus slot.
+   Keep this slot in the layout in every state. Inner visual geometry and
+   animation remain independent; no focus-dependent size or border change. */
+.cb206__focus {
+  display: block;
+  flex: 0 0 auto;
+  box-sizing: content-box;
+  inline-size: var(--cb206-size, 24px);
+  block-size: var(--cb206-size, 24px);
+  padding: var(--_cb206-focus-space);
+  pointer-events: none;
+}
+
+.cb206__visual {
+  position: relative;
+  display: block;
+  flex: 0 0 var(--cb206-size, 24px);
+  inline-size: var(--cb206-size, 24px);
+  block-size: var(--cb206-size, 24px);
+  color: var(--cb206-ink, currentColor);
+  isolation: isolate;
+  pointer-events: none;
+}
+
+.cb206__svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: visible; /* Mitered corners must not clip during the quarter turn. */
+  fill: none;
+  stroke: none;
+  pointer-events: none;
+}
+
+.cb206__border,
+.cb206__static-border {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--cb206-stroke, 1.6);
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+.cb206__fill,
+.cb206__static-fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+.cb206__animated {
+  display: var(--_cb206-live-display);
+}
+
+.cb206__border,
+.cb206__fill {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.cb206__border {
+  transform: rotate(0deg);
+  transition: var(--_cb206-border-transition);
+}
+
+.cb206__fill {
+  transform: scale(0);
+  transition: var(--_cb206-fill-transition);
+}
+
+.cb206__input:checked ~ .cb206__focus .cb206__visual .cb206__border {
+  transform: rotate(90deg);
+}
+
+.cb206__input:checked ~ .cb206__focus .cb206__visual .cb206__fill {
+  transform: scale(1);
+}
+
+/* Two decorative, finished states. No cloned inputs, IDs, or event listeners. */
+.cb206__endpoint {
+  display: var(--_cb206-static-display);
+  opacity: 0;
+  transition: opacity var(--cb206-fade, 150ms) linear;
+}
+
+.cb206__input:not(:checked) ~ .cb206__focus .cb206__visual .cb206__endpoint--off,
+.cb206__input:checked ~ .cb206__focus .cb206__visual .cb206__endpoint--on {
+  opacity: 1;
+}
+
+.cb206__label {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.cb206__input:focus-visible ~ .cb206__focus .cb206__visual {
+  outline: var(--_cb206-focus-width) solid var(--cb206-focus, var(--cb206-ink, currentColor));
+  outline-offset: var(--_cb206-focus-gap);
+  border-radius: 2px;
+}
+
+.cb206:has(> .cb206__input:disabled) {
+  cursor: not-allowed;
+}
+
+.cb206__input:disabled ~ .cb206__focus .cb206__visual,
+.cb206__input:disabled ~ .cb206__label {
+  color: var(--cb206-disabled-ink, GrayText);
+  cursor: not-allowed;
+}
+
+/* The default honors the device preference, including changes while open. */
+@media (prefers-reduced-motion: reduce) {
+  .cb206 {
+    --_cb206-live-display: none;
+    --_cb206-static-display: block;
+    --_cb206-border-transition: none;
+    --_cb206-fill-transition: none;
+  }
+}
+
+/* Optional preview overrides: place this attribute on ONE ancestor container.
+   Omit it, or use "system", in the production default.
+   Do not automatically override a user's reduced-motion preference. */
+[data-cb206-motion="full"] .cb206 {
+  --_cb206-live-display: block;
+  --_cb206-static-display: none;
+  --_cb206-border-transition: transform var(--cb206-turn, 360ms) var(--cb206-ease, cubic-bezier(.2,.7,.18,1));
+  --_cb206-fill-transition: transform var(--cb206-bloom, 280ms) var(--cb206-ease, cubic-bezier(.2,.7,.18,1)) var(--cb206-bloom-delay, 40ms);
+}
+
+[data-cb206-motion="reduced"] .cb206 {
+  --_cb206-live-display: none;
+  --_cb206-static-display: block;
+  --_cb206-border-transition: none;
+  --_cb206-fill-transition: none;
+}
+
+/* Use the user's system palette while preserving the custom geometry. */
+@media (forced-colors: active) {
+  .cb206__visual {
+    color: CanvasText;
+    forced-color-adjust: none;
+  }
+  .cb206__input:disabled ~ .cb206__focus .cb206__visual,
+  .cb206__input:disabled ~ .cb206__label {
+    color: GrayText;
+  }
+  .cb206__input:focus-visible ~ .cb206__focus .cb206__visual {
+    outline-color: Highlight;
+  }
+  .cb206__label {
+    forced-color-adjust: auto;
+  }
+}

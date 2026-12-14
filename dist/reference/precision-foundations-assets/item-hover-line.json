@@ -1,0 +1,144 @@
+{
+  "file": "reference/precision-foundations-assets/item-hover-line.png",
+  "spriteObject": "2569584487201006906",
+  "spriteName": "cover_quality_frame05",
+  "cab": "CAB-9fbeef688d718b28d758bd37366a7e3e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/beba7d2e44fbb75409ac669f.ab",
+      "bundleSha256": "488d795871595557de1cf430b402c68eaf5431253e6b62ff98cbcd6f3cabf6a6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/cover_quality_frame05.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.0,
+    "height": 115.0
+  },
+  "border": {
+    "x": 26.0,
+    "y": 30.0,
+    "z": 32.0,
+    "w": 30.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 2.076120376586914,
+    "width": 114.92388153076172,
+    "height": 111.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 1.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "3737892839012918586"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    115,
+    115
+  ],
+  "pngSha256": "3603e598e5b72309865b71845b7c93975bced21a964e90f0501e6069ef10af84",
+  "nineSlices": [
+    {
+      "file": "item-hover-line-slice-00.png",
+      "nativePixelRect": [
+        0,
+        0,
+        26,
+        30
+      ],
+      "sha256": "d8ddcd70aadeaa7d6e502cf81ff56352705fd19b856e8e30390ec3eddbad7b1a"
+    },
+    {
+      "file": "item-hover-line-slice-01.png",
+      "nativePixelRect": [
+        26,
+        0,
+        83,
+        30
+      ],
+      "sha256": "fd1e7ac0f5cd23f5ac464de4f50686eb523818ce7c291e2fff2b0a028ab4ec1e"
+    },
+    {
+      "file": "item-hover-line-slice-02.png",
+      "nativePixelRect": [
+        83,
+        0,
+        115,
+        30
+      ],
+      "sha256": "b123c6bb707152f7080b7b1db3583f78cbb53463a1f8123f6e3615b2696a5248"
+    },
+    {
+      "file": "item-hover-line-slice-10.png",
+      "nativePixelRect": [
+        0,
+        30,
+        26,
+        85
+      ],
+      "sha256": "4dff9a98bbeb4ec89e5fc520ba94548dfe7b9c015c1714204e3377f4fdb18231"
+    },
+    {
+      "file": "item-hover-line-slice-11.png",
+      "nativePixelRect": [
+        26,
+        30,
+        83,
+        85
+      ],
+      "sha256": "ee3e671f8c9a6ba741dfc314253234bacf62d53b98a6f85f3d7705c1a8ed9f7a"
+    },
+    {
+      "file": "item-hover-line-slice-12.png",
+      "nativePixelRect": [
+        83,
+        30,
+        115,
+        85
+      ],
+      "sha256": "47f522c995b1c14ad8d9100eb040b99aea92c9545973186d0fb9ac4fb53218c3"
+    },
+    {
+      "file": "item-hover-line-slice-20.png",
+      "nativePixelRect": [
+        0,
+        85,
+        26,
+        115
+      ],
+      "sha256": "c5afdde3c3d1d57286ae3efa79f7bd8fe6f096fce932f6796a6e539d1a5d6fe6"
+    },
+    {
+      "file": "item-hover-line-slice-21.png",
+      "nativePixelRect": [
+        26,
+        85,
+        83,
+        115
+      ],
+      "sha256": "e06f0423c359586a584b1d439124109416b636713fcecd337fc2231da64e31f6"
+    },
+    {
+      "file": "item-hover-line-slice-22.png",
+      "nativePixelRect": [
+        83,
+        85,
+        115,
+        115
+      ],
+      "sha256": "f1ea156947b0fbba8f68c61089066bb8aba464adf9b59c0d7afce965f360f86a"
+    }
+  ]
+}

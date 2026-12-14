@@ -1,0 +1,120 @@
+{
+  "revision": "2026-12-14-visible-section-idle-rails",
+  "classification": "Approved ERP browser adaptation, shared by the reference shell; not a native game ScrollRect replacement.",
+  "problem": "The document used browser-thin scrollbars while the reserved helper was mounted only on selected components and desktop sidebars.",
+  "priorApprovedSources": [
+    {
+      "path": "../demo/scrollbars.css",
+      "sha256": "982cf529908c4923cff1919e15a3c9222a93fe841f2d326426aa8124c853ddc8",
+      "basis": "Native scrollbar skin, theme colors, rail and moving-thumb geometry."
+    },
+    {
+      "path": "../demo/search-controls.css",
+      "sha256": "db0c7e0c2baf4099e3fa8ec649587bcccb4ec1a180d293e80e76e6766e84d809",
+      "basis": "Approved full-height no-travel line and moving-thumb geometry. Revision11 applies flush idle endpoints and visible-section idle ink rules; baseline identity is retained separately.",
+      "baselineSha256": "3bad30ad5a18e1adb8e7e7d9e1ba97cc5d526766e3a90874de1d61ec37c88ed8",
+      "baselineCommit": "409a0f642a455bbf6f67037844f8c3738e6de0af"
+    }
+  ],
+  "sharedGeometry": {
+    "railPixels": 12,
+    "inkPixels": 6,
+    "insetPixels": 3,
+    "trackEndPixels": 2,
+    "minimumMovingThumbPixels": 32
+  },
+  "ownedSurfaces": [
+    "document scroll owner, standalone and embedded",
+    "desktop family-browser or mobile family-list",
+    "browser inspection fit/zoom wrappers",
+    "More settings overflow",
+    "source-property inspection",
+    "icon clipboard fallback",
+    "adapted textareas",
+    "outer confirmation viewports",
+    "reference-tabs appearance without vertical reservation"
+  ],
+  "existingOwnersRetained": [
+    "adapted tables",
+    "adapted option popups",
+    "icon comparison panes"
+  ],
+  "sourceOwnersExcluded": [
+    "inventory grids and detail ScrollRects",
+    "CommonFilter internal source scrollbar",
+    "information and workflow ScrollRects"
+  ],
+  "mechanism": {
+    "scrolling": "Native browser position, wheel, touch, keyboard, track and drag remain authoritative.",
+    "noTravel": "When scrollHeight <= clientHeight + 1, an owner using idle:line paints a flush full-height line in its existing reserved native gutter. An owner using idle:hidden makes that same gutter transparent. Element-only fallback follows the same state. Moving native thumbs always retain approved vertical padding.",
+    "rootGutter": "The root class is in index.html before first paint. No body positioning change, root DOM overlay or synthetic document scroller is introduced.",
+    "lifecycle": "Structural owner registry follows lazy mounts and responsive family navigation; shared helper measures content/geometry. Pagehide disposes; bfcache restore reinstalls. No recurring animation loop.",
+    "nativeSeparation": "Only explicit browser surface selectors are registered. Source-native internal scrolling containers keep their own controls.",
+    "visibleMenuSections": "Both Endfield and ERP dropdown styles count their currently visible selected/options sections. One visible section, including a compact single-scroller sheet, uses hidden idle ink. Two visible sections use a flush idle line in each fitting section; hidden trays do not count. Overflow is measured independently for each actual scroll owner.",
+    "widthStability": "The12px native gutter stays reserved whether its idle ink is visible, transparent, or replaced by an interactive moving thumb. Hiding idle ink does not remove layout width or introduce a contrasting empty strip.",
+    "platformGutter": "Native business-selector intrinsic width measures the rendered gutter. The WebKit standard-property reset has the same specificity as idle hiding, so custom12px geometry stays active and does not switch to a15px platform gutter when content fits."
+  },
+  "verification": {
+    "commands": [
+      "node --test tests/reserved-scrollbar-ends.test.mjs tests/dropdown-placement-scrollbar.test.mjs tests/reference-document-scrollbar.test.mjs",
+      "node --check dist/reference/reference-scrollbars.js",
+      "node --check dist/reference/reserved-scrollbar.js",
+      "node --check dist/reference/reference.js"
+    ],
+    "browser": "Final integrated browser results are recorded by the publishing revision in evidence/revision-verification.json. This evidence file describes source and implementation behavior; automated coverage does not establish visual equality across engines.",
+    "testScope": "The listed behavioral suites cover reserved gutter ownership, idle/moving transitions, local overrides, document registration and cleanup. Executed results for this revision belong in evidence/revision-verification.json."
+  },
+  "implementationSha256": {
+    "reserved-scrollbar.js": "7e91e43235c8da817da84bf9b01365be3b5c3488b53358da0526e44672a5859a",
+    "reserved-scrollbar.css": "e264594e44d511269c8313853c3a6b5eecc5f67d49df249f0f99423505e27af9",
+    "reference-scrollbars.js": "66871ca972f7fc9515cadfa5f33471eaa8deb3d69beec8b9787f1467c6e7c6c9",
+    "reference.js": "7984be697d1a00f8428c208046c90418d50a197b22974f0479c8ea6e87d26505",
+    "reference.css": "49f8c83339b44adf6952fcf2bef904b1fc0deea669345e80df6c5ae023672ec0",
+    "reference-stability.css": "2aaccd1240c88a8813e82667e7204e39eeda40ed168867d965eb6a3a5cb68639",
+    "index.html": "1b1307dc995a53969e95ec6f891b94ccd529cdfad78e294d11da0d3e524bef44"
+  },
+  "endpointPolicy": {
+    "chosenByUser": "Tables use flush idle lines. Single-visible-section dropdowns hide idle rails; separate selected/options sections retain flush idle lines per fitting section. All scrollable sections retain approved moving-thumb padding.",
+    "idle": {
+      "trackEndMarginPixels": 0,
+      "thumbEndInsetPixels": 0,
+      "visibleEndGapPixels": 0
+    },
+    "moving": {
+      "trackEndMarginPixels": 2,
+      "thumbEndInsetPixels": 3
+    },
+    "invariants": [
+      "12px reserved vertical rail",
+      "6px visible ink",
+      "3px lateral inset",
+      "native scroll ownership",
+      "unchanged owner dimensions and horizontal geometry"
+    ],
+    "codeOverride": "idle / setIdle() chooses hidden or line. ends / setEnds() and data-scrollbar-ends affect only a visible idle line and default to flush. Moving state always resolves inset.",
+    "ui": "No endpoint comparison preference; legacy values are ignored. Dropdown owners choose idle ink from visible section count.",
+    "guide": "scrollbar-ends-guide.md",
+    "surfaceRules": [
+      {
+        "surface": "table and other registered browser surfaces requesting a line",
+        "idle": "flush full-height line",
+        "scrollable": "padded moving thumb"
+      },
+      {
+        "surface": "dropdown with one visible option section",
+        "idle": "hidden ink in transparent reserved gutter",
+        "scrollable": "padded moving thumb"
+      },
+      {
+        "surface": "dropdown with separate visible selected/options sections",
+        "idle": "flush full-height line per fitting section",
+        "scrollable": "padded moving thumb per overflowing section"
+      },
+      {
+        "surface": "compact dropdown combined into one scroll owner",
+        "idle": "hidden ink in transparent reserved gutter",
+        "scrollable": "padded moving thumb"
+      }
+    ]
+  }
+}

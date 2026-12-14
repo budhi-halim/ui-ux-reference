@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/1aa61f31_-8597794370321453897.png",
+  "spriteObject": -8597794370321453897,
+  "spriteName": "icon_common_time",
+  "cab": "CAB-1aa61f31ece551ad3bfb040e242a8d8a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/250d5a2e23febaf5c19ddec4.ab",
+      "bundleSha256": "43efbe4e070040dadf57c637c047c3cef24f10a43cf86355ccb4d91f74aede46",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/icon_common_time.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 20.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1660294066189177673
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    20
+  ],
+  "pngSha256": "d31332477f58733ca278ad17e43a4da5fa3c3aa6bbbb0fad6cb185b1040ffb4b"
+}

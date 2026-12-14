@@ -1,0 +1,69 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/aec25147_-4773466393498917792.png",
+  "spriteObject": -4773466393498917792,
+  "spriteName": "bg_item_rarity_bar_common",
+  "cab": "CAB-aec25147f167be6bb128eda090ca491a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/1c0799a89a47f70bbb8789e7.ab",
+      "bundleSha256": "c5e80a6b382ecfaf87c175d70050da3a589bf26475dfb4a6729e04e4669ecd33",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_item_addon_sp_type_icon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_item_rarity_bar_common.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_item_rarity_bar_sp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_special_cell_full_row.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_special_cell_partial_row_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_special_cell_partial_row_3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/bg_special_cell_partial_row_4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/deco_common_arrow.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/deco_common_upgrade.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/deco_filter_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/deco_lockmanage_bg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_common_unlimited.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_contingency_contract_entry.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_contingency_contract_entry_black.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_contingency_contract_entry_white.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_edit.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_settlement_wuling_parkour_collect_progress.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/common/icon_settlement_wuling_parkour_score.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 10.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 4.0,
+    "y": 0.0,
+    "z": 4.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 10.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4566790177429480544
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    10,
+    28
+  ],
+  "pngSha256": "f26c6a75494a309fbc63290b339fe0113c0c1f8fbf98af6ca22758f6decea9e1"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/6816a73d_9073457606545245264.png",
+  "spriteObject": 9073457606545245264,
+  "spriteName": "icon_meunlocked",
+  "cab": "CAB-6816a73d539af19e107f4d4b36e27298",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/026fe5cdf1eb5052c1efd914.ab",
+      "bundleSha256": "bc56456d861c5ee2653bf3eb87728191f158de85dc59cf9b619cf793918bd071",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_meunlocked.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 1.0761204957962036,
+    "width": 24.847759246826172,
+    "height": 29.89712905883789
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 633874126992180304
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "ef0b68aed8c2600f33373cf40bb75db906f916a4d9725da6f7955028e72dd8c5"
+}

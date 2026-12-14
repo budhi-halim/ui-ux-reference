@@ -1,0 +1,60 @@
+[
+  {
+    "asset": "jovannylemonad_ascii.asset",
+    "cab": "CAB-c59b42365c42b0c93a93ce9eaa7978ad",
+    "object": "-268597570598913893",
+    "name": "JovannyLemonad_ASCII",
+    "faceInfo": {
+      "m_FaceIndex": 0,
+      "m_FamilyName": "Bender",
+      "m_StyleName": "Bold",
+      "m_PointSize": 81,
+      "m_Scale": 1.0,
+      "m_UnitsPerEM": 1000,
+      "m_LineHeight": 91.52999877929688,
+      "m_AscentLine": 74.5199966430664,
+      "m_CapLine": 58.0,
+      "m_MeanLine": 46.0,
+      "m_Baseline": 0.0,
+      "m_DescentLine": -14.579999923706055,
+      "m_SuperscriptOffset": 74.5199966430664,
+      "m_SuperscriptSize": 0.5,
+      "m_SubscriptOffset": -14.579999923706055,
+      "m_SubscriptSize": 0.5,
+      "m_UnderlineOffset": -8.09999942779541,
+      "m_UnderlineThickness": 4.049999713897705,
+      "m_StrikethroughOffset": 18.399999618530273,
+      "m_StrikethroughThickness": 4.049999713897705,
+      "m_TabWidth": 26.0
+    }
+  },
+  {
+    "asset": "novecentowidebold_ascii.asset",
+    "cab": "CAB-6b01aa0b19f92287bb7b15bc6849df36",
+    "object": "-5948112819825116814",
+    "name": "NovecentoWideBold_ASCII",
+    "faceInfo": {
+      "m_FaceIndex": 0,
+      "m_FamilyName": "Novecento wide",
+      "m_StyleName": "Bold",
+      "m_PointSize": 70,
+      "m_Scale": 1.0,
+      "m_UnitsPerEM": 1000,
+      "m_LineHeight": 84.0,
+      "m_AscentLine": 73.5,
+      "m_CapLine": 49.0,
+      "m_MeanLine": 49.0,
+      "m_Baseline": 8.0,
+      "m_DescentLine": -10.5,
+      "m_SuperscriptOffset": 73.5,
+      "m_SuperscriptSize": 0.5,
+      "m_SubscriptOffset": -10.5,
+      "m_SubscriptSize": 0.5,
+      "m_UnderlineOffset": -14.420000076293945,
+      "m_UnderlineThickness": 10.640000343322754,
+      "m_StrikethroughOffset": 19.600000381469727,
+      "m_StrikethroughThickness": 10.640000343322754,
+      "m_TabWidth": 18.0
+    }
+  }
+]

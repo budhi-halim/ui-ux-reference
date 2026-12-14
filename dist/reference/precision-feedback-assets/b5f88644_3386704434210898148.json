@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/b5f88644_3386704434210898148.png",
+  "spriteObject": 3386704434210898148,
+  "spriteName": "bg_musicplayer_deco_18",
+  "cab": "CAB-b5f886442310db0d583cfaa1b6e5003e",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7e04372598ff0cf2d73a31d2.ab",
+      "bundleSha256": "a4b0b2cd1e87a6743b7860f156250f0c630f0bb845264cd794bb98c1fe338c8e",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonnewtoastpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 8.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 8.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5916557670208667420
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    8
+  ],
+  "pngSha256": "1bc578a0cf5b1cb8d3a8ddf65da7b8ec41313fcd87f6e6108038a0b61171728d"
+}

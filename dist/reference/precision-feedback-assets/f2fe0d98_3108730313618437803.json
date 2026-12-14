@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/f2fe0d98_3108730313618437803.png",
+  "spriteObject": 3108730313618437803,
+  "spriteName": "deco_instruciton_book_1",
+  "cab": "CAB-f2fe0d985f4f8fef98d1448d3d17dc96",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a801bd774ec8a56946347ae2.ab",
+      "bundleSha256": "b607c216e07bf5709ff57685cca64d62fa771c069e22dede2099850ae3050247",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_instruciton_book_1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 196.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 196.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -771032543470143829
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    196,
+    32
+  ],
+  "pngSha256": "63e51085267853f37c2e6e18cd95d4e8bcf4435ef4364dd2df39ddf25f9b706d"
+}

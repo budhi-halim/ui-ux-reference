@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-surface-assets/toast-backing.png",
+  "spriteObject": 227151173200788463,
+  "spriteName": "deco_toast_bg05",
+  "cab": "CAB-51070a5365d7c116009e457ab16bd3cc",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/51f3bf5b008e0c212ad99f94.ab",
+      "bundleSha256": "c3889154bf4f4efeb2d13c9a28ae679224bf9118155b9afb7e115ffaf54212eb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/deco_toast_bg05.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 42.0
+  },
+  "border": {
+    "x": 47.0,
+    "y": 16.0,
+    "z": 46.0,
+    "w": 16.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 42.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1567912263832386543
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    104,
+    42
+  ],
+  "pngSha256": "c89ebc6ad9588b6b59440855859b1810bb28c4c14d3e9825533eaf91fb823315"
+}

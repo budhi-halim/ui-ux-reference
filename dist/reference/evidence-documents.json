@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "path": "precision-world-evidence.json",
+      "encoding": "gzip",
+      "publicPath": "evidence/documents/precision-world-evidence.json.gz",
+      "bytes": 9803152,
+      "sha256": "b37c13504d6f916a9a25acbd639014af56dc5eb1d105f3b3fca12a983aed7366",
+      "compressedBytes": 958474,
+      "compressedSha256": "5ea37f60090a13bb867b35c9efe45fedd1fefa93ddeb311a431fae34129908eb"
+    },
+    {
+      "path": "precision-transfer-evidence.json",
+      "encoding": "gzip",
+      "publicPath": "evidence/documents/precision-transfer-evidence.json.gz",
+      "bytes": 8871158,
+      "sha256": "aea6117a971d4ad779f2fe4c721e7e2e15865e8fb34c910f08a0a820bdceb0a6",
+      "compressedBytes": 408256,
+      "compressedSha256": "97ebc3310d63d6705ba0a74badd47b2b006ff19b1a0947c6672468191351a28f"
+    },
+    {
+      "path": "precision-feedback-evidence.json",
+      "encoding": "gzip",
+      "publicPath": "evidence/documents/precision-feedback-evidence.json.gz",
+      "bytes": 2701062,
+      "sha256": "bb9638bbd625f06c9f1148943cc406f5171acf595062dd69d8209f03693df10a",
+      "compressedBytes": 177551,
+      "compressedSha256": "5b3f5fdaa85fc4cc6bafd9484181e67404951cc12092f8189f8c1a9a2e7ae48b"
+    },
+    {
+      "path": "precision-motion-evidence.json",
+      "encoding": "gzip",
+      "publicPath": "evidence/documents/precision-motion-evidence.json.gz",
+      "bytes": 2149957,
+      "sha256": "28953e8b3427c8e0c5c08eff78ca86501e99366fc607527d0a0992aa7a9ec073",
+      "compressedBytes": 135947,
+      "compressedSha256": "0b8f1bc7029b749c413152f3296920f4f3cc09dcb4561cafefae43d0fe4ea046"
+    }
+  ]
+}

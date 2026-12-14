@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/cbd80bc8_3710309644855393429.png",
+  "spriteObject": 3710309644855393429,
+  "spriteName": "bg_wiki_common_light",
+  "cab": "CAB-cbd80bc83c06b4c0b3c74143dea23940",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6e6aaac7ccab2b83024364cd.ab",
+      "bundleSha256": "f1adb76cadd2cadb8d0c46455191b252174cf64ce0c422e6509fb68c5b7611f3",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/bg_wiki_common_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 113.0,
+    "height": 47.0
+  },
+  "border": {
+    "x": 30.0,
+    "y": 0.0,
+    "z": 30.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 113.0,
+    "height": 47.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8218285364471577749
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    113,
+    47
+  ],
+  "pngSha256": "e8aa6f3e985b0edfd3569d57053264bd913f196aac72637efba8fe1560e818a4"
+}

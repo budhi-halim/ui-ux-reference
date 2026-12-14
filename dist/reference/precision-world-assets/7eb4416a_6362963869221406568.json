@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/7eb4416a_6362963869221406568.png",
+  "spriteObject": 6362963869221406568,
+  "spriteName": "decal_formation_icon",
+  "cab": "CAB-7eb4416a73d97f66b3582006b43c36d3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/06d24ba2a8a686f10b85bd97.ab",
+      "bundleSha256": "6673b1a114e164c0454cd47e597868ab8a642f37d892b279602749e78983f1c6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/decal_formation_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 183.0,
+    "height": 183.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 183.0,
+    "height": 183.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -729634867392460952
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    183,
+    183
+  ],
+  "pngSha256": "73765c864df40c4f1b78b1c83e0c8a3c60597929a79a183d4b59911370c2f87a"
+}

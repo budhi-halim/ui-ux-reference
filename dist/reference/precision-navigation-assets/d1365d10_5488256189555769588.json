@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/d1365d10_5488256189555769588.png",
+  "spriteObject": 5488256189555769588,
+  "spriteName": "reddot_listarrow",
+  "cab": "CAB-d1365d10e92c6debb2664aa45a762f0f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0d3590cd6d7130374dbfb610.ab",
+      "bundleSha256": "329ffa9a7dad7f79cc33ec53cb1c42cb9f2194e008c5fe110aca59e3a7e688bc",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/reddot_listarrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8369489953620525300
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    12,
+    12
+  ],
+  "pngSha256": "cb4ccbf2f35b06fc4bc532b6ab5d49bcb77507ac032ecb122386930615a6513b"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/dffc99cc_2236412425201811630.png",
+  "spriteObject": 2236412425201811630,
+  "spriteName": "bg_kitchen_taste",
+  "cab": "CAB-dffc99cc81f95f25fcaf9e5049355c6c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/931a6cc6d7d83159efd16704.ab",
+      "bundleSha256": "d096e567e90ae1f7907101cdc0b9d8be7967f259e98b9d14d092080b5c37be37",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inn/bg_kitchen_taste.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 92.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 20.0,
+    "y": 10.0,
+    "z": 20.0,
+    "w": 10.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 91.92388153076172,
+    "height": 35.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4972612136843051182
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    92,
+    36
+  ],
+  "pngSha256": "5b4f0b793f55041750098649a08a0c9e8e6132b5ea772c224ad5e32a730df758"
+}

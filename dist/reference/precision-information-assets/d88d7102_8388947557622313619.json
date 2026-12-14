@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/d88d7102_8388947557622313619.png",
+  "spriteObject": 8388947557622313619,
+  "spriteName": "btn_locked_img",
+  "cab": "CAB-d88d7102f9e60c88ca9f8f382feef7c0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c8c9a9caae2a4fa659639072.ab",
+      "bundleSha256": "7fa968281f7b4af4b42da13849d0fb9956d8a84c74c2707daf78fa434bbc2515",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/btn_locked_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4004326579128136339
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "708ed1d96670e24a851618c5f89fc568852d998182b25ff419cd0c409bf3f7d1"
+}

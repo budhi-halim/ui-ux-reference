@@ -1,0 +1,91 @@
+<section class="view signals-workspace" id="view-notifications" aria-labelledby="signals-title" hidden>
+  <header class="page-heading signals-heading">
+    <div><p class="eyebrow"><span class="signal-square"></span> INTERFACE LAB <span class="eyebrow-divider">/</span> ENDFIELD STUDY</p><h1 id="signals-title">Notifications<span class="heading-slash"> /</span><span class="title-light"> test workspace</span></h1><p class="page-description">Explore the feedback used throughout your ERP. Test events are labeled and do not change business records.</p></div>
+    <div class="signals-heading-actions"><button type="button" class="suite-button" data-signal-open-tray><svg aria-hidden="true"><use href="#icon-bell"/></svg>Open notification tray</button><button type="button" class="text-button" id="signals-reset">Reset tests</button></div>
+  </header>
+
+  <div class="signals-status-band" aria-label="Notification delivery status">
+    <div><span class="signals-status-label">COMMON FEEDBACK</span><strong><span id="signals-visible">0</span><small> / 5 visible</small></strong></div>
+    <div><span class="signals-status-label">WAITING</span><strong id="signals-pending">0</strong></div>
+    <div><span class="signals-status-label">IN THE TRAY</span><strong id="signals-retained">0</strong></div>
+    <div><span class="signals-status-label">NEEDS ACTION</span><strong id="signals-action-count">0</strong></div>
+    <button type="button" class="signals-delivery-control" id="signals-pause" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg><span>Pause delivery clocks</span></button>
+  </div>
+
+  <nav class="signals-section-nav" aria-label="Notification test sections"><a href="#signals-scenarios">Scenarios</a><a href="#signals-controls">Controls &amp; validation</a><a href="#signals-display">Display &amp; HDR</a><a href="#signals-policy">Retention rules</a></nav>
+
+  <section id="signals-scenarios" class="signals-section" aria-labelledby="signals-scenarios-title">
+    <div class="signals-section-heading"><div><p class="micro">DELIVERY CHANNELS</p><h2 id="signals-scenarios-title">The right signal for the moment.</h2></div><p>Brief feedback, persistent work, and completed results have different roles.</p></div>
+    <div class="signals-scenario-grid">
+      <article class="signal-test-card" data-tone="neutral">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-check"/></svg></span><span class="signal-retention">Temporary</span></div>
+        <h3>Quick feedback</h3><p>A narrow centered strip confirms the action. The workspace stays visible.</p>
+        <div class="signal-sample-toast" aria-hidden="true"><i>＋</i><span>Draft saved</span><i>＋</i></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="saved" data-source-tip="Routine confirmation" data-source-tip-detail="2.5 seconds, including its entrance. Never stored in the tray.">Save feedback</button><button type="button" class="text-button" data-signal-test="duplicates">Repeat ×12</button><button type="button" class="text-button" data-signal-test="burst">Queue 8</button></div>
+      </article>
+      <article class="signal-test-card" data-tone="peach">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-users"/></svg></span><span class="signal-retention is-retained">Saved in tray</span></div>
+        <h3>Incoming work</h3><p>A compact context notice names the request and keeps its next action available.</p>
+        <div class="signal-sample-message" aria-hidden="true"><span>ST</span><div><strong>Approval requested</strong><small>Purchase order · Review required</small></div></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="approval">Request approval</button><button type="button" class="text-button" data-signal-test="order">New order</button></div>
+      </article>
+      <article class="signal-test-card" data-tone="warning">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-box"/></svg></span><span class="signal-retention is-retained">Until handled</span></div>
+        <h3>Something needs attention</h3><p>A stock shortage or blocked process remains actionable. Dismissing the banner keeps the issue in the tray.</p>
+        <div class="signal-sample-warning" aria-hidden="true"><span>!</span><strong>Packaging stock is below requirement</strong></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="stock">Low stock</button><button type="button" class="text-button" data-signal-test="blocked">Blocked batch</button></div>
+      </article>
+      <article class="signal-test-card" data-tone="cyan">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-purchase"/></svg></span><span class="signal-retention is-retained">One receipt</span></div>
+        <h3>Materials received</h3><p>Individual items enter a compact acquisition feed. The tray keeps one receipt for the delivery.</p>
+        <div class="signal-sample-items" aria-hidden="true"><span><svg><use href="#icon-pouch"/></svg><b>+120</b></span><span><svg><use href="#icon-label"/></svg><b>+120</b></span><span><svg><use href="#icon-box"/></svg><b>+10</b></span></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="receipt">Receive 3 items</button><button type="button" class="text-button" data-signal-test="many-items">Receive 8 items</button></div>
+      </article>
+      <article class="signal-test-card" data-tone="cyan">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-production"/></svg></span><span class="signal-retention is-retained">Saved result</span></div>
+        <h3>A completed milestone</h3><p>A broad result plane, staged items, and a deliberate acknowledgement mark meaningful completion.</p>
+        <div class="signal-sample-result" aria-hidden="true"><i></i><svg><use href="#icon-check"/></svg><strong>BATCH COMPLETE</strong><i></i></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="result">Show batch result</button><button type="button" class="text-button" data-signal-test="export">Export ready</button></div>
+      </article>
+      <article class="signal-test-card" data-tone="neutral">
+        <div class="signal-card-heading"><span class="signal-card-icon"><svg aria-hidden="true"><use href="#icon-time"/></svg></span><span class="signal-retention">Depends on event</span></div>
+        <h3>Service status</h3><p>Routine progress stays temporary. A failure remains in the tray; recovery resolves that same issue.</p>
+        <div class="signal-service-path" aria-hidden="true"><span>In progress</span><span>Needs attention</span><span>Restored</span></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="sync">Start</button><button type="button" class="text-button" data-signal-test="sync-fail">Fail</button><button type="button" class="text-button" data-signal-test="sync-restore">Recover</button></div>
+      </article>
+    </div>
+    <p class="signals-live-note" id="signals-last-event" role="status" aria-live="polite">Choose a scenario to see it in the workspace.</p>
+  </section>
+
+  <section id="signals-controls" class="signals-section" aria-labelledby="signals-controls-title">
+    <div class="signals-section-heading"><div><p class="micro">LOCAL FEEDBACK</p><h2 id="signals-controls-title">Keep the explanation beside the input.</h2></div><p>A disappearing toast supplements the field message. It never replaces it.</p></div>
+    <div class="signals-controls-grid">
+      <form class="signals-control-plane" id="signal-validation-form" novalidate>
+        <div class="signal-plane-title"><svg aria-hidden="true"><use href="#icon-order"/></svg><h3>Order quantity</h3><span>TEST FORM</span></div>
+        <label class="suite-field" for="signal-quantity"><span>Quantity in packs</span><input id="signal-quantity" type="number" min="1" max="99999" step="1" value="12" required inputmode="numeric" aria-describedby="signal-quantity-help signal-quantity-error"></label>
+        <p class="signal-field-help" id="signal-quantity-help">Hold − or + to accelerate. Type directly for a precise quantity.</p><p class="signal-field-error" id="signal-quantity-error" aria-live="polite"></p>
+        <div class="signal-card-actions"><button type="submit" class="suite-button is-primary">Validate quantity</button><button type="button" class="text-button" data-signal-test="invalid">Try invalid input</button></div>
+      </form>
+      <div class="signals-control-plane">
+        <div class="signal-plane-title"><svg aria-hidden="true"><use href="#icon-grid"/></svg><h3>Inside a dialog</h3><span>FOCUS &amp; CONTAINMENT</span></div>
+        <p>Try feedback while editing a purchase. The dialog owns its nested controls, field errors, focus, and dismissal.</p>
+        <div class="signal-modal-sketch" aria-hidden="true"><span>Purchase quantity</span><i></i><span class="signal-sketch-button">Validate</span></div>
+        <div class="signal-card-actions"><button type="button" class="suite-button" data-signal-test="dialog">Open test dialog</button><button type="button" class="suite-button" data-signal-test="confirmation">Open confirmation</button><button type="button" class="text-button" data-source-tip="Context, on demand" data-source-tip-detail="Desktop hover waits 300 ms. Keyboard focus opens immediately; touch uses the labeled controls.">Inspect hover behavior</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="signals-display" class="signals-section" aria-labelledby="signals-display-title">
+    <div class="signals-section-heading"><div><p class="micro">ADAPTIVE DISPLAY</p><h2 id="signals-display-title">Light, color, and material.</h2></div><p>Output follows the browser’s display signals. Move the window between displays to see it update.</p></div>
+    <div class="signals-display-grid">
+      <div class="signal-material-study"><div class="signal-material-copy"><span class="micro">SWEET TIMES / MATERIAL STUDY</span><h3>Precise edges.<br> Luminous details.</h3><p>The same highlight layer appears on notification accents and result cards.</p></div><div class="signal-material-graphic" aria-hidden="true"><div class="signal-material-orbit"></div><div class="signal-material-tile" data-hdr="result" data-hdr-color="#FDCFBB" data-hdr-background="#242424" data-hdr-strength="1.7"><svg><use href="#icon-pouch"/></svg><span>MATERIAL RECEIVED</span><strong>120<small> pcs</small></strong></div><div class="signal-material-rail" data-hdr="line" data-hdr-color="#FDCFBB" data-hdr-background="#202020" data-hdr-strength="2.1"></div></div></div>
+      <div class="signal-display-info"><p class="micro">CURRENT OUTPUT</p><h3 id="hdr-mode-label">Standard rendering</h3><p id="hdr-mode-detail">The HTML interface is ready. Checking graphics and display support.</p><dl class="signal-display-facts"><div><dt>Graphics</dt><dd id="hdr-api-status">Checking</dd></div><div><dt>Dynamic range signal</dt><dd id="hdr-range-status">Checking</dd></div><div><dt>Color gamut</dt><dd id="hdr-gamut-status">Checking</dd></div><div><dt>Canvas format</dt><dd id="hdr-format-status">HTML / CSS</dd></div><div><dt>Tone mapping</dt><dd id="hdr-tonemap-status">Standard</dd></div></dl><p class="signal-display-note">“HDR configured” confirms the browser accepted extended output. It is not a measurement of the screen’s brightness.</p><button type="button" class="text-button" id="hdr-refresh">Recheck display</button></div>
+    </div>
+  </section>
+
+  <section id="signals-policy" class="signals-section" aria-labelledby="signals-policy-title">
+    <div class="signals-section-heading"><div><p class="micro">NOTIFICATION TRAY</p><h2 id="signals-policy-title">Keep what remains useful.</h2></div><p>The Activity workspace continues to record business changes separately.</p></div>
+    <div class="signal-policy-table-wrap"><table class="signal-policy-table"><caption class="sr-only">Notification retention rules</caption><thead><tr><th scope="col">Event</th><th scope="col">Delivery</th><th scope="col">In the tray?</th></tr></thead><tbody><tr><th scope="row">Invalid field, draft save, copied reference</th><td>Field message or brief common feedback</td><td>No</td></tr><tr><th scope="row">Approval request, overdue work, stock shortage</th><td>Context notice or persistent alert</td><td>Yes · until handled</td></tr><tr><th scope="row">Receipt, completed batch, background export</th><td>Item feed, result plane, or context notice</td><td>Yes · one meaningful record</td></tr><tr><th scope="row">Routine service progress</th><td>Short system notice</td><td>No · failures are retained</td></tr></tbody></table></div>
+    <details class="signal-source-note"><summary>Source behavior and ERP adaptations</summary><div><p>The common strip follows the decoded Endfield queue: five visible entries, FIFO waiting, a visible duplicate moved to the newest position with a fresh 2.5-second lifetime, a 250 ms expansion, and a 166.667 ms exit. The acquisition feed uses a 100 ms arrival gap and its own entrance/exit.</p><p>ERP adaptations keep field errors in place, pause timed feedback while the page is hidden or the message is being read, retain actionable business notices, bound the waiting queue, and keep results open until acknowledged. Reduced motion removes travel and text pulses.</p><p>Material colors use verified semantic roles. The original game’s full HDR output and six-star palette are not claimed to have been recovered. The browser rendering is a color-managed WebGPU adaptation.</p></div></details>
+  </section>
+</section>

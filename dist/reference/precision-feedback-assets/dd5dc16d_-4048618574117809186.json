@@ -1,0 +1,58 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/dd5dc16d_-4048618574117809186.png",
+  "spriteObject": -4048618574117809186,
+  "spriteName": "icon_domain_2",
+  "cab": "CAB-dd5dc16d001e0d6c5d1e0aed2680d4c2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4b92a3b2203668ed0831ee9b.ab",
+      "bundleSha256": "d370c38687b571346f74f6bd7251ddd146d05934797f5ca51a93b97a0ad554ab",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/deco_lock_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/deco_square.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/icon_domain_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/icon_domain_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/icon_settlement_01_big_p2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/pic_domain_1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/settlement/pic_domain_2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 6.076120376586914,
+    "width": 56.847755432128906,
+    "height": 47.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 5.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5767013913151810594
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "81c0df5c8fd1f1fc1723e060d28611d5fd31c2c635cef342a56a605526aff6c7"
+}

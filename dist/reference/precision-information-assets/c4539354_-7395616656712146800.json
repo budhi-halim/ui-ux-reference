@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/c4539354_-7395616656712146800.png",
+  "spriteObject": -7395616656712146800,
+  "spriteName": "deco_workshop_arrow",
+  "cab": "CAB-c4539354d8cb754ba4a045f855967be0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/82dcbbc39cb5e8b73cd87a34.ab",
+      "bundleSha256": "238d89e61df2887109daa9bc81a0e91f23f0adf76da84bc8da1a113a9526ff16",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/workshop/deco_workshop_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 58.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 58.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8567277398661914768
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    58
+  ],
+  "pngSha256": "566b548f814235720457b388bf469663d13b64b2909e40eef01f6c102a59c194"
+}

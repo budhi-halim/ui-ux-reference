@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-sort-assets/ui_main_menu_arrow.png",
+  "spriteObject": 5212326347193956327,
+  "spriteName": "ui_main_menu_arrow",
+  "cab": "CAB-cf1a3695a6b3847c0e5089dd03c0dcc7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a765e97958fa503a2d92abfc.ab",
+      "bundleSha256": "fd34088000767ccea27158cbc9d5ba0606f7031629f148f10f3bc7a5c6f03f65",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/watch/watch/ui_main_menu_arrow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 45.0,
+    "height": 23.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 45.0,
+    "height": 23.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -227622522704578585
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    45,
+    23
+  ],
+  "pngSha256": "25979497d30db43ac33dafee0d544d03d2305619b4c0fa88429b2b307d64051d"
+}

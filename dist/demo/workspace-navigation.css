@@ -1,0 +1,28 @@
+/* A workspace family owns one persistent selector, before its contextual
+   title. The selector and page content are siblings in the ordinary document
+   flow: no fixed title height, duplicate tab bar, or nested page scroller. */
+html[data-st-version="revised"] #main > .workspace-subnav {
+  align-items:stretch;
+  min-inline-size:0;
+  margin-block:0 24px;
+  overscroll-behavior-inline:contain;
+}
+html[data-st-version="revised"] .workspace-subnav > a {
+  flex:0 0 auto;
+  min-block-size:44px;
+  display:flex;
+  align-items:center;
+}
+html[data-st-version="revised"] .workspace-subnav > .st-selection-plaque {
+  border-radius:0;
+}
+/* The persistent selector is the viewport anchor during local navigation.
+   Its replacing content must not become a competing browser scroll anchor. */
+html[data-st-version="revised"][data-workspace-family] #main > .view {
+  overflow-anchor:none;
+}
+@media(max-width:760px) {
+  html[data-st-version="revised"] #main > .workspace-subnav {
+    margin-block-end:20px;
+  }
+}

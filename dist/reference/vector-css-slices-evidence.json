@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "rule": "Only source URL strings changed; native mask sizes, nine-slice geometry, tint, opacity, state selectors and animation declarations are unchanged.",
+  "slices": [
+    {
+      "original": "precision-foundations-assets/btn-common-bg-shadow-left.png",
+      "vector": "vector-assets/slices/btn-common-bg-shadow-left.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-bg-shadow.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        56,
+        96
+      ],
+      "sourceVector": "vector-assets/paths/847aa5ef931aa5d8d2b4.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-bg-shadow-center.png",
+      "vector": "vector-assets/slices/btn-common-bg-shadow-center.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-bg-shadow.png",
+      "sourcePixelRect": [
+        56,
+        0,
+        60,
+        96
+      ],
+      "sourceVector": "vector-assets/paths/847aa5ef931aa5d8d2b4.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-bg-shadow-right.png",
+      "vector": "vector-assets/slices/btn-common-bg-shadow-right.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-bg-shadow.png",
+      "sourcePixelRect": [
+        60,
+        0,
+        116,
+        96
+      ],
+      "sourceVector": "vector-assets/paths/847aa5ef931aa5d8d2b4.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-hover-bg-left.png",
+      "vector": "vector-assets/slices/btn-common-hover-bg-left.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-hover-bg.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        45,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-hover-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-hover-bg-center.png",
+      "vector": "vector-assets/slices/btn-common-hover-bg-center.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-hover-bg.png",
+      "sourcePixelRect": [
+        45,
+        0,
+        47,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-hover-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-hover-bg-right.png",
+      "vector": "vector-assets/slices/btn-common-hover-bg-right.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-hover-bg.png",
+      "sourcePixelRect": [
+        47,
+        0,
+        92,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-hover-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-mask-left.png",
+      "vector": "vector-assets/slices/btn-common-mask-left.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-mask.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        39,
+        72
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-mask.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-mask-center.png",
+      "vector": "vector-assets/slices/btn-common-mask-center.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-mask.png",
+      "sourcePixelRect": [
+        39,
+        0,
+        41,
+        72
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-mask.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-mask-right.png",
+      "vector": "vector-assets/slices/btn-common-mask-right.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-mask.png",
+      "sourcePixelRect": [
+        41,
+        0,
+        80,
+        72
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-mask.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-normal-bg-left.png",
+      "vector": "vector-assets/slices/btn-common-normal-bg-left.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-normal-bg.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        57,
+        96
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-normal-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-normal-bg-center.png",
+      "vector": "vector-assets/slices/btn-common-normal-bg-center.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-normal-bg.png",
+      "sourcePixelRect": [
+        57,
+        0,
+        59,
+        96
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-normal-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/btn-common-normal-bg-right.png",
+      "vector": "vector-assets/slices/btn-common-normal-bg-right.svg",
+      "sourceParent": "precision-foundations-assets/btn-common-normal-bg.png",
+      "sourcePixelRect": [
+        59,
+        0,
+        116,
+        96
+      ],
+      "sourceVector": "vector-assets/primitives/btn-common-normal-bg.svg"
+    },
+    {
+      "original": "precision-foundations-assets/deco-btnline-left.png",
+      "vector": "vector-assets/slices/deco-btnline-left.svg",
+      "sourceParent": "precision-foundations-assets/deco-btnline.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        10,
+        10
+      ],
+      "sourceVector": "vector-assets/primitives/deco-btnline.svg"
+    },
+    {
+      "original": "precision-foundations-assets/deco-btnline-center.png",
+      "vector": "vector-assets/slices/deco-btnline-center.svg",
+      "sourceParent": "precision-foundations-assets/deco-btnline.png",
+      "sourcePixelRect": [
+        10,
+        0,
+        13,
+        10
+      ],
+      "sourceVector": "vector-assets/primitives/deco-btnline.svg"
+    },
+    {
+      "original": "precision-foundations-assets/deco-btnline-right.png",
+      "vector": "vector-assets/slices/deco-btnline-right.svg",
+      "sourceParent": "precision-foundations-assets/deco-btnline.png",
+      "sourcePixelRect": [
+        13,
+        0,
+        25,
+        10
+      ],
+      "sourceVector": "vector-assets/primitives/deco-btnline.svg"
+    },
+    {
+      "original": "precision-foundations-assets/line-common-btn-bg-outline-left.png",
+      "vector": "vector-assets/slices/line-common-btn-bg-outline-left.svg",
+      "sourceParent": "precision-foundations-assets/line-common-btn-bg-outline.png",
+      "sourcePixelRect": [
+        0,
+        0,
+        48,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/line-common-btn-bg-outline.svg"
+    },
+    {
+      "original": "precision-foundations-assets/line-common-btn-bg-outline-center.png",
+      "vector": "vector-assets/slices/line-common-btn-bg-outline-center.svg",
+      "sourceParent": "precision-foundations-assets/line-common-btn-bg-outline.png",
+      "sourcePixelRect": [
+        48,
+        0,
+        52,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/line-common-btn-bg-outline.svg"
+    },
+    {
+      "original": "precision-foundations-assets/line-common-btn-bg-outline-right.png",
+      "vector": "vector-assets/slices/line-common-btn-bg-outline-right.svg",
+      "sourceParent": "precision-foundations-assets/line-common-btn-bg-outline.png",
+      "sourcePixelRect": [
+        52,
+        0,
+        100,
+        80
+      ],
+      "sourceVector": "vector-assets/primitives/line-common-btn-bg-outline.svg"
+    }
+  ],
+  "cssChanges": [
+    {
+      "file": "dist/reference/precision-foundations.css",
+      "replacements": [
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-left.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-center.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-right.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-left.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-center.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-bg-shadow-right.png",
+          "vector": "vector-assets/slices/btn-common-bg-shadow-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-left.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-center.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-right.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-left.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-center.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-hover-bg-right.png",
+          "vector": "vector-assets/slices/btn-common-hover-bg-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-left.png",
+          "vector": "vector-assets/slices/btn-common-mask-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-center.png",
+          "vector": "vector-assets/slices/btn-common-mask-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-right.png",
+          "vector": "vector-assets/slices/btn-common-mask-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-left.png",
+          "vector": "vector-assets/slices/btn-common-mask-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-center.png",
+          "vector": "vector-assets/slices/btn-common-mask-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-mask-right.png",
+          "vector": "vector-assets/slices/btn-common-mask-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-left.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-center.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-right.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-left.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-center.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/btn-common-normal-bg-right.png",
+          "vector": "vector-assets/slices/btn-common-normal-bg-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-left.png",
+          "vector": "vector-assets/slices/deco-btnline-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-center.png",
+          "vector": "vector-assets/slices/deco-btnline-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-right.png",
+          "vector": "vector-assets/slices/deco-btnline-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-left.png",
+          "vector": "vector-assets/slices/deco-btnline-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-center.png",
+          "vector": "vector-assets/slices/deco-btnline-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/deco-btnline-right.png",
+          "vector": "vector-assets/slices/deco-btnline-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-left.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-center.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-right.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-right.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-left.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-left.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-center.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-center.svg"
+        },
+        {
+          "original": "precision-foundations-assets/line-common-btn-bg-outline-right.png",
+          "vector": "vector-assets/slices/line-common-btn-bg-outline-right.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/reference/precision-surfaces.css",
+      "replacements": [
+        {
+          "original": "./precision-surface-assets/checkbox-fill.png",
+          "vector": "vector-assets/paths/636f9dacce1c22607c2d.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/reference/precision-feedback.css",
+      "replacements": [
+        {
+          "original": "./precision-surface-assets/system-backing.png",
+          "vector": "vector-assets/paths/40879273abbaa1e0e3ce.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/reference/precision-navigation.css",
+      "replacements": [
+        {
+          "original": "precision-navigation-assets/sprite-n5462726625324685901.png",
+          "vector": "vector-assets/paths/69fbef74c7c050011abf.svg"
+        },
+        {
+          "original": "precision-navigation-assets/sprite-n5462726625324685901.png",
+          "vector": "vector-assets/paths/69fbef74c7c050011abf.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/reference/precision-controls.css",
+      "replacements": [
+        {
+          "original": "precision-controls-assets/purchase-white.png",
+          "vector": "vector-assets/paths/e1046e093959abe9c758.svg"
+        },
+        {
+          "original": "precision-controls-assets/purchase-shop-icon.png",
+          "vector": "vector-assets/paths/c3d9df6a091f35852f12.svg"
+        },
+        {
+          "original": "precision-controls-assets/purchase-corner.png",
+          "vector": "vector-assets/paths/93330867b3cb309540c7.svg"
+        },
+        {
+          "original": "precision-controls-assets/purchase-stock-bg.png",
+          "vector": "vector-assets/paths/1cbaa001dc793257615d.svg"
+        },
+        {
+          "original": "precision-controls-assets/purchase-watermark.png",
+          "vector": "vector-assets/paths/415736b736cfe3a0d990.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/reference/precision-filter.css",
+      "replacements": [
+        {
+          "original": "./precision-filter-assets/btn_common_mask.png",
+          "vector": "vector-assets/primitives/btn-common-mask.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/demo/game-dialog.css",
+      "replacements": [
+        {
+          "original": "../reference/precision-controls-assets/purchase-white.png",
+          "vector": "../reference/vector-assets/paths/e1046e093959abe9c758.svg"
+        }
+      ]
+    },
+    {
+      "file": "dist/demo/source-controls.css",
+      "replacements": [
+        {
+          "original": "../reference/precision-surface-assets/hover-backing.png",
+          "vector": "../reference/vector-assets/paths/cac797e59fddd924b3d9.svg"
+        }
+      ]
+    }
+  ],
+  "legacySuffixReferences": {
+    "stylesheet": "native-components.css",
+    "replacedUrlReferences": 6,
+    "glyphs": [
+      "confirm",
+      "interactive",
+      "cancel"
+    ],
+    "preservedTrimCompensationPercent": 84.615385,
+    "cropEvidence": "vector-primitives-evidence.json fullBoundsCorrection: x3..47/y5..49 of52×52 source Sprite."
+  },
+  "artifactHashes": {
+    "native-components.css": "9af5087bf7ed928b8300779207870fe675bb62984d86bd95e46db3da611124b0",
+    "precision-foundations.css": "fcc77d4132e12e63cfc276ed285631b1482a2509b0e29394c02be136a122fbd4",
+    "precision-surfaces.css": "414aa50bf579b066c403506c4236516e70e3f912025c7a932c8c409a5d8bc39c",
+    "precision-feedback.css": "fd1031fc0e8324fc4f93da6bd1d8fb095b2b89c3ab1e66831ffd8b435c0b431f",
+    "precision-navigation.css": "d237bf71b6150991d2577ae2008005a2caf8f8514838ce6591005c3dafa19813",
+    "precision-controls.css": "a68de01b0e875ded4552abedad11db18bd02f5258d9857985b103f009ce9ceae",
+    "precision-filter.css": "83e7abe286522655e7e07d0f6b095216673a50a1cbcd5af3f09127193bafeed3",
+    "../demo/game-dialog.css": "772f39d6fa06ad52c0dee97dc699ccf77ff32fa66d0bf207751b24039e1d8945",
+    "../demo/source-controls.css": "7cf4daf61ac95b357c4ccb30f6f2e8fd41617ef01377c60dd880e452c509b00a"
+  }
+}

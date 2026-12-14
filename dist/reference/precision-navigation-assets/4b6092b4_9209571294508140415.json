@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/4b6092b4_9209571294508140415.png",
+  "spriteObject": 9209571294508140415,
+  "spriteName": "red_dot",
+  "cab": "CAB-4b6092b447f9122c4617988c1935b54f",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/4a74b61fe33b6b1eecfe1391.ab",
+      "bundleSha256": "fbd6b60f9e7e44f3258d4dbbfcda6dadeb4252d7d8d62b2b766a5f4c0c26b6f7",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/red_dot.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5511848223273437055
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "ea1d64739d01689b68d98b54bab0435ccdc80a7bab7c817f3c00b6c20cee26c7"
+}

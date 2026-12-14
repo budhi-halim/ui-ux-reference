@@ -1,0 +1,375 @@
+[
+  {
+    "family": "quantity",
+    "title": "Connected selector and Craft capsule",
+    "path": "evidence/frames/01-quantity.webp",
+    "caption": "The connected charcoal quantity track, circular endpoints and double-perimeter Craft action are visible beside the stable catalog and specimen stage.",
+    "time": "01:00.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=60s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part1_analysis/full_060.50.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-006",
+      "video-014",
+      "video-015",
+      "video-016",
+      "video-017",
+      "video-018"
+    ]
+  },
+  {
+    "family": "result",
+    "title": "Artificing acknowledgment",
+    "path": "evidence/frames/02-result.webp",
+    "caption": "The centered emblem and hatched success band appear over a blurred parent before the later result payload.",
+    "time": "01:14.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=74s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part1_analysis/full_074.50.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-022"
+    ]
+  },
+  {
+    "family": "skillresult",
+    "title": "Skill Upgrade result",
+    "path": "evidence/frames/03-skillresult.webp",
+    "caption": "A dark header, pale statistic body and continuation caption form the skill-specific result family.",
+    "time": "03:22.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=202s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part1_analysis/full_202.50.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-026"
+    ]
+  },
+  {
+    "family": "crate",
+    "title": "Crate conversion and endpoint controls",
+    "path": "evidence/frames/04-crate.webp",
+    "caption": "The crate uses a centered title and Back capsule with an input/output conversion layout and explicit quantity endpoints.",
+    "time": "06:08.80",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=368s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_root_detail/full_368.8.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-029",
+      "video-030"
+    ]
+  },
+  {
+    "family": "confirmation",
+    "title": "Headerless confirmation ribbon",
+    "path": "evidence/frames/05-confirmation.webp",
+    "caption": "The broad pale ribbon contains a centered question, explanation and reminder checkbox; Cancel and Confirm straddle its lower edge.",
+    "time": "05:10.32",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=310s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/retry_confirmation_096.3.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-043"
+    ]
+  },
+  {
+    "family": "inventory",
+    "title": "Uncommitted inventory transfer",
+    "path": "evidence/frames/06-inventory.webp",
+    "caption": "The source stays occupied and dim, a separate ghost is carried, the container and matching stack have distinct highlights, and the hotbar explains its restriction.",
+    "time": "06:40.00",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=400s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_root_detail/full_400.0.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-044",
+      "video-046",
+      "video-047",
+      "video-048",
+      "video-050",
+      "video-051"
+    ]
+  },
+  {
+    "family": "toast",
+    "title": "Common centered warning",
+    "path": "evidence/frames/07-toast.webp",
+    "caption": "The small centered warning has sharp ends, centered text and four registration marks; progression and skill details remain visible beneath it.",
+    "time": "03:25.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=205s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part1_analysis/full_205.50.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-024",
+      "video-025",
+      "video-032",
+      "video-033"
+    ]
+  },
+  {
+    "family": "material",
+    "title": "Expanded material sources",
+    "path": "evidence/frames/08-material.webp",
+    "caption": "A classification rule, gradient body, description, Source rows and owned footer extend the local material panel while the matrix remains unblurred.",
+    "time": "03:42.52",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=222s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/material_source_008.5.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-027",
+      "video-028"
+    ]
+  },
+  {
+    "family": "acquisition",
+    "title": "Three visible Acquired rows",
+    "path": "evidence/frames/09-acquisition.webp",
+    "caption": "The fixed Acquired heading and underline sit above separate icon/name/quantity rows, including two separate records for the same material. This is an existing analysis crop.",
+    "time": "04:07–04:11",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=247s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/acquired_feed/frame_024.jpg",
+    "width": 800,
+    "height": 434,
+    "findingIds": [
+      "video-038"
+    ]
+  },
+  {
+    "family": "banner",
+    "title": "Completion graphic and portrait mask",
+    "path": "evidence/frames/10-banner.webp",
+    "caption": "The large completion stroke and long rule coexist with a separate left-edge masked portrait cut-in; these are distinct channels.",
+    "time": "04:41.02",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=281s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/challenge_portrait_067.0.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-035",
+      "video-037"
+    ]
+  },
+  {
+    "family": "acquiredresult",
+    "title": "Acquired reward reveal",
+    "path": "evidence/frames/11-result.webp",
+    "caption": "Three reward cards retain independent tags, quantities, names and classification footlines above Retry and Exit actions.",
+    "time": "05:04.22",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=304s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/rewards_090.2.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-041",
+      "video-042"
+    ]
+  },
+  {
+    "family": "recovery",
+    "title": "Resource recovery preview",
+    "path": "evidence/frames/12-rewardchoice.webp",
+    "caption": "The nested recovery view preserves a prospective resource total, source tabs and item choice above its fixed action footer.",
+    "time": "04:54.52",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=294s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part2_micro_analysis/recovery_080.5.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-040"
+    ]
+  },
+  {
+    "family": "tabs",
+    "title": "Independent challenge and difficulty axes",
+    "path": "evidence/frames/13-tabs.webp",
+    "caption": "Horizontal subject tabs and a vertical difficulty rail retain their own positions around the mechanics and record detail.",
+    "time": "07:17.45",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=437s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_14.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-053"
+    ]
+  },
+  {
+    "family": "radial",
+    "title": "Radial availability and restriction notice",
+    "path": "evidence/frames/14-radial.webp",
+    "caption": "The ring sector, central availability text and cancel/confirmation hints occupy separate parts of the radial interface.",
+    "time": "07:56.45",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=476s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_53.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-056"
+    ]
+  },
+  {
+    "family": "reader",
+    "title": "Long-form report reading frame",
+    "path": "evidence/frames/15-reader.webp",
+    "caption": "A narrow text measure, title treatment, reading rails and scroll boundary create a distinct report reader.",
+    "time": "08:21.45",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=501s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_78.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-060"
+    ]
+  },
+  {
+    "family": "recordnotice",
+    "title": "Sequential record notice channel",
+    "path": "evidence/frames/16-recordnotice.webp",
+    "caption": "A left-anchored record plate has its own thumbnail, title, subtitle and technical marks; persistent mission context stays in its separate upper anchor.",
+    "time": "09:39.45",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=579s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_156.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-066"
+    ]
+  },
+  {
+    "family": "exchange",
+    "title": "Currency conversion preview",
+    "path": "evidence/frames/17-exchange.webp",
+    "caption": "Two numeric blocks, double chevrons, owned balances and an endpoint quantity control show the proposed conversion without changing ownership.",
+    "time": "09:22.85",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=562s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_139_4.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-064"
+    ]
+  },
+  {
+    "family": "furnishing",
+    "title": "Local technical-glass furnishing panel",
+    "path": "evidence/frames/18-furnishing.webp",
+    "caption": "The world remains clear outside the panel; a pale header, darker readable body and schematic zone establish local material depth.",
+    "time": "10:34.40",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=634s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/furnishing_001.5.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-004",
+      "video-069"
+    ]
+  },
+  {
+    "family": "tooltip",
+    "title": "Hover tooltip beside committed detail",
+    "path": "evidence/frames/19-tooltip.webp",
+    "caption": "A compact dark tooltip with classification rule appears for the hovered item while the committed armor detail retains its position.",
+    "time": "10:58.20",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=658s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/search_tooltip_025.3.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-016",
+      "video-072"
+    ]
+  },
+  {
+    "family": "purchase",
+    "title": "Purchase anatomy and slider",
+    "path": "evidence/frames/20-purchase.webp",
+    "caption": "The icon/slashes/title header, specimen ring, information column, quantity/cost strip and hatched action footer remain distinct.",
+    "time": "11:22.10",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=682s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/purchase_quantity_049.2.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-075",
+      "video-076"
+    ]
+  },
+  {
+    "family": "filter",
+    "title": "Filter option states",
+    "path": "evidence/frames/21-filter.webp",
+    "caption": "Unselected, hovered and selected options use distinct fills and round markers under the centered plain FILTER title.",
+    "time": "11:48.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=708s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/filter_075.6.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-080",
+      "video-081"
+    ]
+  },
+  {
+    "family": "sort",
+    "title": "Upward sort menu",
+    "path": "evidence/frames/22-sort.webp",
+    "caption": "The criterion menu opens above the bottom control, separating row hover, selected check and sort direction from shop-card metadata.",
+    "time": "11:30.60",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=690s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/detail/sort_057.7.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-074",
+      "video-079"
+    ]
+  },
+  {
+    "family": "navigation",
+    "title": "Persistent character navigation shell",
+    "path": "evidence/frames/23-navigation.webp",
+    "caption": "Portrait rail, breadcrumb and icon navigation frame the independently presented character and dependent information.",
+    "time": "00:24.50",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=24s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part1_analysis/full_024.50.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-009"
+    ]
+  },
+  {
+    "family": "navigation",
+    "title": "Task-tab regional choreography",
+    "path": "evidence/frames/24-navigation.webp",
+    "caption": "Existing contact sheet showing separately changing reticle, artwork, left list and right controls while the top navigation stays anchored. Sampling labels are approximate.",
+    "time": "12:04–12:06",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=724s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part4_analysis/tabs_sheet_01.jpg",
+    "width": 1200,
+    "height": 1088,
+    "findingIds": [
+      "video-082"
+    ]
+  },
+  {
+    "family": "progress",
+    "title": "Progress and reward states",
+    "path": "evidence/frames/25-progress.webp",
+    "caption": "The pass reward view presents claimable and already collected rewards around persistent level context; progress and collection remain separate operations.",
+    "time": "07:38.45",
+    "url": "https://www.youtube.com/watch?v=VrDJQ5SauQs&t=458s",
+    "sourcePath": "/workspace/scratch/05656c61ed41/endfield-deep-study/part3_analysis/full_35.png",
+    "width": 2304,
+    "height": 1440,
+    "findingIds": [
+      "video-054",
+      "video-055"
+    ]
+  }
+]

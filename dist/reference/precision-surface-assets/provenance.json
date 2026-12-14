@@ -1,0 +1,1191 @@
+[
+  {
+    "file": "precision-surface-assets/confirmation-triangle.png",
+    "spriteObject": 7247466075437093588,
+    "spriteName": "common_profit_loss_triangle_narrow",
+    "cab": "CAB-0f0674b9e462e9d6d2dc176cff03f507",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/038fe012e8c65e89cfd12093.ab",
+        "bundleSha256": "85e82e2cc6fd48831df357ef557682e2ce3032fc9f3f3d9219ac905a69668d75",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/common_profit_loss_triangle_narrow.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 20.0,
+      "height": 20.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 20.0,
+      "height": 20.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -4439520084921724204
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      20,
+      20
+    ],
+    "pngSha256": "6ff5939b7afd846a51e1352c00ceb08c9184d81f60b45fb27a206996474bbccf",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/LeftDeco/colorline/Arrow",
+    "imageObject": -7073657875790668090,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 0.12156862765550613,
+        "a": 1.0
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/checkbox-frame.png",
+    "spriteObject": -5060227481870065861,
+    "spriteName": "line_common_r3_s3",
+    "cab": "CAB-727dbc07b4abaa3536e4aefd413afaa7",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/35764e2064935488e3f53f8e.ab",
+        "bundleSha256": "2eadc9418af35979d64a62462217a4ac9b0dd30d98a0daf777049c62bc86cbf6",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_r3_s3.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 20.0,
+      "height": 20.0
+    },
+    "border": {
+      "x": 8.0,
+      "y": 8.0,
+      "z": 8.0,
+      "w": 8.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 20.0,
+      "height": 20.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 4246473196778299195
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      20,
+      20
+    ],
+    "pngSha256": "68720176b4ca6e62d6af7cfec54464b6f94b95884cce9d16f75b74dba3076863",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/Toggle/Square/Background/LineImage",
+    "imageObject": -6181916246870958394,
+    "imageData": {
+      "m_Color": {
+        "r": 0.47843137383461,
+        "g": 0.47843137383461,
+        "b": 0.47843137383461,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-left-deco.png",
+    "spriteObject": -6012338902906014321,
+    "spriteName": "common_pop_up_logo",
+    "cab": "CAB-b1b0b92799d75e27ef120f6cfa5d92af",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/645225557730922e3c2270ff.ab",
+        "bundleSha256": "bc8d1ec2e7f98efe804315eed5e48f2df370e9aeb3ebf0d602d62d9c73240ea4",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/commonpopup/common_pop_up_logo.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 392.0,
+      "height": 340.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 392.0,
+      "height": 340.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -8660045800835680881
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      392,
+      340
+    ],
+    "pngSha256": "f20014d336bc0fb79f3388c84fc9457311e6ec6ac72e7155730293504a5bc87a",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/LeftDeco/Deco (2)",
+    "imageObject": -4519513672353423674,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/checkbox-fill.png",
+    "spriteObject": 3634442671623930998,
+    "spriteName": "bg_blur_squaremask",
+    "cab": "CAB-c774f58305cfb853de69b6f6ff2f672a",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/47424d7e7ac56b5993802fbf.ab",
+        "bundleSha256": "48934a1e9e4452842a0e1ce8650dff0b37ec266cb96b1523e0d1fd899bdacf60",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/factory/common/bg_blur_squaremask.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 64.0,
+      "height": 64.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 64.0,
+      "height": 64.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 8086702305707590774
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      64,
+      64
+    ],
+    "pngSha256": "636f9dacce1c22607c2da5b464978643a6ac0a73e724f8eb1be4baf5be779085",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/Toggle/Square/Background",
+    "imageObject": -1206322434096996666,
+    "imageData": {
+      "m_Color": {
+        "r": 0.8509804010391235,
+        "g": 0.8509804010391235,
+        "b": 0.8509804010391235,
+        "a": 1.0
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 5.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-shadow.png",
+    "spriteObject": -2259338136111074994,
+    "spriteName": "pup_up_Shadow",
+    "cab": "CAB-bfc4bef563b1f0f94af5a480b294d345",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/0e5e5f0c80ea3c631d708c58.ab",
+        "bundleSha256": "5f3e373e38c929e7782585cd3ab61dca61abdc43a8162189cc75d4aedeec06b5",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/commonpopup/pup_up_shadow.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 8.0,
+      "height": 215.0
+    },
+    "border": {
+      "x": 3.0,
+      "y": 0.0,
+      "z": 3.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 8.0,
+      "height": 215.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 5152256907021136206
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      8,
+      215
+    ],
+    "pngSha256": "8209f3532f075988f6cf527b8eb372377452d5fc3abb883163abd848e957299c",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/Shadow",
+    "imageObject": 1326185427297787590,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-microtype.png",
+    "spriteObject": 2838463847597821182,
+    "spriteName": "common_pop_up_text",
+    "cab": "CAB-b5752cc8931c83cc3725f1ebf10aa4ac",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/e751dbaa97aba899d07e11da.ab",
+        "bundleSha256": "69e3af30ddd940a6d1ff49bd90424cd85242863c9b5ca1423425589d822b419b",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/commonpopup/common_pop_up_text.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 212.0,
+      "height": 16.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 212.0,
+      "height": 16.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 4908540056381443326
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      212,
+      16
+    ],
+    "pngSha256": "1fbc2ac1cb0f3e926aa0731040f016f9419ec117949803697ef2c08cb987aa8b",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/LeftDeco/colorline/Text",
+    "imageObject": 1522322221936697030,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.14901961386203766
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-bottom-marks.png",
+    "spriteObject": -7253624238720892035,
+    "spriteName": "pup_up_bg_deco08",
+    "cab": "CAB-8d81381dd441fbca1d8edff219725a93",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/6345359312577d9d30fef3e6.ab",
+        "bundleSha256": "61a214d775b5caccead5d52a7e05c06380b3cc2e492c9d53b299263d87e72b65",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/commonpopup/pup_up_bg_deco08.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 364.0,
+      "height": 13.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 364.0,
+      "height": 13.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 8997436038344131453
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      364,
+      13
+    ],
+    "pngSha256": "f3602c61212403da4465fd3d6eeefec458e01ae2c85fdac9dec3d2e6b4f21d71",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/LeftDeco/Deco (4)",
+    "imageObject": 5761285532489703110,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/checkbox-check.png",
+    "spriteObject": -6331610339870461141,
+    "spriteName": "icon_tog_select",
+    "cab": "CAB-59a20027fd721f535171a31fdf7343a4",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/8d77ebcf5de4085f1d21910e.ab",
+        "bundleSha256": "f4ed6336bd0a6ac479d20289332a876a59d4422db3cef76f0c3dcd05ba8d5d5c",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/icon_tog_select.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 36.0,
+      "height": 36.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 35.92387771606445,
+      "height": 35.92387771606445
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -5220881044913212629
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      36,
+      36
+    ],
+    "pngSha256": "f4f77c4d528a306202a4661a44f4841fd3fd4f12d78b974d9a9cfed85a727d2a",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/Toggle/Square/Checkmark",
+    "imageObject": 6163286031335775942,
+    "imageData": {
+      "m_Color": {
+        "r": 0.2666666805744171,
+        "g": 0.2666666805744171,
+        "b": 0.2666666805744171,
+        "a": 1.0
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-plane.png",
+    "spriteObject": -6126507249475097647,
+    "spriteName": "pup_up_bg",
+    "cab": "CAB-abb5a4b926919194abfa61bf688d0474",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/e4785b8a09f1c36197b584f6.ab",
+        "bundleSha256": "e21a0e5a5d6eb0e3f2022f1dd550ba9943568f86754c20e27cb3f47db5a13d74",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/commonpopup/pup_up_bg.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 131.0,
+      "height": 262.0
+    },
+    "border": {
+      "x": 37.0,
+      "y": 119.0,
+      "z": 36.0,
+      "w": 94.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 20.076120376586914,
+      "width": 131.0,
+      "height": 228.84774780273438
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 19.076120376586914
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 3708882610381679569
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      131,
+      262
+    ],
+    "pngSha256": "9640344b96f52f02e3ae63f59c70837b43340b8aab8dc5489857f5ef76510bb8",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/BasicBG",
+    "imageObject": 6173779763492642502,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/confirmation-action-backing.png",
+    "spriteObject": -8066870184965925075,
+    "spriteName": "bg_tips_common_w_1",
+    "cab": "CAB-ca5c162bf072485143f9d2f2966fc400",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/37993c06b9aa2042e5efee9d.ab",
+        "bundleSha256": "7a8f003e621bde0480db5ebb761778cabc2058adfa0ae5a03e3fbc15083bec1d",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/bg_tips_common_w_1.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 94.0,
+      "height": 94.0
+    },
+    "border": {
+      "x": 46.0,
+      "y": 46.0,
+      "z": 46.0,
+      "w": 46.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 94.0,
+      "height": 94.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 4242772988347193133
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      94,
+      94
+    ],
+    "pngSha256": "d9ad43dee4d212512686aa1b0bec8d2c0512e1c7b5d5dc34382357a23fcf5033",
+    "prefab": "number_fidelity/decoded_popups/commonpopuppanel.json",
+    "nodePath": "CommonPopUpPanel/Main/Content/BG/ButtonBG/TwoBtnBg/ConfirmNode2",
+    "imageObject": 6386871910011002566,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/toast-backing.png",
+    "spriteObject": 227151173200788463,
+    "spriteName": "deco_toast_bg05",
+    "cab": "CAB-51070a5365d7c116009e457ab16bd3cc",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/51f3bf5b008e0c212ad99f94.ab",
+        "bundleSha256": "c3889154bf4f4efeb2d13c9a28ae679224bf9118155b9afb7e115ffaf54212eb",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/deco_toast_bg05.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 104.0,
+      "height": 42.0
+    },
+    "border": {
+      "x": 47.0,
+      "y": 16.0,
+      "z": 46.0,
+      "w": 16.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 104.0,
+      "height": 42.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 1567912263832386543
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      104,
+      42
+    ],
+    "pngSha256": "c89ebc6ad9588b6b59440855859b1810bb28c4c14d3e9825533eaf91fb823315",
+    "prefab": "checkpoint/lua_analysis/prefabs/commontoastpanel.json",
+    "nodePath": "CommonToastPanel/Main/List/ToastCell/Bg",
+    "imageObject": -340695319933243075,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/system-backing.png",
+    "spriteObject": -2048157691246936056,
+    "spriteName": "deco_toast_bg04",
+    "cab": "CAB-d548cc88eac5b86bf6e2b8ef88a03eb6",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/12ff31598c2823aa11e0863d.ab",
+        "bundleSha256": "eced44e22e7fa6f32111ce8354ebe48386a8d1f28fe07cccd72645bd54869b8c",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/deco_toast_bg04.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 60.0,
+      "height": 60.0
+    },
+    "border": {
+      "x": 23.0,
+      "y": 39.0,
+      "z": 26.0,
+      "w": 10.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 59.97324752807617,
+      "height": 60.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -8311217067524161528
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      60,
+      60
+    ],
+    "pngSha256": "40879273abbaa1e0e3ce23ade5602ce7381ad12821018e7a01ef62ea34356eef",
+    "prefab": "checkpoint/lua_analysis/prefabs/commontoastpanel.json",
+    "nodePath": "CommonToastPanel/Main/SystemToast/Bg",
+    "imageObject": 2335678856878076221,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/system-frame.png",
+    "spriteObject": -6365416463167859667,
+    "spriteName": "deco_toast_frame",
+    "cab": "CAB-f34311e8dd342c8a8ae260794618998a",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/9320f27bb9501207d70ad892.ab",
+        "bundleSha256": "33c253152bcba8ffbe0017d1a12341bdde047eb00bd9f278c1ee4479b5e397ad",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/deco_toast_frame.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 22.0,
+      "height": 22.0
+    },
+    "border": {
+      "x": 8.0,
+      "y": 8.0,
+      "z": 8.0,
+      "w": 8.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 22.0,
+      "height": 22.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -7738720901904280531
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      22,
+      22
+    ],
+    "pngSha256": "7ce92c25ef1ea6aacf34053465a03ebc6d4ac9b206b85a82eff305be71e6b79a",
+    "prefab": "checkpoint/lua_analysis/prefabs/commontoastpanel.json",
+    "nodePath": "CommonToastPanel/Main/SystemToast/DecoFrame",
+    "imageObject": 4121610554910093629,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.2980392277240753
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/system-icon.png",
+    "spriteObject": 6945688138682437890,
+    "spriteName": "toast_mail_icon02",
+    "cab": "CAB-0e38ab2bdc7c9e62d06d624dac057c4f",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/0d32658f10006b2573c3c8db.ab",
+        "bundleSha256": "d6c42acc6ffcfc8b87d6d9a4af0b5d43efec2e7bc35abebbcd6d4dfe8712780e",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/toast_mail_icon02.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 98.0,
+      "height": 86.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 98.0,
+      "height": 86.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -1284970876903583486
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      98,
+      86
+    ],
+    "pngSha256": "9e0e07e0c28fbf55f65195a3e15f1cb819284df6c2b8f3dbbe711389fadc31be",
+    "prefab": "checkpoint/lua_analysis/prefabs/commontoastpanel.json",
+    "nodePath": "CommonToastPanel/Main/SystemToast/ContentNode/LeftNode/Icon",
+    "imageObject": 5853120052345680189,
+    "imageData": {
+      "m_Color": {
+        "r": 0.8588235378265381,
+        "g": 0.8666666746139526,
+        "b": 0.8666666746139526,
+        "a": 0.501960813999176
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/acquired-destination.png",
+    "spriteObject": 785751078432004370,
+    "spriteName": "icon_toitembag",
+    "cab": "CAB-8926ba6dd66e4d638c6bf3e5a16426d7",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/d16c9a2c60eac00e202b819f.ab",
+        "bundleSha256": "c0f968f22bc098389ae632a32a571ec6efd014470d947318892a6e4237672990",
+        "assetPaths": [
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img01.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03_animation1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img03_animattion2.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/deco_popup_obtain_img06.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_recommend.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_rewards.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_common_settlement.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_fluid_filling.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_liquid_0.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_liquid_1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_mail_obtain.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_obtain_task01.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_process_obtain.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_recycle_rewards.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_spaceship_musicplayer.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_toitembag.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_tovaluabledepot.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/icon_weapon_upgrade.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/rewards/popup_second_obtain01.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 60.0,
+      "height": 60.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 2.0267510414123535,
+      "y": 3.051316738128662,
+      "width": 58.93033981323242,
+      "height": 54.921932220458984
+    },
+    "textureRectOffset": {
+      "x": 1.0267510414123535,
+      "y": 2.051316738128662
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 7838726316671031570
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      60,
+      60
+    ],
+    "pngSha256": "6b351b842f43ac1b69593274b28b6491c8258175afb79dcd3b542ce1f909c3ff",
+    "prefab": "analysis_part1/prefabs/commonitemtoastpanel.json",
+    "nodePath": "CommonItemToastPanel/List/ToastCell/Animation/BgNode/Node/ToItemBag",
+    "imageObject": -2441470731757173572,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.9019607901573181
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/acquired-backing.png",
+    "spriteObject": -7004413775699142858,
+    "spriteName": "bg_acquiregoods",
+    "cab": "CAB-cb123de7383faab2fb4a11fb2096d4dd",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/85b557200cd409ce3076b7d3.ab",
+        "bundleSha256": "ccd9b81d44dbc334a835b198f6cc03121318940611f280eddaaed73ffb33143c",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/bg_acquiregoods.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 433.0,
+      "height": 71.0
+    },
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 433.0,
+      "height": 71.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -4038083791494736074
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      433,
+      71
+    ],
+    "pngSha256": "fac4c3c259b27872888facc6cb9f3197764e8033a81a4a0b13ecc040f43a2cb7",
+    "prefab": "analysis_part1/prefabs/commonitemtoastpanel.json",
+    "nodePath": "CommonItemToastPanel/List/ToastCell/Animation/BgNode/Node/Bg",
+    "imageObject": 5008493589601699004,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.4000000059604645
+      },
+      "m_Type": 0,
+      "m_PixelsPerUnitMultiplier": 100.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/hover-backing.png",
+    "spriteObject": 7220843780902264948,
+    "spriteName": "bg_common_shadow_05_20_05_05_p2",
+    "cab": "CAB-44884658c16188438d9c3fa753a6dc94",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/cf518fdd7b6afa593241c0ed.ab",
+        "bundleSha256": "509bf3d5c6328c986f104ff1b93d8c9d32e3064f3465db9c9b189723b340c3e2",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/square/bg_common_shadow_05_20_05_05_p2.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 144.0,
+      "height": 144.0
+    },
+    "border": {
+      "x": 67.0,
+      "y": 69.0,
+      "z": 74.0,
+      "w": 71.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 142.98709106445312,
+      "height": 143.99595642089844
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": 2843577851426742388
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      144,
+      144
+    ],
+    "pngSha256": "cac797e59fddd924b3d90f7c5431f23588685a6ba5251c04a755c9c443fade8a",
+    "prefab": "checkpoint/lua_analysis/prefabs/commonhovertippanel.json",
+    "nodePath": "CommonHoverTipPanel/Main/TipContent/BG",
+    "imageObject": -5685690498153926145,
+    "imageData": {
+      "m_Color": {
+        "r": 0.13725490868091583,
+        "g": 0.13725490868091583,
+        "b": 0.13725490868091583,
+        "a": 0.8039215803146362
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  },
+  {
+    "file": "precision-surface-assets/hover-rarity-line.png",
+    "spriteObject": -1960524648256915596,
+    "spriteName": "bg_minitips_02_p2",
+    "cab": "CAB-a4bfe7dc2bacfb882caf022a734076f4",
+    "sources": [
+      {
+        "virtualBundle": "Data/Bundles/Windows/main/c1652c520e2bbeac24f88a56.ab",
+        "bundleSha256": "9a899514f5b223fa8b8b4916a29fd860073dbb0ba7c7bb7444ce242a322f19ec",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/bg_minitips_02_p2.png"
+        ]
+      }
+    ],
+    "rect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 36.0,
+      "height": 10.0
+    },
+    "border": {
+      "x": 13.0,
+      "y": 0.0,
+      "z": 19.0,
+      "w": 0.0
+    },
+    "pixelsPerUnit": 100.0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "textureRect": {
+      "x": 1.0,
+      "y": 1.0,
+      "width": 36.0,
+      "height": 10.0
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -8236505042340956300
+    },
+    "settingsRaw": 64,
+    "imageDimensions": [
+      36,
+      10
+    ],
+    "pngSha256": "5fa44c4933952e8db840a6f66389b608e7d2eb591676a3a0af728d29f3eef27a",
+    "prefab": "checkpoint/lua_analysis/prefabs/commonhovertippanel.json",
+    "nodePath": "CommonHoverTipPanel/Main/TipContent/BG/RarityLine",
+    "imageObject": 1499197122740007423,
+    "imageData": {
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_Type": 1,
+      "m_PixelsPerUnitMultiplier": 1.0
+    }
+  }
+]

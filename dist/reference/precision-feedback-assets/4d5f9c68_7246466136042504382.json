@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/4d5f9c68_7246466136042504382.png",
+  "spriteObject": 7246466136042504382,
+  "spriteName": "bg_factechtreenew_mask055",
+  "cab": "CAB-4d5f9c68c5f8bdcbeb7fb1882ce89258",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c883c55e428b281886e201b3.ab",
+      "bundleSha256": "5049395d7029d31f29f0caee03dbf049b56ffd9dca0f15f8c6ec35fc1db9199b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/factechtreenew/bg_factechtreenew_mask055.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 174.0,
+    "height": 142.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 174.0,
+    "height": 142.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5443677967754133314
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    174,
+    142
+  ],
+  "pngSha256": "31c80266608b5385242c38317c10b4de6b2298326ac180103a180a32c9770e11"
+}

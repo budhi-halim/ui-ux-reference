@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/6d344b34_-8972654431663833052.png",
+  "spriteObject": -8972654431663833052,
+  "spriteName": "login_endfield_logo",
+  "cab": "CAB-6d344b347b6545b8e179f6600b6b9ad1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/3042353971c962c335bb2589.ab",
+      "bundleSha256": "4037255baf8abd516a49c717933530ff0be4234aa79abaf4d1966259a92fdf91",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_endfield_logo.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 510.0,
+    "height": 446.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 510.0,
+    "height": 446.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5132330138326712356
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    510,
+    446
+  ],
+  "pngSha256": "fefc9fb9cd86815824f5fb04bfe893a08690356b94157546addca4cc22aab475"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/0b2cbd98_4832731171121033568.png",
+  "spriteObject": 4832731171121033568,
+  "spriteName": "deco_dungeondetails_mask_r2",
+  "cab": "CAB-0b2cbd9822a3e614e04d8da6bc78a086",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/57d37960d0652af732275c1d.ab",
+      "bundleSha256": "efaafa673c0da7857b440c02c205929932b077306cb640bd3078e2d830864077",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonentry/deco_dungeondetails_mask_r2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 340.0,
+    "height": 216.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 338.92388916015625,
+    "height": 216.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5833077401691131552
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    340,
+    216
+  ],
+  "pngSha256": "60783d5532c84b9242c7f30686bd1147f30e8f621f2d1cfcb0bf963a5bc04611"
+}

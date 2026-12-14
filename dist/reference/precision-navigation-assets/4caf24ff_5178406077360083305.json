@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/4caf24ff_5178406077360083305.png",
+  "spriteObject": 5178406077360083305,
+  "spriteName": "deco_plan_ration",
+  "cab": "CAB-4caf24ff51a192126933a50131333956",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5a45540c3b8048e4b75fe91b.ab",
+      "bundleSha256": "720d4f1cc137f588f3b10330b671c23ac30e749c8d609685c82f62cbaf05a35d",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/deco_plan_ration.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 124.0,
+    "height": 136.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 123.97325134277344,
+    "height": 135.9238739013672
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8908378214103019159
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    124,
+    136
+  ],
+  "pngSha256": "96550a2a66c56b977b900fcb10057d9b8413e2c09e53f0bd97df388dafdaf3f1"
+}

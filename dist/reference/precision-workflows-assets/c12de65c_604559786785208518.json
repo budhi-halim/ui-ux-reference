@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/c12de65c_604559786785208518.png",
+  "spriteObject": 604559786785208518,
+  "spriteName": "icon_wiki_electric",
+  "cab": "CAB-c12de65cbc421735db540a4eafb49ae4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0ff0813faa2ce6f1e3973972.ab",
+      "bundleSha256": "a0fc3afa52456720841d01f633508def34e4bae003756688a63cb77a841499be",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/icon_wiki_electric.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.0267510414123535,
+    "y": 3.0267510414123535,
+    "width": 34.946495056152344,
+    "height": 34.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 1.0267510414123535,
+    "y": 2.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8668411337809950918
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "fac5595b62a0614344352f350244d760270d4b557ffd1572a31cb2296213f30a"
+}

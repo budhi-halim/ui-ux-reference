@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "scope": "Source-owned UIButton hover backing nodes omitted by earlier compact scene exports.",
+  "method": "Each nonzero m_HoverEnableNode is resolved through original GameObject/Transform parent pointers. Relative paths preserve clone-local ownership. No color, duration, position or size is invented.",
+  "runtime": "Pointer hover enables the referenced backing node independently of animation/color transition. Pointer leave/cancel disables it. Native entry/state/clip fields continue controlling all other layers.",
+  "uniqueButtons": 6,
+  "sourceRecords": [
+    {
+      "button": "-4333275062834642684",
+      "source": "checkpoint/lua_analysis/prefabs/itemtipspanel.json",
+      "sha256": "73d21d83e96d6095f0452a877dc399cd56ff028e999c893b212bcf6da7d31e9d",
+      "ownerPath": "ItemTipsPanel/Main/Content/DetailScroll/FloatBottomInfo/CountNode/DebugAddButton",
+      "hoverEnableGameObject": "-5891137289256058620",
+      "hoverPath": "ItemTipsPanel/Main/Content/DetailScroll/FloatBottomInfo/CountNode/DebugAddButton/KeyHint",
+      "relativePath": "KeyHint",
+      "notifyHover": 1
+    },
+    {
+      "button": "312482693531091204",
+      "source": "checkpoint/lua_analysis/prefabs/itemtipspanel.json",
+      "sha256": "73d21d83e96d6095f0452a877dc399cd56ff028e999c893b212bcf6da7d31e9d",
+      "ownerPath": "ItemTipsPanel/Main/Content/BasicInfoNode/ItemNameLayout/ItemNameTxt/DebugIDButton",
+      "hoverEnableGameObject": "8949044798569365764",
+      "hoverPath": "ItemTipsPanel/Main/Content/BasicInfoNode/ItemNameLayout/ItemNameTxt/DebugIDButton/KeyHint",
+      "relativePath": "KeyHint",
+      "notifyHover": 1
+    },
+    {
+      "button": "1018667446246424836",
+      "source": "checkpoint/lua_analysis/prefabs/itemtipspanel.json",
+      "sha256": "73d21d83e96d6095f0452a877dc399cd56ff028e999c893b212bcf6da7d31e9d",
+      "ownerPath": "ItemTipsPanel/Main/Content/DetailScroll/DetailContent/ItemObtainWays/ObtainCellNode/ObtainCell/NormalNode",
+      "hoverEnableGameObject": "-3721473328962027260",
+      "hoverPath": "ItemTipsPanel/Main/Content/DetailScroll/DetailContent/ItemObtainWays/ObtainCellNode/ObtainCell/NormalNode/AnimationNode/NormalNode/BG/Light/BG",
+      "relativePath": "AnimationNode/NormalNode/BG/Light/BG",
+      "notifyHover": 1
+    },
+    {
+      "button": "8620497266917398455",
+      "source": "precision_foundations/prefabs/achievementlistpanel.json",
+      "sha256": "cb46aba71c547961f5e1a91de7993f7d37f9c2605ee4dab31729f0ae33af9b52",
+      "ownerPath": "AchievementListPanel/Main/ContentState/ContentRightNode/ContentRightScroll/RightListCell/RightListBtn",
+      "hoverEnableGameObject": "8777270188231120823",
+      "hoverPath": "AchievementListPanel/Main/ContentState/ContentRightNode/ContentRightScroll/RightListCell/RightListState/RightListHover",
+      "relativePath": "../RightListState/RightListHover",
+      "notifyHover": 1
+    },
+    {
+      "button": "4807484785701849861",
+      "source": "precision_foundations/prefabs/battlepasstaskpanel.json",
+      "sha256": "497a9ef1a044be129a39c136b9cbcaa0b90690befa8140cfbf869fbd4a83419c",
+      "ownerPath": "BattlePassTaskPanel/Main/AnimationNode/LeftNode/LabelScrollList/LabelCell",
+      "hoverEnableGameObject": "-9148776045012940027",
+      "hoverPath": "BattlePassTaskPanel/Main/AnimationNode/LeftNode/LabelScrollList/LabelCell/AnimationNode/HoverStateNode",
+      "relativePath": "AnimationNode/HoverStateNode",
+      "notifyHover": 1
+    },
+    {
+      "button": "-1962583967127342983",
+      "source": "precision_transfer/commonmoneyexchangepanel.json",
+      "sha256": "2213c974b71dcede244c70ff3877dd224450f35892ac42dff4d2542e12ebf5a9",
+      "ownerPath": "CommonMoneyExchangePanel/Main/CenterNode/ContentNode/ExchangeNode/Node2/TipsBtn2",
+      "hoverEnableGameObject": "2819084982637523065",
+      "hoverPath": "CommonMoneyExchangePanel/Main/CenterNode/ContentNode/ExchangeNode/Node2/TipsBtn2/CommonBtnBox",
+      "relativePath": "CommonBtnBox",
+      "notifyHover": 1
+    }
+  ],
+  "limits": [
+    "This metadata restores native hover-node activation. It does not claim to reconstruct unexported native audio, controller navigation or every custom C# button callback."
+  ]
+}

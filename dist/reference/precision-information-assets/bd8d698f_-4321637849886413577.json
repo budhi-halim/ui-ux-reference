@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/bd8d698f_-4321637849886413577.png",
+  "spriteObject": -4321637849886413577,
+  "spriteName": "mask_minimap02",
+  "cab": "CAB-bd8d698f4d2d57308fc2bf34cee5f52a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bd5ebd9cb45416d9ec65bc8c.ab",
+      "bundleSha256": "5ac85aa58fc59efaf9966f46cc1d4920fe53150c00bc53583586be666761f0fb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/minimap/mask_minimap02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 498.0,
+    "height": 316.0
+  },
+  "border": {
+    "x": 156.0,
+    "y": 136.0,
+    "z": 176.0,
+    "w": 133.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 498.0,
+    "height": 316.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2354276218534220553
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    498,
+    316
+  ],
+  "pngSha256": "7e340454aa496a7ee63254587cebd0946f9af6c738014c0a8397c6a2bdbcc81b"
+}

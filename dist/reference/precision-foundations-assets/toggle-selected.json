@@ -1,0 +1,144 @@
+{
+  "file": "reference/precision-foundations-assets/toggle-selected.png",
+  "spriteObject": "6924236617784994461",
+  "spriteName": "bg_common_r19_5_p2",
+  "cab": "CAB-c7a5c6cf66d631d841ceb3691c3a7f52",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f8550e3e5e021f1ea6270885.ab",
+      "bundleSha256": "395e36bc5622727b285e836a557e264504e24f63a7b9ee76a83b42cef3f2c29f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r19_5_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 25.0,
+    "y": 25.0,
+    "z": 26.0,
+    "w": 26.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.0129125118255615,
+    "y": 1.0,
+    "width": 50.98708724975586,
+    "height": 48.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 1.0129125118255615,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-7085613246112879971"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "987909009df415353e67753b57155f2f56e29ad8e6c2c11318d127adce6d38e6",
+  "nineSlices": [
+    {
+      "file": "toggle-selected-slice-00.png",
+      "nativePixelRect": [
+        0,
+        0,
+        25,
+        26
+      ],
+      "sha256": "307f3e040dbf6cc01d5b1dd760b1e694e543ad895969a68d9bbeb3e7f8b60650"
+    },
+    {
+      "file": "toggle-selected-slice-01.png",
+      "nativePixelRect": [
+        25,
+        0,
+        26,
+        26
+      ],
+      "sha256": "9c72e58a05cef1dd38f47c704dc1f3d195f8f9b789bac50ae538091c362b6632"
+    },
+    {
+      "file": "toggle-selected-slice-02.png",
+      "nativePixelRect": [
+        26,
+        0,
+        52,
+        26
+      ],
+      "sha256": "c03e56738d21f2de8cb55ae006dcedb13d8c824fad3eb6eafd28aca322ae9e3d"
+    },
+    {
+      "file": "toggle-selected-slice-10.png",
+      "nativePixelRect": [
+        0,
+        26,
+        25,
+        27
+      ],
+      "sha256": "ef8a6b2ae189228bfde6710c426dbe854c9278d03160d51097c24acb1d189eb8"
+    },
+    {
+      "file": "toggle-selected-slice-11.png",
+      "nativePixelRect": [
+        25,
+        26,
+        26,
+        27
+      ],
+      "sha256": "d5a51b6aed15684ec8c123e30fe5703155359d6543b6d7b47cb5766ef44939de"
+    },
+    {
+      "file": "toggle-selected-slice-12.png",
+      "nativePixelRect": [
+        26,
+        26,
+        52,
+        27
+      ],
+      "sha256": "9b133c6aea5fd9aba468b42f62ccbe85e28105a43c5d6f025296f2f86e161df7"
+    },
+    {
+      "file": "toggle-selected-slice-20.png",
+      "nativePixelRect": [
+        0,
+        27,
+        25,
+        52
+      ],
+      "sha256": "e5932c6a35615dc5c2436caca5de0ba93f158f0b79b6cb5ec7e48e0402d1c4ca"
+    },
+    {
+      "file": "toggle-selected-slice-21.png",
+      "nativePixelRect": [
+        25,
+        27,
+        26,
+        52
+      ],
+      "sha256": "1fb1996012c8cbcb2b779d83160db8a1c02185647c101c0dadf78f444ab974c4"
+    },
+    {
+      "file": "toggle-selected-slice-22.png",
+      "nativePixelRect": [
+        26,
+        27,
+        52,
+        52
+      ],
+      "sha256": "847230e25583837e3e9e2793a3b6dfb55bf1525b50d520f2c462a3c7b29fee6e"
+    }
+  ]
+}

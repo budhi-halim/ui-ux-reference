@@ -1,0 +1,46 @@
+[
+  {
+    "scene": "talentDetail",
+    "name": "charinfotalentupgrade_right_in",
+    "clipObject": "7087049778130513614",
+    "cab": "CAB-a941c1aae77f162922f092760281670a",
+    "bundle": "Data/Bundles/Windows/main/262c802443373abe38cc0892.ab",
+    "bundleSHA256": "cbd4061a1f1bbcd4c1d5c996e2ff4411af7726ca5469d903d1b4226e7392bbe8",
+    "rawSource": "precision_foundations/revision-2/detail-clips/charinfotalentupgrade_right_in.json",
+    "rawBytes": 18292,
+    "rawSha256": "9e26ca05d466bdafac5ed490ad10afdb3c4778ddb6c690d83ad79622b2f33137"
+  },
+  {
+    "scene": "talentDetail",
+    "name": "charinfotalentupgrade_right_out",
+    "clipObject": "-7182738552779985333",
+    "cab": "CAB-e5f68af3a366409b8d6c09c708322bfe",
+    "bundle": "Data/Bundles/Windows/main/054b4b628c8ab5cc5a3ce374.ab",
+    "bundleSHA256": "013adb9be45649a51e6de8268864d42532411133230202bbeb4270a0d9700108",
+    "rawSource": "precision_foundations/revision-2/detail-clips/charinfotalentupgrade_right_out.json",
+    "rawBytes": 18279,
+    "rawSha256": "003647e73a25c17668618d9d1f4f53aa072f9039b007c0241daf1ecc7d97a268"
+  },
+  {
+    "scene": "talentDetail",
+    "name": "charinfotalentupgrade_right_refresh",
+    "clipObject": "2240638060519648933",
+    "cab": "CAB-872b8c8b43417e377d7754a6a1777851",
+    "bundle": "Data/Bundles/Windows/main/d7116cf3cda9c4cc808172d7.ab",
+    "bundleSHA256": "add2d1b709c0d594d8afee61228ec6a1ec328d7679485478366bd25a7c39972a",
+    "rawSource": "precision_foundations/revision-2/detail-clips/charinfotalentupgrade_right_refresh.json",
+    "rawBytes": 29554,
+    "rawSha256": "891d44e0c69825134a85d7a9555d739b5144e5872aef872f4e789ec537f77ca2"
+  },
+  {
+    "scene": "talentDetail",
+    "name": "charinfoskillupgrade_in",
+    "clipObject": "-506042929897711182",
+    "cab": "CAB-9ea464495a9f79b46a8d64de7d6c1ba3",
+    "bundle": "Data/Bundles/Windows/main/ce0c106f581789e474218aac.ab",
+    "bundleSHA256": "b1f1488a3dad86dcdf1b4cabce5cbb131019b330ca770b77e0bde49e67e996b5",
+    "rawSource": "precision_foundations/revision-2/detail-clips/charinfoskillupgrade_in.json",
+    "rawBytes": 23202,
+    "rawSha256": "7b89037dbd14e9e971f20571e9e4e044b1cffd3a59ac30d9d74f8ce34506b4b6"
+  }
+]

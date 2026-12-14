@@ -1,0 +1,133 @@
+{
+  "sourceVideo": "endfield_reference_part_002.mp4",
+  "offsetSeconds": 214.017733,
+  "nativeScale": 0.96,
+  "wiki": {
+    "frameLocalSeconds": 8.5,
+    "crop": [
+      1773,
+      357,
+      1829,
+      413
+    ],
+    "nativeRect": {
+      "width": 58,
+      "height": 58
+    },
+    "method": "White sprite alpha estimated from blue-channel foreground against adjacent sampled backdrop; original source sprite is protected. Preserve measured capture grid; no stock replacement.",
+    "backgroundSample": [
+      43.5,
+      39.0,
+      4.0
+    ],
+    "sourceSprite": "-5244382616679722206",
+    "uncertainty": "Capture compression and .96 scale; approximately one video pixel at edge."
+  },
+  "item": {
+    "frameLocalSeconds": 7.6,
+    "crop": [
+      1628,
+      410,
+      1784,
+      594
+    ],
+    "method": "Recorded item crop, silhouette vertices measured from 3x inspection; runtime item table and texture blocks unavailable.",
+    "silhouetteCropPixels": [
+      [
+        66,
+        3
+      ],
+      [
+        76,
+        1
+      ],
+      [
+        150,
+        27
+      ],
+      [
+        151,
+        72
+      ],
+      [
+        133,
+        84
+      ],
+      [
+        134,
+        92
+      ],
+      [
+        147,
+        102
+      ],
+      [
+        146,
+        145
+      ],
+      [
+        75,
+        182
+      ],
+      [
+        65,
+        178
+      ],
+      [
+        65,
+        170
+      ],
+      [
+        11,
+        145
+      ],
+      [
+        8,
+        105
+      ],
+      [
+        23,
+        99
+      ],
+      [
+        23,
+        87
+      ],
+      [
+        6,
+        77
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        17,
+        25
+      ],
+      [
+        23,
+        27
+      ],
+      [
+        65,
+        13
+      ]
+    ],
+    "nativeImageRect": [
+      254,
+      254
+    ],
+    "displayedCropNativeRect": [
+      47.4166666667,
+      26.125,
+      162.5,
+      191.6666666667
+    ],
+    "uncertainty": "Approximately 1\u20132 video pixels at silhouette; item shading is the unmodified recording."
+  },
+  "hashes": {
+    "material-wiki-recording.png": "a4b76521d22d6d5164becff4bdeec4f24735c3e5dd411d96715eb724afedbb0a",
+    "material-icon-recording.png": "7444dc1986abde3fe31130484d7fabda5f16f040d15ac77a82f4f3e51541d344"
+  }
+}

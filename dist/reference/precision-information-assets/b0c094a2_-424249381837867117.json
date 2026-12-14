@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/b0c094a2_-424249381837867117.png",
+  "spriteObject": -424249381837867117,
+  "spriteName": "icon_module_ban",
+  "cab": "CAB-b0c094a29a0016cd14b34fffa3716df9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/36a4f75d39d3a92f2136d76f.ab",
+      "bundleSha256": "e643c6b3811e086c89123803fffcec88d677533b585fbad9dbe27520b36140ce",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/icon_module_ban.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8239551931457337235
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "ff4bfc9f298cd5dfa0b2258214a7a0196659cc90cefb994061ca4a6169629ca6"
+}

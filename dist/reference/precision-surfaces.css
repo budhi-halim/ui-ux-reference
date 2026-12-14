@@ -1,0 +1,31 @@
+/* Source geometry, including transparent sprite extents, is preserved in
+   Unity canvas units. See precision-surfaces-evidence.json. */
+.precision-native-node{position:absolute;pointer-events:none}
+.precision-surface-tools{margin-top:18px}
+.pc-scene{background:#222}
+.pc-context{position:absolute;inset:0;width:2400px;height:1500px;object-fit:fill;pointer-events:none;filter:blur(21.875px)}
+.pc-scene[data-open="false"] .pc-context{filter:none}
+.pc-mask{position:absolute;inset:0;background:rgb(0 0 0 / .5);pointer-events:none}
+.pc-content{position:absolute;left:0;top:555px;width:2400px;height:390px;font-family:'Endfield Sans',sans-serif;font-weight:400;letter-spacing:0;color:#000;outline:0}
+.pc-background.precision-native-node{left:auto!important;right:-214px;top:-65.4999923706px!important;width:2827.999969482422px;height:531.999984741211px;z-index:0}
+.pc-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;height:390px;padding:75px 0;box-sizing:border-box;pointer-events:none}
+.pc-copy h3{font:400 36px/1.1666666667 'Endfield Sans',sans-serif;text-align:center;width:1800px;margin:-8.5px 0 0;padding-left:16px;letter-spacing:0;color:#000}
+.pc-copy p{font:400 26.299999237060547px/1.1666666667 'Endfield Sans',sans-serif;text-align:center;width:1210px;max-width:none;color:#707070;margin:0;padding:0;letter-spacing:0}
+.pc-reminder{display:flex;align-items:center;position:relative;gap:10px;min-height:50px;padding:15px 0 0;margin-left:-13px;white-space:nowrap;font:400 26px/1.1666666667 'Endfield Sans',sans-serif;color:#7a7a7a;pointer-events:auto;cursor:pointer}
+.pc-reminder input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+.pc-checkbox{position:relative;display:block;flex:none;width:68px;height:40px;pointer-events:none}
+.pc-checkbox>i{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.pc-checkbox-fill{width:40px;height:40px;background:#d9d9d9;mask:url('vector-assets/paths/636f9dacce1c22607c2d.svg') 0 0/100% 100%;transition:filter 100ms linear}
+.pc-checkbox-rim{width:48px;height:48px;border:0 solid;border-image:url('./precision-surface-assets/checkbox-frame.png') 8 fill / 8px / 0 stretch;filter:brightness(.4784313738)}
+.pc-checkbox-check{width:36px;height:36px;background:#444;mask:url('./precision-surface-assets/checkbox-check.png') 0 0/100% 100%;opacity:0;transition:opacity 100ms linear}
+.pc-reminder input:checked+.pc-checkbox .pc-checkbox-check{opacity:1}
+.pc-reminder:active .pc-checkbox-fill{filter:brightness(.6039215922)}
+.pc-actions{position:absolute;z-index:2;left:0;bottom:-60px;width:2400px;height:120px;padding-top:10px;display:flex;justify-content:center;align-items:center;gap:27px;--ef-unit:1px}
+.pc-actions .n-action{--ef-action-width:401;width:401px;max-width:none;height:99px;min-height:99px;flex:none}
+html[data-palette="peach"] .precision-accent-deco{background-color:var(--accent)!important;color:var(--accent)!important}
+
+.precision-confirm-overlay{position:fixed;inset:0;display:none;align-items:center;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#000;overflow:auto}
+.precision-confirm-overlay[open]{display:grid}
+.precision-confirm-overlay::backdrop{background:transparent}
+.precision-confirm-overlay .pc-viewport{max-height:none;margin:0;border:0}
+.precision-confirm-overlay .precision-surface-tools{display:none}

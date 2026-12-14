@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/819d9eb1_-8273918078048638349.png",
+  "spriteObject": -8273918078048638349,
+  "spriteName": "deco_dungeonentry_awards",
+  "cab": "CAB-819d9eb166023ae4d8900749ff4ec9fd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4b5d0cf7bbe1265feba666a1.ab",
+      "bundleSha256": "3298f058dc7286f07dda126796a679b5ad46e36986318cf50a39c9a97cb735bb",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeonnew/dungeonentry/deco_dungeonentry_awards.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 96.0,
+    "height": 96.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 3.076120376586914,
+    "y": 2.0267510414123535,
+    "width": 89.84776306152344,
+    "height": 91.95098114013672
+  },
+  "textureRectOffset": {
+    "x": 2.076120376586914,
+    "y": 1.0267510414123535
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -1974892540847035789
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    96,
+    96
+  ],
+  "pngSha256": "5cd31c3b4bf4beed0f3c43772503e63764dec33128f445089608f5f04b5d3f79"
+}

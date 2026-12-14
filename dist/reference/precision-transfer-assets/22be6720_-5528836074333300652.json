@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/22be6720_-5528836074333300652.png",
+  "spriteObject": -5528836074333300652,
+  "spriteName": "bg_usableitem_texture_deco05",
+  "cab": "CAB-22be67206705c81db948f85ccd53f17d",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ecb0b58560eb43de341f4970.ab",
+      "bundleSha256": "7b2c65bd9b58afecda807b4f2577d6624aaaf03346b16c406824bdaa211af382",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/usableitem/usableitemchestpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 90.0,
+    "height": 30.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 90.0,
+    "height": 30.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2253008074219415468
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    90,
+    30
+  ],
+  "pngSha256": "b5957dd1a6c1a4c3041a989d67d813f94847c3e9a2d3a4b1f60849505850b4fb"
+}

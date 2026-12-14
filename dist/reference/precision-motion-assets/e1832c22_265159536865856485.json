@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/e1832c22_265159536865856485.png",
+  "spriteObject": 265159536865856485,
+  "spriteName": "shopdetail_deco_replenish",
+  "cab": "CAB-e1832c226638c3b2942baac9f8bbc456",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/8367c8af33e4909b50f35ee6.ab",
+      "bundleSha256": "fb05925d0fa56dd925329a675919cec2ef1904659f66665341978b3e130cb8b6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_replenish.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 250.0,
+    "height": 275.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 250.0,
+    "height": 275.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1865255822589709285
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    250,
+    275
+  ],
+  "pngSha256": "af18ea95e3184f766bc4da55bada21dbe9b76c05c30436379c031eeb1e5307be"
+}

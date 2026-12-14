@@ -1,0 +1,125 @@
+{
+  "source": "endfield_reference_part_004.mp4",
+  "partOffsetSeconds": 632.902767,
+  "localSeconds": 1.5,
+  "nativeScale": 0.96,
+  "method": "Video-derived alpha estimate from faint sharp white linework over native blurred context. Original source paths are absent from the full CAB index. Morphological opening9videoPx estimates the smooth local background; alpha=(gray\u2212background\u22121)/(255\u2212background). Bright semantic labels/buttons/counter/pointer are excluded within their observed bounds using155/255 grayscale plus2videoPx dilation; the faint underlying linework is retained where exposed. This is an estimate, not original texture data.",
+  "overlap": "Deco1 records the observed composite including overlapping Deco13; the latter is not rendered a second time.",
+  "confidence": "Medium-low: capture blur/compression and overlapping native decoration prevent exact texture recovery. No new linework is drawn.",
+  "excludedVideoBoxes": [
+    [
+      1275,
+      442,
+      1605,
+      505
+    ],
+    [
+      1682,
+      666,
+      2025,
+      852
+    ],
+    [
+      1160,
+      710,
+      1200,
+      755
+    ]
+  ],
+  "assets": [
+    {
+      "file": "deco_decorate_1-recorded.png",
+      "nativeRect": [
+        1217,
+        435,
+        920,
+        716
+      ],
+      "videoRect": [
+        1168.32,
+        417.59999999999997,
+        2051.52,
+        1104.96
+      ],
+      "sourceTintAlpha": 1,
+      "sha256": "dbb4cb7fcc252bfbf36249ab66173d451edcd073dfcd67e7568785bf25310a3b"
+    },
+    {
+      "file": "deco_decorate_13-recorded.png",
+      "nativeRect": [
+        1839,
+        615.5,
+        292,
+        512
+      ],
+      "videoRect": [
+        1765.4399999999998,
+        590.88,
+        2045.76,
+        1082.3999999999999
+      ],
+      "sourceTintAlpha": 1,
+      "sha256": "86ba1edbe364eabf0d4c40043db8ba11bb57ba9edc76d08e0baf004f504beb2a"
+    },
+    {
+      "file": "deco_decorate_11-recorded.png",
+      "nativeRect": [
+        366,
+        1104,
+        824,
+        56
+      ],
+      "videoRect": [
+        351.36,
+        1059.84,
+        1142.3999999999999,
+        1113.6
+      ],
+      "sourceTintAlpha": 1,
+      "sha256": "ee369d72da7e07987e04c7e61a2d62198c65f7aa9dbe9b56ba257eae4868bdb2"
+    },
+    {
+      "file": "deco_decorate_12-recorded.png",
+      "nativeRect": [
+        264.5,
+        379,
+        56,
+        704
+      ],
+      "videoRect": [
+        253.92,
+        363.84,
+        307.68,
+        1039.68
+      ],
+      "sourceTintAlpha": 1,
+      "sha256": "a2cdcb5abd73dd6cfb9ee001a3dd2ba0634757dee83b1fcdfa2a487e6412688e"
+    },
+    {
+      "file": "deco_common_logo_bg-recorded.png",
+      "nativeRect": [
+        403.5,
+        788.5,
+        304,
+        264
+      ],
+      "videoRect": [
+        387.36,
+        756.9599999999999,
+        679.1999999999999,
+        1010.4
+      ],
+      "sourceTintAlpha": 0.0392156862745098,
+      "sha256": "a2e46000edfd23d1e87bc8b0d1d27b408000ea73952f9483b85d03e18bbde368"
+    }
+  ],
+  "excludedFlatVideoBoxes": [
+    [
+      1740,
+      780,
+      1830,
+      835
+    ]
+  ],
+  "revisionNote": "Gray /10 semantic counter pixels were below the prior155/255 threshold and leaked into Deco1. The measured text-only video box1740,780\u20131830,835 is now transparent; underlying occluded decoration is left unrecovered, not invented."
+}

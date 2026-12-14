@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ebeb42e3_5869869234659005100.png",
+  "spriteObject": 5869869234659005100,
+  "spriteName": "bg_tips_formation_lv",
+  "cab": "CAB-ebeb42e33dbf634905e71a15a0440863",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/302f7258f980e631672b980d.ab",
+      "bundleSha256": "292ea3b6c56ec53536e1e386b6b6b98dbcadac84f2cabeca7e2bd1deff5e96d0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/itemtips/bg_tips_formation_lv.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 72.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 29.0,
+    "y": 0.0,
+    "z": 31.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 70.95451354980469,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 4302317854080635564
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    72,
+    32
+  ],
+  "pngSha256": "362f0f5372f0e85edd0d940044ba0f390cee6fac0610ee0a991b6d5121506d96"
+}

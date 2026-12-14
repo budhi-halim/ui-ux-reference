@@ -1,0 +1,247 @@
+/* NumberSelector is one rounded charcoal surface, with its numeral directly on
+   that surface and inset circular end buttons. Geometry is checked against
+   native recording crops numbers/f0001.jpg and f0030.jpg. State tints/timing
+   follow controller 6552666432251093382, not inactive Selectable color fields. */
+.source-quantity-field { min-inline-size: 0; }
+.source-quantity-label { display: block; font: inherit; font-size: 14px; line-height: 1.4; color: var(--muted, inherit); }
+.source-quantity-label > span { display: flex; align-items: center; gap: 6px; }
+.source-quantity-track {
+  --source-quantity-size: 48px;
+  --source-quantity-disc: #ededed;
+  --source-quantity-ink: #444444;
+  --source-quantity-track: #454545;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: var(--source-quantity-size) minmax(0, 1fr) var(--source-quantity-size);
+  align-items: center;
+  gap: 0;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: calc(var(--source-quantity-size) * 6.176470637321472);
+  block-size: var(--source-quantity-size);
+  margin-inline: auto;
+  border: 0;
+  border-radius: 999px;
+  color: #ffffff;
+  background: var(--source-quantity-track);
+}
+.source-quantity-track::before { content: none; }
+html .source-quantity-track .source-quantity-button {
+  --quantity-disc-color: var(--source-quantity-disc);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  inline-size: var(--source-quantity-size);
+  min-inline-size: var(--source-quantity-size);
+  block-size: var(--source-quantity-size);
+  min-block-size: var(--source-quantity-size);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--source-quantity-ink);
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  transition: color 100ms cubic-bezier(.333333,0,.666667,1);
+}
+html .source-quantity-track .source-quantity-button::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 8.333333%;
+  border: 0;
+  border-radius: 50%;
+  background: var(--quantity-disc-color);
+  box-shadow: none;
+  opacity: 1;
+  transform: none;
+  transition: background-color 100ms cubic-bezier(.333333,0,.666667,1);
+}
+html .source-quantity-track .source-quantity-button > svg {
+  display: block;
+  inline-size: 46.666667%;
+  block-size: 46.666667%;
+  margin: 0;
+  padding: 0;
+  fill: currentColor;
+  stroke: none;
+  transform: none;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  html .source-quantity-track .source-quantity-button:hover:not(:disabled) {
+    --quantity-disc-color: #8e8e8e;
+    color: #ffffff;
+    transition-duration: 83.333ms;
+  }
+  html .source-quantity-track .source-quantity-button:hover:not(:disabled)::before { transition-duration: 83.333ms; }
+}
+html .source-quantity-track .source-quantity-button:is(:active, .is-source-held):not(:disabled) {
+  --quantity-disc-color: #717171;
+  color: #444444;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+  transition-duration: 100ms;
+}
+html .source-quantity-track .source-quantity-button:is(:active, .is-source-held):not(:disabled)::before { transition-duration: 100ms; }
+html .source-quantity-track .source-quantity-button:disabled {
+  --quantity-disc-color: rgb(153 153 153 / .3);
+  color: rgb(255 255 255 / .2);
+  background: transparent;
+  box-shadow: none;
+  opacity: 1;
+  cursor: default;
+  transition: none;
+}
+html .source-quantity-track .source-quantity-button:disabled::before { transition: none; }
+
+/* Original bg_roundbtnlv3 sprite, including its authored perimeter and shadow.
+   EquipTech MobileAndPC uses60px endpoints; minusBG62px, plusBG63.5px.
+   The button controller multiplies this sprite's RGB (not a flat replacement). */
+html .source-quantity-track .source-quantity-button::before {
+  inset: auto;
+  left: 50%;
+  top: 50%;
+  inline-size: calc(var(--source-quantity-size) * 1.0333333333333333);
+  block-size: calc(var(--source-quantity-size) * 1.0333333333333333);
+  transform: translate(-50%, -50%);
+  border-radius: 0;
+  background: url('../reference/vector-assets/primitives/quantity-button.svg') center / 100% 100% no-repeat;
+  filter: brightness(1);
+  transition: filter 100ms cubic-bezier(.333333,0,.666667,1);
+}
+html .source-quantity-track .source-quantity-button:last-child::before {
+  inline-size: calc(var(--source-quantity-size) * 1.0583333333333333);
+  block-size: calc(var(--source-quantity-size) * 1.0583333333333333);
+}
+@media (hover:hover) {
+  html .source-quantity-track .source-quantity-button:hover:not(:disabled)::before {
+    filter: brightness(.6000000238);
+    transition-duration: 83.3333358ms;
+  }
+}
+html .source-quantity-track .source-quantity-button:is(:active,.is-source-held):not(:disabled)::before {
+  filter: brightness(.4784313738);
+  transition-duration: 100ms;
+}
+html .source-quantity-track .source-quantity-button:disabled::before {
+  filter: brightness(.6470588446);
+  opacity: .3000000119;
+  transition: none;
+}
+
+
+/* These endpoints and the centre editor are one native control. Endfield has
+   no detached focus rectangle/rings here (user screenshot and source animation
+   binding). Keep DOM focus/keyboard operation and ARIA, suppress generic rings. */
+html .source-quantity-track .source-quantity-button:is(:focus, :focus-visible),
+html .source-quantity-track input.source-quantity-input:is(:focus, :focus-visible),
+html[data-st-version="revised"] .game-dialog.dialog .field .source-quantity-track input.source-quantity-input:is(:focus, :focus-visible) {
+  outline: none !important;
+  outline-offset: 0;
+  box-shadow: none !important;
+}
+
+html .source-quantity-track input.source-quantity-input,
+html[data-st-version="revised"] .game-dialog.dialog .field .source-quantity-track input.source-quantity-input {
+  appearance: textfield;
+  -moz-appearance: textfield;
+  inline-size: 100%;
+  min-inline-size: 0;
+  block-size: var(--source-quantity-size);
+  min-block-size: var(--source-quantity-size);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: #ffffff;
+  background: transparent;
+  font: 400 calc(var(--source-quantity-size) * .8)/1 var(--ef-font-body, var(--body, sans-serif));
+  -webkit-text-stroke: .0379155845625em currentColor;
+  font-variant-numeric: normal;
+  text-align: center;
+  box-shadow: none;
+  --focus: #ffffff;
+}
+html .source-quantity-track input.source-quantity-input:focus,
+html[data-st-version="revised"] .game-dialog.dialog .field .source-quantity-track input.source-quantity-input:focus {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.source-quantity-input::-webkit-inner-spin-button,
+.source-quantity-input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.source-quantity-track.is-source-unavailable { opacity: .68; }
+
+/* CommonHoverTipPanel, exact source proportions at the ERP unit scale.
+   Original nine-slice includes its authored feathered shadow. No added border.
+   Native Heavy backdrop filtering remains separately documented in evidence. */
+.source-hover-tip {
+  --tip-unit: .5px;
+  position: fixed; z-index: 20000; inset: auto; margin: 0;
+  box-sizing: border-box; min-inline-size: 0;
+  max-inline-size: calc(100vw - 24px);
+  padding: calc(16 * var(--tip-unit)) calc(45 * var(--tip-unit)) calc(4 * var(--tip-unit)) calc(27 * var(--tip-unit));
+  border: 0; border-radius: 0; color: #fff; background: transparent;
+  box-shadow: none; pointer-events: none; overflow: visible;
+  overflow-wrap: anywhere; opacity: 0; transform: none;
+  font: 400 calc(30 * var(--tip-unit))/1.1666666667 'Endfield Sans',sans-serif;
+  letter-spacing: 0;
+  transition: opacity 333.333333ms cubic-bezier(.333333,0,.666667,1);
+}
+.source-hover-tip::before {
+  content: ''; position: absolute; z-index: -1;
+  left: calc(-42.000003814697266 * var(--tip-unit)); top: calc(-45 * var(--tip-unit));
+  width: calc(100% + 74.00001525878906 * var(--tip-unit)); height: calc(100% + 98 * var(--tip-unit));
+  border: 0 solid transparent;
+  border-image: url('../reference/vector-assets/paths/cac797e59fddd924b3d9.svg') 71 74 69 67 fill / calc(71 * var(--tip-unit)) calc(74 * var(--tip-unit)) calc(69 * var(--tip-unit)) calc(67 * var(--tip-unit)) / 0 stretch;
+  filter: brightness(.13725490868091583); opacity: .8039215803146362;
+}
+.source-hover-tip[data-visible="true"] { opacity: 1; }
+.source-hover-tip[hidden] { display: none; }
+.source-hover-tip strong { display: block; font: inherit; color: inherit; }
+.source-hover-tip > span {
+  display: block; margin-top: calc(2 * var(--tip-unit));
+  color: rgb(238 238 238 / .501960813999176);
+  font: 400 calc(24 * var(--tip-unit))/1.1666666667 'Endfield Sans',sans-serif;
+}
+.source-hover-tip > .source-tip-rarity {
+  position: absolute; left: calc(3.4999961853027344 * var(--tip-unit)); top: calc(2.5 * var(--tip-unit));
+  width: calc(100% - 24.49999237060547 * var(--tip-unit)); height: calc(10 * var(--tip-unit));
+  border: 0 solid transparent;
+  border-image: url('../reference/precision-surface-assets/hover-rarity-line.png') 0 19 0 13 fill / 0 calc(19 * var(--tip-unit)) 0 calc(13 * var(--tip-unit)) / 0 stretch;
+}
+html[data-motion="reduced"] .source-hover-tip { transition: none; }
+html[data-motion="reduced"] .source-quantity-track .source-quantity-button,
+html[data-motion="reduced"] .source-quantity-track .source-quantity-button::before { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion]) .source-hover-tip { transition: none; }
+  html:not([data-motion]) .source-quantity-track .source-quantity-button,
+  html:not([data-motion]) .source-quantity-track .source-quantity-button::before { transition: none; }
+}
+@media (forced-colors: active) {
+  html .source-quantity-track .source-quantity-button,
+  html .source-quantity-track input.source-quantity-input {
+    color: ButtonText; background: ButtonFace; border-color: ButtonText; box-shadow: none;
+  }
+  html .source-quantity-track .source-quantity-button:disabled { color: GrayText; border-color: GrayText; }
+  .source-quantity-track::before { background: Canvas; border-block: 1px solid CanvasText; }
+  .source-hover-tip { color: CanvasText; background: Canvas; border-color: CanvasText; backdrop-filter: none; box-shadow: none; }
+  .source-hover-tip > span { color: CanvasText; }
+  .source-hover-tip::before { display: none; }
+}
+
+/* ERP embedding audit2026-12-11. The authored Gear minus62/60 and plus63.5/60
+   sprite sizes intentionally differ. Both paints use the shared68px vector's
+   exact34,34 center. The grid places each node at the capsule cap center, so
+   every angular sample of its own circular gap is equal. Keep source sizes and
+   events; do not disguise the difference by stretching one endpoint. */
+.source-quantity-track{border-radius:calc(var(--source-quantity-size) / 2)}
+html .source-quantity-track .source-quantity-button{aspect-ratio:1;border-radius:calc(var(--source-quantity-size) / 2)}

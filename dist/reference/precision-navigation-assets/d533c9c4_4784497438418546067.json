@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/d533c9c4_4784497438418546067.png",
+  "spriteObject": 4784497438418546067,
+  "spriteName": "icon_talent_equipment_01",
+  "cab": "CAB-d533c9c497d0d1fff1ac8819288553d9",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b895f3875493a3763eb3b83e.ab",
+      "bundleSha256": "a0c6cca749809e0b6cbdffe9809474ed1f1199c65bf6db4d4305120a81dd821c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/main/icon_talent_equipment_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 62.0,
+    "height": 62.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0761204957962036,
+    "width": 58.847755432128906,
+    "height": 59.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7227576402220208749
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    62,
+    62
+  ],
+  "pngSha256": "372091d9000a26cf83ae36b2f7c1802316abacf9ea552d418ad18f269251b33b"
+}

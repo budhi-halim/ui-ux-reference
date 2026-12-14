@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/e3edd6a3_-8652154567765487093.png",
+  "spriteObject": -8652154567765487093,
+  "spriteName": "btn_common_return_shadeless",
+  "cab": "CAB-e3edd6a37039731ba8230c34a4d46877",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a4fe02f7a8166ffaaf934c6f.ab",
+      "bundleSha256": "b92fa1baf647332c4e99bf5606b0bd609cf8f401c2eb0773b072745ee14cecab",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/btn_common_return_shadeless.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 78.0,
+    "height": 78.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 11.076120376586914,
+    "y": 12.076120376586914,
+    "width": 67.92388153076172,
+    "height": 66.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 10.076120376586914,
+    "y": 11.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5730122546972234251
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    78,
+    78
+  ],
+  "pngSha256": "504f35b45ba0a16b1570da5590f529e27ee8244db9494bcc3e0d74dc74044d4a"
+}

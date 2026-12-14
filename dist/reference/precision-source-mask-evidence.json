@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "scope": "Native UGUI stencil Mask components, distinct from RectMask2D.",
+  "method": "Mask owner RectTransform and m_ShowMaskGraphic/m_Enabled come from original bundled source. The renderer clips with the source Image alpha silhouette and its existing native nine-slice borders/PPU. Color tint alpha is not a CSS ancestor opacity; Unity stencil coverage comes from sprite coverage.",
+  "uniqueMasks": 73,
+  "sourceRecords": [
+    {
+      "rect": "4871254761329148535",
+      "mask": "3969940597584970359",
+      "source": "analysis_part1/prefabs/equiptechpanel.json",
+      "sha256": "b65d3398d4902b5378f66312eb58a0387030e566c54dd29e9d5f32d06d4372b3",
+      "ownerPath": "EquipTechPanel/Main/Content/RightProduceNode/AnimationNode/BottomNode/MakeNode/BtnMake/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "5646147235548971639",
+      "mask": "3993132186270843511",
+      "source": "analysis_part1/prefabs/equiptechpanel.json",
+      "sha256": "b65d3398d4902b5378f66312eb58a0387030e566c54dd29e9d5f32d06d4372b3",
+      "ownerPath": "EquipTechPanel/Main/Content/RightBarEnhanceAttr/AnimationNode/AttrNode/EnhanceAttrCell/ProceedNode/BtnEnhance/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-1804845730433449353",
+      "mask": "4020233572183851639",
+      "source": "analysis_part1/prefabs/equiptechpanel.json",
+      "sha256": "b65d3398d4902b5378f66312eb58a0387030e566c54dd29e9d5f32d06d4372b3",
+      "ownerPath": "EquipTechPanel/Main/Content/MiddleBar/BottomNode/AnimationNode/BtnMake/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "7889355151744745010",
+      "mask": "-8863132274457919950",
+      "source": "analysis_part1/prefabs/manualcraftpopupspanel.json",
+      "sha256": "8fdc5bd9570bab345d9891aad85e0eaba1cc0d8b7b9078143da5853f74197cf8",
+      "ownerPath": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/BtnNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-4754261634487435425",
+      "mask": "-1439348267195580577",
+      "source": "analysis_part1/prefabs/usableitemchestpanel.json",
+      "sha256": "77bb0d3c3c9954be47d5de62a19d129143053fd95867bf7aab0e78ea4d0c7b07",
+      "ownerPath": "UsableItemChestPanel/Main/ThemeNode/Bottom/BtnNode/BtnConfirmX/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "7904375867000799071",
+      "mask": "3887848577736687455",
+      "source": "analysis_part1/prefabs/usableitemchestpanel.json",
+      "sha256": "77bb0d3c3c9954be47d5de62a19d129143053fd95867bf7aab0e78ea4d0c7b07",
+      "ownerPath": "UsableItemChestPanel/Main/ThemeNode/Bottom/BtnNode/BtnConfirm/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "1281444717529710852",
+      "mask": "-6653966084751965948",
+      "source": "checkpoint/lua_analysis/prefabs/itemtipspanel.json",
+      "sha256": "73d21d83e96d6095f0452a877dc399cd56ff028e999c893b212bcf6da7d31e9d",
+      "ownerPath": "ItemTipsPanel/Main/Content/BottomButtons/DecSlashMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-8015459473503723834",
+      "mask": "-1970803356478382394",
+      "source": "number_fidelity/decoded_popups/commonpopuppanel.json",
+      "sha256": "5dd3f06656ed3d8cc01401b299822b5b2832157dfebb9b4309b5f4ff8ba7fdb9",
+      "ownerPath": "CommonPopUpPanel/Main/Content/BtnNode/ConfirmButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7594027053112992058",
+      "mask": "2235193976549564102",
+      "source": "number_fidelity/decoded_popups/commonpopuppanel.json",
+      "sha256": "5dd3f06656ed3d8cc01401b299822b5b2832157dfebb9b4309b5f4ff8ba7fdb9",
+      "ownerPath": "CommonPopUpPanel/Main/Content/BtnNode/CancelButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "3909728994473087754",
+      "mask": "-8253719466957204726",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/BottomNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "5370143124613829386",
+      "mask": "-6343121320521034998",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Empty/EmptyBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-5382649403114908918",
+      "mask": "-5050265713121225974",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/LockNode/LockBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3345569176311229686",
+      "mask": "-3595002215626763510",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Replenish/ReplenishBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "9016370989370381066",
+      "mask": "-2280802935768804598",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/Bg/BgWhite/BottomNode/BgBlackImage/LineMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6941820689590588170",
+      "mask": "-974993074786004214",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/ItemBtn/Animation/CharAnimNode/CommonHeadIcon/HeadIconMask",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "-8678576686443392246",
+      "mask": "-842670547368144118",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/BottomNode/BtnCommonYellow/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "412129195503194890",
+      "mask": "1080552067364623114",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/NoMoney/NoMoneyBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "8661626657515508490",
+      "mask": "1446859865106354954",
+      "source": "precision_controls/shopdetailpanel.json",
+      "sha256": "2856caed85a525e906fa129dafc499ffb72f246376ebae1407a7f5911d6d9d3a",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Normal/CommonBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-434889120692938825",
+      "mask": "3842187172063106999",
+      "source": "precision_foundations/prefabs/achievementlistpanel.json",
+      "sha256": "cb46aba71c547961f5e1a91de7993f7d37f9c2605ee4dab31729f0ae33af9b52",
+      "ownerPath": "AchievementListPanel/Main/ContentState/ContentLeftNode/LeftListScroll/EtchListCell/EtchListCellState/EtchListCellDeco",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "-7143477175527797620",
+      "mask": "-586427501923529588",
+      "source": "precision_foundations/prefabs/achievementmainpanel.json",
+      "sha256": "2239deafe2402f17ff5bb195c2b330832fdbea4d899f07322264ed68cebf79ec",
+      "ownerPath": "AchievementMainPanel/Main/Content/EtchListBtnNode/EtchListBtnBg/EtchListBtnDeco",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "1895225339028203665",
+      "mask": "8868636275989702801",
+      "source": "precision_foundations/prefabs/battlepasspanel.json",
+      "sha256": "547a3cdd73e85a0d6a1f29a1524bc140f0052292966c97e87c779335c7f9d849",
+      "ownerPath": "BattlePassPanel/Main/TopNode/StripNode/BuyNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3098033689833050279",
+      "mask": "-8938458311288819879",
+      "source": "precision_foundations/prefabs/battlepassplanpanel.json",
+      "sha256": "1f192745004d40338eb9e46af2fae7d57db179ab62961dc5c478a2c6f4094967",
+      "ownerPath": "BattlePassPlanPanel/Main/AnimationNode/ButtonPart/ReceiveBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-5723042351321845927",
+      "mask": "4035124169008803673",
+      "source": "precision_foundations/prefabs/battlepassplanpanel.json",
+      "sha256": "1f192745004d40338eb9e46af2fae7d57db179ab62961dc5c478a2c6f4094967",
+      "ownerPath": "BattlePassPlanPanel/Main/AnimationNode/ButtonPart/PlanBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "3221293199845027673",
+      "mask": "6665361401261715289",
+      "source": "precision_foundations/prefabs/battlepassplanpanel.json",
+      "sha256": "1f192745004d40338eb9e46af2fae7d57db179ab62961dc5c478a2c6f4094967",
+      "ownerPath": "BattlePassPlanPanel/Main/AnimationNode/ButtonPart/CheckBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-2169317479714288891",
+      "mask": "-5135832689012733179",
+      "source": "precision_foundations/prefabs/battlepasstaskpanel.json",
+      "sha256": "497a9ef1a044be129a39c136b9cbcaa0b90690befa8140cfbf869fbd4a83419c",
+      "ownerPath": "BattlePassTaskPanel/Main/AnimationNode/RightNode/ExistNode/TaskScrollList/Cell/AnimationNode/TakCell/ReceiveBtn/Root/DecoMask",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "-5340156547719853307",
+      "mask": "-605399246086436091",
+      "source": "precision_foundations/prefabs/battlepasstaskpanel.json",
+      "sha256": "497a9ef1a044be129a39c136b9cbcaa0b90690befa8140cfbf869fbd4a83419c",
+      "ownerPath": "BattlePassTaskPanel/Main/AnimationNode/BtnNode/ReceiveBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-9130463918740174075",
+      "mask": "6898412936297024261",
+      "source": "precision_foundations/prefabs/battlepasstaskpanel.json",
+      "sha256": "497a9ef1a044be129a39c136b9cbcaa0b90690befa8140cfbf869fbd4a83419c",
+      "ownerPath": "BattlePassTaskPanel/Main/AnimationNode/RightNode/ExistNode/TaskScrollList/Cell/AnimationNode/TakCell/GoToBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-6496393538098144538",
+      "mask": "-2924850616189297946",
+      "source": "precision_foundations/prefabs/charinfotalentpanel.json",
+      "sha256": "973cf2469f5635b057e207e85a2e884408f427a20c11fe703f10e0194b18545e",
+      "ownerPath": "CharInfoTalentPanel/Offset/AnimationNode/Content/BtnExchange/Bg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "2946207921787722470",
+      "mask": "3462109853225147110",
+      "source": "precision_foundations/prefabs/charinfotalentpanel.json",
+      "sha256": "973cf2469f5635b057e207e85a2e884408f427a20c11fe703f10e0194b18545e",
+      "ownerPath": "CharInfoTalentPanel/Offset/AnimationNode/Content/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "7680572434890070262",
+      "mask": "-8667018737210844938",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/CharBreakNode/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "7242072246162594038",
+      "mask": "-7994973155480725258",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/PassiveSkillNode/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "9076777629395228918",
+      "mask": "-7829222099366471434",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/AttributeNode/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-6734793465545844490",
+      "mask": "-6041485876680943370",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/EquipBreakNode/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6281852512509860086",
+      "mask": "-4170861029028816650",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/AttributeNode/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7961380639116715786",
+      "mask": "-2918583577458534154",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/SkillUpgrade/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-2074085154213685002",
+      "mask": "-2634414932064888586",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/SkillUpgrade/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "8629534131997874422",
+      "mask": "-2416546718974043914",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/PassiveSkillNode/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7952293799986292490",
+      "mask": "-193403181571991306",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/CharBreakNode/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "8105354946728597750",
+      "mask": "-89528450862966538",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/EquipBreakNode/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-6707203315580692234",
+      "mask": "26942536939968758",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/CharBreakNode/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-5140730418638710538",
+      "mask": "1102009066542307574",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/AttributeNode/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "4088469122814351606",
+      "mask": "2384243346973366518",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/FactorySkillNode/CommonUpgrade/Main/BtnBreak/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "3140836628612421878",
+      "mask": "3775108542364752118",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/PassiveSkillNode/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "4467593094825941238",
+      "mask": "4066190118462200054",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/EquipBreakNode/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-843170532048922378",
+      "mask": "4249693527847573750",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/FactorySkillNode/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3817584352833857290",
+      "mask": "4723747370453276918",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/FactorySkillNode/CommonUpgrade/Main/BtnJump/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-2477293158244509450",
+      "mask": "4815870993925052662",
+      "source": "precision_foundations/prefabs/charinfotalentupgradepanel.json",
+      "sha256": "34b4cf788ba02250ec9262ef739f6f7f8cc8a0228f7389722b23549fa6548523",
+      "ownerPath": "CharInfoTalentUpgradePanel/Main/HorLayout/RightNode/Animation/RightSide/SkillUpgrade/CommonUpgrade/Main/BtnUpgrade/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "4669132068393937799",
+      "mask": "946402235665640327",
+      "source": "precision_foundations/prefabs/dungeonbossentrypanel.json",
+      "sha256": "1b7a31efe5e169a05d62a733d9095b6d97317ccc7c0b5f76aa9a82d34068c9f4",
+      "ownerPath": "DungeonBossEntryPanel/Main/RightNode/Animation/DungeonBossInfo/Animation/RightNode/BottomNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-244098472578214456",
+      "mask": "2077640150188856776",
+      "source": "precision_foundations/prefabs/prtsinvestigatedetailpanel.json",
+      "sha256": "9858f0bacb173a6f36e91905ed194973f7d75580a202fefd1de15d7f8dcc4003",
+      "ownerPath": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GetRewardBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "2481020848062633416",
+      "mask": "4680185396748457416",
+      "source": "precision_foundations/prefabs/prtsinvestigatedetailpanel.json",
+      "sha256": "9858f0bacb173a6f36e91905ed194973f7d75580a202fefd1de15d7f8dcc4003",
+      "ownerPath": "PRTSInvestigateDetailPanel/Main/ContentNode/RightNode/BottomNode/GotoReportBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7172722350285876639",
+      "mask": "-6569556101742030239",
+      "source": "precision_foundations/prefabs/worldlevelpopuppanel.json",
+      "sha256": "be45ddf079ea0152b62a39ffd4fe3ad247a847dfd77ab7b8b031cfe22c3499b5",
+      "ownerPath": "WorldLevelPopupPanel/Main/ContentNode/ButtonOperateNode/RestoreBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-4196425646702423455",
+      "mask": "-32402640127618463",
+      "source": "precision_foundations/prefabs/worldlevelpopuppanel.json",
+      "sha256": "be45ddf079ea0152b62a39ffd4fe3ad247a847dfd77ab7b8b031cfe22c3499b5",
+      "ownerPath": "WorldLevelPopupPanel/Main/ContentNode/ButtonOperateNode/ConfirmBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3092706473941691807",
+      "mask": "1064576907989389921",
+      "source": "precision_foundations/prefabs/worldlevelpopuppanel.json",
+      "sha256": "be45ddf079ea0152b62a39ffd4fe3ad247a847dfd77ab7b8b031cfe22c3499b5",
+      "ownerPath": "WorldLevelPopupPanel/Main/ContentNode/MainNode/ExploreLvNode1/ScrollView/Viewport",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "7420939187445410879",
+      "mask": "-8072877360237073345",
+      "source": "precision_foundations/prefabs/worldleveltipspopuppanel.json",
+      "sha256": "698c9e5fb2b60027ce0ed067aaa0df1f6f37aeb37f48eb013d469a2a3920f1c4",
+      "ownerPath": "WorldLevelTipsPopupPanel/Main/ContentNode/ButtonOperateNode/GotoBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-4011022438388814785",
+      "mask": "-3275632461103125441",
+      "source": "precision_foundations/prefabs/worldleveltipspopuppanel.json",
+      "sha256": "698c9e5fb2b60027ce0ed067aaa0df1f6f37aeb37f48eb013d469a2a3920f1c4",
+      "ownerPath": "WorldLevelTipsPopupPanel/Main/ContentNode/ButtonOperateNode/ConfirmBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7849956323433337793",
+      "mask": "-293287025226765249",
+      "source": "precision_foundations/prefabs/worldleveltipspopuppanel.json",
+      "sha256": "698c9e5fb2b60027ce0ed067aaa0df1f6f37aeb37f48eb013d469a2a3920f1c4",
+      "ownerPath": "WorldLevelTipsPopupPanel/Main/ContentNode/ButtonOperateNode/ConfirmBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6708908634794011711",
+      "mask": "6238515994447555647",
+      "source": "precision_foundations/prefabs/worldleveltipspopuppanel.json",
+      "sha256": "698c9e5fb2b60027ce0ed067aaa0df1f6f37aeb37f48eb013d469a2a3920f1c4",
+      "ownerPath": "WorldLevelTipsPopupPanel/Main/ContentNode/ButtonOperateNode/UpgradeBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6545984214787844700",
+      "mask": "-8243274888823281060",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnRemovNode/BtnRemove/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "4091662541108243036",
+      "mask": "-2721220142400771492",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnMixConfirmNode/BtnMixConfirm/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3618087527675303332",
+      "mask": "189171072665152092",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnMixConfirmNode/BtnMixInFight/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "4880890183082863196",
+      "mask": "1218420798925793884",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnRemovNode/BtnSoloConfirm/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "8089873279246166620",
+      "mask": "1580937969917127260",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnRemovNode/BtnInfo/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6451055633049807452",
+      "mask": "2718065327206459996",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnFomationNode/BtnFormation/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-2154429272255927716",
+      "mask": "5148878509606398556",
+      "source": "precision_root/prefabs/charformationpanel.json",
+      "sha256": "fca5affcb573f94a6302181b5b682bf265c340215fdbb4efb5c889e550acbd2a",
+      "ownerPath": "CharFormationPanel/Main/BottomNode/BtnNode/BtnFomationNode/BtnConfirm/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-8015459473503723834",
+      "mask": "-1970803356478382394",
+      "source": "precision_root/prefabs/commonpopuppanel.json",
+      "sha256": "3de5a0dfd7e3a7805cd5b01485072d85bea912afbe83a3eb542c6a1e5ee4ea29",
+      "ownerPath": "CommonPopUpPanel/Main/Content/BtnNode/ConfirmButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-7594027053112992058",
+      "mask": "2235193976549564102",
+      "source": "precision_root/prefabs/commonpopuppanel.json",
+      "sha256": "3de5a0dfd7e3a7805cd5b01485072d85bea912afbe83a3eb542c6a1e5ee4ea29",
+      "ownerPath": "CommonPopUpPanel/Main/Content/BtnNode/CancelButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "7889355151744745010",
+      "mask": "-8863132274457919950",
+      "source": "precision_root/prefabs/manualcraftpopupspanel.json",
+      "sha256": "5c74db4d50bf4b697b207c0f108e45ac3a1312473516190a840b370db95a3427",
+      "ownerPath": "ManualCraftPopupsPanel/Main/SelectPanel/Bottom/ExpandList/BtnNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "3909728994473087754",
+      "mask": "-8253719466957204726",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/BottomNode/BtnCommon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "5370143124613829386",
+      "mask": "-6343121320521034998",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Empty/EmptyBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-5382649403114908918",
+      "mask": "-5050265713121225974",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/LockNode/LockBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-3345569176311229686",
+      "mask": "-3595002215626763510",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Replenish/ReplenishBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "9016370989370381066",
+      "mask": "-2280802935768804598",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/Bg/BgWhite/BottomNode/BgBlackImage/LineMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6941820689590588170",
+      "mask": "-974993074786004214",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/ItemBtn/Animation/CharAnimNode/CommonHeadIcon/HeadIconMask",
+      "showGraphic": false,
+      "enabled": true
+    },
+    {
+      "rect": "-8678576686443392246",
+      "mask": "-842670547368144118",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/BottomNode/BtnCommonYellow/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "412129195503194890",
+      "mask": "1080552067364623114",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/NoMoney/NoMoneyBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "8661626657515508490",
+      "mask": "1446859865106354954",
+      "source": "precision_root/prefabs/shopdetailpanel.json",
+      "sha256": "46f3205dd10f09891ae27ee69ef26e5a0ed106d7d46f25a9ee100dac09334cd3",
+      "ownerPath": "ShopDetailPanel/Main/CenterNode/AmountNode/Normal/CommonBg",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "3844439909455458425",
+      "mask": "-8155452634948341639",
+      "source": "precision_transfer/commonmoneyexchangepanel.json",
+      "sha256": "2213c974b71dcede244c70ff3877dd224450f35892ac42dff4d2542e12ebf5a9",
+      "ownerPath": "CommonMoneyExchangePanel/Main/CenterNode/BtnNode/ConfirmButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-6609161117165588359",
+      "mask": "9184712344016220281",
+      "source": "precision_transfer/commonmoneyexchangepanel.json",
+      "sha256": "2213c974b71dcede244c70ff3877dd224450f35892ac42dff4d2542e12ebf5a9",
+      "ownerPath": "CommonMoneyExchangePanel/Main/CenterNode/BtnNode/GotoRechargeButton/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-4386256703586210703",
+      "mask": "-6920518981297869711",
+      "source": "precision_transfer/dungeoncustomrewardpanel.json",
+      "sha256": "8108cf5e80c2429df6260ef8a3ee63f067f95f1bbc120f783854af69a22ffa7e",
+      "ownerPath": "DungeonCustomRewardPanel/Main/ContentNode/ReceiveBtnNode/BtnAward/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-6875503608973136783",
+      "mask": "-3584746797918622607",
+      "source": "precision_transfer/dungeoncustomrewardpanel.json",
+      "sha256": "8108cf5e80c2429df6260ef8a3ee63f067f95f1bbc120f783854af69a22ffa7e",
+      "ownerPath": "DungeonCustomRewardPanel/Main/ContentNode/ReceiveBtnNode/BtnCancel/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "5785454005932786641",
+      "mask": "-6187962265985743919",
+      "source": "precision_transfer/dungeonsettlementpopuppanel.json",
+      "sha256": "4a18a9bb617213b418fa4f05137fb9e9ad78bbaf75b481a07f6a74bd2abbda54",
+      "ownerPath": "DungeonSettlementPopupPanel/Main/Content/BottomNode/BtnNode/BtnRestartDungeon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-2358155669141388335",
+      "mask": "-5837736201437183023",
+      "source": "precision_transfer/dungeonsettlementpopuppanel.json",
+      "sha256": "4a18a9bb617213b418fa4f05137fb9e9ad78bbaf75b481a07f6a74bd2abbda54",
+      "ownerPath": "DungeonSettlementPopupPanel/Main/Content/RewardsNode/RewardsList/RewardsScrollList/RewardItem/AnimationNode/ScanGlow",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "6396157397997585361",
+      "mask": "3412885033611953105",
+      "source": "precision_transfer/dungeonsettlementpopuppanel.json",
+      "sha256": "4a18a9bb617213b418fa4f05137fb9e9ad78bbaf75b481a07f6a74bd2abbda54",
+      "ownerPath": "DungeonSettlementPopupPanel/Main/Content/InfoNode/BtnConfirm/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "2590424705333658577",
+      "mask": "8215686674042454993",
+      "source": "precision_transfer/dungeonsettlementpopuppanel.json",
+      "sha256": "4a18a9bb617213b418fa4f05137fb9e9ad78bbaf75b481a07f6a74bd2abbda54",
+      "ownerPath": "DungeonSettlementPopupPanel/Main/Content/BottomNode/BtnNode/BtnLeaveDungeon/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    },
+    {
+      "rect": "-9127011619114959523",
+      "mask": "7768829198039858525",
+      "source": "precision_transfer/staminapopuppanel.json",
+      "sha256": "c3636542c23ec877523a97c5c5835301ca34b28431c859935e1880c600194ad7",
+      "ownerPath": "StaminaPopUpPanel/Main/ButtonOperateNode/ConfirmBtn/Root/DecoMask",
+      "showGraphic": true,
+      "enabled": true
+    }
+  ],
+  "limits": [
+    "CSS alpha-edge antialiasing is not identical to Unity stencil rasterization.",
+    "Custom material alpha clipping and nonmaskable child escape need owner-specific support and are not asserted here."
+  ]
+}

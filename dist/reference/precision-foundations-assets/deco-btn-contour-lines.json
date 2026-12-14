@@ -1,0 +1,52 @@
+{
+  "file": "reference/precision-foundations-assets/deco-btn-contour-lines.png",
+  "spriteObject": "3363654689493422891",
+  "spriteName": "deco_btn_contour_lines",
+  "cab": "CAB-21f87a544622b798e3d289073bc5fe7b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/459df1b4c3f56a05c927fa92.ab",
+      "bundleSha256": "36f365b72e7015e5e295761de38d271862b3da1ff7d38e791052e8256a905ed6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btn_contour_lines.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 340.0,
+    "height": 68.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 340.0,
+    "height": 68.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "4117591857598698283"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    340,
+    68
+  ],
+  "pngSha256": "aca33eac23c5856eedcd33f0064651b0d12907d590a18362046bf613dd8368ad"
+}

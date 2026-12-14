@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "title": "Native renderer and owner-state revision audit",
+  "date": "2026-12-10",
+  "baseline": "727e25e9",
+  "policy": "Original owning source and runtime first; original bound assets/controllers second; measured supplied video only where source is absent; browser adaptations and unresolved details labeled.",
+  "nativeCanvas": [
+    2400,
+    1500
+  ],
+  "recordingCanvas": [
+    2304,
+    1440
+  ],
+  "sources": [
+    {
+      "path": "checkpoint/lua_analysis/prefabs/itemtipspanel.json",
+      "sha256": "73d21d83e96d6095f0452a877dc399cd56ff028e999c893b212bcf6da7d31e9d",
+      "role": "Native material detail owner, source route UIButton hover backing"
+    },
+    {
+      "path": "precision_transfer/dungeonsettlementpopuppanel.json",
+      "sha256": "4a18a9bb617213b418fa4f05137fb9e9ad78bbaf75b481a07f6a74bd2abbda54",
+      "role": "Native reward list, item animation wrapper, stencil mask and source retry controls"
+    },
+    {
+      "path": "precision_transfer/walletbarpanel.json",
+      "sha256": "a9216a76506cf0578b1699f84730376932c9621d13483a5a327f8491c7372ce3",
+      "role": "Fitted wallet cells and source add-button layout preferences"
+    },
+    {
+      "path": "precision_transfer/staminapopuppanel.json",
+      "sha256": "c3636542c23ec877523a97c5c5835301ca34b28431c859935e1880c600194ad7",
+      "role": "Recovery owner, source close surface and item controls"
+    },
+    {
+      "path": "precision_transfer/reward-button-controller.json",
+      "sha256": "9f753cdf296d84a6329f1b0a9a3a3f122b8e5738573d89dd8ef6d93b0053df03",
+      "role": "Decoded original AnimatorController CAB-e349752ac956d22d34204fd702b14ed9, object -3928406046251046846"
+    },
+    {
+      "path": "precision_transfer/reward-button-resolved.json",
+      "sha256": "91a3fd7355786eb9aea79cf514f892b4b0a895f36e15fdc6d93fb8904c3226b0",
+      "role": "Resolved original Animator paths, constants and streamed/dense coefficients"
+    },
+    {
+      "path": "precision_root/prefabs/equipenhanceresultpanel.json",
+      "sha256": "09bff8c78c545b99665e27ca5b2554acefff613b0b4db7672f4085110139e5c1",
+      "role": "Result state, source close surface and raycastable Item child"
+    },
+    {
+      "path": "precision_root/prefabs/skillupgradepopuppanel.json",
+      "sha256": "09098fb7795fb3b205107c405a8ccf6b91fc6c97c0a95001cb661282c5a4c55a",
+      "role": "Skill subtype result and source close action"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Widgets/Item.lua",
+      "sha256": "15986bea17af3658998009b379f81b2eb3b9640a82103f2f47d33cf08697acd4",
+      "lines": [
+        1524,
+        1578
+      ],
+      "role": "Native item hover dispatch, pointer dwell and CommonHoverTip caller"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Panels/CommonHoverTip/CommonHoverTipCtrl.lua",
+      "sha256": "ffe3ca58bda6aaa017bc55f5c9dcca4fba2f64e2f39bfc49680230df1117bed9",
+      "role": "Source tooltip lifetime and caller-provided content"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/Common/Utils/UIUtils.lua",
+      "sha256": "7ca8d2046eaeec98c1d7aea94a4894d14f31b54fa4ba02de97397029e8db6356",
+      "lines": [
+        [
+          1172,
+          1182
+        ],
+        [
+          1666,
+          1671
+        ],
+        [
+          2316,
+          2327
+        ]
+      ],
+      "role": "Reward rarity glow choice; insufficient-count rich color; stamina cost rendering"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/Const/UIConst.lua",
+      "sha256": "6f04f881d22d00d1870017b3ed6dbaae07fc7101a37267e4af2c2e143b6b3693",
+      "lines": [
+        683,
+        697
+      ],
+      "role": "COUNT_NOT_ENOUGH_COLOR_STR FF8080 and native color markup format"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Panels/DungeonSettlementPopup/DungeonSettlementPopupCtrl.lua",
+      "sha256": "faa8995c3c5227321e0f01908b31b3f43eb5596090f052d8b899158097a14575",
+      "lines": [
+        212,
+        238
+      ],
+      "role": "Retry checks current stamina against native cost"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Panels/StaminaPopUp/StaminaPopUpCtrl.lua",
+      "sha256": "12756384f431fcf87b45fdbdd05d1894474ee063a5afd79b6d253108d91bbaec",
+      "lines": [
+        [
+          80,
+          84
+        ],
+        [
+          371,
+          385
+        ]
+      ],
+      "role": "Full-screen and close-button binding, close callback to caller"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Panels/EquipEnhanceResult/EquipEnhanceResultCtrl.lua",
+      "sha256": "135803fc043f7fed50abc93d1a8c7a46aef537f1a1005cc76fb80e0080c30454",
+      "lines": [
+        25,
+        29
+      ],
+      "role": "Native result BtnClose calls Close and supplied closeCallback"
+    },
+    {
+      "path": "analysis_part1/lua/decoded/Data/LuaScripts/UI/Panels/SkillUpgradePopUp/SkillUpgradePopUpCtrl.lua",
+      "sha256": "14c35101fb6e0d4310b8af7a9c7aad7f581cacd21bb40184bd8be90268b2e6b1",
+      "lines": [
+        47,
+        53
+      ],
+      "role": "Source BtnClose plays outgoing clip before close"
+    }
+  ],
+  "changes": [
+    {
+      "id": "native-hover-backing",
+      "families": [
+        "material",
+        "achievement",
+        "progress"
+      ],
+      "defect": "The compact scene export omitted UIButton.m_HoverEnableNode. The source hover Animator whitened the route text while the independent gray backing stayed inactive.",
+      "source": {
+        "button": "1018667446246424836",
+        "hoverGameObject": "-3721473328962027260",
+        "relativePath": "AnimationNode/NormalNode/BG/Light/BG",
+        "imageRGB": [
+          142,
+          142,
+          142
+        ],
+        "imageAlpha": 1,
+        "spriteObject": "-4694853232896180352"
+      },
+      "correction": "Resolve original source hover targets to clone-local paths; enable on pointer enter and clear on leave, cancel, blur or disabled state. No new focus-ring artwork. Six unique source bindings are recovered; inactive debug targets stay inactive unless the owning source activates them.",
+      "evidence": "precision-button-behavior-evidence.json",
+      "verified": "Material rows switch their own gray background and white foreground together in normal and reduced motion; moving to another row clears the previous target."
+    },
+    {
+      "id": "reward-list-container",
+      "families": [
+        "rewards"
+      ],
+      "defect": "A runtime-sized native list container was left at its serialized zero size, so centered reward cells were laid out off the left edge.",
+      "source": {
+        "listComponent": "-7321980284537994287",
+        "container": "8172783934948180945",
+        "space": [
+          40,
+          70
+        ],
+        "padding": {
+          "top": 22,
+          "left": 200,
+          "right": 200,
+          "bottom": 80
+        },
+        "autoLayoutWhenFew": 1,
+        "autoLayoutWhenFewType": 0,
+        "autoCenterInOtherDir": 1,
+        "graduallyShowSeconds": 0.09000000357627869
+      },
+      "correction": "The source container stretches across its live viewport before applying native few-item centering. Cell size, spacing and original pivot are preserved.",
+      "geometryNative": {
+        "viewport": [
+          60,
+          287,
+          2280,
+          935
+        ],
+        "cellSize": [
+          180,
+          180
+        ],
+        "cellTopLeft": [
+          [
+            890,
+            635.5
+          ],
+          [
+            1110,
+            635.5
+          ],
+          [
+            1330,
+            635.5
+          ]
+        ]
+      },
+      "recordingCheck": {
+        "part": "endfield_reference_part_002.mp4",
+        "partOffsetSeconds": 214.017733,
+        "localSeconds": 90.6,
+        "nativeToVideoScale": 0.96,
+        "videoTopLeft": [
+          [
+            854.4,
+            610.08
+          ],
+          [
+            1065.6,
+            610.08
+          ],
+          [
+            1276.8,
+            610.08
+          ]
+        ],
+        "fixture": "Quadrant Fitting Fluid 13; Operational EXP 960; D96 Steel Sample 4 \u00d71. Recorded names/counts, not a fabricated item table."
+      },
+      "verified": "Live bounds match the centered three-card layout; none is clipped at the left."
+    },
+    {
+      "id": "native-stencil-masks",
+      "families": [
+        "rewards",
+        "shared source owners"
+      ],
+      "defect": "Only RectMask2D was exported. Native UGUI Mask components were absent, letting reward scan-glow stripes escape the cards.",
+      "source": {
+        "mask": "-5837736201437183023",
+        "rect": "-2358155669141388335",
+        "showMaskGraphic": 1,
+        "enabled": 1,
+        "image": "7433904873651700689",
+        "imageTintAlpha": 0.003921568859368563,
+        "sprite": "3028710119131825478",
+        "spriteSize": [
+          64,
+          64
+        ],
+        "borderLeftBottomRightTop": [
+          15,
+          13,
+          15,
+          14
+        ]
+      },
+      "correction": "Recover native Mask ownership and clip descendants to the original sprite alpha/9-slice silhouette. Stencil coverage is independent of Image tint alpha. m_ShowMaskGraphic only controls the mask image itself.",
+      "evidence": "precision-source-mask-evidence.json",
+      "counts": {
+        "uniqueMasks": 73,
+        "rawSourceRecords": 85
+      },
+      "verified": "Reward scan glows stay inside each source card in the live rendered scene.",
+      "limit": "Browser CSS mask-edge antialiasing is not asserted identical to Unity stencil rasterization. Custom material alpha and non-maskable child escape remain bounded limitations."
+    },
+    {
+      "id": "fitted-child-alignment",
+      "families": [
+        "rewards",
+        "choice",
+        "wallet",
+        "shared source layouts"
+      ],
+      "defect": "A layout group with childControlWidth=0 aligned a ContentSizeFitter child by serialized sizeDelta.x=0 after its actual width became 280, shifting the wallet.",
+      "correction": "Use the live source-fitted dimension for uncontrolled fitted children. Preserve ordinary serialized dimensions for uncontrolled, unfitted children.",
+      "verifiedNativeBounds": [
+        [
+          1668,
+          31.5,
+          280,
+          50
+        ],
+        [
+          1962,
+          31.5,
+          280,
+          50
+        ]
+      ],
+      "verified": "Both wallet cells align to the source top-right geometry."
+    },
+    {
+      "id": "native-layout-transition-contamination",
+      "families": [
+        "wallet",
+        "progression",
+        "shared source layouts"
+      ],
+      "defect": "The broad reduced-motion CSS set transition-duration:1ms on source nodes that had no transition. The default transition-property:all then animated fresh height assignments, making synchronous child allocation read the previous zero height.",
+      "source": {
+        "walletAddRect": "751746640408949140",
+        "walletAddLayoutElement": "1573305104216306068",
+        "preferredSize": [
+          56,
+          50
+        ]
+      },
+      "correction": "Set transition-property:none on source-tree nodes, images and text. Native authored WAAPI/JS clips and explicit source color tweens continue to operate.",
+      "verified": "Wallet AddBtn is 50 native units high and clickable; foundations independently confirmed progression fill/stage heights from the same shared fix.",
+      "boundary": "No native size was enlarged to conceal the timing error."
+    },
+    {
+      "id": "signed-tmp-margins",
+      "families": [
+        "progression",
+        "shared source text"
+      ],
+      "source": {
+        "textComponent": "5871696421009316582",
+        "pathSuffix": "TitleShadow/Rank/Rank",
+        "nativeRectWidth": 76,
+        "fontSize": 28,
+        "rightMargin": -227.07647705078125,
+        "wordWrap": 1
+      },
+      "defect": "Negative native TMP margins were written as negative CSS padding, invalidating the padding declaration and wrapping RANK9.",
+      "correction": "Retain positive margins as padding. Translate negative margins into offsets and expanded inner dimensions, matching the source text measurement rather than adding guessed width.",
+      "verified": "Foundations confirmed the settled progression rank label no longer wraps after the shared correction."
+    },
+    {
+      "id": "native-rich-count-color",
+      "families": [
+        "rewards",
+        "recovery",
+        "shared source text"
+      ],
+      "defect": "The renderer stripped native color tags, losing the source insufficient-cost color.",
+      "source": {
+        "function": "UIUtils.setCountColor",
+        "constant": "COUNT_NOT_ENOUGH_COLOR_STR",
+        "value": "FF8080"
+      },
+      "correction": "Safely parse only native six/eight-digit color spans into text nodes and span colors; no source innerHTML evaluation. Keep the original plain text for layout measurement.",
+      "verified": "Cost 80 is rgb(255,128,128) at current 3 and native white after current 83.",
+      "limit": "Other TMP rich-text style tags are still not fully recreated; this is not a claim of complete TMP markup support."
+    },
+    {
+      "id": "reward-entry-and-pointer-controller",
+      "families": [
+        "rewards"
+      ],
+      "source": {
+        "wrapper": "9142869119212192721",
+        "wrapperRect": "-4966985237177891887",
+        "wrapperPath": "AnimationNode",
+        "controller": "-3928406046251046846",
+        "controllerCAB": "CAB-e349752ac956d22d34204fd702b14ed9",
+        "highlightSeconds": 0.0833333358168602,
+        "highlightAlpha": 0.250980406999588,
+        "pressSeconds": 0.03333333507180214,
+        "pressedRGB": 0.6509804129600525
+      },
+      "defect": "Reward entry ran at the wrong ancestor and pointer hover incorrectly toggled SelectedBG.",
+      "correction": "Bind the original rewarditem_in wrapper at AnimationNode and play decoded Normal/Highlighted/Pressed/Disabled controller channels. Preserve source compiled coefficients. The empty Selected state is not repurposed. Unknown paths are reported as unbound.",
+      "verified": "Pointer hover changes native Light/Line layers; the selected marker is not used as a hover substitute. Every signed 64-bit source ID in the exported controller is a string."
+    },
+    {
+      "id": "reward-common-hover-tip",
+      "families": [
+        "rewards",
+        "hover"
+      ],
+      "source": {
+        "dwellSeconds": 0.30000001192092896,
+        "cursorOffsetNative": 40,
+        "owner": "CommonHoverTipPanel"
+      },
+      "correction": "Reward cards call the existing native CommonHoverTip scene with recorded item names. Pointer leave/cancel/click, owner hide/replay and disposal cancel dwell and outgoing motion. Touch does not synthesize game hover.",
+      "verified": "Operational EXP tooltip appears after dwell with its source-proven secondary type; measured native layout 314\u00d785 at Fit 0.4 produced 125.6\u00d734 screen bounds.",
+      "limit": "Unproven secondary type strings are omitted; missing native scene-blur shader is still disclosed. Rarity tint uses the existing recorded card fixture, not an invented rarity table."
+    },
+    {
+      "id": "recovery-caller-and-local-inventory",
+      "families": [
+        "recovery",
+        "rewards",
+        "choice"
+      ],
+      "defect": "The embedded recovery panel opened a separate default balance and discarded consumed stock on reopen; caller state did not update.",
+      "correction": "Pass the current caller balance into a child-owned recovery context. Confirm returns the new balance and debits that caller\u2019s local fixture inventory. Escape/cancel leaves both unchanged. Source full-screen close and close-button callbacks return to the retained owner.",
+      "recordedFixture": {
+        "initialRewardSanity": 3,
+        "cost": 80,
+        "firstItemRecovery": 40,
+        "stock": [
+          8,
+          10,
+          39,
+          1,
+          1,
+          1
+        ]
+      },
+      "verifiedFlows": [
+        "3 \u2192 select 2 \u00d740 \u2192 preview 83 \u2192 Confirm \u2192 same reward owner 83/360 and white cost 80",
+        "Reopen shows first recovery item 6 owned, 0 selected; Escape retains 83 and restores trigger focus",
+        "Retry at 3 opens the native insufficiency confirmation; Cancel retains cards and the running deadline",
+        "Retry at 83 takes the sufficient-cost fixture path",
+        "The same caller return/stock path passed in both reduced and explicit normal motion"
+      ],
+      "adaptation": "Browser dialog semantics, focus restoration and inert caller content are explicit access/lifecycle translations. State remains local to the specimen; no ERP inventory or notification tray is mutated.",
+      "limit": "Only the first two recovery amounts are proven in this fixture. Other unavailable item-table amounts are not invented."
+    },
+    {
+      "id": "resolved-motion-preference",
+      "families": [
+        "information",
+        "transfer",
+        "workflows",
+        "shared source motions"
+      ],
+      "correction": "Respect the resolved data-motion setting first; consult prefers-reduced-motion only when no explicit resolved setting exists. Guard owned OS-only CSS so explicit normal can animate.",
+      "verified": "Live normal and reduced source recovery flows both passed. Source code precedence was checked for the explicit-normal override.",
+      "notPhysicallyTested": "An operating system forced to reduced motion was not available in this agent\u2019s browser; do not claim that cross-OS condition was physically exercised."
+    },
+    {
+      "id": "reduced-notice-readable-frame",
+      "families": [
+        "record"
+      ],
+      "defect": "Reduced motion sampled the final invisible frame of a complete four-second reveal/hold/retract clip, leaving no readable notice during its lifetime.",
+      "correction": "playTreeClip accepts staticTime for the reduced frame without changing source lifetime. The new-item notice holds its completed key-hint reveal at 0.75 s; the record notice holds after the final description flicker at 0.36666667461395264 s. Native four-second expiry remains.",
+      "source": {
+        "clips": [
+          "new_item_tips",
+          "new_item_tips01"
+        ],
+        "nativeDurationSeconds": 4,
+        "staticTimesSeconds": [
+          0.75,
+          0.36666667461395264
+        ]
+      },
+      "verified": "Reduced-mode record/item text was visible with native white/gray colors; both expired and stopped playing after the native lifetime. Normal mode retains the complete original clip."
+    },
+    {
+      "id": "owner-lifetimes",
+      "families": [
+        "information",
+        "transfer",
+        "hover",
+        "result",
+        "skillresult",
+        "hudmail",
+        "record",
+        "banner",
+        "mission",
+        "dialogue",
+        "search",
+        "document",
+        "workbench"
+      ],
+      "correction": "Source trees abort their own native listeners and disconnect palette observers on dispose; replacement owners stop motion and unregister cleanup callbacks. Child recovery contexts dispose independently. Scroll observers and workflow controller/paint cleanup follow their current source-tree owner rather than waiting for whole-family disposal.",
+      "verified": "Repeated result subtype switches, recovery open/confirm/reopen/Escape, material close/replay and furnishing Stash/replay retain only the intended live owner. Syntax checks cover all changed modules.",
+      "scope": "This is a bounded lifecycle inspection and the listed live flows, not a heap-profile proof that every possible owner has zero leaks."
+    },
+    {
+      "id": "result-dismissal",
+      "families": [
+        "result",
+        "skillresult"
+      ],
+      "source": {
+        "artificingButton": "3438040075503380148",
+        "skillButton": "-6858309667043393099",
+        "playerActionId": "common_confirm_close",
+        "artificingOverlaidItemButton": "-5625495868838271308"
+      },
+      "correction": "Added the browser Escape convenience to skill result, matching the existing artificing convenience; source click/outgoing-clip ownership is unchanged.",
+      "verified": "Skill rank/passive/attribute/base switches keep one active subtype. Skill Escape removed the source tree after the native 166.667 ms exit. An unobscured artificing background point removed its source tree after the native exit. Source Item over the button center remains a separate raycast target.",
+      "adaptation": "Escape is a browser keyboard convenience, not an asserted reconstruction of an unavailable game input-binding key table."
+    },
+    {
+      "id": "furnishing-recorded-decoration-counter",
+      "families": [
+        "furnishing"
+      ],
+      "defect": "The video-derived decoration alpha retained gray /10 semantic text below the original 155/255 extraction threshold, duplicating the live source counter.",
+      "evidence": "precision-information-assets/furnishing-recorded-decoration.json",
+      "sourceSearch": "The source path Assets/Beyond/Arts/UI/Sprites/Factory/Decorate/deco_decorate_1.png and related path-bound decoration entries are absent from the full supplied CAB index. This remains a measured video fallback.",
+      "correction": "Exclude the measured video counter rectangle [1740,780,1830,835] from the recovered alpha. Preserve exposed original linework and leave occluded artwork unrecovered; draw no replacement linework.",
+      "verified": "The live furnishing screenshot now shows one clean5/10 counter, with the same source layout and measured local blur.",
+      "confidence": "Medium-low for reconstructed texture alpha due to compression, blur and overlapping decoration; high for identifying/removing the semantic counter pixels."
+    },
+    {
+      "id": "verified-vector-sprite-resolution",
+      "families": [
+        "shared source owners"
+      ],
+      "correction": "Integrate resolveVectorSprite using the verified CAB+sprite identity. Preserve original bounds, borders, PPU, image tint and selectable multiplication. Unverified entries continue using original sprites.",
+      "evidence": [
+        "vector-registry.js",
+        "vector-catalog-evidence.json",
+        "vector-css-geometry-evidence.json",
+        "vector-primitives-evidence.json"
+      ],
+      "boundary": "The controls agent owns registry/catalog generation and its separate QA. This audit only owns renderer integration."
+    }
+  ],
+  "verification": [
+    {
+      "surface": "Material detail/source rows",
+      "result": "pass",
+      "mode": [
+        "normal",
+        "reduced"
+      ],
+      "checks": [
+        "Gray hover backing and white foreground switch together",
+        "Independent row ownership, pointer leave clears",
+        "Close and replay retain correct owner"
+      ]
+    },
+    {
+      "surface": "Acquired reward result",
+      "result": "pass",
+      "mode": [
+        "normal",
+        "reduced"
+      ],
+      "checks": [
+        "Three native 180\u00d7180 cards centered at recorded bounds",
+        "Scan glows clipped to original masks",
+        "Native pointer controller distinct from selected marker",
+        "Operational EXP tooltip dwell/placement",
+        "Insufficient 80 red; sufficient 80 native white"
+      ]
+    },
+    {
+      "surface": "Nested resource recovery",
+      "result": "pass",
+      "mode": [
+        "normal",
+        "reduced"
+      ],
+      "checks": [
+        "Caller 3 \u2192 2\u00d740 \u2192 83 confirm",
+        "Caller wallet changes in retained DOM",
+        "Stock 8\u21926 survives reopening",
+        "Escape cancels and restores trigger focus",
+        "Retry insufficiency cancel retains cards/deadline; sufficient retry accepts fixture path"
+      ]
+    },
+    {
+      "surface": "New record/item notice",
+      "result": "pass",
+      "mode": [
+        "reduced"
+      ],
+      "checks": [
+        "Readable authored held frame",
+        "Source 4 second lifetime",
+        "No playing notice after expiry"
+      ]
+    },
+    {
+      "surface": "Artificing and skill results",
+      "result": "pass",
+      "mode": [
+        "normal"
+      ],
+      "checks": [
+        "Success/failure and optional returned region",
+        "Skill/passive/attribute/base active-region exclusivity",
+        "Source background click and browser Escape close after outgoing clip",
+        "Replay rebuild disposes old source tree"
+      ]
+    },
+    {
+      "surface": "Furnishing",
+      "result": "pass",
+      "mode": [
+        "normal"
+      ],
+      "checks": [
+        "Single clean 5/10 counter after measured alpha correction",
+        "Stash exits; Replay restores source scene"
+      ]
+    },
+    {
+      "surface": "Progression integration",
+      "result": "pass-reported-by-owner-agent",
+      "mode": [
+        "normal"
+      ],
+      "checks": [
+        "Foundations verified signed rank margin no longer wraps",
+        "Foundations verified live filled-stage heights"
+      ]
+    },
+    {
+      "surface": "Syntax",
+      "result": "pass",
+      "checks": [
+        "node --check for 12 modified/new owned JavaScript modules"
+      ]
+    }
+  ],
+  "limits": [
+    "This revision repairs the listed root causes and verifies the listed states. It is not an assertion that every game feature, every native state or every reference family is complete.",
+    "The supplied item/rarity runtime tables are incomplete; recorded fixture identities/counts and measured colors remain explicit. No absent recovery amounts or secondary item descriptions are invented.",
+    "Source masks are translated through browser CSS alpha masks; Unity stencil antialiasing, custom material passes and non-maskable descendants are not asserted identical.",
+    "Native scene-blur and protected shader effects retain the owner-specific disclosed approximations or omissions. No blur radius is shared between unrelated surfaces without evidence.",
+    "Browser font rasterization differs from Unity TMP/SDF; signed margins, family, native size/weight, line ratio and source fit constraints are retained, but complete TMP rich-markup/shader support is not claimed.",
+    "The shared 2D source renderer does not claim a full Unity3D camera. Progression projection is owned and documented separately by foundations.",
+    "Explicit normal/reduced paths were exercised in this browser; OS-forced reduced and physical HDR/wide-gamut monitor behavior were outside this agent\u2019s hardware QA.",
+    "Game-network routes and stock changes are local fixture behavior and do not commit business records or populate the ERP notification tray."
+  ],
+  "artifactHashes": {
+    "precision-source-tree.js": "231370bec1b74a52bfd601db15df4fb75b6c21535bebd7651925690aa5a0f708",
+    "precision-source-tree.css": "97c1a663d4b0096a765c874996c0acacf218c847648cccc789bac1dddd2847de",
+    "precision-source-controller.js": "318eb607999dead230a2140aca72620ab2398e512d5258e15700ea7389110121",
+    "precision-button-behavior-data.js": "f5546f38e0b50525b5ea81969acb01a982d7e2a375370002f3e54fdfe38d8135",
+    "precision-source-mask-data.js": "68a303aeb8bdbaa9ae9a316a6be0fc5c62f068fdfd5edd422cac7426d16ded68",
+    "precision-transfer-controllers.js": "2583952aedbd4147df6323dc9f3beb95a6257b9f6435ae1d5b26cf44f90b2352",
+    "precision-information.js": "e05c4c8240ee5d59732bda795e00e68df1b746fcd4b2145c37446479e3aac4bc",
+    "precision-information.css": "4985a620ca407d2a527d70a4baebe0a9ba8c08c9a2c0a10d98955b98e9113982",
+    "precision-transfer.js": "c133448c36450a67c353af5180cf7e69421c5b655b8c6ded35aade03fb4b9ba2",
+    "precision-hover.js": "0a42a066fb2918f9b24540d4245ef37d5eebb00c8a1b7892a9e8c0fa2b5cc26e",
+    "precision-results.js": "025538ea01bc8017121efa595783c63071804b7297e16faa60115e2e6db68834",
+    "precision-feedback-scenes.js": "767a118a9ee32501ba048b92aa0262df12312395dba6eb250df0c9b27cf395e6",
+    "precision-tree-motion.js": "2a26a42c389ff864f61126686ee194b8e0ecaf91534b238719b0fc9195f37e9f",
+    "precision-workflow-utils.js": "a9302698e4a02fef7c82c22913b9915f8ee842eb45e5f92e5e8b6d9ae70d461c",
+    "precision-workflows.css": "fe01c904b3973195172370bfc20775a74a5bc388181947a1044fa622e2ae603b",
+    "precision-information-assets/deco_decorate_1-recorded.png": "dbb4cb7fcc252bfbf36249ab66173d451edcd073dfcd67e7568785bf25310a3b",
+    "precision-information-assets/deco_decorate_13-recorded.png": "86ba1edbe364eabf0d4c40043db8ba11bb57ba9edc76d08e0baf004f504beb2a",
+    "precision-information-assets/furnishing-recorded-decoration.json": "ed1caeb3365d7d8ed99bf4bfa2c390be876ff96824d0902f43594d3aaddd03b8"
+  }
+}

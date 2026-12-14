@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/55c44d5f_-7954110050904767411.png",
+  "spriteObject": -7954110050904767411,
+  "spriteName": "login_btn_bg",
+  "cab": "CAB-55c44d5f66b0635a0a2d2029253918f4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/16e69d6b531db4496705588f.ab",
+      "bundleSha256": "1d3fcf6cfab27630604a4f3e4fefe359b0fc62259acaf7da57e78334f368e414",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/login_btn_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 56.0,
+    "height": 56.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 54.97324752807617,
+    "height": 54.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3504826273544078413
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    56,
+    56
+  ],
+  "pngSha256": "fa7ad97bcbc297a19bea677dbf593541983fd442d786480d2611b61c9c3483ae"
+}

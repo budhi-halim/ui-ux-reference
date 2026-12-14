@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-6971663248120961910.png",
+  "spriteObject": 6971663248120961910,
+  "spriteName": "deco_InhibitArrow",
+  "cab": "CAB-6d30d1ec133b6fc24bbc0445c20fc731",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ca71360f7d205a8fc6ad1d9c.ab",
+      "bundleSha256": "4ab1ab521a79beaf5387e1d4c34562dcc9b3ea4782e8c11967bdcd104d80bf2a",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/inventory/inventorypanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 102.0,
+    "height": 102.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 90.99114990234375,
+    "height": 102.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3914556779122285430
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    102,
+    102
+  ],
+  "pngSha256": "339a5b1255a84efd8bf92e4c866615772b8a6d471fca9182fa99fec3f9793bda"
+}

@@ -1,0 +1,97 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/54414871_-6044537942480131965.png",
+  "spriteObject": -6044537942480131965,
+  "spriteName": "icon_pack_wuling_suit_poise01",
+  "cab": "CAB-544148715a11a61c42f91ee691008726",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/545d16c6f8794541d66d8bf0.ab",
+      "bundleSha256": "c3e06fee4b08d8b3dab3d412603bf498be9d31b6deb5d3ddf2c46d423338d1d4",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_parts_tundra01_t0.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_parts_tundra01_t1.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_parts_tundra01_t2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_parts_tundra01_t3.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_parts_wuling01_t4.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_agi01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_atk01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_str01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_stragi01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_usp01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_will01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_wisd01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_tundra_suit_wisdwill01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_atb01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_atk02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_attri01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_burst01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_criti01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_fire_natr01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_heal01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_phy01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_poise01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_pulse_cryst01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_pack_wuling_suit_usp02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_agi_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_atb_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_atkup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_attri_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_criti_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_critmulti.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_crystup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_defup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_fire_natr_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_fireup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_heal_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_hpup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_knockdownup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_penup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_phy_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_poise_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_pulse_cryst_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_pulseup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_receivehealup.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_str_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_will_01.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/equipmentlogobigwhite/icon_suit_wisd_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 145.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 254.0,
+    "height": 145.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1776005852074862723
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    254,
+    145
+  ],
+  "pngSha256": "50b25ece598bb41e887fd92a1808330a9390bad0c841d06c92875003c61e6f04"
+}

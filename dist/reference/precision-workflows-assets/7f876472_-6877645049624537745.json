@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/7f876472_-6877645049624537745.png",
+  "spriteObject": -6877645049624537745,
+  "spriteName": "deco_factechtree_frame_bg2",
+  "cab": "CAB-7f876472bd90802bb2012417b8fc5053",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4cb22638c940b030595ab429.ab",
+      "bundleSha256": "7f7547b151b1f133f1d906c88a11c93344e1535be032ef6cd9a8d88aa61f6d58",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/factechtree/deco_factechtree_frame_bg2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 296.0,
+    "height": 296.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 296.0,
+    "height": 296.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4117733985110665873
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    296,
+    296
+  ],
+  "pngSha256": "78c2336824733a996fd001cd61c4f56a7f4ac435d8b1fac08edc921e701837e6"
+}

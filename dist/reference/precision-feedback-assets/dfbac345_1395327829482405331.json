@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/dfbac345_1395327829482405331.png",
+  "spriteObject": 1395327829482405331,
+  "spriteName": "challengefinish_bg",
+  "cab": "CAB-dfbac345c67c1208060227d8b0e10cb2",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a8f6b52ed63e11b6561495ee.ab",
+      "bundleSha256": "8062bc880e18b16584e53d8525e06c880034087acacd8436dfaa1dfae4b63333",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/tasktrack/tasktracktoast/challengefinish_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 262.0,
+    "height": 204.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 262.0,
+    "height": 204.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3595731388465218093
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    262,
+    204
+  ],
+  "pngSha256": "d886056d4c58a302ee6b7293bc785b1be3becb27e9f836c5e7623934a9618170"
+}

@@ -1,0 +1,144 @@
+{
+  "file": "reference/precision-foundations-assets/item-hover-light.png",
+  "spriteObject": "3028710119131825478",
+  "spriteName": "bg_white_full",
+  "cab": "CAB-7a46d078bb59c21a787085b634a75e70",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6f204dba13a52368bfc71971.ab",
+      "bundleSha256": "e662895d02db344b769942a9cc703314e230c88a661653647b5e62cc3212ed1e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/bg_white_full.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 15.0,
+    "y": 13.0,
+    "z": 15.0,
+    "w": 14.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-4332830511983377082"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "f7653a8066897fb9fbe29a3fdeaac8d074d1935f8f6564f85ffb40b260f19850",
+  "nineSlices": [
+    {
+      "file": "item-hover-light-slice-00.png",
+      "nativePixelRect": [
+        0,
+        0,
+        15,
+        14
+      ],
+      "sha256": "6dc8967e34a6a3806f89a67e3ae9a852062f418ebe8708b0416107e316426e9b"
+    },
+    {
+      "file": "item-hover-light-slice-01.png",
+      "nativePixelRect": [
+        15,
+        0,
+        49,
+        14
+      ],
+      "sha256": "59f630997d9c8b52b248781fcfa72c94839cfc0a6314c35806f77f938f1f3d8b"
+    },
+    {
+      "file": "item-hover-light-slice-02.png",
+      "nativePixelRect": [
+        49,
+        0,
+        64,
+        14
+      ],
+      "sha256": "74fce291c9a05c8136ddd225898cd77b789fe81950e14f05c78e2b7cc1a425c6"
+    },
+    {
+      "file": "item-hover-light-slice-10.png",
+      "nativePixelRect": [
+        0,
+        14,
+        15,
+        51
+      ],
+      "sha256": "0f31fe7c2317170fac5682e2e8d4bcada107428c8fcf45b61b427906b03a30c1"
+    },
+    {
+      "file": "item-hover-light-slice-11.png",
+      "nativePixelRect": [
+        15,
+        14,
+        49,
+        51
+      ],
+      "sha256": "371a5d0ce716b2c0fc60d945dc1cfb61e5614370e6793f72a13615170f4f0668"
+    },
+    {
+      "file": "item-hover-light-slice-12.png",
+      "nativePixelRect": [
+        49,
+        14,
+        64,
+        51
+      ],
+      "sha256": "0f31fe7c2317170fac5682e2e8d4bcada107428c8fcf45b61b427906b03a30c1"
+    },
+    {
+      "file": "item-hover-light-slice-20.png",
+      "nativePixelRect": [
+        0,
+        51,
+        15,
+        64
+      ],
+      "sha256": "929d3241e584d1bc907476ba6e6f691ed49c4fdd8fe3b2d780e654f3ad857d47"
+    },
+    {
+      "file": "item-hover-light-slice-21.png",
+      "nativePixelRect": [
+        15,
+        51,
+        49,
+        64
+      ],
+      "sha256": "106f6771db5d49002d22786db8aeb05f1416a86bfe0edb96b2e4510498749698"
+    },
+    {
+      "file": "item-hover-light-slice-22.png",
+      "nativePixelRect": [
+        49,
+        51,
+        64,
+        64
+      ],
+      "sha256": "e0e90e79572f4da4f67ba8374075af7e6e9d40ef58bf492c48888c536ec14139"
+    }
+  ]
+}

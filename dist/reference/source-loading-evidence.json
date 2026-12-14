@@ -1,0 +1,3132 @@
+{
+  "schemaVersion": 1,
+  "owner": "LoadingPanel/Main/ProgressBar/Bg/LoadingWidget/LoadingiconV2",
+  "prefab": "reference-source/precision_foundations/prefabs/loadingpanel.json",
+  "prefabSha256": "724f418b9ec50ed711608273709b90b4de416bf00de76c721ba19fafae40937e",
+  "animationObject": "4888053631088493970",
+  "gameObject": "-2729647298457795182",
+  "active": true,
+  "autoPlay": true,
+  "frameRate": 24.0,
+  "frameCount": 90,
+  "cycleSecondsDerived": 3.75,
+  "rect": {
+    "owner": "-1532750434738666094",
+    "width": 54,
+    "height": 54,
+    "anchor": {
+      "x": 1,
+      "y": 0.5
+    },
+    "anchoredPosition": {
+      "x": 165,
+      "y": 0
+    }
+  },
+  "sourceBundle": {
+    "targetId": 5035,
+    "path": "Data/Bundles/Windows/main/a6cbf85352ea043fa448380a.ab",
+    "sha256": "2f3c76777ae32e9305a9735710fece9425b5e89efe14df543102511f3d514724",
+    "archive": "endfield_design_assets_upload_part01_of02.zip",
+    "archiveSha256": "3641120536d8a9f69c0b311e0d8b360501b0340d7f279daffb145616481e8684",
+    "cab": "CAB-194bcd50c6fbae052ab5422270248b73",
+    "cabSha256": "257213d81ff5970eb9b27c1cacd5772b98706409fc42020bcef4ec3aee57d598",
+    "texture": "3482197015735839587",
+    "textureFormat": 25
+  },
+  "asset": {
+    "file": "source-loading-assets/cs-loading-icon-atlas.png",
+    "sha256": "267a763542eb2af5a603dcb5916cf5d8645a002c5ae544230b5e1ab003f2dccd",
+    "rgbaSha256": "d4460ff4e340bc968546a52181b37024596c18ee0301921acdf39346ec1eb549",
+    "width": 640,
+    "height": 576,
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "extraction": "Original full texture, decoded to lossless RGBA PNG; original untrimmed m_Rect per frame; no resizing or tracing."
+  },
+  "correction": "The previous 1-second loadingicon_loop targets inactive Bg/Loadingicon (GameObject 8219725843618825618). It is not the active LoadingWidget/LoadingiconV2 sprite sequence.",
+  "browserAdaptations": [
+    "requestAnimationFrame samples the authored 24 fps sequence using elapsed active time. It does not invent percent-complete values.",
+    "Reduced motion uses original frame 0. Paused, hidden, offscreen and background-document animations do not advance.",
+    "ERP sizing uses its existing half-scale native-unit convention. Native specimen fills the original 54\u00d754 source rect.",
+    "ERP dark mode inverts the original grayscale texture to retain contrast; native source pixels and timing remain unchanged."
+  ],
+  "verification": {
+    "originalFirstFrameMatchesExisting": true,
+    "all90PointersResolved": true,
+    "browserVisualQA": "Not performed in the restored environment; no browser surface available.",
+    "behaviorTests": {
+      "file": "tests/source-loading.test.mjs",
+      "passed": 5,
+      "scope": [
+        "Source pointer order and active hierarchy",
+        "Original atlas integrity and dimensions",
+        "Authored frame cadence",
+        "Pause/resume phase and reset",
+        "Live reduced motion, hidden/offscreen/background pause and cleanup"
+      ]
+    }
+  },
+  "frames": [
+    {
+      "index": 0,
+      "sprite": "2645780641798499171",
+      "name": "cs_loading_icon_0",
+      "x": 0,
+      "y": 0,
+      "rgbaSha256": "e7d990e91d795fe8497780ee6f132d5ccfc7e37d09a7d00d12c0cd91415226ff",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 1,
+      "sprite": "6131404580011715427",
+      "name": "cs_loading_icon_1",
+      "x": 64,
+      "y": 0,
+      "rgbaSha256": "cc11618fd1c56e4cd50f59ff6d056dc246e5591fc68ef3f939ea6e3a44ead433",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 2,
+      "sprite": "112829378747116387",
+      "name": "cs_loading_icon_2",
+      "x": 128,
+      "y": 0,
+      "rgbaSha256": "33f8ccc0689b83ce34cecf5f91f14e911731f8fe574b0b17de3240e5e07ec9be",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 3,
+      "sprite": "9019672190816955235",
+      "name": "cs_loading_icon_3",
+      "x": 192,
+      "y": 0,
+      "rgbaSha256": "f89b2214252f03870f7df91ea87b34c5f5f66518bb817658fe1f551264d7f117",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 4,
+      "sprite": "-4832627243787080861",
+      "name": "cs_loading_icon_4",
+      "x": 256,
+      "y": 0,
+      "rgbaSha256": "74b7a69a0006f394e907a993259318327ef3158aee05041a15e5c859d3cf77a3",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 5,
+      "sprite": "8397839662996073315",
+      "name": "cs_loading_icon_5",
+      "x": 320,
+      "y": 0,
+      "rgbaSha256": "4bf1176dd6e4bc0c79ec7836779572673c78e5f62e5002d86f10e5a50fb3020c",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 6,
+      "sprite": "6413512714611731299",
+      "name": "cs_loading_icon_6",
+      "x": 384,
+      "y": 0,
+      "rgbaSha256": "585fde18608b99455684f89329c0a5f83075e1b6b71d0db5e03a92269e7738f7",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 7,
+      "sprite": "3931551992461142883",
+      "name": "cs_loading_icon_7",
+      "x": 448,
+      "y": 0,
+      "rgbaSha256": "06d1b036e017acffddb83f2a1b59431955ac4299dd42027e532db2c16f71d4de",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.887596130371094
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 8,
+      "sprite": "758400607601830755",
+      "name": "cs_loading_icon_8",
+      "x": 512,
+      "y": 0,
+      "rgbaSha256": "13664c4be04bdaec85767da62dd00869798f874ffd7fccd4241deb680c5c9df1",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.887596130371094
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 9,
+      "sprite": "4441310766748674915",
+      "name": "cs_loading_icon_9",
+      "x": 576,
+      "y": 0,
+      "rgbaSha256": "b5d7e8c07a334737e83b5a5726a3fd011e768d9042c46f833e211c68dff13096",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 512.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 520.0761108398438,
+        "width": 64.0,
+        "height": 46.887596130371094
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 10,
+      "sprite": "-5226136837836166301",
+      "name": "cs_loading_icon_10",
+      "x": 0,
+      "y": 64,
+      "rgbaSha256": "0e3676b6fa8e70288b3f95647199fd3e96244e4cdf641115c186d5adc92b671e",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 456.07611083984375,
+        "width": 64.0,
+        "height": 46.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 11,
+      "sprite": "4527445846337268579",
+      "name": "cs_loading_icon_11",
+      "x": 64,
+      "y": 64,
+      "rgbaSha256": "70865666fc44ddedfd90d54bb330c1607456dfaaea5836cf630ab5d3d2bb3e25",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 456.07611083984375,
+        "width": 64.0,
+        "height": 46.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 12,
+      "sprite": "-1608265119836001437",
+      "name": "cs_loading_icon_12",
+      "x": 128,
+      "y": 64,
+      "rgbaSha256": "c83d8cb885fa52d41d9ec08d1d423350cc9b7fb32cd62a520c11ac6edfa260f3",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0761260986328,
+        "y": 456.07611083984375,
+        "width": 63.92387771606445,
+        "height": 46.88097381591797
+      },
+      "textureRectOffset": {
+        "x": 0.0761260986328125,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 13,
+      "sprite": "818041616351243107",
+      "name": "cs_loading_icon_13",
+      "x": 192,
+      "y": 64,
+      "rgbaSha256": "b6b559204a83ccdf8567db9d3454e617de1320e98d73812de610587a955d5619",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 193.0513153076172,
+        "y": 456.07611083984375,
+        "width": 62.94868469238281,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 1.0513153076171875,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 14,
+      "sprite": "-2338536590188991645",
+      "name": "cs_loading_icon_14",
+      "x": 256,
+      "y": 64,
+      "rgbaSha256": "0415ea8ff2a3ca54715613c21182dd63613428ee5e191a3ad0fddc5ed6388b4d",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 258.0267639160156,
+        "y": 456.07611083984375,
+        "width": 61.97324752807617,
+        "height": 46.88097381591797
+      },
+      "textureRectOffset": {
+        "x": 2.026763916015625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 15,
+      "sprite": "-5668825164571137181",
+      "name": "cs_loading_icon_15",
+      "x": 320,
+      "y": 64,
+      "rgbaSha256": "abe89b2a3574803d549399f3b226431a27a8b80795c1228a5419f7a314981207",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 323.0267639160156,
+        "y": 456.07611083984375,
+        "width": 60.97324752807617,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 3.026763916015625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 16,
+      "sprite": "5144773342392691555",
+      "name": "cs_loading_icon_16",
+      "x": 384,
+      "y": 64,
+      "rgbaSha256": "02bab9ef75a56cb13b903c3286b6f43edb5ad3ea88e7401e59f6b74122441165",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 388.0362854003906,
+        "y": 456.07611083984375,
+        "width": 59.963714599609375,
+        "height": 46.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 4.036285400390625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 17,
+      "sprite": "-8701114415071548573",
+      "name": "cs_loading_icon_17",
+      "x": 448,
+      "y": 64,
+      "rgbaSha256": "a494356cff669165bc7196f8a60fe9d175c7deb770df509c4c49a44dae807364",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 454.0267639160156,
+        "y": 456.07611083984375,
+        "width": 57.97324752807617,
+        "height": 46.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 6.026763916015625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 18,
+      "sprite": "1002231226181692259",
+      "name": "cs_loading_icon_18",
+      "x": 512,
+      "y": 64,
+      "rgbaSha256": "ff197fd3af0c855a8dee85f5dd52154671ddc56fb1ab43fd3d944b795ba2c4be",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 519.0761108398438,
+        "y": 456.07611083984375,
+        "width": 56.92388153076172,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 7.07611083984375,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 19,
+      "sprite": "-1691016103323358365",
+      "name": "cs_loading_icon_19",
+      "x": 576,
+      "y": 64,
+      "rgbaSha256": "eaf2ffeae2e789d0b8eb15a390127184987e9f27979456269d81826041f06357",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 448.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 582.0267333984375,
+        "y": 456.07611083984375,
+        "width": 57.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 6.0267333984375,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 20,
+      "sprite": "8003418135214566243",
+      "name": "cs_loading_icon_20",
+      "x": 0,
+      "y": 128,
+      "rgbaSha256": "34e23c7546eed1937d0827f9cdf96d25ed0384d956ab05e4c3ebdc2f6655fef6",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 5.0267510414123535,
+        "y": 392.07611083984375,
+        "width": 58.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 5.0267510414123535,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 21,
+      "sprite": "-8525137679362282653",
+      "name": "cs_loading_icon_21",
+      "x": 64,
+      "y": 128,
+      "rgbaSha256": "de0857eca5414362f9f7f81a282d3e2918bada5619d709a4fc59f04198d1e49e",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 68.02674865722656,
+        "y": 392.07611083984375,
+        "width": 59.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 4.0267486572265625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 22,
+      "sprite": "8832079673382480739",
+      "name": "cs_loading_icon_22",
+      "x": 128,
+      "y": 128,
+      "rgbaSha256": "325ce13c80070d6d32fe99bc14528455f45cf1a3a326b09c29e860315bb06ddd",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 131.02674865722656,
+        "y": 392.07611083984375,
+        "width": 60.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 3.0267486572265625,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 23,
+      "sprite": "3458403454257539939",
+      "name": "cs_loading_icon_23",
+      "x": 192,
+      "y": 128,
+      "rgbaSha256": "ca32921cf6553d22b93d468ded8a33141f8310f51c8d713204e4c75cb9cf1642",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 193.04769897460938,
+        "y": 392.07611083984375,
+        "width": 62.95229721069336,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 1.047698974609375,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 24,
+      "sprite": "-770448764267713693",
+      "name": "cs_loading_icon_24",
+      "x": 256,
+      "y": 128,
+      "rgbaSha256": "f6f35e0318686fe6fd1dff6740b76991f8d016236392624491aabdec71c32aa1",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.07611083984375,
+        "y": 392.07611083984375,
+        "width": 63.87617492675781,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.07611083984375,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 25,
+      "sprite": "2237817191925885795",
+      "name": "cs_loading_icon_25",
+      "x": 320,
+      "y": 128,
+      "rgbaSha256": "a8aa841a392d4757ce8d2b9ce73863320f7fc3a3c2d82f0c35563f48d3d2405c",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 392.07611083984375,
+        "width": 61.94868469238281,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 26,
+      "sprite": "-1845538750664004765",
+      "name": "cs_loading_icon_26",
+      "x": 384,
+      "y": 128,
+      "rgbaSha256": "f4093fd0772a1114d3d6474aad17a24fef7e9d2b7caa459c4ec3435018abb782",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 392.05133056640625,
+        "width": 60.963714599609375,
+        "height": 46.872562408447266
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.05133056640625
+      }
+    },
+    {
+      "index": 27,
+      "sprite": "2820695008645098339",
+      "name": "cs_loading_icon_27",
+      "x": 448,
+      "y": 128,
+      "rgbaSha256": "5f7c7168836253dbb7f002236ba010b9ae83a8f5098e3bc86c8dc94e59115e91",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 392.07611083984375,
+        "width": 58.94868469238281,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 28,
+      "sprite": "-1136116829547386013",
+      "name": "cs_loading_icon_28",
+      "x": 512,
+      "y": 128,
+      "rgbaSha256": "c6a09a9b11e36dd6187caf1a0b61b70bffd055401b510c8319c6c2c86b538427",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 392.0129089355469,
+        "width": 57.95451354980469,
+        "height": 46.96033477783203
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.012908935546875
+      }
+    },
+    {
+      "index": 29,
+      "sprite": "4772685799690546019",
+      "name": "cs_loading_icon_29",
+      "x": 576,
+      "y": 128,
+      "rgbaSha256": "72271ba69f7d7143c2be81cdca4b249fd36d543b5cf4fbbebf939c5e7b563d4b",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 384.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 392.0362854003906,
+        "width": 57.92387771606445,
+        "height": 46.93696212768555
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.036285400390625
+      }
+    },
+    {
+      "index": 30,
+      "sprite": "2076695877033798499",
+      "name": "cs_loading_icon_30",
+      "x": 0,
+      "y": 192,
+      "rgbaSha256": "665378ffe674eb01db12995f2307cde3ba462e85c5d274b6b215220b2488baff",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 328.07611083984375,
+        "width": 58.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 31,
+      "sprite": "6167269284347390819",
+      "name": "cs_loading_icon_31",
+      "x": 64,
+      "y": 192,
+      "rgbaSha256": "880441974e967e77591f7d30c4075c6d7990fa72bea4477d37b2063a25d713f3",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 328.07611083984375,
+        "width": 60.94868469238281,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 32,
+      "sprite": "1914320190734740323",
+      "name": "cs_loading_icon_32",
+      "x": 128,
+      "y": 192,
+      "rgbaSha256": "f9a23a3a46c656a93222f02ee3bfa771bf61093d70d869f64b309b3f993fd551",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0,
+        "y": 328.0652770996094,
+        "width": 62.97324752807617,
+        "height": 46.85860061645508
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.065277099609375
+      }
+    },
+    {
+      "index": 33,
+      "sprite": "-3145427388816479389",
+      "name": "cs_loading_icon_33",
+      "x": 192,
+      "y": 192,
+      "rgbaSha256": "455a5a21efbb5b2a77abd67646ec365522604c86137a5c03fb0849694b00b87f",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 34,
+      "sprite": "-5607326501565486237",
+      "name": "cs_loading_icon_34",
+      "x": 256,
+      "y": 192,
+      "rgbaSha256": "03eadaff5ad84a1eaa397bdc4e5431ecba97cfadeaef6f2668acf067d98bc90d",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 35,
+      "sprite": "3751475173677083491",
+      "name": "cs_loading_icon_35",
+      "x": 320,
+      "y": 192,
+      "rgbaSha256": "f48b43ba4b0ccf29d94888ec1e3b68dc79df41640235e5dc1b1509c6783f181c",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.88097381591797
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 36,
+      "sprite": "7847251259975936867",
+      "name": "cs_loading_icon_36",
+      "x": 384,
+      "y": 192,
+      "rgbaSha256": "12fec6ddc09d35eb5a90144f9ae2a126084f1c4976920ec75598aebbca1123e8",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 37,
+      "sprite": "-3806282168153330845",
+      "name": "cs_loading_icon_37",
+      "x": 448,
+      "y": 192,
+      "rgbaSha256": "67ba3bbb4377355c65174b57c19839688ab11447f9738468c7aa23fcabe70214",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 38,
+      "sprite": "677988777299422051",
+      "name": "cs_loading_icon_38",
+      "x": 512,
+      "y": 192,
+      "rgbaSha256": "dd4dc92a867840170b2b2fcfd7d57286d7c3ddb1552e7c16cfad839a5d63bc46",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 328.07611083984375,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 39,
+      "sprite": "7042113363982953315",
+      "name": "cs_loading_icon_39",
+      "x": 576,
+      "y": 192,
+      "rgbaSha256": "d6ae2bf23c7e3e9788b4a8b3476cc88f6d3bd64d320445586dec095e3fe55f6d",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 320.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 577.0267333984375,
+        "y": 328.07611083984375,
+        "width": 62.97324752807617,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 1.0267333984375,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 40,
+      "sprite": "3118185557767957347",
+      "name": "cs_loading_icon_40",
+      "x": 0,
+      "y": 256,
+      "rgbaSha256": "4382d3460e05d980e0caed53bdb8b5aecb808f4b3d6a55708c93a1b6efc6e0f9",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 3.076120376586914,
+        "y": 264.07611083984375,
+        "width": 60.92388153076172,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 3.076120376586914,
+        "y": 8.07611083984375
+      }
+    },
+    {
+      "index": 41,
+      "sprite": "-7147912143601718429",
+      "name": "cs_loading_icon_41",
+      "x": 64,
+      "y": 256,
+      "rgbaSha256": "0574eae3e41780c60a1e5258a3345e4643895ae0dbf0027e8626a78f30c6f839",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 67.02674865722656,
+        "y": 264.0267639160156,
+        "width": 60.97324752807617,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 3.0267486572265625,
+        "y": 8.026763916015625
+      }
+    },
+    {
+      "index": 42,
+      "sprite": "-3589817103694746781",
+      "name": "cs_loading_icon_42",
+      "x": 128,
+      "y": 256,
+      "rgbaSha256": "caf029bf893b5a00ec1fd66b8dca22eb430a0497b823778c01e25e6f2b558aac",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 129.02674865722656,
+        "y": 262.0563659667969,
+        "width": 62.97324752807617,
+        "height": 48.86750793457031
+      },
+      "textureRectOffset": {
+        "x": 1.0267486572265625,
+        "y": 6.056365966796875
+      }
+    },
+    {
+      "index": 43,
+      "sprite": "1098292519180512099",
+      "name": "cs_loading_icon_43",
+      "x": 192,
+      "y": 256,
+      "rgbaSha256": "b974fcbd41b3603da9afb183ed7d969c4ce27ed9180665b27a296db84142797b",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.02674865722656,
+        "y": 262.07611083984375,
+        "width": 63.97324752807617,
+        "height": 48.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0267486572265625,
+        "y": 6.07611083984375
+      }
+    },
+    {
+      "index": 44,
+      "sprite": "525667907980110691",
+      "name": "cs_loading_icon_44",
+      "x": 256,
+      "y": 256,
+      "rgbaSha256": "e2c49b7dc6c03d92d1a52979dbb4e049cc859b146da92da2785ad6cebe096ff8",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 262.07611083984375,
+        "width": 64.0,
+        "height": 48.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 6.07611083984375
+      }
+    },
+    {
+      "index": 45,
+      "sprite": "5428135221667244899",
+      "name": "cs_loading_icon_45",
+      "x": 320,
+      "y": 256,
+      "rgbaSha256": "6f68b5ece05eefcd0b5bc5201b949fb40ced05089333a3fd1ad33fa3c0ae5efc",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 262.07611083984375,
+        "width": 63.97324752807617,
+        "height": 48.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 6.07611083984375
+      }
+    },
+    {
+      "index": 46,
+      "sprite": "8938848292982238051",
+      "name": "cs_loading_icon_46",
+      "x": 384,
+      "y": 256,
+      "rgbaSha256": "6f09e523f8f85c69fb5fa13341a8ba370afffc6e23fb9d8b6a9ef0d506281922",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 262.07611083984375,
+        "width": 62.97324752807617,
+        "height": 48.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 6.07611083984375
+      }
+    },
+    {
+      "index": 47,
+      "sprite": "-599941747698029725",
+      "name": "cs_loading_icon_47",
+      "x": 448,
+      "y": 256,
+      "rgbaSha256": "1bf8a3f29f76334cea24ef0a1c5dcfdff82b06bcc1d1555c842505e530b717ba",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 262.07611083984375,
+        "width": 60.94868469238281,
+        "height": 48.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 6.07611083984375
+      }
+    },
+    {
+      "index": 48,
+      "sprite": "-2922808588436427933",
+      "name": "cs_loading_icon_48",
+      "x": 512,
+      "y": 256,
+      "rgbaSha256": "260815dcf8eb6cdaec7e36f4d44b7c77a31e5cf293c9ebcb8c51d89c09a5811a",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 262.05413818359375,
+        "width": 58.92387771606445,
+        "height": 48.8697509765625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 6.05413818359375
+      }
+    },
+    {
+      "index": 49,
+      "sprite": "-2450319324154877085",
+      "name": "cs_loading_icon_49",
+      "x": 576,
+      "y": 256,
+      "rgbaSha256": "5ed92b262c97219aa5ccda70cc451452c3d87b72a8a30fad9e95676ed0e34fdf",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 256.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 263.07611083984375,
+        "width": 56.92387771606445,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.07611083984375
+      }
+    },
+    {
+      "index": 50,
+      "sprite": "7764889099657292643",
+      "name": "cs_loading_icon_50",
+      "x": 0,
+      "y": 320,
+      "rgbaSha256": "5f36992377b43f14c2d9b7bb7661c7d43d10e3abce2697025611a68d50262458",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 199.0761260986328,
+        "width": 57.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 51,
+      "sprite": "7826266404722649955",
+      "name": "cs_loading_icon_51",
+      "x": 64,
+      "y": 320,
+      "rgbaSha256": "339069f7515aa631594c0c7e09f66f8e89df104ec0bce0799a59e91ed17944da",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 199.0761260986328,
+        "width": 59.94868469238281,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 52,
+      "sprite": "4879514799985011555",
+      "name": "cs_loading_icon_52",
+      "x": 128,
+      "y": 320,
+      "rgbaSha256": "82d1b29b9dbdc7e2cbe7961d7707764a02116b93ccd370632a083ad35bd6b7d3",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0,
+        "y": 199.0761260986328,
+        "width": 61.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 53,
+      "sprite": "-466994568928613533",
+      "name": "cs_loading_icon_53",
+      "x": 192,
+      "y": 320,
+      "rgbaSha256": "eb36cbd506758afaa83faec281131d5ad32b46e6392681b375bb0b0ffd707ca8",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.0,
+        "y": 199.0761260986328,
+        "width": 63.97324752807617,
+        "height": 47.887596130371094
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 54,
+      "sprite": "-1798839743858201757",
+      "name": "cs_loading_icon_54",
+      "x": 256,
+      "y": 320,
+      "rgbaSha256": "d6eddf46d8d1fc65da3553cd4e4abf465e33d2b3bb0583bea2d9daed434e99c1",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 199.0761260986328,
+        "width": 64.0,
+        "height": 47.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 55,
+      "sprite": "6650812992255109987",
+      "name": "cs_loading_icon_55",
+      "x": 320,
+      "y": 320,
+      "rgbaSha256": "6cf1298905aa288751cdbe94f25d54c88a2b5b2309dd69e6829b84c850dd6f28",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 199.0761260986328,
+        "width": 64.0,
+        "height": 47.88097381591797
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 56,
+      "sprite": "-8524579139607712925",
+      "name": "cs_loading_icon_56",
+      "x": 384,
+      "y": 320,
+      "rgbaSha256": "21bee59f34a7fc1a8fc399d4b3ee2dd8fae48ea5119b572957516b28b00d458c",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 199.0761260986328,
+        "width": 64.0,
+        "height": 47.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 57,
+      "sprite": "-4724689766890001565",
+      "name": "cs_loading_icon_57",
+      "x": 448,
+      "y": 320,
+      "rgbaSha256": "c85f4332483539050abd441442b3dff868e3c0d92fbf345cbbab00194781e242",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 199.0761260986328,
+        "width": 64.0,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 58,
+      "sprite": "6507588584171580259",
+      "name": "cs_loading_icon_58",
+      "x": 512,
+      "y": 320,
+      "rgbaSha256": "546f46e8153941a4a9a06d231ff83bf0c150a311c455aeff5cfa504d39de457d",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 513.0429077148438,
+        "y": 199.0761260986328,
+        "width": 62.95709228515625,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 1.04290771484375,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 59,
+      "sprite": "-1565405189096002717",
+      "name": "cs_loading_icon_59",
+      "x": 576,
+      "y": 320,
+      "rgbaSha256": "ade50b532461efb88a06caa5aef3d2470e52a1a40a4d94ee08dcb4813b220387",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 192.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 579.0267333984375,
+        "y": 199.0761260986328,
+        "width": 60.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 3.0267333984375,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 60,
+      "sprite": "-2034286713380131997",
+      "name": "cs_loading_icon_60",
+      "x": 0,
+      "y": 384,
+      "rgbaSha256": "811efb069caab3fe63c3f59220f91b2852a4d756f97f1c517c8e45bd92656617",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 5.0267510414123535,
+        "y": 135.0761260986328,
+        "width": 58.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 5.0267510414123535,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 61,
+      "sprite": "-7333140261718578333",
+      "name": "cs_loading_icon_61",
+      "x": 64,
+      "y": 384,
+      "rgbaSha256": "5483e95e5fd009b0d6a40113404b15f2befada9788b04eb4cabedcd9613ecd98",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 71.02674865722656,
+        "y": 135.0761260986328,
+        "width": 56.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 7.0267486572265625,
+        "y": 7.0761260986328125
+      }
+    },
+    {
+      "index": 62,
+      "sprite": "4872271616284699491",
+      "name": "cs_loading_icon_62",
+      "x": 128,
+      "y": 384,
+      "rgbaSha256": "2409f7f2b7e77b0c1626ebe137a1a489a06e943218dc5a62ef9e0de7f12006e0",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 135.02674865722656,
+        "y": 135.04290771484375,
+        "width": 56.97324752807617,
+        "height": 47.8809700012207
+      },
+      "textureRectOffset": {
+        "x": 7.0267486572265625,
+        "y": 7.04290771484375
+      }
+    },
+    {
+      "index": 63,
+      "sprite": "4840955169837820771",
+      "name": "cs_loading_icon_63",
+      "x": 192,
+      "y": 384,
+      "rgbaSha256": "318b335100162e4c1c52dc56ece8d0ecb5e2c70974b32ed20b9c6a2c0c078505",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 198.02674865722656,
+        "y": 134.04769897460938,
+        "width": 57.97324752807617,
+        "height": 48.87617492675781
+      },
+      "textureRectOffset": {
+        "x": 6.0267486572265625,
+        "y": 6.047698974609375
+      }
+    },
+    {
+      "index": 64,
+      "sprite": "-7283785310713468061",
+      "name": "cs_loading_icon_64",
+      "x": 256,
+      "y": 384,
+      "rgbaSha256": "836bb59ec6dfe6b08e47e838011bba8991dabcbfbd02ed7da3ff4306dbc43d7e",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 260.0476989746094,
+        "y": 134.05819702148438,
+        "width": 59.952293395996094,
+        "height": 48.86567306518555
+      },
+      "textureRectOffset": {
+        "x": 4.047698974609375,
+        "y": 6.058197021484375
+      }
+    },
+    {
+      "index": 65,
+      "sprite": "-623653695239279773",
+      "name": "cs_loading_icon_65",
+      "x": 320,
+      "y": 384,
+      "rgbaSha256": "268612714fad6e295e3344bb9f5937661f4058f7949e10c6ef5329def96a7dc6",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 323.07611083984375,
+        "y": 133.0761260986328,
+        "width": 60.92388153076172,
+        "height": 49.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 3.07611083984375,
+        "y": 5.0761260986328125
+      }
+    },
+    {
+      "index": 66,
+      "sprite": "-7268784825760797853",
+      "name": "cs_loading_icon_66",
+      "x": 384,
+      "y": 384,
+      "rgbaSha256": "e487c9e4d17747c450960d9bcfe45f64bef2a79e72860893bae83581e97dfdc3",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 386.0267639160156,
+        "y": 133.0761260986328,
+        "width": 61.97324752807617,
+        "height": 48.87256622314453
+      },
+      "textureRectOffset": {
+        "x": 2.026763916015625,
+        "y": 5.0761260986328125
+      }
+    },
+    {
+      "index": 67,
+      "sprite": "-3595308663752742045",
+      "name": "cs_loading_icon_67",
+      "x": 448,
+      "y": 384,
+      "rgbaSha256": "bf2f13cb0df2b774e8ff623f38f90423a42fed48a6f16c23ef981de804112522",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.00250244140625,
+        "y": 133.02674865722656,
+        "width": 63.99748229980469,
+        "height": 48.921932220458984
+      },
+      "textureRectOffset": {
+        "x": 0.00250244140625,
+        "y": 5.0267486572265625
+      }
+    },
+    {
+      "index": 68,
+      "sprite": "-8061726109891482781",
+      "name": "cs_loading_icon_68",
+      "x": 512,
+      "y": 384,
+      "rgbaSha256": "952771ea470dff84466af9a288f8004c7929b283b544373a41e1459576149c60",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 133.02674865722656,
+        "width": 63.92387771606445,
+        "height": 48.93696212768555
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 5.0267486572265625
+      }
+    },
+    {
+      "index": 69,
+      "sprite": "9131927768616479587",
+      "name": "cs_loading_icon_69",
+      "x": 576,
+      "y": 384,
+      "rgbaSha256": "d37562edad09aedeb1c8bb90a9562de1c91295bd9c483db56f7c1fab05d85efd",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 128.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 133.0761260986328,
+        "width": 62.92387771606445,
+        "height": 48.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 5.0761260986328125
+      }
+    },
+    {
+      "index": 70,
+      "sprite": "-752129419417801885",
+      "name": "cs_loading_icon_70",
+      "x": 0,
+      "y": 448,
+      "rgbaSha256": "aa768241eb6b762fc073f01df20c604f3bbfe18bd9d2822ef2c08d9ab77a62b1",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 71.07611846923828,
+        "width": 61.92387771606445,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.076118469238281
+      }
+    },
+    {
+      "index": 71,
+      "sprite": "-8350552727207466141",
+      "name": "cs_loading_icon_71",
+      "x": 64,
+      "y": 448,
+      "rgbaSha256": "1ed75b2a5f2adc02aae83bd892b5206b32225ff3ea79f7dbb5751aaff21df94e",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 71.07611846923828,
+        "width": 60.94868469238281,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.076118469238281
+      }
+    },
+    {
+      "index": 72,
+      "sprite": "-2165313983113319581",
+      "name": "cs_loading_icon_72",
+      "x": 128,
+      "y": 448,
+      "rgbaSha256": "a2fe956da684ef89e692684707feacd9d5b4d5a591acf9ffd53881707625ba2a",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0,
+        "y": 71.07611846923828,
+        "width": 60.92387771606445,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.076118469238281
+      }
+    },
+    {
+      "index": 73,
+      "sprite": "4673262989263645539",
+      "name": "cs_loading_icon_73",
+      "x": 192,
+      "y": 448,
+      "rgbaSha256": "bc9231071b65b9de2a8d039f27164d6c759f6255e172a27f09114cacb23ea792",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.0,
+        "y": 71.07611846923828,
+        "width": 61.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.076118469238281
+      }
+    },
+    {
+      "index": 74,
+      "sprite": "-5429304527058818205",
+      "name": "cs_loading_icon_74",
+      "x": 256,
+      "y": 448,
+      "rgbaSha256": "44bdd7f2c91141a0c031e3a03c2f78663c7e35814275e3a18f6fc05b6fde9b45",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 71.07611846923828,
+        "width": 62.97324752807617,
+        "height": 47.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.076118469238281
+      }
+    },
+    {
+      "index": 75,
+      "sprite": "-4690862122769044637",
+      "name": "cs_loading_icon_75",
+      "x": 320,
+      "y": 448,
+      "rgbaSha256": "9a0ad1ebbb8bbe115c9708a5718df49ec971521e30a86e32478dbed4c1c8d9da",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 71.0,
+        "width": 63.97324752807617,
+        "height": 47.92387771606445
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0
+      }
+    },
+    {
+      "index": 76,
+      "sprite": "-8248077921039733917",
+      "name": "cs_loading_icon_76",
+      "x": 384,
+      "y": 448,
+      "rgbaSha256": "e52081f132b807a61791cc34a806791e9e85e532587b320b7f9dc2945d3d6317",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 71.0,
+        "width": 64.0,
+        "height": 47.92387771606445
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 7.0
+      }
+    },
+    {
+      "index": 77,
+      "sprite": "4721198439644474211",
+      "name": "cs_loading_icon_77",
+      "x": 448,
+      "y": 448,
+      "rgbaSha256": "9c7ca38e5898aff1a7973b2beb449ab305308493bc9eb535209b178e519dafea",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 72.07611846923828,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076118469238281
+      }
+    },
+    {
+      "index": 78,
+      "sprite": "-7731894911906534557",
+      "name": "cs_loading_icon_78",
+      "x": 512,
+      "y": 448,
+      "rgbaSha256": "2dd6a274699cce698a21d085939e478fa05fc32b4e59aee62858abc09e99073c",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 72.07611846923828,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076118469238281
+      }
+    },
+    {
+      "index": 79,
+      "sprite": "-895650615026635933",
+      "name": "cs_loading_icon_79",
+      "x": 576,
+      "y": 448,
+      "rgbaSha256": "673f3b44410f3dd02105481441aa115eea7d4fd7d8d69b67f4f234aaf7e99d70",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 64.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 72.07611846923828,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076118469238281
+      }
+    },
+    {
+      "index": 80,
+      "sprite": "-4795922639545095325",
+      "name": "cs_loading_icon_80",
+      "x": 0,
+      "y": 512,
+      "rgbaSha256": "d000d0c5e620b3ba7a7d8b7d66f107296a65e6efdd8a31b834baf2587dc0eff0",
+      "sourceRect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 0.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 81,
+      "sprite": "-2714375895122433181",
+      "name": "cs_loading_icon_81",
+      "x": 64,
+      "y": 512,
+      "rgbaSha256": "eeb0adbdea9d30e956e01917b05411de27dc3589f1014c9a7d11fda5fc98b083",
+      "sourceRect": {
+        "x": 64.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 64.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 82,
+      "sprite": "-7798694028516971677",
+      "name": "cs_loading_icon_82",
+      "x": 128,
+      "y": 512,
+      "rgbaSha256": "5d32627c03b494ae2b2c96f205ffa7b37a4b170ec7131353d5350915127c30ac",
+      "sourceRect": {
+        "x": 128.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 128.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 83,
+      "sprite": "9103890230460427107",
+      "name": "cs_loading_icon_83",
+      "x": 192,
+      "y": 512,
+      "rgbaSha256": "51f8311a8b88340371911f1e20111a97c61563bb7a109494ca4717f3b30b5e40",
+      "sourceRect": {
+        "x": 192.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 192.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 84,
+      "sprite": "9166505069366684515",
+      "name": "cs_loading_icon_84",
+      "x": 256,
+      "y": 512,
+      "rgbaSha256": "12aac2a56150f9cc8fa27306386123f8e6bb78bea274a1d3d4fc3789defd81ac",
+      "sourceRect": {
+        "x": 256.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 256.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 85,
+      "sprite": "3994950259238841187",
+      "name": "cs_loading_icon_85",
+      "x": 320,
+      "y": 512,
+      "rgbaSha256": "f75af70dbaa1b9791767de89a6933e377221520051b4ea3a2689a6d5a1b5e72e",
+      "sourceRect": {
+        "x": 320.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 320.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 86,
+      "sprite": "-1956992838869243037",
+      "name": "cs_loading_icon_86",
+      "x": 384,
+      "y": 512,
+      "rgbaSha256": "86a9ffdc13e8277997208d318c0d3e959a2f00a3552c21f50042b628a3304ce8",
+      "sourceRect": {
+        "x": 384.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 384.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 87,
+      "sprite": "6974680473877687139",
+      "name": "cs_loading_icon_87",
+      "x": 448,
+      "y": 512,
+      "rgbaSha256": "6b6846328c429c9545d86fbcf7a1e4de05f9ea925aaa1757e8476c1bb7d188e6",
+      "sourceRect": {
+        "x": 448.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 448.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.847755432128906
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 88,
+      "sprite": "6440528069245807459",
+      "name": "cs_loading_icon_88",
+      "x": 512,
+      "y": 512,
+      "rgbaSha256": "1d40ee2f440472fb697202a60747400780eae6685473c43ba822c8f84b4f8751",
+      "sourceRect": {
+        "x": 512.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 512.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    },
+    {
+      "index": 89,
+      "sprite": "-1907430686660875421",
+      "name": "cs_loading_icon_89",
+      "x": 576,
+      "y": 512,
+      "rgbaSha256": "b17f65daa67f40b7aa51a49fa0262001cbd761ee03f466218b7eaf80ec588571",
+      "sourceRect": {
+        "x": 576.0,
+        "y": 0.0,
+        "width": 64.0,
+        "height": 64.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 576.0,
+        "y": 8.076120376586914,
+        "width": 64.0,
+        "height": 46.897125244140625
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 8.076120376586914
+      }
+    }
+  ]
+}

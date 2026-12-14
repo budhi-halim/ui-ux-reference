@@ -1,0 +1,2137 @@
+{
+  "schemaVersion": 1,
+  "policy": "Original recovered source bytes are copied unchanged. Existing indexed entries and target bytes are immutable. Game bundles, protected payloads, global bundle indices and browser scene derivatives are excluded.",
+  "dryRun": false,
+  "precisionEvidence": [
+    {
+      "path": "precision-controls-evidence.json",
+      "bytes": 664151,
+      "sha256": "b32006507200c8ec5d0ea698606ec072ad858ff52a0ee55c7e8c07ee4dccdcc0"
+    },
+    {
+      "path": "precision-feedback-evidence.json",
+      "bytes": 2700692,
+      "sha256": "24ee72bcc82c705f2b1741acb4bb2cfdd700083890b292db89cd720de0281e99"
+    },
+    {
+      "path": "precision-filter-evidence.json",
+      "bytes": 295208,
+      "sha256": "e82d955ebf8bc35d669925a81242de0cd7a2e53ce4eb8f96f3505313f1831ec8"
+    },
+    {
+      "path": "precision-foundations-evidence.json",
+      "bytes": 334847,
+      "sha256": "32153551ef5271e87ad18b34c27e17fd3ac79a7cdca7b0c288e0f47372e33b42"
+    },
+    {
+      "path": "precision-hover-evidence.json",
+      "bytes": 172102,
+      "sha256": "486937e6ed5ca99bcfb21f175ea0def80b7fdfb7385d727cbc2de6d7664d8679"
+    },
+    {
+      "path": "precision-information-evidence.json",
+      "bytes": 1161251,
+      "sha256": "643306abf566dc62a1bb60c96bf56164cf0cc949686e68729d68ba8ba86dadd7"
+    },
+    {
+      "path": "precision-motion-evidence.json",
+      "bytes": 2149957,
+      "sha256": "28953e8b3427c8e0c5c08eff78ca86501e99366fc607527d0a0992aa7a9ec073"
+    },
+    {
+      "path": "precision-navigation-evidence.json",
+      "bytes": 811861,
+      "sha256": "a2d347edd1d57a82bfe29c904b1d83df83cc7c43c9a30521f56ad1ddc42f8a8a"
+    },
+    {
+      "path": "precision-sort-evidence.json",
+      "bytes": 367198,
+      "sha256": "17deec486e015bcddccf001d8fcde69ed062f907124e05e071bbfdf3c9b76995"
+    },
+    {
+      "path": "precision-surfaces-evidence.json",
+      "bytes": 2357,
+      "sha256": "4e033526ced6d366ee4b2ecb56a857ddbfaaec20035d8d88f5b3c5965b40fec8"
+    },
+    {
+      "path": "precision-transfer-evidence.json",
+      "bytes": 8870278,
+      "sha256": "0249d8588614b6de4e45b051c5b2ab4947d60dca7106b896987fc886ef84c46c"
+    },
+    {
+      "path": "precision-workflows-evidence.json",
+      "bytes": 816621,
+      "sha256": "a6b7cd1dfe0c587ff32351ebe6c9eda4a59f64bc6c3ae5312351176f7bbec29f"
+    },
+    {
+      "path": "precision-world-evidence.json",
+      "bytes": 9803152,
+      "sha256": "b37c13504d6f916a9a25acbd639014af56dc5eb1d105f3b3fca12a983aed7366"
+    }
+  ],
+  "preservedEntries": 535,
+  "preservedBytes": 142040883,
+  "addedEntries": 9,
+  "addedBytes": 4442539,
+  "totalEntries": 544,
+  "totalBytes": 146483422,
+  "missingPaths": [],
+  "ambiguousLuaBasenames": {},
+  "unresolvedRawClipReferences": [
+    {
+      "objectId": "-1136600858622800419",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1158376903890602808",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1173508344862756171",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1246611362991249653",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1280544790021478395",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1281764402415555689",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1356347184721254456",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision-motion-evidence.json",
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_root/feedback-clips.json",
+        "precision_root/motion-clips.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1361285088639022660",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1371042513578403841",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1435645288416162710",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1451280162989811179",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1476746089215770358",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-157679160767214684",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1624369115699178414",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1882042552581272376",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-196481621493556628",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1967121866886121959",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-1982518965590894516",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2161978882727087623",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2211754755929580126",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2217140979337386712",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2256927589879002972",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-229909529606151231",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2407906128695876150",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2562432479652005187",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2570417756123890524",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2612532002413535962",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2628751252477917530",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2747976263970336742",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-277714568849238594",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2812754482049471305",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2891061241408300857",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-2965055882026564440",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3001731064279463142",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3016228026974847733",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3116277583835442142",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3186046457903735650",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3214507470718763201",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3222459419656657524",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3320298584391802741",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3350776361126159249",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3489019258540276268",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3594450790123203992",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3594752974287051205",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3687651959151288971",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3726764334348147780",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3781373561388574446",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3884654632551025734",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3972035189835875849",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-3979281885843822310",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4057534176662388411",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4098368267547317018",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-420790020443324266",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4265058507751711721",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4310494348600530978",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4471218573994640724",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4496730378883231132",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4547538732541142209",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4595809697538224214",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4604310031075778055",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4715100028733591973",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4731991312329844778",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4746022591228446",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4782333988505744009",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4796093595552192193",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4821182158119166569",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4833650978219455008",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4865413842330274805",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4874769116240679306",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4880883788111211480",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-4940368492635054240",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-506042929897711182",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5095736509639221145",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5319397313835031612",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5478955549408726515",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5527428521875220618",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5553484672141612388",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision-motion-evidence.json",
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_root/feedback-clips.json",
+        "precision_root/motion-clips.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5599612758022872957",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5604273511317844677",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5712418293264335305",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5766851325775233397",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-578564715015980816",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5811579226964849672",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5847715675433616842",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-589155346516021020",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5894740681820351634",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5896828756349207259",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-5991235568709290820",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6010623359222914817",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6090881666318653639",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6131532160021137097",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6311085532626636659",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6331854032251984813",
+      "referencedBy": [
+        "precision-motion-evidence.json",
+        "precision_root/motion-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6375203210646265287",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-647126537746715040",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6712830470320056458",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6758800305350198046",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6939598109909423229",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-6978229278892138459",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7144209270354678291",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7182738552779985333",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7244854938363942233",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7371279962276884698",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7704562526673920328",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-7782106628581624517",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-789009043859725980",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8015540843469561718",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-805766958579181039",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-818930363802765040",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-820248339167653923",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8292399076892188702",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8343154023206820027",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8428969877062047533",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8430674505061077012",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8609226954467663769",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8619292386321449075",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8656864416619744551",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8755554750456957153",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-8836857358399835709",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "-9141548208145911881",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1044833379455583250",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1099705123636526653",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1135076184550008891",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "119177231940380862",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1248674963352272934",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1267968087435902658",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1272297256410982152",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1283883952095563361",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1319814559900636723",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1543883568507815955",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1557467693042971878",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1686667132188463383",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1692609127283080377",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1922619296856041339",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1941352665010464933",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "194419632641913932",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "1967331319366421288",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2160364927306125739",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2187538016462111760",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2240638060519648933",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2309468710738721697",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2350305475606796350",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2487615692558560344",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2766339970100105619",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2784923990395751399",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "284903596261332578",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2893650083429957303",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "2906883776359868187",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3021095030982592567",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3046721418250572299",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3079204239374589745",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3267575063139871715",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3390619276236638295",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3458837736628570441",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3508977262802071690",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3541332604835016075",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3591444121288806451",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3593345345485406772",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3650902185957008827",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "36822326539257503",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "3834702466908904437",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "388098336663887564",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4041190436818034292",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4205005189119748951",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4207883140915439441",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4264517965473470304",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4278794964181140390",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4287280207568092623",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4349291310447087060",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4384568772903152901",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4549326637170446253",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4599082329798154891",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4638617918069090724",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4642404683709318111",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4667969515556763837",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4682259691396255456",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "4703982048858540792",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision-navigation-evidence.json",
+        "precision-world-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_root/feedback-clips.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "489298226615437459",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5018675892956291449",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5123938686604518924",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5173493164191336125",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5216649396487658431",
+      "referencedBy": [
+        "precision-information-evidence.json",
+        "precision_information/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5260672168523513122",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "531430541795328217",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5415002527538108793",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5447437623335143373",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "54782818494547071",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5494329025548931457",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5600840784915009948",
+      "referencedBy": [
+        "precision-information-evidence.json",
+        "precision_information/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5611453449628973679",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5617602827523199603",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5660170568804284104",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "5974415892819711135",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6082362315637846262",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6188895427013404028",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6244404139923016605",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6457176811904144841",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6605659185851778968",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6718826937978873006",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "680848768277716644",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "681283495579102235",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6962810682026596867",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "6991706619181222639",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7087049778130513614",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7100272183229873619",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "717011592648631162",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "719648484633253518",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7245993663675161919",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7289315940563633181",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7329124869141754332",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7337089443494712422",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7365715139490253355",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7619350616384614996",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7695564869242162806",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7708081713004860320",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7765109749814547999",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7795685360660082710",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7810340927324395211",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7884528424736477548",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "7888299182394201704",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/pass-plan-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8007900285023171178",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8062487577762799213",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8103954709238074942",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision_root/feedback-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8113051410520996923",
+      "referencedBy": [
+        "precision-feedback-evidence.json",
+        "precision-navigation-evidence.json",
+        "precision-world-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_root/feedback-clips.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8133674822198265060",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8166148104426769803",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8298445992854784443",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8355649189738618331",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8406442581127307660",
+      "referencedBy": [
+        "precision-information-evidence.json",
+        "precision_information/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8437850760029134429",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/achievement-authority-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8447915356637856974",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "857260556998278758",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8590706491526779173",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8619535868624083125",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8649154862193527514",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8789253253487051832",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8804971170887645200",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8831485291115052812",
+      "referencedBy": [
+        "precision-information-evidence.json",
+        "precision_information/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8918653462944008510",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8919661134586063720",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8974095469947069958",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "8988255210439080079",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9000809686565285533",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision-workflows-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9001738493203675147",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9022328705431452821",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/opening-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9096524468562674544",
+      "referencedBy": [
+        "precision-world-evidence.json",
+        "precision_root/world-clips.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9148949555499457600",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "9170086827918167674",
+      "referencedBy": [
+        "precision-workflows-evidence.json",
+        "precision_workflows/motion.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    },
+    {
+      "objectId": "966794538768792401",
+      "referencedBy": [
+        "precision-navigation-evidence.json",
+        "precision_foundations/navigation-motion-evidence.json"
+      ],
+      "status": "No standalone/full raw clip JSON was retained; authored curve/provenance aggregate remains available where referenced."
+    }
+  ],
+  "intentionallyExcluded": [
+    {
+      "path": "precision_foundations/cab-index.json",
+      "referencedBy": [
+        "precision-information-evidence.json",
+        "precision-workflows-evidence.json"
+      ]
+    }
+  ],
+  "addedPaths": [
+    "analysis_part1/lua/decoded/Data/LuaScripts/UI/Widgets/EquipEnhanceLevelNode.lua",
+    "analysis_part1/lua/decoded/Data/LuaScripts/UI/Widgets/EquipEnhanceNode.lua",
+    "precision_workflows/documentDetail-runtime-bindings.json",
+    "precision_workflows/documentReport-runtime-bindings.json",
+    "precision_workflows/export-facts.json",
+    "precision_workflows/recorded-art.json",
+    "precision_workflows/search-runtime-bindings.json",
+    "precision_workflows/video-colors.json",
+    "precision_workflows/workbench-runtime-bindings.json"
+  ]
+}

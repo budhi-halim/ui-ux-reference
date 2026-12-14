@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/5dcd1416_-3218568504834902775.png",
+  "spriteObject": -3218568504834902775,
+  "spriteName": "deco_achievement_35",
+  "cab": "CAB-5dcd1416cd748cf2d7fb3e8f40a02ca6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/93a5212bd19573cc70b1e838.ab",
+      "bundleSha256": "c75639cb8b6b0b134b7c8135bdd3892b636b72438a7306666857f4f11804c35c",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/deco_achievement_35.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0761204957962036,
+    "width": 74.95709228515625,
+    "height": 30.890378952026367
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3949432915068794121
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    32
+  ],
+  "pngSha256": "215a23b985d5cbce47846cbc5f770d8f2518f849f0da66cd449fac155237865b"
+}

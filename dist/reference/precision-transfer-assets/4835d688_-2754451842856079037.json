@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/4835d688_-2754451842856079037.png",
+  "spriteObject": -2754451842856079037,
+  "spriteName": "bg_FinishingSkill_01",
+  "cab": "CAB-4835d688d83c8647ec925f76be1bb9e1",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/4649881f525d286086140c37.ab",
+      "bundleSha256": "9cd32085c441c05372c1d038e18f5ec2fbd936c819cf8c5d101ec4a2bd78dccf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battle/battleactionpanel/bg_finishingskill_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 95.0,
+    "height": 95.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 95.0,
+    "height": 95.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6474831677190590141
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    95,
+    95
+  ],
+  "pngSha256": "26a04f6381f0ecaafd666e611be241705e49d04cd75a217af7af456870761583"
+}

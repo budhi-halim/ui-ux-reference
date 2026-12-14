@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/22400511_-2559086126092804346.png",
+  "spriteObject": -2559086126092804346,
+  "spriteName": "achievement_main_deco03",
+  "cab": "CAB-22400511fb3b074f6ea56d44e4cf8a1c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/62a5793980b9d9455ce32a83.ab",
+      "bundleSha256": "11b3195fe9069a8d4a0aa4f89d45027996b00c4cf8c57eed434578bba5205aca",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/achievement_main_deco03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 84.0,
+    "height": 16.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 84.0,
+    "height": 16.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6859977125010301178
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    84,
+    16
+  ],
+  "pngSha256": "aae05ad44a12351abe5f2ccfccbb7b9b0f99c8926c20a174ac0df04930fdde41"
+}

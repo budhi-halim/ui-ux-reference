@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/fa38b19f_-1532040323977597574.png",
+  "spriteObject": -1532040323977597574,
+  "spriteName": "bg_loging_toast",
+  "cab": "CAB-fa38b19f43cabfd5fa139202d5c47aeb",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/17adb758b57eb720fcce7998.ab",
+      "bundleSha256": "39666fdd1f99a0150c9cd1ee1b9331b7df9f11fb27dc660f477188f9c6b53912",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/login/bg_loging_toast.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 22.0,
+    "y": 22.0,
+    "z": 22.0,
+    "w": 22.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -456702129702720134
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "ac233ade1351cc6af9c63c195cd71b10638bfc49767bf760760e3b0d0b8a6a79"
+}

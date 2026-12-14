@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/bc3233c0_-5611196765236250661.png",
+  "spriteObject": -5611196765236250661,
+  "spriteName": "bg_charentry_module_01",
+  "cab": "CAB-bc3233c01dad2b8e4ef645882463fe88",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d04441360373701703fa52db.ab",
+      "bundleSha256": "2e6900d812464378cea74f695363a68bc333dbda1a221248c4a0b88e607c3ccf",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/bg_charentry_module_01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 86.0,
+    "height": 78.0
+  },
+  "border": {
+    "x": 38.0,
+    "y": 0.0,
+    "z": 38.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 86.0,
+    "height": 78.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5950388462186088485
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    86,
+    78
+  ],
+  "pngSha256": "b0ee3e2a065a7143b9731ae0e4206ecd7c656da7353b824bba6eb6aa0ecda787"
+}

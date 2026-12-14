@@ -1,0 +1,55 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/9bd30353_268659434104771340.png",
+  "spriteObject": 268659434104771340,
+  "spriteName": "deco_highdifficulty_challenge_boss_v1d7_agtrinit_ash",
+  "cab": "CAB-9bd3035386fa3bd5f5c6aac6149315d4",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/77a660292c874fa8a271e560.ab",
+      "bundleSha256": "0b73597cbb0e276362fb5e9148cc549805f4bf04cf89bc8fb47cd0de00c21b36",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/activity/highdifficulty/deco_highdifficulty_challenge_boss_v1d7_agtrinit_ash.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/activity/highdifficulty/deco_highdifficulty_challenge_boss_v1d7_agtrinit_bright.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/activity/highdifficulty/deco_highdifficulty_challenge_boss_v1d7_nefarp_ash.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/activity/highdifficulty/deco_highdifficulty_challenge_boss_v1d7_nefarp_bright.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 436.0,
+    "height": 212.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 436.0,
+    "height": 212.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5483366012316658932
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    436,
+    212
+  ],
+  "pngSha256": "624224ba29caa9b6310678c751896695e9870a9bb847085357b35f544810b882"
+}

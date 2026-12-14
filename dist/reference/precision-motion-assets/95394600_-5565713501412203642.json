@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/95394600_-5565713501412203642.png",
+  "spriteObject": -5565713501412203642,
+  "spriteName": "bg_shopentry_discount",
+  "cab": "CAB-9539460010ee5cb9b7f84b67e69ea29e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/e099fa195c983363854a01ba.ab",
+      "bundleSha256": "c9e2478941430f67de7038a575cd0ba0c6175646ffd6143cc3c0dfade84012d2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopentry/bg_shopentry_discount.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 116.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 55.0,
+    "y": 0.0,
+    "z": 50.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.92388153076172,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -372267087763807354
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    116,
+    64
+  ],
+  "pngSha256": "c7d2d731fe8457216dc2f28d25dfb328522b00c8e0701db20393dd616858bfae"
+}

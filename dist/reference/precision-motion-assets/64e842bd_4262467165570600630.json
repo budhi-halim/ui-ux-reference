@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/64e842bd_4262467165570600630.png",
+  "spriteObject": 4262467165570600630,
+  "spriteName": "line_settlement_text02",
+  "cab": "CAB-64e842bd9bc12983839fca75bb119a69",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a6dc1901849899bbb1f17474.ab",
+      "bundleSha256": "1f552a0c5eeaa7f5cd1c041cf889f8555a1db09e40f1938db9f6ddc76fec55b5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/settlement/line_settlement_text02.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8287679628115112266
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    12,
+    20
+  ],
+  "pngSha256": "c29301730c3d3c0979aac5474bb304a9ea19eb8991e1cc61d460aab53880a5f1"
+}

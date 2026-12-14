@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/0349b1b6_8740294943930180514.png",
+  "spriteObject": 8740294943930180514,
+  "spriteName": "line_common_circle_s3_p2",
+  "cab": "CAB-0349b1b6a0b5ef3a21b0ea2563b889f5",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/02e8018a982c7bbd2b09324d.ab",
+      "bundleSha256": "8cc5fc1f0215daf07ac590a2eb7128c6580e9ca546811f24ace6d34b72911db8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/circle/line_common_circle_s3_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 32.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 30.973249435424805,
+    "height": 30.973249435424805
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4539237577222134878
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    32,
+    32
+  ],
+  "pngSha256": "eeb0988c9b67321c0f6ce3903d80f2fd990337de73b882abf6dc9badc5462a16"
+}

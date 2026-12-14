@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/b036e128_4606163103997893537.png",
+  "spriteObject": 4606163103997893537,
+  "spriteName": "deco_wiki_slashline",
+  "cab": "CAB-b036e128dc3b0822ab8359f8f7c31973",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/5d24ba63c4a2b574d43f7e18.ab",
+      "bundleSha256": "df612366ee171ea5c7a94a11b78eb1063f5ae3073b54c4adb7eca7ddadb035d2",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/deco_wiki_slashline.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 20.0,
+    "height": 24.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 20.0,
+    "height": 24.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 612290376727403425
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    20,
+    24
+  ],
+  "pngSha256": "7b592cf83dfc895a0d20f0c808f4547f780f0823c37ebe3ce6654744fa14c94d"
+}

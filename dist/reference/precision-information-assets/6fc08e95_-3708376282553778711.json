@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/6fc08e95_-3708376282553778711.png",
+  "spriteObject": -3708376282553778711,
+  "spriteName": "bg_machine_line",
+  "cab": "CAB-6fc08e95c2bd5815308ca5a52e1f49e6",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/3cdfb2ce32a4df2d074c5b66.ab",
+      "bundleSha256": "168c39866566c23c80c5ccbac90480380a0baec183094af4879682d1a1d0e33f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/faczipline/bg_machine_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 67.0,
+    "height": 307.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 67.0,
+    "height": 307.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5462239833260098071
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    67,
+    307
+  ],
+  "pngSha256": "bc6bcdf2114849b8949f8c2550736dee0999670131c53fa3a4b8301803beae05"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "video-estimate",
+  "nativeGeometry": "CommonItemToastPanel/RewardsTitleNode/Text/Line; height8; widthText+108; top37.75 relative 50-unit heading",
+  "reason": "Native sprite CAB block compression flag0x80 is unsupported by supplied decoder; no bypass attempted.",
+  "videoCropFile": "evidence/frames/09-acquisition.webp",
+  "crop": [
+    23,
+    94,
+    243,
+    103
+  ],
+  "method": "Local vertically interpolated background subtraction, median interior alpha profile; restored source127/255 tint; 206px crop width is viewer resampling, native width is set by RectTransform.",
+  "medianObservedAlphaRows": [
+    0.0019711336146492737,
+    0.010792243460736328,
+    0.0025650207519852886,
+    0.1765081753709271,
+    0.40569200270380634,
+    0.24431804418108594,
+    0.034745122366304185,
+    0.0,
+    0.011573218278436714
+  ],
+  "limitations": "Moving textured background limits endpoint alpha accuracy; this is a measured fallback, not recovered artwork."
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-watermark.png",
+  "spriteObject": 8516316075762368152,
+  "spriteName": "shopdetail_deco_common",
+  "cab": "CAB-3b2f338a73027af1abaad367b7a6bb1c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f6f66532ad754c7964894c57.ab",
+      "bundleSha256": "1d12a51cc6bd94f65de8e15c644074481b76b53ecced68d893477089b6f4c9ec",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/shop/shopdetail/shopdetail_deco_common.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 421.0,
+    "height": 251.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 421.0,
+    "height": 251.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -3361560508358541672
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    421,
+    251
+  ],
+  "pngSha256": "415736b736cfe3a0d99054951bccb51ddc5ae3d3a5f443021a25fb95792a36ab"
+}

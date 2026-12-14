@@ -1,0 +1,39 @@
+/* Every native measurement is linked in precision-feedback-evidence.json.
+   The empty stage is viewer context, not a reconstructed 3D game world. */
+.pfeed-scene{background:#17191a;color:#fff;font-family:'Endfield Sans',sans-serif;font-weight:400;letter-spacing:0}
+.pfeed-toast-list{position:absolute;left:700px;top:60px;width:1000px;min-height:188px;padding:0 25px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:30px;box-sizing:border-box}
+.pfeed-toast{position:relative;flex:none;max-width:950px;padding:4px 86px 2px 78px;display:flex;align-items:center;justify-content:center;gap:7px;transform-origin:center;font:400 26px/1.1666666667 'Endfield Sans',sans-serif;color:#fff;text-align:center}
+.pfeed-toast-bg{position:absolute;z-index:0;left:0;top:-2px;width:calc(100% - 8px);height:calc(100% + 5px);border:0 solid transparent;border-image:url('./precision-surface-assets/toast-backing.png') 16 46 16 47 fill / 16px 46px 16px 47px / 0 stretch}
+.pfeed-toast-label{position:relative;z-index:1;margin-bottom:.4979248046875px}
+.pfeed-system-x{position:absolute;left:900px;top:425px;width:600px;translate:0 -50%;transform-origin:center}
+.pfeed-system-y{position:relative;min-height:134px;padding:0 5px 0 8px;display:flex;justify-content:center;align-items:center;transform-origin:center}
+.pfeed-system-bg{position:absolute;left:-20px;top:-5px;width:calc(100% + 42px);height:calc(100% + 42px);border:0 solid transparent;border-image:url('vector-assets/paths/40879273abbaa1e0e3ce.svg') 10 26 39 23 fill / 10px 26px 39px 23px / 0 stretch}
+.pfeed-system-frame{position:absolute;inset:0;border:0 solid transparent;border-image:url('./precision-surface-assets/system-frame.png') 8 fill / 8px / 0 stretch;opacity:.2980392277240753}
+.pfeed-system-content{position:relative;display:flex;align-items:stretch;gap:72px;padding:0 32px;box-sizing:content-box;width:491.219970703125px}
+.pfeed-system-left{position:relative;flex:none;width:134px}
+.pfeed-system-icon{position:absolute;left:0;top:calc(50% - 46px);width:98px;height:86px;background:rgb(219 221 221 / .501960813999176);mask:url('./precision-surface-assets/system-icon.png') center/100% 100% no-repeat}
+.pfeed-system-dot{position:absolute;left:128px;width:6px;height:6px;background:rgb(255 255 255 / .6000000238418579)}
+.pfeed-system-dot-top{top:calc(50% - 38px)}
+.pfeed-system-dot-bottom{top:calc(50% + 35px)}
+.pfeed-system-rule{position:absolute;left:129.5px;top:calc(50% - 30px);width:3px;height:64px;background:rgb(255 255 255 / .20000000298023224)}
+.pfeed-system-label{flex:none;width:285.2200012207031px;padding:50px 0;font:400 30px/1.1666666667 'Endfield Sans',sans-serif;color:#dbdddd;text-align:center;white-space:normal}
+.pfeed-acquired{position:absolute;inset:0;pointer-events:none}
+.pfeed-acquired-heading{position:absolute;left:23px;top:798.2000122070313px;margin:0;height:50px;display:flex;align-items:center;gap:7px;color:#fff;font:400 22px/1.1666666667 'Endfield Sans',sans-serif;letter-spacing:0;text-transform:none}
+.pfeed-acquired-heading i{position:absolute;left:-1px;top:37.75px;display:block;width:calc(100% + 108px);height:8px;background:url('./precision-surface-assets/acquired-heading-line-video.png') center/100% 100% no-repeat;opacity:.49803921580314636}
+.pfeed-acquired-mask{position:absolute;left:2.75px;top:848.5px;width:1250px;height:160px;overflow:hidden;mask-image:linear-gradient(transparent,#000 30px,#000 calc(100% - 30px),transparent)}
+.pfeed-acquired-rows{padding:13px 0 8px;display:flex;flex-direction:column;gap:2px;width:600px}
+.pfeed-acquired-row{height:45px;width:600px;position:relative;flex:none}
+.pfeed-acquired-animation{position:absolute;left:20px;top:0;width:453px;height:45px}
+.pfeed-acquired-icon{position:absolute;left:34px;top:-7.5px;width:52px;height:52px}
+.pfeed-acquired-icon svg{width:100%;height:100%;color:#fff;opacity:1}
+.pfeed-acquired-copy{position:absolute;left:100.5px;top:3.5px;display:flex;align-items:center;height:38px;padding-left:17px;gap:0;white-space:nowrap;color:#fff;font:400 24px/36px 'Endfield Sans',sans-serif}
+.pfeed-acquired-copy>span{position:relative;z-index:1}
+.pfeed-acquired-copy>span:nth-last-of-type(2){margin-bottom:-1.5px}
+.pfeed-acquired-copy>span:last-of-type{margin-bottom:1px}
+.pfeed-acquired-bg{position:absolute;left:-78px;top:-10px;width:calc(100% + 118px);height:58px;background:url('./precision-surface-assets/acquired-backing.png') 0 0/100% 100%;opacity:.4000000059604645}
+.pfeed-acquired-rarity{position:absolute;left:-3.2999496459960938px;top:0;width:4px;height:38px;background:#fff}
+.pfeed-acquired-destination{position:absolute;right:-42.00006103515625px;top:-3.25px;width:38px;height:38px;background:url('./precision-surface-assets/acquired-destination.png') center/100% 100%;opacity:.9019607901573181}
+.pfeed-native-host{position:absolute;inset:0}
+.pfeed-fixture-art>svg{width:100%;height:100%;position:absolute;inset:0;color:currentColor}
+.pfeed-bark-cell{position:relative;flex:none;width:522px}
+.pfeed-native-host .pt-source-button:focus{outline:none}

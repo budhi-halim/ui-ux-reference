@@ -1,0 +1,1292 @@
+{
+  "schema": "endfield.adapted-choice-primitives.v1",
+  "date": "2026-12-10",
+  "scope": "Source CommonFilter TagCell option and its original ring/check layers, reused by isolated ERP choices; bounded audit of selection state, keyboard ownership and preference retention.",
+  "sourcePriority": [
+    "Bound source prefab/components and on/off clips",
+    "Existing source sprite exports and verified vector resolver",
+    "Explicit browser/ERP adaptation where the use case differs"
+  ],
+  "primarySource": {
+    "prefab": "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/commonfilterpanel.prefab",
+    "virtualBundle": "Data/Bundles/Windows/main/3e0e8a3b5ed79f3ad0f0fb22.ab",
+    "targetId": 3727,
+    "bundleSha256": "6285d80e580ea7aef85f22dfe8a528eb688287f4271ac10b77b880c2bb8d651c",
+    "serializedFile": "CAB-9cef4d399039842757454cf39143057f",
+    "decodedObjects": 783,
+    "decodeErrors": 0,
+    "rootLuaBindingId": "1180726185215556490",
+    "animationWrapperId": "-1141136900513432694"
+  },
+  "sourceFiles": [
+    "precision_filter/commonfilterpanel.json",
+    "precision_filter/commonfilterpanel.externals.json",
+    "dist/reference/precision-filter-evidence.json",
+    "dist/reference/precision-controls-evidence.json"
+  ],
+  "sourceNodes": [
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell",
+      "rectTransformId": "7920452329199598474",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_AnchorMax": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_SizeDelta": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_Pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "-1493840663264330870",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Transition": 1,
+            "m_Colors": {
+              "m_NormalColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.0
+              },
+              "m_HighlightedColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "m_PressedColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 0.20000000298023224
+              },
+              "m_SelectedColor": {
+                "r": 0.9607843160629272,
+                "g": 0.9607843160629272,
+                "b": 0.9607843160629272,
+                "a": 1.0
+              },
+              "m_DisabledColor": {
+                "r": 0.7843137383460999,
+                "g": 0.7843137383460999,
+                "b": 0.7843137383460999,
+                "a": 0.501960813999176
+              },
+              "m_ColorMultiplier": 1.0,
+              "m_FadeDuration": 0.10000000149011612
+            },
+            "m_AnimationTriggers": {
+              "m_NormalTrigger": "Normal",
+              "m_HighlightedTrigger": "Highlighted",
+              "m_PressedTrigger": "Pressed",
+              "m_SelectedTrigger": "Selected",
+              "m_DisabledTrigger": "Disabled"
+            },
+            "m_TargetGraphic": {
+              "m_FileID": 0,
+              "m_PathID": "-7310282883281552502"
+            },
+            "_onAnimation": "commonfilter_tagcell_selectedbg_in",
+            "_offAnimation": "commonfilter_tagcell_selectedbg_out"
+          }
+        },
+        {
+          "objectId": "-8564001797350392950",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 0.6549019813537598,
+              "g": 0.6549019813537598,
+              "b": 0.6549019813537598,
+              "a": 1.0
+            },
+            "m_Sprite": {
+              "m_FileID": 9,
+              "m_PathID": "8643317155456337230"
+            },
+            "m_Type": 1,
+            "m_PixelsPerUnitMultiplier": 1.0
+          }
+        },
+        {
+          "objectId": "2864624440706628490",
+          "type": "MonoBehaviour",
+          "properties": {
+            "refDict": {
+              "_keys": [
+                "name",
+                "toggle"
+              ],
+              "_values": [
+                {
+                  "m_FileID": 0,
+                  "m_PathID": "8049342835548912522"
+                },
+                {
+                  "m_FileID": 0,
+                  "m_PathID": "-1493840663264330870"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "objectId": "7188086071816649610",
+          "type": "Animation",
+          "properties": {
+            "m_Animation": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "m_Animations": [
+              {
+                "m_FileID": 7,
+                "m_PathID": "-5492106677148380258"
+              },
+              {
+                "m_FileID": 8,
+                "m_PathID": "-6884082887501394531"
+              }
+            ]
+          }
+        },
+        {
+          "objectId": "-8738651181784204406",
+          "type": "MonoBehaviour",
+          "properties": {
+            "_animationIn": {
+              "m_FileID": 7,
+              "m_PathID": "-5492106677148380258"
+            },
+            "_animationOut": {
+              "m_FileID": 8,
+              "m_PathID": "-6884082887501394531"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell/Circle",
+      "rectTransformId": "8698884156255533962",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 1.0,
+          "y": 0.5
+        },
+        "m_AnchorMax": {
+          "x": 1.0,
+          "y": 0.5
+        },
+        "m_AnchoredPosition": {
+          "x": -31.5,
+          "y": 0.0
+        },
+        "m_SizeDelta": {
+          "x": 29.0,
+          "y": 29.0
+        },
+        "m_Pivot": {
+          "x": 1.0,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "1411282395541437322",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 0.6549019813537598,
+              "g": 0.6549019813537598,
+              "b": 0.6549019813537598,
+              "a": 1.0
+            },
+            "m_Sprite": {
+              "m_FileID": 55,
+              "m_PathID": "-5091072726704564724"
+            },
+            "m_Type": 0,
+            "m_PixelsPerUnitMultiplier": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell/Circle/Check",
+      "rectTransformId": "-6309296013821838454",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "m_AnchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_SizeDelta": {
+          "x": 26.5,
+          "y": 26.5
+        },
+        "m_Pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "3774377005284817802",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 0.07058823853731155,
+              "g": 0.07058823853731155,
+              "b": 0.07058823853731155,
+              "a": 1.0
+            },
+            "m_Sprite": {
+              "m_FileID": 53,
+              "m_PathID": "2495381028453044510"
+            },
+            "m_Type": 0,
+            "m_PixelsPerUnitMultiplier": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell/Light",
+      "rectTransformId": "-3160295820401607798",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_AnchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "m_AnchoredPosition": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_SizeDelta": {
+          "x": -3.999997138977051,
+          "y": -4.0
+        },
+        "m_Pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "-7310282883281552502",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 0.14901961386203766
+            },
+            "m_Sprite": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "m_Type": 0,
+            "m_PixelsPerUnitMultiplier": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell/Name",
+      "rectTransformId": "-206879606067790966",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 0.0,
+          "y": 0.5
+        },
+        "m_AnchorMax": {
+          "x": 0.0,
+          "y": 0.5
+        },
+        "m_AnchoredPosition": {
+          "x": 27.25,
+          "y": -1.5
+        },
+        "m_SizeDelta": {
+          "x": 400.0,
+          "y": 50.0
+        },
+        "m_Pivot": {
+          "x": 0.0,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "8049342835548912522",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "m_text": "",
+            "m_serializedFontAsset": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "m_fontColor": {
+              "r": 0.6549019813537598,
+              "g": 0.6549019813537598,
+              "b": 0.6549019813537598,
+              "a": 1.0
+            },
+            "m_fontSize": 26.0,
+            "m_fontSizeBase": 26.0,
+            "m_fontWeight": 400,
+            "m_enableAutoSizing": 1,
+            "m_fontSizeMin": 18.0,
+            "m_fontSizeMax": 26.0,
+            "m_fontStyle": 0,
+            "m_margin": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "sourceCNFontId": -430371804
+          }
+        }
+      ]
+    },
+    {
+      "path": "CommonFilterPanel/Main/Content/ListNode/ScrollListFilter/Container/TagGroupCell/TagCell/SelectedBG",
+      "rectTransformId": "-4402480966167921782",
+      "rectTransform": {
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalScale": {
+          "x": 0.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_AnchorMin": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_AnchorMax": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "m_AnchoredPosition": {
+          "x": 2.0,
+          "y": 0.0
+        },
+        "m_SizeDelta": {
+          "x": -4.000001907348633,
+          "y": -3.9999985694885254
+        },
+        "m_Pivot": {
+          "x": 0.0,
+          "y": 0.5
+        }
+      },
+      "components": [
+        {
+          "objectId": "5829884935729740682",
+          "type": "MonoBehaviour",
+          "properties": {
+            "m_Color": {
+              "r": 0.9333333373069763,
+              "g": 0.9333333373069763,
+              "b": 0.9333333373069763,
+              "a": 0.8039215803146362
+            },
+            "m_Sprite": {
+              "m_FileID": 0,
+              "m_PathID": "0"
+            },
+            "m_Type": 0,
+            "m_PixelsPerUnitMultiplier": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "sourceAnimations": [
+    {
+      "provenance": {
+        "target_id": 13607,
+        "source_virtual": "Data/Bundles/Windows/main/d9f072e7ce4c0669dd014041.ab",
+        "asset_paths": [
+          "assets/beyond/dynamicassets/gameplay/ui/animations/common/commonfilter_tagcell_selectedbg_in.anim"
+        ],
+        "source_sha256": "9c3cdce135d2ea35f663e340cf489a65bda40b98cb51b91f5dde672cbcc68f65",
+        "serialized_file": "CAB-a74e8077768e58976216b794e9d7c66a",
+        "object_id": "-5492106677148380258",
+        "embedded_type_trees": true,
+        "unity_version": "2021.3.34f5",
+        "name": "commonfilter_tagcell_selectedbg_in",
+        "sample_rate": 60.0,
+        "legacy": true,
+        "wrap_mode": 0,
+        "acl_type": 0,
+        "events": [],
+        "last_authored_key_seconds": 0.1666666716337204,
+        "first_authored_key_seconds": 0.0,
+        "full_parse_file": "13607_-5492106677148380258.json"
+      },
+      "floatCurves": [
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.r",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.g",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.b",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.06666667014360428,
+                "value": 0.0,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": 1.0,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_Color.a",
+          "path": "Circle/Check",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-4167318944366303535"
+          }
+        }
+      ],
+      "scaleCurves": [
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": {
+                  "x": 0.0,
+                  "y": 1.0,
+                  "z": 1.0
+                },
+                "inSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "outSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "weightedMode": 3,
+                "inWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                },
+                "outWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                }
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                },
+                "inSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "outSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "weightedMode": 3,
+                "inWeight": {
+                  "x": 1.0,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                },
+                "outWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                }
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "path": "SelectedBG"
+        }
+      ],
+      "derivation": "Zero slopes convert directly to CSS cubic-bezier. Control x1 is first key outWeight (or 1/3); x2 is 1 minus last key inWeight (or 2/3). Independent source properties use independent browser animations."
+    },
+    {
+      "provenance": {
+        "target_id": 13625,
+        "source_virtual": "Data/Bundles/Windows/main/12a1d9f199d1961d88599cfd.ab",
+        "asset_paths": [
+          "assets/beyond/dynamicassets/gameplay/ui/animations/common/commonfilter_tagcell_selectedbg_out.anim"
+        ],
+        "source_sha256": "1e9246fd12e34f882829189137c9bd83ee0cee0715c0e9e846dc4026ef6f7693",
+        "serialized_file": "CAB-97c3a4bb4745adb7cae3df3776bfb937",
+        "object_id": "-6884082887501394531",
+        "embedded_type_trees": true,
+        "unity_version": "2021.3.34f5",
+        "name": "commonfilter_tagcell_selectedbg_out",
+        "sample_rate": 60.0,
+        "legacy": true,
+        "wrap_mode": 0,
+        "acl_type": 0,
+        "events": [],
+        "last_authored_key_seconds": 0.1666666716337204,
+        "first_authored_key_seconds": 0.0,
+        "full_parse_file": "13625_-6884082887501394531.json"
+      },
+      "floatCurves": [
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.r",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.g",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0833333358168602,
+                "value": 0.12452828884124756,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": 0.6549019813537598,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_fontColor.b",
+          "path": "Name",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-1383315689472994052"
+          }
+        },
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": 1.0,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              },
+              {
+                "time": 0.0833333358168602,
+                "value": 0.0,
+                "inSlope": 0.0,
+                "outSlope": 0.0,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "attribute": "m_Color.a",
+          "path": "Circle/Check",
+          "classID": 114,
+          "script": {
+            "m_FileID": 1,
+            "m_PathID": "-4167318944366303535"
+          }
+        }
+      ],
+      "scaleCurves": [
+        {
+          "curve": {
+            "m_Curve": [
+              {
+                "time": 0.0,
+                "value": {
+                  "x": 1.0,
+                  "y": 1.0,
+                  "z": 1.0
+                },
+                "inSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "outSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "weightedMode": 3,
+                "inWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                },
+                "outWeight": {
+                  "x": 1.0,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                }
+              },
+              {
+                "time": 0.1666666716337204,
+                "value": {
+                  "x": 0.0,
+                  "y": 1.0,
+                  "z": 1.0
+                },
+                "inSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "outSlope": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "weightedMode": 3,
+                "inWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                },
+                "outWeight": {
+                  "x": 0.3333333432674408,
+                  "y": 0.3333333432674408,
+                  "z": 0.3333333432674408
+                }
+              }
+            ],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          },
+          "path": "SelectedBG"
+        }
+      ],
+      "derivation": "Zero slopes convert directly to CSS cubic-bezier. Control x1 is first key outWeight (or 1/3); x2 is 1 minus last key inWeight (or 2/3). Independent source properties use independent browser animations."
+    }
+  ],
+  "sourceSprites": [
+    {
+      "file": "line_common_s5_p2.png",
+      "assetPath": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/line_common_s5_p2.png"
+      ],
+      "bundle": "Data/Bundles/Windows/main/8195232bb56ba15b18adaff5.ab",
+      "bundleSha256": "43aba74b6386c46e2b64012d0bd12eb0e6fadb340b0139469bc52c4cc8945da5",
+      "spriteId": "8643317155456337230",
+      "textureId": "8357496346224805198",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 69.0,
+        "height": 69.0
+      },
+      "border": {
+        "x": 11.0,
+        "y": 11.0,
+        "z": 11.0,
+        "w": 11.0
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 67.92388153076172,
+        "height": 67.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pixelDimensions": [
+        69,
+        69
+      ],
+      "alphaBounds": [
+        2,
+        2,
+        67,
+        67
+      ],
+      "sha256": "96541b5da25223f10d335eaaef2d58715b72ac118f66ef39c70f816a2d006242",
+      "extraction": "Full m_Rect from decoded Texture2D, preserving transparent source padding (not cropped tightmesh). Origin converted bottom-left to top-left."
+    },
+    {
+      "file": "btn_common_confirm_icon.png",
+      "assetPath": [
+        "assets/beyond/arts/ui/sprites/common/btn_common_confirm_icon.png"
+      ],
+      "bundle": "Data/Bundles/Windows/main/3b231de42c6f752c4f5e2dcd.ab",
+      "bundleSha256": "862f020b74ae1244413a778f0b1086a68ca2ac6abe5509b91572bf73355c4db8",
+      "spriteId": "2495381028453044510",
+      "textureId": "9028428465764127006",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 40.0,
+        "height": 40.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 40.0,
+        "height": 40.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pixelDimensions": [
+        40,
+        40
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        40,
+        40
+      ],
+      "sha256": "b7f69bc4b35ea2dc8ffc7c09d8ca7166effae830650346d84aae5b34910ed714",
+      "extraction": "Full m_Rect from decoded Texture2D, preserving transparent source padding (not cropped tightmesh). Origin converted bottom-left to top-left."
+    },
+    {
+      "file": "circle_common_p10.png",
+      "assetPath": [
+        "assets/beyond/arts/ui/sprites/common/square/squareline/circle_common_p10.png"
+      ],
+      "bundle": "Data/Bundles/Windows/main/849a673cd0f3b5c460e8cccd.ab",
+      "bundleSha256": "24512a7fd6aa9cb74b12a86b45fc5fa09ccf0adca1511cace020fe5176db6bf0",
+      "spriteId": "-5091072726704564724",
+      "textureId": "4914632398023710220",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 104.0,
+        "height": 104.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 104.0,
+        "height": 104.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pixelDimensions": [
+        104,
+        104
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        104,
+        104
+      ],
+      "sha256": "24c0bf0c518b5f1d32c3f58dc4df32fd017e82d0b4ed3cb15b8914e31686e267",
+      "extraction": "Full m_Rect from decoded Texture2D, preserving transparent source padding (not cropped tightmesh). Origin converted bottom-left to top-left."
+    }
+  ],
+  "geometry": {
+    "option": [
+      504,
+      70
+    ],
+    "insideBackingInset": 2,
+    "label": {
+      "left": 27.25,
+      "top": 11.5,
+      "width": 400,
+      "height": 50,
+      "fontSize": 26,
+      "fontFamily": "Endfield Sans",
+      "fontStyle": "normal 400; underlying embedded HarmonyOS Sans SC Medium outlines",
+      "lineHeight": "fontSize * 49 / 42"
+    },
+    "circle": {
+      "right": 31.5,
+      "top": 20.5,
+      "size": 29
+    },
+    "check": {
+      "inset": 1.25,
+      "size": 26.5
+    },
+    "frame": {
+      "nativeSprite": [
+        69,
+        69
+      ],
+      "slice": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "imagePixelsPerUnitMultiplier": 1
+    },
+    "nativeSelectedBackingAlpha": 0.8039215803146362,
+    "nativeLightImageAlpha": 0.14901961386203766,
+    "nativeToggle": {
+      "normalAlpha": 0,
+      "hoverAlpha": 1,
+      "pressedAlpha": 0.20000000298023224,
+      "fadeSeconds": 0.10000000149011612,
+      "disabledScope": "m_Colors.m_DisabledColor applies to Light target only, not whole TagCell opacity"
+    }
+  },
+  "reuse": {
+    "native": "precision-filter.js now uses filterOptionLayers and paintFilterOption from precision-filter-option.js; native dimensions, colors, clipping and caller behavior remain in the existing source owner.",
+    "adapted": "adapted-choice-primitives.js wraps those same layers/state tracks in HTML checkbox and radio semantics. Verified vector asset resolution is used when the registry has a compatible binding; original source sprite otherwise remains.",
+    "fixtures": [
+      "duration: overnight boolean",
+      "multiselect: teams draft and committed tags",
+      "table and pagination: visible-row and per-record selection",
+      "recovery: exclusive empty/error/permission example",
+      "display: selected option example"
+    ],
+    "focusOwnership": "Ordinary multi-selection changes aria-checked on retained controls. Table tbody is only rebuilt when its visible record ID order changes, so a checkbox selection keeps its DOM/input focus. Removing a committed tag moves focus to the next remaining tag or Apply."
+  },
+  "explicitAdaptations": [
+    {
+      "detail": "Browser density and text scaling",
+      "rule": "Same native-unit scale as shared source action capsules: comfortable0.5, compact0.375, touch0.5625, multiplied by chosen text scale. Source504x70 and internal ratios are preserved unless available width requires a wrapped label."
+    },
+    {
+      "detail": "ERP labels and fluid containers",
+      "rule": "Label text and surrounding groups are fixture data. Width may shrink, labels may wrap and height may grow to avoid clipping; this is not a claim of a native phone layout."
+    },
+    {
+      "detail": "Light and dark palettes",
+      "rule": "Normal, selected, frame and marker inks are mapped to resolved ERP theme roles. Source alpha/state timing and geometry are retained. Compact checkbox art inherits its actual surrounding row/header text color, including reversed table headers."
+    },
+    {
+      "detail": "Checkbox and radio input",
+      "rule": "Compact checkboxes retain real HTML inputs; option controls have checkbox/radio roles and checked state. Exclusive radio groups use roving tabindex and Arrow/Home/End selection. These are browser semantics around source artwork."
+    },
+    {
+      "detail": "Mixed table selection",
+      "rule": "The source TagCell is binary. ERP table mixed state borrows original icon_number_reduce28x4, aspect-preserved with contain masking inside the26.5-unit check slot. It is explicitly an ERP-only state, not a recovered native tri-state control.",
+      "sourceSprite": {
+        "file": "precision-controls-assets/quantity-minus.png",
+        "path": "assets/beyond/arts/ui/sprites/common/icon_number_reduce.png",
+        "cab": "CAB-68d1228d24038c8fe9b6717b01eb39ad",
+        "objectId": "-2879110201305620757",
+        "size": [
+          28,
+          4
+        ],
+        "sha256": "af81d33e62fcb6aab07a436059106650cfded9b9797f991bab9e4cab510d0322"
+      }
+    },
+    {
+      "detail": "Focus and reduced motion",
+      "rule": "Native filter keeps native no-outline behavior. Adapted components follow the explicit browser focus preference on the whole component and resolved motion preference. Reduced mode cancels interpolation and retains the selected final pose; explicit normal is not overridden by OS reduced preference."
+    }
+  ],
+  "preferenceAudit": [
+    {
+      "finding": "Locale/currency changes remounted unrelated adapted owners and discarded state.",
+      "resolutionOwner": "root",
+      "resolution": "In-place formatRefreshers preserve owner state; currency-specific price drafts and committed values are stored independently, without conversion. No format mutation was added by this primitive module."
+    },
+    {
+      "finding": "Display highlight initial data-hdr-color ignored the saved pink accent.",
+      "resolutionOwner": "root",
+      "resolution": "Initial accent derives from resolved preference."
+    },
+    {
+      "finding": "Filter minimum validation text appeared outside its active modal.",
+      "resolutionOwner": "root",
+      "resolution": "Dialog-local alert, focused invalid input and aria-describedby were added."
+    }
+  ],
+  "browserVerification": [
+    {
+      "case": "Multiselect keyboard ownership",
+      "result": "Space toggled Purchasing and retained focus on the same option. Cancel restored committed Production; subsequent Apply committed Production and Purchasing."
+    },
+    {
+      "case": "Table checkbox and mixed state",
+      "result": "Space selected PO-DEMO-001 and retained input focus. Header became mixed. Header selection selected all5 visible rows; Next preserved the5 selections while displaying unchecked page2; Previous restored checked page1."
+    },
+    {
+      "case": "Mixed artwork correction",
+      "result": "Visual inspection caught the28:4 minus stretched to a square by100%x100% masking. The mixed layer now uses contain. Browser computed mask-size confirmed contain and it inherits the reversed table-header ink instead of the stage white ink."
+    },
+    {
+      "case": "Radio keyboard ownership",
+      "result": "ArrowRight changed Empty to Error; Error alone was checked and tabindex0, with focus retained on Error."
+    },
+    {
+      "case": "Default geometry",
+      "result": "Browser measured252x35 option,13px source font and14.5px ring at comfortable100%—exact0.5 source scaling."
+    },
+    {
+      "case": "Large-text geometry",
+      "result": "Browser measured504x70 option and26px font at200%, with no option overflow at the checked desktop width."
+    },
+    {
+      "case": "Reduced mode",
+      "result": "Purchasing was checked after Space, focus stayed on that button, selected scaleX was1 and check opacity1 with resolved data-motion=reduced."
+    },
+    {
+      "case": "Theme preference retention",
+      "result": "Changing Dark to Light and Normal to Reduced preserved the selected table row. Light option rendering was visually inspected."
+    },
+    {
+      "case": "Native filter regression",
+      "result": "Strength remained a native Attributes checkbox. Selecting it reached full backing scaleX1, check opacity1 and original selected rgb32 text after the shared helper extraction."
+    },
+    {
+      "case": "Static validation",
+      "result": "Node syntax checks passed for the new helper, adapted primitive module, native filter and adapted-components integration. git diff --check passed for owned files."
+    },
+    {
+      "case": "Phone large-text containment",
+      "verifiedBy": "root browser acceptance",
+      "viewport": {
+        "iframeWidthCSSPixels": 390,
+        "documentClientWidthCSSPixels": 380,
+        "documentScrollWidthCSSPixels": 380
+      },
+      "preferences": {
+        "theme": "dark",
+        "motion": "reduced",
+        "density": "touch",
+        "textScalePercent": 200
+      },
+      "result": "The source option retained Endfield Sans, remained checked, and wrapped Purchasing within a 256px-wide by 90.75px-high control. Document scrollWidth equaled clientWidth, so this combination introduced no horizontal document overflow."
+    },
+    {
+      "case": "Filter modal validation ownership",
+      "verifiedBy": "root browser acceptance",
+      "result": "Invalid minimum produced a dialog-local alert. The input had aria-invalid=true, aria-describedby referenced the local feedback, and focus remained on the invalid input."
+    }
+  ],
+  "limits": [
+    "These checks establish the bounded selection and preference behaviors listed above; they do not assert every possible browser, input combination or viewport was tested.",
+    "The source has no ERP tri-state table or responsive option layout. Those differences are explicitly documented adaptations.",
+    "Phone containment was checked at a 390px iframe width (380px document client width) with dark, reduced motion, touch density and 200% text; this does not establish every viewport/preference combination.",
+    "No generated game labels, arbitrary game counts, invented source geometry or new game motion timings were introduced."
+  ],
+  "implementationSha256": {
+    "precision-filter-option.js": "f0ef780a83056f9cefc8fc0dc0ada2ff0d4c6039476c5fbd0f1a97329679ed93",
+    "adapted-choice-primitives.js": "66dea36184b01b73e14dac673146c5fce117861619c22b94e778cea020c1b837",
+    "adapted-choice-primitives.css": "55b189556fbd18bb995763147c7916e57b908ac84413af0864c5f8d6e43b87d3",
+    "adapted-components.js": "2c9c82e7a4ef8dfe347da89f9dc1932a9f87cd0946960d572213f13b153a68ee",
+    "adapted-components.css": "e5c19c98babcdca2b80588cb9fefa4a31d8ab88e45dad28a32d805c6b26008af",
+    "precision-filter.js": "a5102d40bedc663063fa201f0c7990bc40d4a2f3a1783fa746e2c20cf4acedb4",
+    "precision-filter.css": "83e7abe286522655e7e07d0f6b095216673a50a1cbcd5af3f09127193bafeed3"
+  }
+}

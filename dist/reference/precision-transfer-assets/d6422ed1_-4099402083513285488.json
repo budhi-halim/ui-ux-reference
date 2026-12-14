@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/d6422ed1_-4099402083513285488.png",
+  "spriteObject": -4099402083513285488,
+  "spriteName": "bg_common_gradient_vertical",
+  "cab": "CAB-d6422ed1b4961fa31d806d57889e4d2c",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/bd5bfde52734aea04a403f24.ab",
+      "bundleSha256": "9cec3d37d3e3e98268f9fff8cfaee8ae38da25e4673168f8c269fac1991fb4a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_gradient_vertical.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 52.0
+  },
+  "border": {
+    "x": 22.0,
+    "y": 0.0,
+    "z": 24.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 52.0,
+    "height": 47.99114990234375
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -6257608426843683696
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    52,
+    52
+  ],
+  "pngSha256": "01b78530b5f83cec14a4a1d2e73c67c98ac527ec5861ba9736961f3a97791223"
+}

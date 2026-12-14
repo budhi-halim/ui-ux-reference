@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/1f826aa7_-6050772780593460279.png",
+  "spriteObject": -6050772780593460279,
+  "spriteName": "bg_settlement_mask_r4",
+  "cab": "CAB-1f826aa7ddaf61c6d748a98392039760",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/6416deeea490ba7b6822fd5a.ab",
+      "bundleSha256": "a3284d63f87328453225b31543d918cb2c689a4a22c5208273f83870a79acdaa",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/cardgame/settlement/bg_settlement_mask_r4.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 208.0,
+    "height": 20.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 10.0,
+    "z": 0.0,
+    "w": 10.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 208.0,
+    "height": 20.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 9027042222876117961
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    208,
+    20
+  ],
+  "pngSha256": "e2bf20202a0d349228fa971b9c2b399455f98d87edbb7b07e0aa6b0f537070da"
+}

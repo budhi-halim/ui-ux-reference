@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/a0b3dc83_3743949204219153869.png",
+  "spriteObject": 3743949204219153869,
+  "spriteName": "bg_shop_star_tips",
+  "cab": "CAB-a0b3dc83ca3a2fff1f159e7804f2aa35",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/227dddfde298190d10f7dcbe.ab",
+      "bundleSha256": "d7acaa06f9fc1bd1b72c83e3e6aa6fce5e58166bcd9fef4a92d0da1f2633d2dd",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/shop/shopdetailpanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 84.0
+  },
+  "border": {
+    "x": 48.0,
+    "y": 0.0,
+    "z": 54.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 104.0,
+    "height": 84.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8622181857494748621
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    104,
+    84
+  ],
+  "pngSha256": "b56edfe8f469204b6487db7f1ef2aaf5df18931f76fb1f690837e3624e01919a"
+}

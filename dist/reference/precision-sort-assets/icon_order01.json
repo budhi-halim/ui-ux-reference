@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-sort-assets/icon_order01.png",
+  "spriteObject": 3331862289719549977,
+  "spriteName": "icon_order01",
+  "cab": "CAB-40b21eb6bf017510a58068d4d3942486",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/77dc6ffbe566c6831b69b26f.ab",
+      "bundleSha256": "bfb4aaaef052b5b482010bc419ad84ccc27bb0a053d4327ae77bf6b0ebe52bb7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/icon_order01.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 50.0,
+    "height": 50.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 4.0267510414123535,
+    "y": 6.076120376586914,
+    "width": 41.897125244140625,
+    "height": 37.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 3.0267510414123535,
+    "y": 5.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8376793280770072601
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    50,
+    50
+  ],
+  "pngSha256": "36f41ad75c8911d3573ce3b94dc7bff25594b5d4c6fba284991ef96f2618ccd8"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/28dec965_5346187264084192006.png",
+  "spriteObject": 5346187264084192006,
+  "spriteName": "wiki_magnifying_glass",
+  "cab": "CAB-28dec965b99d394a65c3ce86327dba59",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/71c797d99f868642661064e0.ab",
+      "bundleSha256": "1acd2f92de4733781fbfe9fadcb16b06b755dc6656d4f862dfadba7d818a438a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/wiki_magnifying_glass.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 40.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 2.0267510414123535,
+    "y": 2.076120376586914,
+    "width": 35.897125244140625,
+    "height": 36.847755432128906
+  },
+  "textureRectOffset": {
+    "x": 1.0267510414123535,
+    "y": 1.076120376586914
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 7064600372897622790
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    40
+  ],
+  "pngSha256": "c5b98617ee543857547171e37671cf99e4cba92491c4c7233fe17dfdcaf26a60"
+}

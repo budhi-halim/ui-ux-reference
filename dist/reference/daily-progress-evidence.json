@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "owner": "AdventureDailyPanel/Main/VerLayout/HroLayout/Content/ContentNode/Content/ProgressNode",
+  "prefab": {
+    "virtual_path": "Data/Bundles/Windows/main/596a31a9bdb4a4fc87722a45.ab",
+    "source_relative_path": "Endfield_Data/StreamingAssets/VFS/7064D8E2/AFAE927922FB5CD04B7053F387C7656E.chk",
+    "offset": 391301315,
+    "length": 241897,
+    "vfs_encrypted": false,
+    "iv_seed": null,
+    "expected_data_md5": "595575710d08e31b0024e86af714daab",
+    "asset_paths": [
+      "assets/beyond/dynamicassets/gameplay/ui/prefabs/adventure/adventuredailypanel.prefab"
+    ],
+    "selection_reasons": [
+      "UI definition"
+    ],
+    "group_hash": "7064D8E2",
+    "bundle_index": 95689,
+    "target_id": 7165,
+    "destination_relative_path": "files/Data/Bundles/Windows/main/596a31a9bdb4a4fc87722a45.ab",
+    "status": "copied",
+    "copied_bytes": 241897,
+    "sha256": "437ffde6c93aa009466fec54c70d8abfa7c7a01636dcbada20e9182001ff8b73",
+    "raw_md5": "595575710d08e31b0024e86af714daab",
+    "reason": "",
+    "content_verification": "catalog file MD5 matched directly"
+  },
+  "controller": {
+    "virtual_path": "Data/LuaScripts/UI/Panels/AdventureDaily/AdventureDailyCtrl.lua",
+    "source_relative_path": "Endfield_Data/Persistent/VFS/19E3AE45/6E0BD1E385965215B04D8AE4447540F1.chk",
+    "offset": 11846158,
+    "length": 32168,
+    "vfs_encrypted": true,
+    "iv_seed": 89417960,
+    "expected_data_md5": "7483900cd342d1a36b57790aa4bb3867",
+    "asset_paths": [],
+    "selection_reasons": [
+      "UI behavior script"
+    ],
+    "group_hash": "19E3AE45",
+    "target_id": 1355,
+    "destination_relative_path": "files/Data/LuaScripts/UI/Panels/AdventureDaily/AdventureDailyCtrl.lua.vfsraw",
+    "status": "copied",
+    "copied_bytes": 32168,
+    "sha256": "279e80ccfdf0480cf1e13a533f7743ee623165da1e9a78cfe7bd57285d52f840",
+    "raw_md5": "ca121552d847b9b84af32946b8e6f5d6",
+    "reason": "",
+    "content_verification": "encrypted bytes copied; plaintext MD5 deferred until decryption"
+  },
+  "decodedPrefabSha256": "1eb15d503d6dc406275d605f96a20120720b252f4993777be9c7e7b55f20b3e6",
+  "decodedControllerSha256": "7b77d9f203adabbea824b55232b3c1f365970362298f93f3ef4c456e30bfe15b",
+  "metrics": {
+    "cellWidth": 312,
+    "cellHeight": 118,
+    "gap": 1,
+    "hit": 82,
+    "base": 100,
+    "inner": 80,
+    "icon": 102,
+    "completed": 104,
+    "ripple": 137,
+    "track": 14,
+    "fill": 32,
+    "font": 40,
+    "nodeX": 79,
+    "textX": 212.5,
+    "textWidth": 122,
+    "fillDuration": 300,
+    "nativeRailHeight": 629,
+    "nativeContentHeight": 630,
+    "nativeTrackTop": 69.80156707763672,
+    "nativeTrackBottom": 20.99993133544922
+  },
+  "sprites": {
+    "base": {
+      "fileID": 21,
+      "pathID": "717312079732837673",
+      "cab": "CAB-1082755f8e70d1b97518908dd6193c35",
+      "name": "line_cyclebtn_shadow_s12_p4",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 100.0,
+        "height": 100.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 100.0,
+        "height": 100.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "591da2cc162f87f21882a266c72632a893da0b3941af10fcf4148a95334a4104",
+      "rgbaSha256": "b91b2752bad35304d6d35fc8c7d1daeb722ffdcfeeeb271abc6d11e890ae1d62",
+      "sourceBundle": {
+        "targetId": 6177,
+        "path": "Data/Bundles/Windows/main/2ffb4e897a69c2570299a1ef.ab",
+        "archive": 1,
+        "entry": "files/Data/Bundles/Windows/main/2ffb4e897a69c2570299a1ef.ab",
+        "sha256": "a2e728200ba402d768fad7044a4a8e26a73c996838c4607a1a939758dc6a14cb",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/circle/line_cyclebtn_shadow_s12_p4.png"
+        ]
+      }
+    },
+    "inner": {
+      "fileID": 37,
+      "pathID": "-4580811450034200919",
+      "cab": "CAB-8d5dfb53f84b3c029742cb62517114fe",
+      "name": "line_circle_loading_s10_p2",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 80.0,
+        "height": 80.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 78.92388153076172,
+        "height": 78.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "c9bb4a48d25f128a26548a9e03508c1174c087280737279e36bed1a903b888f3",
+      "rgbaSha256": "6545d5c5a83bc60df1a361f046bc116041cc33f9597c9e324e0c056aecb868f1",
+      "sourceBundle": {
+        "targetId": 2198,
+        "path": "Data/Bundles/Windows/main/53a57ca037478759e23d5ef4.ab",
+        "archive": 1,
+        "entry": "files/Data/Bundles/Windows/main/53a57ca037478759e23d5ef4.ab",
+        "sha256": "c26600218ebcca9747936c1244135f285f028b3c9c7efb96487d8bc5a4a6ed65",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/circle/line_circle_loading_s10_p2.png"
+        ]
+      }
+    },
+    "ripple": {
+      "fileID": 14,
+      "pathID": "8819618757997577511",
+      "cab": "CAB-d715dc396d57b2f090f0a276321e0d97",
+      "name": "line_cyclebtn_shadow_s2_p2",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 137.0,
+        "height": 137.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 137.0,
+        "height": 137.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "62d1a6936ea58889d089dd9472ef7f7b2b09f7136b8ba032a981b5f444aa02ef",
+      "rgbaSha256": "5901a98c1a4b90aad324732000901cdf99e92f376462e06f0fc8adc278d42a0a",
+      "sourceBundle": {
+        "targetId": 16630,
+        "path": "Data/Bundles/Windows/main/10f438882a850e983a001fb1.ab",
+        "archive": 2,
+        "entry": "files/Data/Bundles/Windows/main/10f438882a850e983a001fb1.ab",
+        "sha256": "f9b2c3368ef4dc2abcb21f637b3decaac2bd32517ce2a4383488d38e3a83a750",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/circle/line_cyclebtn_shadow_s2_p2.png"
+        ]
+      }
+    },
+    "inspection": {
+      "fileID": 62,
+      "pathID": "-2302059960475827200",
+      "cab": "CAB-cd980d5cf2c188c23a37da9b88e4be86",
+      "name": "line_cyclebtn_shadow_s12_p3",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 100.0,
+        "height": 100.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 100.0,
+        "height": 100.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "b59310c426c117aeadca7fdd746b517078208ad4387788ef1fd7bd810ac27023",
+      "rgbaSha256": "b3041ee5ed12a51812e64ab31de5a669e2dceab183d1d0a7cd0f56e1f26e48a6",
+      "sourceBundle": {
+        "targetId": 2688,
+        "path": "Data/Bundles/Windows/main/b2c22cd52722b23d87fb7c59.ab",
+        "archive": 1,
+        "entry": "files/Data/Bundles/Windows/main/b2c22cd52722b23d87fb7c59.ab",
+        "sha256": "060474ee5073b3566fe59c58597852038ee72574383375ad56a1c50b5aeea4d3",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/common/circle/line_cyclebtn_shadow_s12_p3.png"
+        ]
+      }
+    },
+    "box": {
+      "fileID": 33,
+      "pathID": "-6154419031139304966",
+      "cab": "CAB-c38aea787a03626d72449047c77dc2c3",
+      "name": "icon_adventure_box",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 102.0,
+        "height": 102.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 5.076120376586914,
+        "y": 1.0,
+        "width": 91.84776306152344,
+        "height": 88.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 4.076120376586914,
+        "y": 0.0
+      },
+      "pngSha256": "1da6cf8e3dc41cf707204f883af159178eee9bef225bab0b1d29c75d10f904ba",
+      "rgbaSha256": "c0fcd47333a67cf474be1a6abd62586d8b7a64a9d90ba13eb485374fb8b70c0f",
+      "sourceBundle": {
+        "targetId": 5057,
+        "path": "Data/Bundles/Windows/main/373813aef43c9726a8baaf88.ab",
+        "archive": 1,
+        "entry": "files/Data/Bundles/Windows/main/373813aef43c9726a8baaf88.ab",
+        "sha256": "0f457f818f8a6f3aba828f5f0a338243951faa6d943650a6a3006963426346d9",
+        "assetPaths": [
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/adventure_task_domain_1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/adventure_task_domain_2.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/blackbox_icon_domain_1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/blackbox_icon_domain_2.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_2.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_activity_3.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_brushingmonsters.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_challengethis.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_currency.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_leaderchallenge.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/deco_adventure_d_material.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_1.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_2.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_activity_3.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_blackbox.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_blackbox_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_book.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_book_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_box.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_box_double.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_brushingmonsters.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_currency.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_experience.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_leader.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_d_weapon.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_daily.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_daily_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_basic_resource.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_boss_rush.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_char_resource.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_mini_boss.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_monster_spawn.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dg_tab_special_resource.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dungeon.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_dungeon_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_racingdungeon.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_racingdungeon_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_training.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_adventure_training_shadow.png",
+          "assets/beyond/dynamicassets/gameplay/ui/sprites/adventure/icon_folder.png"
+        ]
+      }
+    },
+    "completed": {
+      "fileID": 0,
+      "pathID": "-2159995826386627709",
+      "cab": "CAB-5bfffc95836baee9978526ce28748944",
+      "name": "icon_adventure_correct_halo",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 104.0,
+        "height": 104.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 103.92388153076172,
+        "height": 103.92388153076172
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "9f1585646e49962cb1d6e3202529bd8ebdb3771928568f8919c61917fd8624ba",
+      "rgbaSha256": "5a19a6f340e3be13e1ac5af87443170d4c4f954ea29fef515a457dbd5feece77"
+    },
+    "trackHalo": {
+      "fileID": 0,
+      "pathID": "2749762425496917016",
+      "cab": "CAB-5bfffc95836baee9978526ce28748944",
+      "name": "mask_adventure_halo_bg",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 32.0,
+        "height": 12.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 32.0,
+        "height": 12.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "b38069b55b803b39cf02508bf9aac2dacc5c8bcd05037b91c12364eab6970c50",
+      "rgbaSha256": "fdc23e4a919e8d9d1e3896ca25af41947bb49a651765803d55632b3d293f0074"
+    },
+    "availableShadow": {
+      "fileID": 59,
+      "pathID": "3691774724321182628",
+      "cab": "CAB-a40ddd83253cdb8414de01a3f4578797",
+      "name": "deco_adventure_halo_circle",
+      "rect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 323.0,
+        "height": 323.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "textureRect": {
+        "x": 1.0,
+        "y": 1.0,
+        "width": 323.0,
+        "height": 323.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "pngSha256": "72ec9ede198a28729509d993eff9bc31a133c37ca625b88deefd7344133618a9",
+      "rgbaSha256": "5a67ab254a3f4805c9bb8e0738c91db7c0b5f3a7184e1d6579594d21407d1737",
+      "sourceBundle": {
+        "targetId": 3301,
+        "path": "Data/Bundles/Windows/main/fe3a34adef57076ea1d14d4d.ab",
+        "archive": 1,
+        "entry": "files/Data/Bundles/Windows/main/fe3a34adef57076ea1d14d4d.ab",
+        "sha256": "efc7458e0996cdb3c36a35713a275449216dc0aaa70ce80c133aca29e7ef89de",
+        "assetPaths": [
+          "assets/beyond/arts/ui/sprites/adventure/deco_adventure_halo_circle.png"
+        ]
+      }
+    }
+  },
+  "serialization": "Unity non-finite tangent values are retained as the JSON strings Infinity, -Infinity or NaN. All source IDs and numeric layout values are preserved.",
+  "behavior": {
+    "states": [
+      "Normal",
+      "LightUp",
+      "Rewarded"
+    ],
+    "stateRule": "rewarded activation >= threshold: Rewarded; otherwise current activation >= threshold: LightUp; otherwise Normal",
+    "fillRule": "current daily activation / maximum activation; 0.3 second DOFillAmount after initialization",
+    "nativeOrder": "Vertical layout m_ReverseArrangement=1; ascending thresholds run bottom to top.",
+    "inspection": "lightCircle is DecoCircle02; inspection toggles independently of current daily activation.",
+    "claim": "Clicking an available milestone claims all available activation rewards."
+  },
+  "browserAdaptations": [
+    "HTML buttons, a progressbar, accessible labels and keyboard navigation replace Unity input routing.",
+    "Reduced motion samples a static state; offscreen or hidden loops pause.",
+    "The ERP horizontal version reorients the rail; labels and stage ordinals replace point thresholds and reward-box artwork.",
+    "ERP inspection never commits an approval. The calling workflow owns advancement and permissions.",
+    "ERP accent and dark-mode inks use the approved theme. Native assets retain the supplied pixels.",
+    "ERP circles/checks are smooth SVG primitives. Circle radius40/stroke4 and inner radius33/stroke10 are reconstructed from the source ring artwork; the completion check is a clean geometric adaptation.",
+    "The controller does not select a DOFillAmount easing; the web fill uses linear interpolation over the evidenced 300ms rather than claiming an unverified game-wide DOTween default.",
+    "Native sample threshold values are caller-provided fixture data because dailyActivationRewardTable is absent from the supplied collection."
+  ],
+  "verification": {
+    "rawBundleHashVerified": true,
+    "rawLuaHashVerified": true,
+    "luaPlaintextCatalogMd5Verified": true,
+    "allReferencedSpritesResolved": true,
+    "browserVisualQA": "Owned by the integration review; no native Unity runtime comparison claimed."
+  }
+}

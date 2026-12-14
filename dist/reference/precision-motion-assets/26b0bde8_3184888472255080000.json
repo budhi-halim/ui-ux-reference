@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/26b0bde8_3184888472255080000.png",
+  "spriteObject": 3184888472255080000,
+  "spriteName": "slider_handler",
+  "cab": "CAB-26b0bde8047ba19f82eca461aa72f713",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ed29fbc2a63331502e5e2436.ab",
+      "bundleSha256": "7b737d663d5afa8da5e5e2cb4135a1c2ab683559accf269563679d7c99939e56",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/slider_handler.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 9.0,
+    "height": 66.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 5.0,
+    "z": 0.0,
+    "w": 5.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 9.0,
+    "height": 66.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2262014826502543808
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    9,
+    66
+  ],
+  "pngSha256": "a1ba9840e1098353a58b17f23dfd8a84309227af729cbe58792b192e7a3402e9"
+}

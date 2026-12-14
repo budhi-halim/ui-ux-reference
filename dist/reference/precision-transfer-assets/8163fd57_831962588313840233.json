@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/8163fd57_831962588313840233.png",
+  "spriteObject": 831962588313840233,
+  "spriteName": "deco_reward_obtainway03",
+  "cab": "CAB-8163fd57b05beb7ec28a91baeedbab72",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a7c518acb7a902f07af3708d.ab",
+      "bundleSha256": "84c27f1adf2e96485866b3b3ff6a6fad6ca4a2dbc22e7b9c6fd246816a507f1b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/dungeon/deco_reward_obtainway03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 48.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 47.92387771606445,
+    "height": 48.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8900210104059980393
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    48,
+    48
+  ],
+  "pngSha256": "cef49bb30544ea700e5f8440faadce0cddd47ea770855de5d5583f1fe8e6e7d0"
+}

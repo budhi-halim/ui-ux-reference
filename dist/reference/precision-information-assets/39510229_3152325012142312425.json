@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/39510229_3152325012142312425.png",
+  "spriteObject": 3152325012142312425,
+  "spriteName": "deco_groove_max_bg",
+  "cab": "CAB-39510229e4ea9b38d269f89324f47118",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/da5910a40973f8e6eee643b5.ab",
+      "bundleSha256": "e29dc3ae6f342dcee162b41fdd8e83d6cb13bcc82f5fc982eb9d760705c2b325",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/weaponinfo/deco_groove_max_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 28.0
+  },
+  "border": {
+    "x": 12.0,
+    "y": 15.0,
+    "z": 14.0,
+    "w": 10.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 28.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8729882268020356119
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    28
+  ],
+  "pngSha256": "4de1fc99a88d08f009a46b7f734553a0ce5912132af48c5329a06d6201f8baaa"
+}

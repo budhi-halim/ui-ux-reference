@@ -1,0 +1,52 @@
+{
+  "file": "reference/precision-foundations-assets/item-empty.png",
+  "spriteObject": "-1879355641326830209",
+  "spriteName": "btn_exhibit_icon",
+  "cab": "CAB-ea224033e3f7999c9736afc321bf05de",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/60c2aa03e60616ff9de68798.ab",
+      "bundleSha256": "be3d59fe592f6c3967da4fe3ef02ccbc4c8f823befd09e9bdb7a3e65ac4a51e1",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/exhibit/btn_exhibit_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 46.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 46.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": "-6661477389648560769"
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    46,
+    46
+  ],
+  "pngSha256": "a41dd830af6d29f3cfcf04685363807beb6555e2fee263094b16a8d6cd183e40"
+}

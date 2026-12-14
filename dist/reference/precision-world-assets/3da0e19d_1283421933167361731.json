@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/3da0e19d_1283421933167361731.png",
+  "spriteObject": 1283421933167361731,
+  "spriteName": "mask_edge_img",
+  "cab": "CAB-3da0e19d46935899520d365480544f32",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f779982070f963b5a01d4ab7.ab",
+      "bundleSha256": "748f9815ba870d7d16bbb32e9698d68583279cdd2581f26897eca615ed5ec8c5",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/mask_edge_img.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 298.0,
+    "height": 297.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 298.0,
+    "height": 297.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5035504436349780285
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    298,
+    297
+  ],
+  "pngSha256": "6a76ba9e1ff05d936df0824381088c353bd957e141941cfcae368ba3a5a8b870"
+}

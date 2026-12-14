@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/ed7c4727_3064323802635273411.png",
+  "spriteObject": 3064323802635273411,
+  "spriteName": "btn_buildingcommon_3",
+  "cab": "CAB-ed7c472723e6f7b477512ec2e5565078",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7ee6d6284732093d4c85490a.ab",
+      "bundleSha256": "e85cc268fff37ac24229d6491caa11b623ada229a0cd1996f524f8e4cc2c9999",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/common/btn_buildingcommon_3.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 60.0,
+    "height": 60.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1114050463969674435
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    60,
+    60
+  ],
+  "pngSha256": "7fb35772b779323e268f61d5d8f9a5bfd0720faf6942ad796817e4e9c699a82c"
+}

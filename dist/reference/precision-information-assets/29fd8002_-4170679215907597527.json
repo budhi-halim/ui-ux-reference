@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/29fd8002_-4170679215907597527.png",
+  "spriteObject": -4170679215907597527,
+  "spriteName": "slider_camear_view_icon_pers",
+  "cab": "CAB-29fd800260c449c5a06662cdd8a1576e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/56b9807c958d31dac8aeb546.ab",
+      "bundleSha256": "c516fd9cc97e6fa4f485d0bafd087b0e6d0154c721e8b9578647922db7b9d33a",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/factory/main/slider_camear_view_icon_pers.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 39.0,
+    "height": 38.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 37.92387771606445,
+    "height": 37.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5709678868289547479
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    39,
+    38
+  ],
+  "pngSha256": "a3af89ae9d495b9b7127eed49fd606a2cb10a5cd204ef0a711607b162c9d89ee"
+}

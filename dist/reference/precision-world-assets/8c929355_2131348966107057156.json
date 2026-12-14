@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/8c929355_2131348966107057156.png",
+  "spriteObject": 2131348966107057156,
+  "spriteName": "map_grids_mask",
+  "cab": "CAB-8c929355e884de05451b428a5bc4fb5a",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/77804f70de308742505c4deb.ab",
+      "bundleSha256": "71bb1ff18c851a0af03cc1be5be63125d9af4ec3ad8d49692be7959e6dbe4728",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/map/map_grids_mask.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7768914300360717308
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "0cb3ee6ccfbd84721d19e0c9a51b7d85ee77b99c4044902057ecf7bf9f05f647"
+}

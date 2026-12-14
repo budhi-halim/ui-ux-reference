@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/1f7afe39_-2105812216256326430.png",
+  "spriteObject": -2105812216256326430,
+  "spriteName": "mask_early_access_light",
+  "cab": "CAB-1f7afe3976faa00c89fdd3f17344f3e3",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/92ceed736da3dbfe6646da56.ab",
+      "bundleSha256": "b04680fe5528998c5bb57dea85af16c38b0c770d93fc135c38f10047c6a57407",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inventory/mask_early_access_light.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 84.0,
+    "height": 72.0
+  },
+  "border": {
+    "x": 40.0,
+    "y": 0.0,
+    "z": 40.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 84.0,
+    "height": 71.98709106445312
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -9183662178713398046
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    84,
+    72
+  ],
+  "pngSha256": "2a70bdad671fc13735bc8a26e0b1db27d94846cbc7ee0cec588723a67f50029d"
+}

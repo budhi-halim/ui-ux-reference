@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/9ced9661_-5822127942895575866.png",
+  "spriteObject": -5822127942895575866,
+  "spriteName": "bg_mission_hud_long_mobile",
+  "cab": "CAB-9ced9661bc25a43f7b4534f8e31f13b0",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/9e7053d3fbe22f86c2263832.ab",
+      "bundleSha256": "5eb70266fbf230789647e5acee9097fccfed8dedbab594588bdb6bd5893c4973",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/mission/commonnew/bg_mission_hud_long_mobile.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 728.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 33.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 715.987060546875,
+    "height": 64.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -735633098143343418
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    728,
+    64
+  ],
+  "pngSha256": "6ca8bea5f6e4888ea0882adb62728e90b8f7b468a3e0e317fe4cb81123b35361"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/84dd072c_-5476691736531897616.png",
+  "spriteObject": -5476691736531897616,
+  "spriteName": "etchlist_rightlist_unattainedicon",
+  "cab": "CAB-84dd072c982cc4b00fc033f3d87653ad",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/7a747df995a325a193507649.ab",
+      "bundleSha256": "822ec46a5a6290039e34b055c92ee8c3aea29142e028257e5655b4b9ef22d1f6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/achievement/etchlist_rightlist_unattainedicon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 364.0,
+    "height": 420.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 364.0,
+    "height": 420.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5331074738681810192
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    364,
+    420
+  ],
+  "pngSha256": "02cf2e90033aea69299d8d25579d190d1b345c5fd4b4beb31c6419d34d90f157"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/e14a2d17_8615057707235278574.png",
+  "spriteObject": 8615057707235278574,
+  "spriteName": "bg_inn_premium",
+  "cab": "CAB-e14a2d17c690d28588cf797b9fce9138",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/add979769a21713e7bf7c105.ab",
+      "bundleSha256": "2a3b5408e8394efd65811e0e4a15ad6ee96ac31e7b0a69c287ffa1e5d9ffe452",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inn/bg_inn_premium.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 172.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 44.0,
+    "y": 0.0,
+    "z": 29.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 171.98709106445312,
+    "height": 63.92387771606445
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1378367655718354670
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    172,
+    64
+  ],
+  "pngSha256": "e55b96b5cca99095aad7f0b428ce9a799850fda37ca1d7516aa826f0627da4de"
+}

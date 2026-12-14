@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-motion-assets/6b74270d_752006235442300332.png",
+  "spriteObject": 752006235442300332,
+  "spriteName": "icon_kitchen_arrow_up",
+  "cab": "CAB-6b74270d153bf8cd9d03aa565bee7e80",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/592a9fa70a31c79c1da795e2.ab",
+      "bundleSha256": "480a90f48f70c13b5aed247d1047b7386a06bd7fc186c0b3617dcfdf5c2d378b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/inn/icon_kitchen_arrow_up.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 32.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 28.0,
+    "height": 32.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2378955801123472812
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    28,
+    32
+  ],
+  "pngSha256": "516ec8680e76c432afd1100f9bd621c0f70ce27280f806d8ab6552c3afc663ae"
+}

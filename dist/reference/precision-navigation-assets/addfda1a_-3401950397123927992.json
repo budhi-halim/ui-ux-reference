@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/addfda1a_-3401950397123927992.png",
+  "spriteObject": -3401950397123927992,
+  "spriteName": "common_wipes03",
+  "cab": "CAB-addfda1aedd0667ebd8558b2ab04cf29",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/59a2380b4e46e95344e3b7be.ab",
+      "bundleSha256": "14ea1f1ac910f41f65ec107a2b87a36e611bd60eb9866756fb44e8a109c628a7",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/common_wipes03.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 99.0,
+    "height": 14.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 6.0,
+    "z": 0.0,
+    "w": 6.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 99.0,
+    "height": 14.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2244764196094287800
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    99,
+    14
+  ],
+  "pngSha256": "d8025fcf83a14ac9a07dcb9342f47517fb9e8856610cfa362e163edb53bd95c4"
+}

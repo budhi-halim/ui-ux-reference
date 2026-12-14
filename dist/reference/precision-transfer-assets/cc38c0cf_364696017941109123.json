@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/cc38c0cf_364696017941109123.png",
+  "spriteObject": 364696017941109123,
+  "spriteName": "slider_line",
+  "cab": "CAB-cc38c0cf2cddf514afa275991ec50127",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/84cad391560b90626c3f9cf5.ab",
+      "bundleSha256": "30958ae8fe36702411ace66b6bc80a87c0dbc335e6c1b756cbe0ddc944998e6b",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/slider_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 9.0,
+    "height": 66.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 2.0,
+    "z": 0.0,
+    "w": 2.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 9.0,
+    "height": 66.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2866014988816475773
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    9,
+    66
+  ],
+  "pngSha256": "527b739abc8c64d689b38275471ec5776beb67cb78dbd4c8cacd6652f1095ea9"
+}

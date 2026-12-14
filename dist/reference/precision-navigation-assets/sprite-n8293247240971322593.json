@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/sprite-n8293247240971322593.png",
+  "spriteObject": -8293247240971322593,
+  "spriteName": "icon_playstation_rightstickbtn",
+  "cab": "CAB-72f1fb05516e23f5790c1da6a82e87d7",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/8561a493516b0e62c6803726.ab",
+      "bundleSha256": "172a6bced3338eda5b1fe5986a354d371fb497ca1c285aad504dc4e3efb05ac1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_rightstickbtn.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0761204957962036,
+    "y": 1.0761204957962036,
+    "width": 71.84776306152344,
+    "height": 71.84776306152344
+  },
+  "textureRectOffset": {
+    "x": 0.07612049579620361,
+    "y": 0.07612049579620361
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8027958001646732513
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "bf071797d32a9d0cb92c7745dbb4ab4f0ee5d0383a56dd6534f1bb7fc56d4a31"
+}

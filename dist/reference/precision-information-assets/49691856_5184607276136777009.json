@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-information-assets/49691856_5184607276136777009.png",
+  "spriteObject": 5184607276136777009,
+  "spriteName": "icon_weapon_recommend",
+  "cab": "CAB-496918563886de8716ff95de5480614d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/08b6ee0e6e90f8124a65b095.ab",
+      "bundleSha256": "0abd54c27c3322c9b89d7ea3def68e46d148201b561d80028149ac1b4fa7d8f6",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/mainnew/icon_weapon_recommend.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 40.0,
+    "height": 36.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 39.92387771606445,
+    "height": 36.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 868452836927391025
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    40,
+    36
+  ],
+  "pngSha256": "5dfebf5034bdade7144979098d5d5aea76811ee5af0ad8b6df94576912ed33aa"
+}

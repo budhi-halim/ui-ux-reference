@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/b23c5550_8819610674898622322.png",
+  "spriteObject": 8819610674898622322,
+  "spriteName": "deco_story_line",
+  "cab": "CAB-b23c5550b26cbf6143c3c8bc96008e16",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/908a601723ce4dd1150927ae.ab",
+      "bundleSha256": "cd9f3c524a0befcd37c71d9d9e6148f983ef8c3d61857cac9b830d678b606b96",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/nonnarrative/deco_story_line.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.0,
+    "height": 14.0
+  },
+  "border": {
+    "x": 8.0,
+    "y": 0.0,
+    "z": 10.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 42.0,
+    "height": 14.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3178116809684834162
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    42,
+    14
+  ],
+  "pngSha256": "4ffe13aef1ae32dedb650a1cd24a1662ddd30c74f1902fe5e80e6c78d105ef47"
+}

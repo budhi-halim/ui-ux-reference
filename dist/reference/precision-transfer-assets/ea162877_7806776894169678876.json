@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/ea162877_7806776894169678876.png",
+  "spriteObject": 7806776894169678876,
+  "spriteName": "common_deco_circle",
+  "cab": "CAB-ea162877a7f300f843b10bd0a3abaafd",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/835a732f79790113344e73e6.ab",
+      "bundleSha256": "e5a41a39f0867673c17024853030c339afa3f623065ad8bc3591c2c2602278d1",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/inputmanager/common_deco_circle.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 128.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 128.0,
+    "height": 128.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5094076238273119260
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    128,
+    128
+  ],
+  "pngSha256": "c173e900e084fa26b04b5b3917c8d2c19076ec3fd6dea3f68f6f9ac68dc99bdc"
+}

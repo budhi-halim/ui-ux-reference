@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/3486f0c9_-716996071546823681.png",
+  "spriteObject": -716996071546823681,
+  "spriteName": "icon_activity_receive",
+  "cab": "CAB-3486f0c9e6930ddeac841201f56afcad",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ce052f76af3f75383a603f67.ab",
+      "bundleSha256": "47a2cdcde987f4a65d58640ae50993f75338860574ff5ade947f7b93248a2ac9",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/activity/icon_activity_receive.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 216.0,
+    "height": 216.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 216.0,
+    "height": 216.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -7559082805992760321
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    216,
+    216
+  ],
+  "pngSha256": "90f6888cc12a1789023e162b032595163f2ecdd4304a62c8a48ddc92ee4de346"
+}

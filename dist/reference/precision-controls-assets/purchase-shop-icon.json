@@ -1,0 +1,95 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/purchase-shop-icon.png",
+  "spriteObject": -3659716865854967896,
+  "spriteName": "icon_tips_shop",
+  "cab": "CAB-60a8543d7a3f4380d2ed7d42464263fe",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/af79d77292dddb1c20303afd.ab",
+      "bundleSha256": "d235dd8236b70c896a8946a5d5bab900bc7bd861d1c38020909909849691e9c5",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_activity.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_adventure_book.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_assistance.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_blackbox.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_bp.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_clue.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_cultivate.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_decorate.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_domain.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_domain_depot.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_domain_shop.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_doodad.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_dungeon.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_enemy_spawner.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_explore.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_factory.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_farm_terminal.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_food_box.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_gacha.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_gameplay.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_inn_dishes.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_kite_station.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_manual_craft.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_manualcraft.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_mfg.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_mission.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_monster.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_monster_2.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_payshop.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_proc.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_ranch.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_settlement.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_shop.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_shop_star.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_shopping.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_suit00.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_suit02.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_suit03.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_suit04.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_suit05.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_techtree.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_tower.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_trd.png",
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/itemtips/icon_tips_weekraid.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 120.0,
+    "height": 120.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0310068130493164,
+    "y": 13.026750564575195,
+    "width": 119.968994140625,
+    "height": 107.97325134277344
+  },
+  "textureRectOffset": {
+    "x": 0.031006813049316406,
+    "y": 12.026750564575195
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4276079963132694616
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    120,
+    120
+  ],
+  "pngSha256": "c3d9df6a091f35852f12bd9930a364f77a644ec1d5212fc31721c080ee16d01f"
+}

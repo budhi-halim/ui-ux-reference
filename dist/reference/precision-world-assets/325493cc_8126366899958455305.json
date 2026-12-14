@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-world-assets/325493cc_8126366899958455305.png",
+  "spriteObject": 8126366899958455305,
+  "spriteName": "icon_playstation_navigation_4_dir",
+  "cab": "CAB-325493ccb5dd091c311c8b489b051c22",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/initial/daaee53b0bd01eceb11f54c3.ab",
+      "bundleSha256": "a7bd6bec8e4ae53cf2a513c18fd131b0ad80446e981ad995fb9cdf85d61eec5b",
+      "assetPaths": [
+        "assets/beyond/initialassets/ui/sprites/keyicon/playstation/icon_playstation_navigation_4_dir.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.0,
+    "height": 74.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 72.92388153076172,
+    "height": 72.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -8378706075571315703
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    74,
+    74
+  ],
+  "pngSha256": "48fecae57858d8d3f57c7df0ffaadfb4a75548a38d4b2e7964f0535942896e31"
+}

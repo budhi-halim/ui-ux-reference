@@ -1,0 +1,65 @@
+/* Source presentation in ERP layouts. Evidence: ../reference/precision-foundations-evidence.json
+   and precision-controls-evidence.json. The ERP adapts available width and touch
+   hit areas; visible artwork retains uniform .5 source scale. */
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] {
+  --ef-unit:.5px;
+  --fill:var(--native-action-fill);
+  position:relative;display:block;isolation:isolate;
+  min-height:calc(96 * var(--ef-unit));height:calc(96 * var(--ef-unit));
+  min-width:min(100%,calc(402 * var(--ef-unit)));max-width:100%;
+  padding:0;border:0;border-radius:0;background:none!important;
+  box-shadow:none;transform:none;gap:0;
+  font-family:var(--ef-font-body);font-size:calc(30 * var(--ef-unit));
+  font-weight:400;font-synthesis:none;letter-spacing:0;line-height:normal;
+}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule]::before,
+html[data-st-version="revised"] button[data-native-action][data-native-capsule]::after {content:none!important}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] i {font-style:normal;pointer-events:none}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] > .ef-action-content {
+  position:relative;inset:auto;height:100%;display:flex;align-items:center;
+  gap:calc(36 * var(--ef-unit));
+  padding:0 calc(93 * var(--ef-unit)) calc(8 * var(--ef-unit)) calc(51 * var(--ef-unit));
+}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] .ef-action-label {
+  order:0;flex:0 0 auto;min-width:0;max-width:100%;padding:calc(3.5 * var(--ef-unit)) 0 0;
+  height:calc(54 * var(--ef-unit));line-height:calc(50.5 * var(--ef-unit));
+  font:inherit;font-size:calc(30 * var(--ef-unit));line-height:calc(50.5 * var(--ef-unit));
+  color:inherit;letter-spacing:0;white-space:nowrap;text-transform:none;background:none;
+}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] .ef-action-line {order:-1;opacity:var(--native-action-line-alpha);flex:1 1 auto;min-width:0}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] .ef-action-outline {background:var(--native-action-edge)}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule] > .game-action-glyph[aria-hidden="true"]:last-child {
+  position:absolute;z-index:4;right:calc(27.5 * var(--ef-unit));top:calc(18 * var(--ef-unit));
+  width:calc(52 * var(--ef-unit));height:calc(52 * var(--ef-unit));margin:0;padding:0;
+  border:0;border-radius:0;flex:none;background-color:var(--native-action-current-icon);
+}
+html[data-st-version="revised"] button[data-native-action="accent"][data-native-capsule] .ef-action-contour {background:rgb(18 18 18 / .6)}
+@media(hover:hover){
+  html[data-st-version="revised"] button[data-native-action][data-native-capsule]:hover:not(:disabled) {--fill:var(--native-action-hover)}
+  html[data-st-version="revised"] button[data-native-action][data-native-capsule]:hover:not(:disabled) .ef-action-bg {transition:background-color 83.333335817ms cubic-bezier(.333333333,0,.666666667,1)}
+  html[data-st-version="revised"] button[data-native-action="white"][data-native-capsule]:hover:not(:disabled) .ef-action-contour {background:rgb(255 255 255 / .4)}
+}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule]:active:not(:disabled) {--fill:var(--native-action-pressed)}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule]:active:not(:disabled) .ef-action-bg {transition:background-color 100ms linear}
+html[data-st-version="revised"] button[data-native-action="white"][data-native-capsule]:active:not(:disabled) .ef-action-contour {background:rgb(18 18 18 / .2)}
+html[data-st-version="revised"] button[data-native-action][data-native-capsule]:disabled {--fill:var(--native-action-disabled)}
+html[data-st-version="revised"] .game-dialog-actions button[data-native-action][data-native-capsule] {flex:1 1 calc(402 * var(--ef-unit));width:auto}
+.game-native-close{--close-unit:.5px;position:relative;display:block;width:calc(79 * var(--close-unit));height:calc(79 * var(--close-unit));pointer-events:none}
+.game-native-close i{position:absolute;display:block;width:calc(20 * var(--close-unit));height:calc(6 * var(--close-unit));background:currentColor;transform-origin:right center}
+.game-native-close i:nth-child(1){left:calc(17.399993896484375 * var(--close-unit));top:calc(34.40000009536743 * var(--close-unit));transform:rotate(45deg)}
+.game-native-close i:nth-child(2){left:calc(21.600006103515625 * var(--close-unit));top:calc(34.40000009536743 * var(--close-unit));transform:rotate(135deg)}
+.game-native-close i:nth-child(3){left:calc(17.399993896484375 * var(--close-unit));top:calc(38.59999990463257 * var(--close-unit));transform:rotate(-45deg)}
+.game-native-close i:nth-child(4){left:calc(21.600006103515625 * var(--close-unit));top:calc(38.59999990463257 * var(--close-unit));transform:rotate(-135deg)}
+html[data-st-version="revised"] .game-dialog .game-dialog-close{padding:0}
+html[data-motion="reduced"] button[data-native-capsule] :is(.ef-action-bg,.ef-action-contour,.ef-action-line){transition:none!important}
+@media(prefers-reduced-motion:reduce){button[data-native-capsule] :is(.ef-action-bg,.ef-action-contour,.ef-action-line){transition:none!important}}
+
+/* CommonToastPanel. The existing ERP reading size (16px, 14px on phones)
+   sets one uniform scale; the source padding, backing and queue gaps follow it. */
+html[data-st-version="revised"] .ef-common-stack{--ef-feedback-unit:calc(16px / 26);gap:calc(30 * var(--ef-feedback-unit));width:min(calc(1000 * var(--ef-feedback-unit)),calc(100% - 32px))}
+html[data-st-version="revised"] .ef-common-toast{min-width:0;min-height:0;padding:calc(4 * var(--ef-feedback-unit)) calc(86 * var(--ef-feedback-unit)) calc(2 * var(--ef-feedback-unit)) calc(78 * var(--ef-feedback-unit));background:none;border:0;box-shadow:none;font:400 calc(26 * var(--ef-feedback-unit))/1.1666666667 'Endfield Sans',sans-serif;letter-spacing:0;color:#fff;gap:calc(7 * var(--ef-feedback-unit))}
+html[data-st-version="revised"] .ef-common-toast::before{content:'';position:absolute;z-index:-1;inset:auto;left:0;top:calc(-2 * var(--ef-feedback-unit));width:calc(100% - 8 * var(--ef-feedback-unit));height:calc(100% + 5 * var(--ef-feedback-unit));background:none;border:0 solid transparent;border-radius:0;border-image:url('../reference/precision-surface-assets/toast-backing.png') 16 46 16 47 fill / calc(16 * var(--ef-feedback-unit)) calc(46 * var(--ef-feedback-unit)) calc(16 * var(--ef-feedback-unit)) calc(47 * var(--ef-feedback-unit)) / 0 stretch}
+html[data-st-version="revised"] .ef-common-toast .ef-toast-label{margin-bottom:calc(.4979248046875 * var(--ef-feedback-unit))}
+html[data-st-version="revised"] .ef-common-toast .ef-toast-register{display:none}
+@media(max-width:700px){html[data-st-version="revised"] .ef-common-stack{--ef-feedback-unit:calc(14px / 26)}}
+@media(forced-colors:active){html[data-st-version="revised"] .ef-common-toast{background:Canvas;color:CanvasText;border:1px solid CanvasText}}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-workflows-assets/33ba70fa_8011165449755671334.png",
+  "spriteObject": 8011165449755671334,
+  "spriteName": "deco_view_btn_shadow",
+  "cab": "CAB-33ba70fac3ba33e54c23f526b21b053e",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/c04a130624fb2c9927664b10.ab",
+      "bundleSha256": "12037d9d35ce6e15bfc374a4c850c1419383c09389657a9c697080c122bf6e04",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/wiki/deco_view_btn_shadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 56.0,
+    "height": 60.0
+  },
+  "border": {
+    "x": 16.0,
+    "y": 32.0,
+    "z": 16.0,
+    "w": 17.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 55.99748229980469,
+    "height": 60.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 8948718660283185958
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    56,
+    60
+  ],
+  "pngSha256": "b8680ef1cb126c98dbfc83c2260ba0f723371b15bf32edaa3b45648decd825db"
+}

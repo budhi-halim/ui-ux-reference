@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/477f2bb7_-1602065323284023409.png",
+  "spriteObject": -1602065323284023409,
+  "spriteName": "common_mask_bg",
+  "cab": "CAB-477f2bb7f83dac32897608bbe7a8f876",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/65275e897961a54c4f12f43f.ab",
+      "bundleSha256": "d5bded835fa5bca42b2a3605137f8ab68c7a00db260d549e152b760a4fe9206f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/racingdungeonentry/common_mask_bg.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 132.0
+  },
+  "border": {
+    "x": 66.0,
+    "y": 0.0,
+    "z": 53.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 188.0,
+    "height": 132.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -4596763613155018865
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    188,
+    132
+  ],
+  "pngSha256": "70e215bb08dfadb9254df3ed13a531f1905b82073534117fa4252f2789dc2e56"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/d2fbcd0e_2929044210252733043.png",
+  "spriteObject": 2929044210252733043,
+  "spriteName": "deco_btn_contour_lines_short",
+  "cab": "CAB-d2fbcd0e7630ab11efc6a919ca57a824",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/feea8fbfb6c02567ca240b4f.ab",
+      "bundleSha256": "a3cadbafb61fbe5799ac295527ae5e7254d863e947d5c2c7221d6e3908974763",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/deco_btn_contour_lines_short.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 148.0,
+    "height": 48.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0597283840179443,
+    "width": 146.9238739013672,
+    "height": 47.94027328491211
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.059728384017944336
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2169304099748338291
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    148,
+    48
+  ],
+  "pngSha256": "57634d822c9eafb91ffab88274e1d6857a75f1e91f9c3526b9e24314ca7b6705"
+}

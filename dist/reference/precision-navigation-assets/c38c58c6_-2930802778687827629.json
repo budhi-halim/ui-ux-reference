@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/c38c58c6_-2930802778687827629.png",
+  "spriteObject": -2930802778687827629,
+  "spriteName": "icon_plan_super",
+  "cab": "CAB-c38c58c634309e86bc57ba9dc19df79b",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/46b895e091933874f08ac5d3.ab",
+      "bundleSha256": "c66f658b3a3ca850510b0c4980433fb4492f47308e07378ed0daac0c483fa188",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/icon_plan_super.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0267510414123535,
+    "y": 1.0267510414123535,
+    "width": 61.946495056152344,
+    "height": 61.946495056152344
+  },
+  "textureRectOffset": {
+    "x": 0.026751041412353516,
+    "y": 0.026751041412353516
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 5386940390190977363
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "2189fe260d7c31977449fb6e4f5a1fb8ff34019ced38ba9df0fb57adc6f5f12a"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/e758ee5b_3094794318291019690.png",
+  "spriteObject": 3094794318291019690,
+  "spriteName": "bg_char_funcshadow",
+  "cab": "CAB-e758ee5b2638d2ad07fe82ae347068fa",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/b6c4c825c734ac21f15e987d.ab",
+      "bundleSha256": "e1efd97a7efda8817abf3520a600e786297283f05c916f2f63c65e0ada55b76f",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charformation/bg_char_funcshadow.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 46.0
+  },
+  "border": {
+    "x": 23.0,
+    "y": 23.0,
+    "z": 23.0,
+    "w": 23.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 46.0,
+    "height": 46.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -5369307208723585110
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    46,
+    46
+  ],
+  "pngSha256": "0c8e104505445f3b07510ee98058172cc63277681be179f5bf5ab2cd32869ed7"
+}

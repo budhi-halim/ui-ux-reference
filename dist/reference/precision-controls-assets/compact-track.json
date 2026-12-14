@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-controls-assets/compact-track.png",
+  "spriteObject": -9147801001023163794,
+  "spriteName": "bg_common_r30_p2",
+  "cab": "CAB-c196526691a24f8677e1d00be567bc59",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/36211a174da9fa29f12ad5c1.ab",
+      "bundleSha256": "bc3699881e11c7cbd0e0e1c4ada9d89b5570187c5321906f024dfa5fad551951",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/square/bg_common_r30_p2.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 76.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 33.0,
+    "y": 0.0,
+    "z": 33.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 74.97325134277344,
+    "height": 62.97324752807617
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -284117415984090514
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    76,
+    64
+  ],
+  "pngSha256": "96e3c35bf2b894b2272120d67c8e332718a962d31a54269ace0e6674ed1a0c2e"
+}

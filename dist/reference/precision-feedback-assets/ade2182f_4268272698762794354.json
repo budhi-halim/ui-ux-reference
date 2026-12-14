@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-feedback-assets/ade2182f_4268272698762794354.png",
+  "spriteObject": 4268272698762794354,
+  "spriteName": "bg_roundbtnlv1",
+  "cab": "CAB-ade2182fa74300bc8db4c3eb61e56e51",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/f58445ff039a6e345796ab97.ab",
+      "bundleSha256": "6364c9be9a73ef050f3a1f6b123c3d7dd3be2ac4ddbf510b4e1c3a15f10f467e",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/button/bg_roundbtnlv1.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 115.0,
+    "height": 115.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 113.92388153076172,
+    "height": 114.92388153076172
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 145313970847094130
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    115,
+    115
+  ],
+  "pngSha256": "61db0050328165fb02102e1d29ca3665088561e4537ab114f57a10a91cff69e7"
+}

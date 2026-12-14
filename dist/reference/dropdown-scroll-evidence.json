@@ -1,0 +1,178 @@
+{
+  "revision": "2026-12-14-code-owned-search-visible-section-scrollbars",
+  "scope": "Source dropdown scrollability and active authored shadow, with explicit ERP placement, intrinsic sizing, code-owned search and visible-section scrollbar adaptations",
+  "sources": [
+    {
+      "path": "evidence/source/precision_foundations/prefabs/sortnodeup.json.gz",
+      "sha256": "1062db60b29145e7be8b44c0a4fb961e207821535e8292586979d0a5a543e4a4",
+      "scrollRectObjectId": "-1732135450652951791",
+      "fields": {
+        "m_Horizontal": 0,
+        "m_Vertical": 1,
+        "m_Content": {
+          "m_FileID": 0,
+          "m_PathID": "-8649837573813617903"
+        },
+        "m_Viewport": {
+          "m_FileID": 0,
+          "m_PathID": "-699895922319148271"
+        },
+        "m_HorizontalScrollbar": {
+          "m_FileID": 0,
+          "m_PathID": "0"
+        },
+        "m_VerticalScrollbar": {
+          "m_FileID": 0,
+          "m_PathID": "-4253702199571891439"
+        },
+        "m_HorizontalScrollbarVisibility": 2,
+        "m_VerticalScrollbarVisibility": 1,
+        "m_HorizontalScrollbarSpacing": -3.0,
+        "m_VerticalScrollbarSpacing": -7.0,
+        "m_ScrollSensitivity": 20.0
+      },
+      "dropDownObjectId": "-8731075754155754735",
+      "dropDownFields": {
+        "_listContainerMaxHeight": 250.0,
+        "_animationTime": 0.13300000131130219
+      }
+    },
+    {
+      "path": "evidence/source/precision_foundations/prefabs/sortnodedown.json.gz",
+      "sha256": "8f84d9548203c2c4f08aa1965c68a8aafb5ba9c4320504202e3fad6623ec33e6",
+      "scrollRectObjectId": "2223284905232370721",
+      "fields": {
+        "m_Horizontal": 0,
+        "m_Vertical": 1,
+        "m_Content": {
+          "m_FileID": 0,
+          "m_PathID": "-3323180737524397023"
+        },
+        "m_Viewport": {
+          "m_FileID": 0,
+          "m_PathID": "-960561054365578207"
+        },
+        "m_HorizontalScrollbar": {
+          "m_FileID": 0,
+          "m_PathID": "0"
+        },
+        "m_VerticalScrollbar": {
+          "m_FileID": 0,
+          "m_PathID": "5854212032772312097"
+        },
+        "m_HorizontalScrollbarVisibility": 2,
+        "m_VerticalScrollbarVisibility": 1,
+        "m_HorizontalScrollbarSpacing": -3.0,
+        "m_VerticalScrollbarSpacing": -7.0,
+        "m_ScrollSensitivity": 20.0
+      },
+      "dropDownObjectId": "-2531409172021113823",
+      "dropDownFields": {
+        "_listContainerMaxHeight": 250.0,
+        "_animationTime": 0.13300000131130219
+      }
+    }
+  ],
+  "sourceGeometry": {
+    "shopViewportMaximum": 300,
+    "gearViewportMaximum": 250,
+    "optionHeight": 66,
+    "rowGap": 8,
+    "capsuleHeight": 63,
+    "listInsetX": 4,
+    "above": {
+      "viewportTop": 15,
+      "listAllowance": 105,
+      "menuBottomAtCapsuleBottom": true
+    },
+    "below": {
+      "viewportTop": 91,
+      "listAllowance": 137,
+      "menuTopAtCapsuleTop": true
+    },
+    "backgroundOwner": "Enabled List/BG owns the connected surface and authored shadow; the rectangular List Image is disabled. Active rendering combines the extracted source black-shadow alpha with the smooth vector fill, preserving the original98x98 canvas and45-unit slicing. See precision-sort-assets/menu-background-evidence.json activeRendering."
+  },
+  "browserAdaptations": [
+    "Top-layer compact ERP SortNode keeps its live capsule and active padded BG in one hierarchy, preserving source overlap while escaping transformed clipping ancestors.",
+    "Auto/up/down placement stays inside the current viewport and logical modal content owner. Source-native Shop inspection retains the recorded fixed-up composition.",
+    "Business dropdown appearance follows its surrounding controls: approved rectangular ERP treatment beside sharp form fields, Endfield capsule for standalone selectors and capsule/slider groups.",
+    "The12px reserved rail,6px visible ink and44px minimum touch target are earlier approved ERP values, not game constants.",
+    "Native business option type30 and caption26 share the unit derived from the rendered63-unit capsule. Options remain reachable through vertical scrolling without a horizontal option scrollbar.",
+    "Intrinsic native-selector width measures the full option set with the option font and source label/checkmark reserves, as well as caption insets and any code-enabled search/footer content. A short selected caption must not dictate a popup too narrow for its options. Viewport containment remains a browser adaptation.",
+    "Native selector opening/closing uses source133.00000131130219ms alpha duration and the previously measured alpha easing. Approved mode preserves its approved motion. Menus reveal their selected option on open before entrance frames, following GameSettingCtrl ScrollToSelected behavior.",
+    "Search is configured only through installation defaults, per-select data attributes or configure(). Modes are auto/always/never. Auto compares the full enabled visible option count before filtering against an inclusive threshold; default8 is an ERP choice. Legacy preview preferences and share-URL search keys do not override component policy.",
+    "Compact ERP sort shortens its extensible center to retain44px minimum height where fixed source geometry fits. Native source inspection stays uniformly scaled.",
+    "A dropdown with one currently visible option section hides idle scrollbar ink while retaining its transparent reserved gutter. A compact menu combined into one scrolling sheet follows the same rule.",
+    "A dropdown with separate visible selected-options and available-options sections paints a flush full-height line in each fitting section. A hidden selected-options tray does not count as a visible section. Each overflowing section uses the approved moving-thumb padding.",
+    "Tables paint a flush full-height idle line. Moving thumbs retain the approved2px track-end margin plus3px thumb-end inset. Rail width and content alignment stay unchanged across filtering, selection and overflow transitions; the former Inset/Flush appearance preference is removed.",
+    "Native and adapted menu surfaces share sort-menu-background.css: unoccluded shadow alpha is extracted from the original RGBA sprite, with a smooth vector fill above it. No runtime blur radius, Gaussian approximation, extra CSS drop-shadow or invented shadow softness is applied. Source canvas, slicing, tint and padded owner geometry remain separate."
+  ],
+  "implementationSha256": {
+    "adapted-selects.js": "f2d3aef6e2a9349730984f1de1325def4e86cb2e98f659549adcf4a82152bd5f",
+    "adapted-selects.css": "92996feca4dd0db2766879a25b2bd732a65bd94ea14202cb0de692804b438b57",
+    "adapted-popup-boundary.js": "ac1946752961aa5f07794b0bd22b092a730a160040581bf34c989c146d856cad",
+    "precision-sort.js": "c074a856e4a2a670ea0375cd93ed9eb0002c3dc43b74795bc072253544d0a1d9",
+    "precision-sort.css": "bc7b97750c798d12d62e2cd4d6a757ec20cc60b5c571ff0121986895fce39d56",
+    "reserved-scrollbar.js": "7e91e43235c8da817da84bf9b01365be3b5c3488b53358da0526e44672a5859a",
+    "reserved-scrollbar.css": "e264594e44d511269c8313853c3a6b5eecc5f67d49df249f0f99423505e27af9",
+    "vector-assets/primitives/demo-sort-left-flat.svg": "d75eca0880c848afa6af2d8ca4892f426b9143041abbb770d1137a20d6433d53",
+    "vector-assets/primitives/demo-sort-right-flat.svg": "74aaf75e8ce341a0e9c7878fa84bbb9a2681927c4bdce75a84831cbc0a5c6e78",
+    "vector-assets/primitives/demo-select-capsule.svg": "0577f6b8cf35832479641ccf2c4b799167dfe20a34bf0cf0b21fbe9b279325fa",
+    "vector-assets/primitives/demo-select-shadow.svg": "f30b51359fd630c0889b1ba61cded7dc6f34de0d0285e30e41335f22dbe6fa4f",
+    "adapted-numeric-specimens.css": "bcf514432a398e207372e0f0ca61433e7c77b52d6e501cdd0f5783535a22a62a",
+    "sort-menu-geometry.js": "911d15ad0ad373a0cdf0ed4868575dd9da4bf83f1e6365055108bbeb88a8a8c6",
+    "dropdown-search-policy.js": "c29c909cf4be959b626415635103995bc99f31d5d887a723db33f3d06d858602",
+    "preview-settings.js": "ab81cddb0aff88d452db4f2d46fb7c1b06932ef37f689952287cbbed93e2a36f",
+    "preview-settings.css": "2b4a9927e761b40e705b300057c0ae9037bcd95bcbb3a2ce4a71efd49b776090"
+  },
+  "settingsDirectionSource": {
+    "path": "evidence/source/hdr_settings/GameSettingCtrl.lua.gz",
+    "sha256": "ee0a6fbe0fb5d141903a9aca8f0c155c0a6a5aa8e25f11ac4ad74dea39bee191",
+    "decodedSha256": "2b574257a4ef53eb45106f49fecbaf5ff5efda2e33e2850cffe44adf136cf3d4",
+    "owner": "GameSettingCtrl settings screen",
+    "openCallbackLines": [
+      857,
+      860
+    ],
+    "methodLines": [
+      1202,
+      1233
+    ],
+    "sourceMethods": [
+      "_DropdownAdjustExpandDirection(itemCell)",
+      "ScrollToSelected()"
+    ],
+    "algorithm": "Bring active item to front. Transform the cell top edge into scroll-view local coordinates. Open downward if cellRectMaxLocalPos.y minus listRect.rect.height is at least viewRect.rect.yMin; otherwise upward. Change pivot/anchors, zero anchoredPosition, select configured mask padding and toggle top/bottom masks and layout-state Downward/Upward.",
+    "scope": "This proves game-authored position-aware opening in settings. It does not replace the recorded Shop owner fixed-up composition. Browser top layer, larger-side fallback when neither fits, forced preview directions and contained sheet remain adaptations.",
+    "numericMargins": "No numeric margin appears in this method; source masks use config constants not inferred here."
+  },
+  "idleScrollbarPolicy": {
+    "decisionBasis": "Current visible scrolling sections, not whether the select supports multiple values.",
+    "singleVisibleSection": "hidden idle ink; transparent stable gutter",
+    "multipleVisibleSections": "flush idle line in each fitting section",
+    "compactSingleScroller": "hidden idle ink; transparent stable gutter",
+    "scrollableSection": "approved padded moving thumb",
+    "table": "flush idle line when fitting; approved padded moving thumb when overflowing",
+    "owner": "reserved-scrollbar.js / reserved-scrollbar.css",
+    "guide": "scrollbar-ends-guide.md"
+  },
+  "activeShadow": {
+    "evidence": "precision-sort-assets/menu-background-evidence.json#activeRendering",
+    "renderer": "sort-menu-background.css",
+    "shadowAsset": "precision-sort-assets/menu-background-shadow.png",
+    "fillAsset": "precision-sort-assets/menu-background-flat.svg",
+    "sourceCanvas": [
+      98,
+      98
+    ],
+    "sourceSlice": [
+      45,
+      45,
+      45,
+      45
+    ],
+    "authoredBlurParameter": null,
+    "nativeShadowComponent": null,
+    "scope": "The source encodes the shadow in sprite RGBA. The old Gaussian reconstruction remains historical evidence and is not the active renderer."
+  }
+}

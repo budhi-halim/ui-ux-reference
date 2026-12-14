@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/fab1d85c_5865609815105290764.png",
+  "spriteObject": 5865609815105290764,
+  "spriteName": "cover_quality_frame_small",
+  "cab": "CAB-fab1d85c13a0da3e2714e24dbbf2f03d",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/0d6f676bd3f228bdf1bec8b1.ab",
+      "bundleSha256": "8af97a2bae0b33fb0a497ea24ff605c261e92aef4ca7c7b534cc9fd7829f46b0",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/common/cover_quality_frame_small.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 108.0,
+    "height": 108.0
+  },
+  "border": {
+    "x": 24.0,
+    "y": 24.0,
+    "z": 24.0,
+    "w": 24.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 108.0,
+    "height": 108.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 6191435188934492684
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    108,
+    108
+  ],
+  "pngSha256": "f1ae75f85714cd825d039d797378aeca80a7fa540e2784a34215c59d3d35fffe"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/70743041_8461965906854075880.png",
+  "spriteObject": 8461965906854075880,
+  "spriteName": "deco_unlock_n",
+  "cab": "CAB-7074304100827afc582fae43d071d961",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a85911fe87da8a12d1e07f89.ab",
+      "bundleSha256": "45dfd53da3e4972fc47254f5eb50c8739308ed3d03c62aaf353fc326c1e391f8",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/battlepass/buyplan/deco_unlock_n.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 99.0,
+    "height": 102.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 99.0,
+    "height": 102.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 2038216825240477160
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    99,
+    102
+  ],
+  "pngSha256": "2336b2b934117e693bb9d42092761808906c543dc0fe397c09706c88394b669a"
+}

@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/74a1fef3_8188361455193180739.png",
+  "spriteObject": 8188361455193180739,
+  "spriteName": "icon_stroma_square",
+  "cab": "CAB-74a1fef32734d40dfa4a43c675434776",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/d3547d07bc994132f469016f.ab",
+      "bundleSha256": "08a26bd2f29ec5d30380be6e50cf28c0712ff5e50259545d4ce0d9dbc67f5793",
+      "assetPaths": [
+        "assets/beyond/arts/ui/sprites/charinfo/exhibit/icon_stroma_square.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 12.0,
+    "height": 12.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": -2529346192146544061
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    12,
+    12
+  ],
+  "pngSha256": "b5ed3e5f501f990a2c148031abf5959d6685b9fe4b8c09aa267761a58b7a7e08"
+}

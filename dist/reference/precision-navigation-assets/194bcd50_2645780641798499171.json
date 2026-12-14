@@ -1,0 +1,52 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-navigation-assets/194bcd50_2645780641798499171.png",
+  "spriteObject": 2645780641798499171,
+  "spriteName": "cs_loading_icon_0",
+  "cab": "CAB-194bcd50c6fbae052ab5422270248b73",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/a6cbf85352ea043fa448380a.ab",
+      "bundleSha256": "2f3c76777ae32e9305a9735710fece9425b5e89efe14df543102511f3d514724",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/sprites/loading/loadingicon/cs_loading_icon.png"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 0.0,
+    "y": 512.0,
+    "width": 64.0,
+    "height": 64.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 0.0,
+    "y": 520.0761108398438,
+    "width": 64.0,
+    "height": 46.897125244140625
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 8.07611083984375
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 3482197015735839587
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    64,
+    64
+  ],
+  "pngSha256": "42fc47bda12b1a90c8d07b68f6c6f3a65f142a32560f8393bd69feb713ee7081"
+}

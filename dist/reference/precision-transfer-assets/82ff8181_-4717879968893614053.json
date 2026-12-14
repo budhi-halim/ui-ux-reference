@@ -1,0 +1,53 @@
+{
+  "file": "/workspace/sites/sweet-times-endfield-erp/dist/reference/precision-transfer-assets/82ff8181_-4717879968893614053.png",
+  "spriteObject": -4717879968893614053,
+  "spriteName": "deco_dountdown_icon",
+  "cab": "CAB-82ff818187f7868606b2e20523691dbb",
+  "dependencyPolicy": "Only target Sprite atlas/texture/alphaTexture pointers; unrelated prefab externals are not loaded.",
+  "sources": [
+    {
+      "virtualBundle": "Data/Bundles/Windows/main/ce2d287ffb1b47dc191a14c9.ab",
+      "bundleSha256": "2c97d9bbcbc0f101dd349dca0c99244443b1822732cf3636e9b5053248466379",
+      "assetPaths": [
+        "assets/beyond/dynamicassets/gameplay/ui/prefabs/common/staminapopuppanel.prefab"
+      ]
+    }
+  ],
+  "rect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 31.0,
+    "height": 31.0
+  },
+  "border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "pixelsPerUnit": 100.0,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "textureRect": {
+    "x": 1.0,
+    "y": 1.0,
+    "width": 31.0,
+    "height": 31.0
+  },
+  "textureRectOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 1727218119980435483
+  },
+  "settingsRaw": 64,
+  "imageDimensions": [
+    31,
+    31
+  ],
+  "pngSha256": "2d8de0f5dce6add91a794a2d8110c67ef70848393a523e4326f351a14877cf38"
+}

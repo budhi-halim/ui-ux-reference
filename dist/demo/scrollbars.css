@@ -1,0 +1,141 @@
+/* Revised edition only: native scrollbars in the terminal material system.
+   The official site's small inset thumb informs the visual weight. A constant
+   12px native rail and 6px visible thumb are deliberate ERP adaptations for
+   drag usability. Scrolling, keyboard input and touch remain browser-owned.
+   Browser/OS-owned select and date popup internals may not expose these parts. */
+
+html[data-st-version="revised"] {
+  --ef-scrollbar-track: #e6e6e6;
+  --ef-scrollbar-thumb: #707070;
+  --ef-scrollbar-hover: #444444;
+  --ef-scrollbar-active: #191919;
+  --ef-scrollbar-inactive: #777777;
+  scrollbar-gutter: stable;
+}
+
+html[data-st-version="revised"][data-theme="dark"] {
+  --ef-scrollbar-track: #191919;
+  --ef-scrollbar-thumb: #858585;
+  --ef-scrollbar-hover: #bdbdbd;
+  --ef-scrollbar-active: #fdcfbb;
+  --ef-scrollbar-inactive: #777777;
+}
+
+/* Inspector surfaces retain dark polarity in the light page theme. Navigation
+   inherits the root tokens because its material follows the selected theme. */
+html[data-st-version="revised"] :is(
+  .batch-panel, .summary-block, dialog.tm-result
+) {
+  --ef-scrollbar-track: #191919;
+  --ef-scrollbar-thumb: #858585;
+  --ef-scrollbar-hover: #bdbdbd;
+  --ef-scrollbar-active: #fdcfbb;
+  --ef-scrollbar-inactive: #777777;
+}
+
+/* The standard path is also the fallback for browsers without scrollbar
+   pseudo-elements. Width is not inherited, so include every descendant. */
+html[data-st-version="revised"],
+html[data-st-version="revised"] * {
+  scrollbar-color: var(--ef-scrollbar-thumb) var(--ef-scrollbar-track);
+  scrollbar-width: thin;
+}
+
+/* Reserve only vertical owners. Horizontal tables, tabs and decorative masks
+   must not gain an unused side gutter. Existing focus clearance stays intact. */
+html[data-st-version="revised"] :is(
+  .terminal-nav-scroll, .terminal-mobile-scroll,
+  .suite-modal-body, dialog.tm-result, textarea
+) {
+  scrollbar-gutter: stable;
+}
+
+@supports selector(::-webkit-scrollbar) {
+  @media (forced-colors: none) {
+    /* Chromium gives non-auto standard properties priority over the complete
+       pseudo-element treatment, including a color inherited from the root. */
+    html[data-st-version="revised"],
+    html[data-st-version="revised"] * {
+      scrollbar-width: auto;
+      scrollbar-color: auto;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar,
+    html[data-st-version="revised"] *::-webkit-scrollbar {
+      width: 12px;
+      height: 12px;
+      background: var(--ef-scrollbar-track);
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-track,
+    html[data-st-version="revised"] *::-webkit-scrollbar-track {
+      background: var(--ef-scrollbar-track);
+      border-radius: 0;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-track:vertical,
+    html[data-st-version="revised"] *::-webkit-scrollbar-track:vertical {
+      margin-block: 2px;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-track:horizontal,
+    html[data-st-version="revised"] *::-webkit-scrollbar-track:horizontal {
+      margin-inline: 2px;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-thumb,
+    html[data-st-version="revised"] *::-webkit-scrollbar-thumb {
+      min-width: 32px;
+      min-height: 32px;
+      border: 3px solid transparent;
+      border-radius: 2px;
+      background-color: var(--ef-scrollbar-thumb);
+      background-clip: padding-box;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-thumb:hover,
+    html[data-st-version="revised"] *::-webkit-scrollbar-thumb:hover {
+      background-color: var(--ef-scrollbar-hover);
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-thumb:active,
+    html[data-st-version="revised"] *::-webkit-scrollbar-thumb:active {
+      background-color: var(--ef-scrollbar-active);
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-thumb:window-inactive,
+    html[data-st-version="revised"] *::-webkit-scrollbar-thumb:window-inactive {
+      background-color: var(--ef-scrollbar-inactive);
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-button,
+    html[data-st-version="revised"] *::-webkit-scrollbar-button {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    html[data-st-version="revised"]::-webkit-scrollbar-corner,
+    html[data-st-version="revised"] *::-webkit-scrollbar-corner {
+      background: var(--ef-scrollbar-track);
+    }
+
+    html[data-st-version="revised"] textarea::-webkit-resizer {
+      background: repeating-linear-gradient(
+        135deg,
+        transparent 0 3px,
+        var(--ef-scrollbar-thumb) 3px 4px
+      ) right bottom / 9px 9px no-repeat;
+    }
+  }
+}
+
+/* No scrollbar travel, fading or geometry animation is introduced, so reduced
+   motion keeps the complete design. Forced colors retains the system control. */
+@media (forced-colors: active) {
+  html[data-st-version="revised"],
+  html[data-st-version="revised"] * {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+}
