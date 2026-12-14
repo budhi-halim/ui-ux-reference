@@ -1,0 +1,73 @@
+name: Import reviewed Sweet Times reference
+
+on:
+  push:
+    branches: ["reference-import-r12"]
+    paths:
+      - ".bootstrap/**"
+      - ".github/workflows/import-reviewed-reference.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: reviewed-reference-master-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'budhi-halim/ui-ux-reference' && github.ref == 'refs/heads/reference-import-r12'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Read the reviewed import branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Verify all archive and publication hashes
+        run: >-
+          python3 .bootstrap/unpack_reviewed_export.py
+          --manifest .bootstrap/transport-manifest.json
+          --destination "$RUNNER_TEMP/reviewed-reference"
+
+      - name: Commit ordinary source files to the expected master
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_MASTER: "7a121ee6c9919cf43ddb7d8c7de0acd8e881ad0d"
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/master:refs/remotes/origin/master
+          actual_master=$(git rev-parse refs/remotes/origin/master)
+          if [ "$actual_master" != "$EXPECTED_MASTER" ]; then
+            echo "Master changed after export review; refusing to overwrite it."
+            exit 1
+          fi
+          publish_directory="$RUNNER_TEMP/reference-master"
+          git worktree add --detach "$publish_directory" "$EXPECTED_MASTER"
+          cp -a "$RUNNER_TEMP/reviewed-reference/." "$publish_directory/"
+          cd "$publish_directory"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git commit -m 'Publish reviewed Sweet Times UI reference, revision 12'
+          gh auth setup-git
+          git push origin HEAD:refs/heads/master
+          published_commit=$(git rev-parse HEAD)
+          echo "commit=$published_commit" >> "$GITHUB_OUTPUT"
+          echo "Published normal source files at $published_commit" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Request the existing branch-based GitHub Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo 'Requested Pages build using the existing master publishing setting.' >> "$GITHUB_STEP_SUMMARY"
